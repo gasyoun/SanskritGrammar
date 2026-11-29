@@ -52,7 +52,7 @@ def voice_of(r) -> str | None:
     if r[6] is not None or person is None or mood not in ("Ind", "Opt", "Imp", "Sub"):
         return None
     t2, t3 = tail[-2:], tail[-3:]
-    if t2 == "ti" or t3 == "nti":
+    if t2 in ("ti", "si") or t3 == "nti":  # 3 sg / 2 sg / 3 pl active
         return "P"
     if t2 in ("te", "se") or t3 in ("nte", "ate", "ante", "mhe", "āte", "rte") or \
             tail.endswith(("vahe", "mahi", "vahi", "āmhe")):
@@ -185,14 +185,15 @@ def caus_stems(root: str) -> list[str]:
         return []
     if root == "cyu":
         return ["cyāvay"]
-    if root.endswith("ā"):
-        return [root + "yay", root[:-1] + "pay"]
+    if root.endswith("ā"):  # the ā stays: pāyay and pāpay, jñāpay, sthāpay
+        return [root + "yay", root + "pay"]
     if root[-1] in "iīūu":
         return [root[:-1] + ("āyay" if root[-1] in "iī" else "sayay"), root + "ay"]
-    guna = {"a": "ā", "i": "e", "u": "o", "ṛ": "ar", "ṝ": "ār"}
+    guna = {"a": "ā", "i": "e", "u": "o", "ṛ": "ār", "ṝ": "ār"}  # kāray, not karay: ṛ takes the vṛddhi grade
     for i in range(len(root) - 1, -1, -1):
         if root[i] in guna:
-            return [root[:i] + guna[root[i]] + root[i + 1:] + "ay"]
+            # gamayati keeps its a while vac → vācayati takes the grade: both candidates are offered
+            return list(dict.fromkeys([root[:i] + guna[root[i]] + root[i + 1:] + "ay", root + "ay"]))
     return [root + "ay"]
 
 
@@ -235,9 +236,9 @@ def restrict_kind(c: dict) -> tuple[str, str | None]:
     m = re.search(r"\b(pl|du|sg)\.", after)
     if m:
         return "number", {"pl": "Plur", "du": "Dual", "sg": "Sing"}[m.group(1)]
-    m = re.search(r"\b(acc|instr|gen|loc|abl|dat|nom|voc)\.", after)
+    m = re.search(r"\b(?i:(acc|instr|gen|loc|abl|dat|nom|voc))\.", after)
     if m:
-        return "case", m.group(1)
+        return "case", m.group(1).lower()
     if re.search(r"\bcomp\b|\bifc\b|the following|derivatives", after):
         return "comp", None
     if re.search(r"sense|Pāda|beginning of|end of|titles", after):

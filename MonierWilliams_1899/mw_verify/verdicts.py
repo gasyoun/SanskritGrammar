@@ -219,7 +219,7 @@ def v_morph(c, ev, T, exposure):
     if ev["n"] < exposure:
         return untestable("below-exposure", f"{ev['n']} tokens of the form")
     tagged = ev["n"] - ev["untagged"]
-    if tagged < exposure or ev["tagged_share"] >= 0.5:
+    if tagged < exposure or ev.get("tagged_share", 0) >= 0.5:
         return untestable("untagged", f"{ev['untagged']} of {ev['n']} tokens carry no {ev['target'][0]} tag")
     share = ev["hit"] / tagged
     number = (f"DCS {ev['n']} tokens of the form ({ev['untagged']} untagged for {ev['target'][0]}): "
