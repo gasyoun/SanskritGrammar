@@ -1,0 +1,48 @@
+{
+  "handoff": "H7248",
+  "probe_date": "29-11-2026",
+  "purpose": "dated evidence receipt for the Arm B (Qwen3.5-9B) lane probe that this executing box ran before declaring the arm unmeasurable today",
+  "probes": [
+    {
+      "probe": "local inference runtimes",
+      "method": "GET http://127.0.0.1:<port>/v1/models, 2 s timeout each",
+      "ports": [11434, 1234, 8080, 8000, 5000, 4891],
+      "result": "all dead (no Ollama, no LM Studio, no llama.cpp/vLLM server)",
+      "prior_evidence": "25-10-2026 receipt already recorded 127.0.0.1:11434 refused"
+    },
+    {
+      "probe": "OpenRouter catalog",
+      "method": "GET https://openrouter.ai/api/v1/models with the box's OPENROUTER_API_KEY",
+      "result": "439 models listed; qwen/qwen3.5-9b IS present (also qwen3.5-plus-20260420, qwen3.5-35b-a3b, qwen3.5-27b, qwen3.5-flash-02-23). The model the handoff names is reachable in principle.",
+      "note": "catalog read succeeded with the same key that then failed the completion call"
+    },
+    {
+      "probe": "OpenRouter completion, qwen/qwen3.5-9b, max_tokens=8",
+      "result": "HTTP 403 — \"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/.../keys/...  $0.21 of $0.00 used; resets 2026-12-01T00:00:00.000Z.\" (management URL truncated; no key material reproduced)",
+      "key_metadata_via_/api/v1/key": {
+        "limit_usd_monthly": 0.0,
+        "usage_usd": 0.210842475,
+        "resets": "2026-12-01T00:00:00.000Z",
+        "note": "the limit itself is $0.00 — waiting for the reset does not unlock the lane; the key was configured spend-free"
+      }
+    },
+    {
+      "probe": "other env lanes (names only, values never opened)",
+      "result": "OPENCODE_API_KEY / _2 / _3 are this harness's own provider keys (GLM family — not Qwen3.5-9B, and not a sanctioned benchmark-spend lane); GOOGLE_CLIENT_SECRET is an OAuth credential, not an LLM API; no DASHSCOPE/HF/together/groq key exists on the box",
+      "conclusion": "no alternate sanctioned lane for Qwen3.5-9B"
+    }
+  ],
+  "conclusion": "Arm B is blocked by a BUDGET-SANCTION decision, not by availability: the exact model (qwen/qwen3.5-9b) is one funded key away on OpenRouter. Spending money on ~2,000 API calls (zero-shot + 3-shot over 1,000 sentences) is a human money decision and is not taken by an agent.",
+  "unlock": [
+    "1. Human raises the OpenRouter key's monthly limit (order of magnitude: 2,000 calls x ~1-1.5k tokens ~= 2-3M tokens; at typical 9B pricing a few dollars)",
+    "2. python scripts/h7248_qwen_runner.py  # both arms, temperature 0, reasoning disabled, checkpoint/resume, cost ledger",
+    "3. python scripts/h7248_tagging_bench.py --predictions data/h7248/predictions/armB-zeroshot.jsonl --predictions-3shot data/h7248/predictions/armB-3shot.jsonl --cost-zeroshot data/h7248/predictions/armB-zeroshot.cost.json --cost-3shot data/h7248/predictions/armB-3shot.cost.json",
+    "4. update the report's Arm B section from the regenerated results JSON (byte-identical rerun discipline unchanged)"
+  ],
+  "runner_readiness": {
+    "script": "scripts/h7248_qwen_runner.py",
+    "selftest": "PASS (parse/normalise/prompt-build)",
+    "dry_run": "PASS (prompt for the first two manifest sentences built offline; full tag inventory + worked example + task carried; 12 UPOS tags, 9 FEATS keys, 38 FEATS pairs)",
+    "fewshot": "data/h7248/armb_fewshot.json — 4 training-side examples (one per stratum, chapters disjoint from the frozen sample), ids disjoint from all 1,000 gold ids"
+  }
+}
