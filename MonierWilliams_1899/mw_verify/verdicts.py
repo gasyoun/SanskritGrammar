@@ -167,6 +167,27 @@ def v_gov(c, ev, T, exposure, found):
     return _out("OVERSTATED" if union >= T["single_over"] else "FALSE", None, number)
 
 
+def v_gov_window(c, ev, W, exposure, found):
+    """The window rule of GOV — the pre-registered block gov_window (H8710): the share of the claimed
+    case in the windows against the class baseline, read as the excess over it."""
+    if not found:
+        return untestable("lemma-not-in-dcs")
+    if not c["cases"]:
+        return untestable("no-relation", "'(comp.)'")
+    if ev["n"] < exposure:
+        return untestable("below-exposure", f"{ev['n']} cased tokens in the windows")
+    u = ev["union"]
+    number = (f"DCS {ev.get('tokens', '—')} tokens, {ev['n']} cased tokens in their windows (±{ev['window']}): "
+              + ", ".join(f"{x} {pct(s['share'])} against baseline {pct(s['baseline'])}" for x, s in ev["each"].items())
+              + f"; excess {pct(u['excess'])}; MW '{c['m']}'")
+    if not u["significant"] or u["excess"] < W["over"]:
+        return _out("FALSE", None, number)
+    if u["excess"] < W["true"] or (len(c["cases"]) > 1 and not all(s["significant"] and s["excess"] >= W["alt_each_min"]
+                                                                   for s in ev["each"].values())):
+        return _out("OVERSTATED", None, number)
+    return _out("TRUE", None, number)
+
+
 def v_position(c, ev, T, exposure, found):
     if not found:
         return untestable("lemma-not-in-dcs")
@@ -248,5 +269,5 @@ def v_cite(c, ref_ok):
                       f"sūtra reference {c.get('ref') or '—'} {'well-formed' if ref_ok else 'MALFORMED'}")
 
 
-__all__ = ["untestable", "v_gen", "v_number", "v_voice", "v_class", "v_deriv", "v_gov", "v_position", "v_period",
-           "v_fem", "v_morph", "v_restrict", "v_cite", "UNTESTABLE_REASONS"]
+__all__ = ["untestable", "v_gen", "v_number", "v_voice", "v_class", "v_deriv", "v_gov", "v_gov_window", "v_position",
+           "v_period", "v_fem", "v_morph", "v_restrict", "v_cite", "UNTESTABLE_REASONS"]

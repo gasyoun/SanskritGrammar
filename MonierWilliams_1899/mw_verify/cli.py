@@ -18,6 +18,8 @@ sys.stderr.reconfigure(encoding="utf-8")
 from . import db  # noqa: E402
 from . import probes as P
 from . import verdicts as V
+from .pooled import pooled_tokens
+from . import window as W
 from .periods import text_classes
 
 HERE = Path(__file__).resolve().parent.parent
@@ -108,43 +110,15 @@ def whitney_classes() -> dict | None:
     return {root: set(v) for root, v in table["roots"].items()}
 
 
-def pooled_tokens(results: list[dict], by_id: dict) -> dict:
-    """Supplementary, not a verdict: pool the tokens of every sampled claim of a family (the
-    per-claim verdict needs 10–20 tokens, the pool does not) and count how many fall outside
-    MW's label — a gender not claimed, the other number or voice, not the claimed position."""
-    def outside(r) -> int | None:
-        ev, c = r.get("ev") or {}, by_id[r["id"]]
-        if r.get("harvest_fp") or r.get("reason") == "probe-gap" or not ev or not ev.get("n"):
-            return None
-        f = r["family"]
-        if f == "GEN":
-            return round(ev["n"] * sum(s for g, s in ev["shares"].items() if g not in set(c["g"])))
-        if f == "NUMBER" and c.get("g") is not None:
-            return round(ev["n"] * (1 - ev["shares"].get(c["num"], 0)))
-        if f == "VOICE" and c.get("q") not in ("ep-also", "Ved") and "shares" in ev and not r.get("both_claimed"):
-            return round(ev["n"] * (1 - ev["shares"].get(c["voice"], 0)))
-        if f == "POSITION" and c.get("q") != "rarely":
-            return round(ev["n"] * (1 - ev["share"]))
-        if f == "MORPH" and ev.get("share") is not None:
-            return ev["n"] - ev["hit"]
-        return None
-
-    out = {}
-    for f in ("GEN", "NUMBER", "VOICE", "POSITION", "MORPH"):
-        hits = [(r["ev"]["n"], o) for r in results if r["family"] == f for o in [outside(r)] if o is not None]
-        n, o = sum(x for x, _ in hits), sum(y for _, y in hits)
-        out[f] = {"pooled_tokens": n, "tokens_outside_the_label": o,
-                  "outside_share": round(o / n, 4) if n else None, "wilson95": wilson(o, n),
-                  "claims_pooled": len(hits)}
-    return out
-
-
-def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, frame_counts: Path, src) -> dict:
+def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, frame_counts: Path, src,
+        val_path=None, sample_out: list | None = None) -> dict:
     prereg = json.loads(prereg_path.read_text(encoding="utf-8"))
     T, EX = prereg["thresholds"], prereg["exposure_min"]
     con = db.open_dcs(db_path)
     prov = db.check_pin(con, prereg["corpus"]["pin"], prereg["corpus"]["expected"])
     classes = text_classes(con)
+    WG = prereg.get("gov_window")
+    baselines = W.baselines(con) if WG else {}
     sample = load_sample(sample_path)
     adj = json.loads(adj_path.read_text(encoding="utf-8")) if adj_path and adj_path.is_file() else {}
     sib = sibling_voices(sample, src)
@@ -238,6 +212,8 @@ def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, fr
             dep, tree = deps(have) if found else ([], {})
             ev = P.ev_gov(dep, tree, have)
             v = V.v_gov(c, ev, T["GOV"], EX["GOV"], found)
+            if WG:  # H8710: read by the window too; which reading rules is decided after the pass
+                res["tree"], res["window"] = W.readings(c, v, found, con, have, WG, baselines, classes, len(rows))
         elif fam == "POSITION":
             ev = P.ev_position(rows, c["pos"])
             v = V.v_position(c, ev, T["POSITION"], EX["POSITION"], found)
@@ -278,6 +254,8 @@ def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, fr
                 v = V.v_restrict(c, ev, T["RESTRICT"], EX["RESTRICT"], found)
         res.update(dcs_lemmas=have, n=ev.get("n", ev.get("n_dep")), ev=ev, **v)
         results.append(res)
+    if WG:
+        val = W.finish(con, results, sample, adj, WG, baselines, classes, val_path, sample_out)
     con.close()
 
     fams = sorted({r["family"] for r in results})
@@ -331,6 +309,7 @@ def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, fr
                 "of_which_attested_in_claimed_class": sum(1 for r in results if r["family"] == "PERIOD" and r["verdict_fact"] in ("OVERSTATED", "FALSE") and r.get("attested_in_claimed_class")),
             },
             "class_under_whitney": dict(Counter(r.get("whitney", "n/a") for r in results if r["family"] == "CLASS")) if whitney else None,
+            "gov_window": W.summary(results, val, WG) if WG else None,
         },
         "claims": results,
     }
@@ -346,15 +325,27 @@ def main(argv=None) -> int:
     ap.add_argument("--frame-counts", type=Path, default=HERE / "data/mw_claim_frame_counts.json")
     ap.add_argument("--out", type=Path, default=HERE / "data/mw_claim_stats.json")
     ap.add_argument("--check", action="store_true", help="recompute and compare with the committed table")
+    ap.add_argument("--validation", type=Path, default=HERE / "data/mw_gov_window_validation.json")
+    ap.add_argument("--window-sample", action="store_true", help="write the seeded file and stop")
     a = ap.parse_args(argv)
     sys.path.insert(0, str(HERE))
     from mw_claims import mw_source  # noqa: PLC0415
 
-    out = run(a.sample, a.prereg, a.adjudication, a.db, a.frame_counts, mw_source())
+    picked = [] if a.window_sample else None
+    out = run(a.sample, a.prereg, a.adjudication, a.db, a.frame_counts, mw_source(), a.validation, picked)
+    if picked is not None:
+        a.validation.write_text(json.dumps(W.skeleton(picked, a.validation), ensure_ascii=False, indent=1) + "\n",
+                                encoding="utf-8")
+        print(f"wrote {a.validation}: {len(picked)} hits to read")
+        return 0
     text = json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     if a.check:
         old = json.loads(a.out.read_text(encoding="utf-8"))
         same = old["summary"] == out["summary"] and old["claims"] == out["claims"]
+        v = (out["summary"].get("gov_window") or {}).get("validation") or {}
+        if not v.get("matches_sample") or not v.get("tally_fresh"):
+            same = False
+            print(f"FAIL  {a.validation}: not the seeded sample with a fresh tally")
         print(f"{'PASS' if same else 'FAIL'}  {a.out}: {'recomputed table is identical' if same else 'DRIFT against the committed table'}")
         if not same:
             for i, (x, y) in enumerate(zip(old["claims"], out["claims"])):
