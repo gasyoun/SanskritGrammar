@@ -3,7 +3,7 @@ the verdict table so that no number in it is typed by hand (H6058 stage 2). Neve
 from __future__ import annotations
 
 from . import gov_window as gw
-from .entries import pc, ru, statement, tally
+from .entries import RESTRICT_STREAM_NOTE, harvester_precision, pc, ru, statement, tally
 
 FAMILY_RU = {
     "GEN": "род имени («m.», «m. n.», «mf(ā)n.»)", "CLASS": "презентный класс корня («cl. 4.»)",
@@ -37,9 +37,7 @@ def finding(f: str, per: dict, pooled: dict, t: dict, stats: dict) -> str:
     share = lambda k: f"{100 * v['shares'][k]:.0f} %"  # noqa: E731
     text = {
         "GEN": lambda: f"род — самый надёжный ярлык словаря: из {dec} проверимых {n('TRUE')} подтверждены, "
-                       f"{n('FALSE')} опровергнуты; в пуле всех токенов выборки вне ярлыка "
-                       f"{pooled['GEN']['tokens_outside_the_label']} из {ru(pooled['GEN']['pooled_tokens'])} "
-                       f"({pc(pooled['GEN']['outside_share'])}, ДИ {ci(pooled['GEN']['wilson95'])} %)",
+                       f"{n('FALSE')} опровергнуты; пул рода — в § 1 и § 6",
         "DERIV": lambda: f"пассив и каузатив аттестованы там, где MW их называет ({n('TRUE')} TRUE из {dec} "
                          f"проверимых); дезидеративы, интенсивы и деноминативы корпус не индексирует — "
                          f"{v['untestable_reasons'].get('known-defect-d2', 0)} непроверяемо по Д2",
@@ -80,12 +78,10 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         for k, x in v["untestable_reasons"].items():
             reasons[k] = reasons.get(k, 0) + x
     by_id = {c["id"]: c for c in sample}
-    adj = {k: v for k, v in adj.items() if isinstance(v, dict)}
+    adj = {k: v for k, v in adj.items() if isinstance(v, dict) and not k.startswith("_")}
     fp = sum(v["harvest_fp"] for v in per.values())
     gap = sum(v["probe_gap"] for v in per.values())
     fixes = sum(1 for x in adj.values() if "lemma" in x)
-    fp_by = {f: (v["harvest_fp"], v["sampled"]) for f, v in per.items()}
-    worst = max(fp_by, key=lambda f: fp_by[f][0] / max(fp_by[f][1], 1))
     period = s["period_attested_reading"]
 
     L = [
@@ -111,10 +107,10 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         f"| непроверяемо на корпусе — UNTESTABLE | {pc(t['fw']['UNTESTABLE'])} | {cnt['UNTESTABLE']} |",
         "",
         f"Среди проверимых ({t['tested']} из {t['judged']}): подтверждено **{cnt['TRUE']}** "
-        f"({pc(cnt['TRUE'] / t['tested'], 0)}), завышено {cnt['OVERSTATED']}, опровергнуто {cnt['FALSE']}. "
+        f"({pc(cnt['TRUE'] / t['tested'], 0)}). "
         f"Непроверяемо {cnt['UNTESTABLE']}: леммы нет в DCS — {reasons.get('lemma-not-in-dcs', 0)}; мало токенов — "
-        f"{reasons.get('below-exposure', 0)}; не корпусный вопрос (ссылки на сутры) — "
-        f"{reasons.get('not-a-corpus-question', 0)}; корпус не индексирует категорию — {reasons.get('known-defect-d2', 0)}; "
+        f"{reasons.get('below-exposure', 0)}; не корпусный вопрос — "
+        f"{reasons.get('not-a-corpus-question', 0)}; корпус не индексирует — {reasons.get('known-defect-d2', 0)}; "
         f"вида формы нет — {reasons.get('kind-not-attested', 0)}; нет отношения в дереве — "
         f"{reasons.get('no-relation', 0)}; не корпусная категория — {reasons.get('non-corpus-category', 0)}; прочее — "
         f"{reasons.get('untagged', 0) + reasons.get('known-defect-d1', 0)}.",
@@ -139,8 +135,9 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         "Ручная адъюдикация — только трёх видов («не утверждение об употреблении», «вот лемма или форма, о которой "
         "утверждение», «корпус этого не видит»); вердикт зонда рукой не менялся ни разу. Помечено: ложных срабатываний "
         f"{fp}, пробелов зонда {gap}, поправок леммы/формы {fixes} — [`data/mw_sample_adjudication.json`](data/mw_sample_adjudication.json). "
-        f"Доля ложных срабатываний сборщика по семьям не выше 10 % (П4), кроме {worst}: {fp_by[worst][0]} из "
-        f"{fp_by[worst][1]} — паттерн этой семьи остаётся черновым.",
+        + harvester_precision(per, frame, total_frame),
+        "",
+        RESTRICT_STREAM_NOTE,
         "",
         "## 3. Рамка",
         "",
@@ -173,7 +170,7 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
                 L.append(f"- {want} · {statement(by_id[hit['id']])} — {hit['number'][:150]}")
         L.append("")
     L += ["## 6. Дополнительные показания", "",
-          "Поштучный вердикт требует 10–20 токенов; сводный пул всех токенов выборки — нет:", "",
+          "Поштучный вердикт требует 10–20 токенов, сводный пул выборки — нет:", "",
           "| семья | утверждений в пуле | токенов | вне ярлыка | доля [ДИ] |", "|---|---:|---:|---:|---:|"]
     for f, p in pooled.items():
         if p["pooled_tokens"]:
@@ -182,29 +179,28 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
     w = s.get("class_under_whitney") or {}
     L += [
         "",
-        f"- **PERIOD при литеральном чтении.** «ep. also ˚te» утверждает встречаемость, а не характерность. Из "
-        f"{period['overstated_or_false']} вердиктов OVERSTATED/FALSE этой семьи "
+        f"- **PERIOD при литеральном чтении.** «ep. also ˚te» утверждает встречаемость, а не характерность: из "
+        f"{period['overstated_or_false']} вердиктов OVERSTATED/FALSE "
         f"{period['of_which_attested_in_claimed_class']} читаются как «аттестовано в заявленном классе текстов».",
-        "- **CLASS против Уитни.** Предрегистрация назвала свидетелем таблицу лемм DCS; правило D-B программы "
+        "- **CLASS против Уитни.** Предрегистрация назвала свидетелем таблицу лемм DCS — словарь, а не подсчёт; правило D-B программы "
         f"называет Уитни. Под Уитни: TRUE {w.get('TRUE', 0)} · FALSE {w.get('FALSE', 0)} · непроверяемо "
         f"{w.get('UNTESTABLE', 0)} (корня нет в инвентаре — {w.get('n/a', 0)}).",
         f"- **Прокси.** {sum(v['proxy_root'] for v in per.values())} вердиктов вынесены по голому корню — у префиксного "
-           "глагола нет своей леммы в DCS; они помечены `proxy_root`.",
+           "глагола нет своей леммы в DCS (`proxy_root`).",
         *gw.block(stats),
         "",
         "## 7. Ограничения", "",
-        "- Выборка неравномерна по замыслу: род — 82 % рамки, и пропорциональная выборка не сказала бы ничего об "
-        "остальных одиннадцати семьях; общая доля поэтому дана с весами рамки.",
+        "- Выборка неравномерна по замыслу: род — 82 % рамки, пропорциональная не сказала бы ничего об остальных "
+        "семьях, поэтому общая доля дана с весами рамки.",
         "- Утверждения смысле-специфичны, зонды лемм-уровневые: «(instr.)» при одном значении слова не значит, что все "
         f"зависимые идут в инструменталисе. Первым от этого страдает GOV.",
         "- Синтаксические деревья покрывают 223 751 токен из 5 688 416 (3,9 %); дезидеративы и интенсивы корпус не "
         "индексирует; прошедшие времена слиты (Д1).",
-        "- Свидетель класса — таблица лемм DCS: это словарь, а не подсчёт. Чтение по Уитни приведено рядом.",
         "- Ярлык, который корпус не подтверждает и не опровергает («mfn.» у прилагательного, встретившегося только в "
         "мужском роде), засчитан TRUE: словарь описывает парадигму, а не частоту; для женских форм наоборот — "
         "не встретившаяся в корпусе форма при частотном слове засчитана FALSE.",
-        "- Семь дефектов зондов найдено чтением первой таблицы и исправлено; они перечислены с причинами в блоке "
-        "`amendments` предрегистрации. Порог ни разу не подгонялся под результат.",
+        "- Семь дефектов зондов найдено чтением первой таблицы и исправлено (блок `amendments` предрегистрации); "
+        "порог ни разу не подгонялся под результат.",
         "",
         "## 8. Воспроизводимость", "",
         "```",

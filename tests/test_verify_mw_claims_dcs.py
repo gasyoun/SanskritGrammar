@@ -206,3 +206,45 @@ def test_sample_is_reproducible_from_the_source():
         encoding="utf-8").splitlines()[1:])}
     assert got == lines and summary["families"] == json.loads(
         (BOOK / "data/mw_claim_frame_counts.json").read_text(encoding="utf-8"))["families"]
+
+
+# ---- H8708: the Whitney witness is committed data, reproducible in CI (no WhitneyRoots clone)
+
+def test_whitney_table_carries_provenance():
+    doc = json.loads((BOOK / "data" / "whitney_root_classes.json").read_text(encoding="utf-8"))
+    assert "do not edit" in doc["@generated"] and "generate_whitney_root_classes.py" in doc["@generated"]
+    prov = doc["provenance"]
+    assert prov["source_repo"] == "gasyoun/WhitneyRoots" and prov["source_license"] == "Apache-2.0"
+    assert len(prov["source_commit"]) == 40 and len(prov["source_file_sha256"]) == 64
+    assert prov["source_rows"] > 0 and "class_uncertain" in prov["rule"]
+
+
+def test_whitney_classes_read_the_table_without_a_clone(monkeypatch):
+    """With WHITNEY_ROOTS unset the witness reads the committed table — never the home clone."""
+    from mw_verify import cli as W  # noqa: PLC0415
+    monkeypatch.delenv("WHITNEY_ROOTS", raising=False)
+    monkeypatch.setenv("HOME", "/nonexistent-h8708-no-clone")
+    w = W.whitney_classes()
+    doc = json.loads((BOOK / "data" / "whitney_root_classes.json").read_text(encoding="utf-8"))
+    assert w == {root: set(v) for root, v in doc["roots"].items()}
+    assert all(isinstance(x, int) for v in w.values() for x in v)
+
+
+def test_whitney_regeneration_override(monkeypatch):
+    """WHITNEY_ROOTS stays the override: a missing clone path yields None, as before."""
+    from mw_verify import cli as W  # noqa: PLC0415
+    monkeypatch.setenv("WHITNEY_ROOTS", "/nonexistent-h8708/crosswalk/roots.csv")
+    assert W.whitney_classes() is None
+
+
+def test_whitney_generator_reproduces_the_committed_table(tmp_path, monkeypatch):
+    """Byte-identical regeneration from the local WhitneyRoots clone; skips without it."""
+    import subprocess  # noqa: PLC0415
+    monkeypatch.delenv("WHITNEY_ROOTS", raising=False)
+    src = Path.home() / "Documents/GitHub/WhitneyRoots/crosswalk/roots.csv"
+    if not src.is_file():
+        pytest.skip("WhitneyRoots clone not on this box")
+    out = tmp_path / "regen.json"
+    subprocess.run([sys.executable, str(BOOK / "generate_whitney_root_classes.py"),
+                    "--roots", str(src), "--out", str(out)], check=True, capture_output=True)
+    assert out.read_bytes() == (BOOK / "data" / "whitney_root_classes.json").read_bytes()

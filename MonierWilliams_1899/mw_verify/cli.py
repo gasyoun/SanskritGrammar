@@ -18,6 +18,7 @@ sys.stderr.reconfigure(encoding="utf-8")
 from . import db  # noqa: E402
 from . import probes as P
 from . import verdicts as V
+from .pooled import pooled_tokens
 from . import window as W
 from .periods import text_classes
 
@@ -69,15 +70,15 @@ def wilson(k: int, n: int) -> list | None:
     return w(k, n)
 
 
-def whitney_classes() -> dict | None:
-    """{root: {present classes}} from Whitney's root inventory (WhitneyRoots/crosswalk/roots.csv),
-    the systemic-fact witness of rule D-B; None when the clone is absent."""
+def roots_csv_classes(p) -> dict:
+    """The one parsing rule of the Whitney witness (H8708): over crosswalk/roots.csv rows,
+    the roman digits I/V/X of the non-empty `class` cell are summed into class numbers; any
+    other character (the `|` of multi-class cells) or an empty cell skips the row; the
+    `class_uncertain` cell is not read. Used by generate_whitney_root_classes.py to write
+    data/whitney_root_classes.json and by whitney_classes()' regeneration override — the
+    rule that produced the committed H6058 numbers, unchanged."""
     import csv  # noqa: PLC0415
 
-    p = Path(os.environ.get("WHITNEY_ROOTS") or Path.home() / "Documents" / "GitHub" / "WhitneyRoots" /
-             "crosswalk" / "roots.csv").expanduser()
-    if not p.is_file():
-        return None
     roman = {"I": 1, "V": 5, "X": 10}
     out = {}
     with open(p, encoding="utf-8", newline="") as fh:
@@ -91,35 +92,22 @@ def whitney_classes() -> dict | None:
     return out
 
 
-def pooled_tokens(results: list[dict], by_id: dict) -> dict:
-    """Supplementary, not a verdict: pool the tokens of every sampled claim of a family (the
-    per-claim verdict needs 10–20 tokens, the pool does not) and count how many fall outside
-    MW's label — a gender not claimed, the other number or voice, not the claimed position."""
-    def outside(r) -> int | None:
-        ev, c = r.get("ev") or {}, by_id[r["id"]]
-        if r.get("harvest_fp") or r.get("reason") == "probe-gap" or not ev or not ev.get("n"):
-            return None
-        f = r["family"]
-        if f == "GEN":
-            return round(ev["n"] * sum(s for g, s in ev["shares"].items() if g not in set(c["g"])))
-        if f == "NUMBER" and c.get("g") is not None:
-            return round(ev["n"] * (1 - ev["shares"].get(c["num"], 0)))
-        if f == "VOICE" and c.get("q") not in ("ep-also", "Ved") and "shares" in ev and not r.get("both_claimed"):
-            return round(ev["n"] * (1 - ev["shares"].get(c["voice"], 0)))
-        if f == "POSITION" and c.get("q") != "rarely":
-            return round(ev["n"] * (1 - ev["share"]))
-        if f == "MORPH" and ev.get("share") is not None:
-            return ev["n"] - ev["hit"]
+def whitney_classes() -> dict | None:
+    """{root: {present classes}} — the systemic-fact witness of rule D-B. Reads the generated
+    in-repo table data/whitney_root_classes.json (written by generate_whitney_root_classes.py
+    from gasyoun/WhitneyRoots, Apache-2.0; provenance recorded in the file), so CI and a fresh
+    clone compute the same numbers with no WhitneyRoots checkout. WHITNEY_ROOTS stays the
+    regeneration override: when set, crosswalk/roots.csv is parsed from that clone instead.
+    None when no source is available."""
+    env = os.environ.get("WHITNEY_ROOTS")
+    if env:
+        p = Path(env).expanduser()
+        return roots_csv_classes(p) if p.is_file() else None
+    p = HERE / "data" / "whitney_root_classes.json"
+    if not p.is_file():
         return None
-
-    out = {}
-    for f in ("GEN", "NUMBER", "VOICE", "POSITION", "MORPH"):
-        hits = [(r["ev"]["n"], o) for r in results if r["family"] == f for o in [outside(r)] if o is not None]
-        n, o = sum(x for x, _ in hits), sum(y for _, y in hits)
-        out[f] = {"pooled_tokens": n, "tokens_outside_the_label": o,
-                  "outside_share": round(o / n, 4) if n else None, "wilson95": wilson(o, n),
-                  "claims_pooled": len(hits)}
-    return out
+    table = json.loads(p.read_text(encoding="utf-8"))
+    return {root: set(v) for root, v in table["roots"].items()}
 
 
 def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, frame_counts: Path, src,

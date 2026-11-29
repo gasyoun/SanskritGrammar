@@ -20,6 +20,7 @@ from mw_verify import window as W  # noqa: E402
 from mw_verify import verdicts as V  # noqa: E402
 
 PREREG = json.loads((BOOK / "data/mw_preregistration.json").read_text(encoding="utf-8"))
+REGISTERED = json.loads((BOOK / "data/mw_preregistration_gov_window.json").read_text(encoding="utf-8"))
 WG = PREREG["gov_window"]
 TH = WG["thresholds"]
 (FORM, LEMMA, UPOS, CASE) = range(4)  # a fixture token is (form, lemma, upos, case)
@@ -118,9 +119,13 @@ def test_the_window_rule_on_synthetic_evidence():
 
 def test_preregistration_of_the_window_is_what_the_code_reads():
     assert WG["window"] == 5 and WG["exposure_min"] == 100 and TH == {"true": 0.10, "over": 0.05, "alt_each_min": 0.02}
-    assert WG["validation"] == {"rule": WG["validation"]["rule"], "seed": 8710, "sample": WG["validation"]["sample"],
-                                "false_max": 0.10, "min_hits": 30, "file": "data/mw_gov_window_validation.json"}
-    assert (BOOK / "data/mw_preregistration.json").stat().st_size < 20_000
+    assert WG["validation"] == {"seed": 8710, "false_max": 0.10, "min_hits": 30, "file": "data/mw_gov_window_validation.json"}
+    text = {k: v for k, v in REGISTERED.items() if k != "_comment"}  # the block as committed before the first run
+    assert text["window"] == WG["window"] and text["thresholds"] == TH and text["rule"] == WG["rule"]
+    assert text["exposure_min"] == WG["exposure_min"] and all(text["validation"][k] == v for k, v in WG["validation"].items())
+    assert text["validation"]["sample"].startswith("hits of a claim are ordered by key") and text["expected"] and text["period_gap"]
+    for name in ("mw_preregistration.json", "mw_preregistration_gov_window.json"):
+        assert (BOOK / "data" / name).stat().st_size < 20_000
 
 
 def gov(i, lemmas, cases, verdict="TRUE"):

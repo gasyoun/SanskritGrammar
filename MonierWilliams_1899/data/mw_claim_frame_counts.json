@@ -18,10 +18,10 @@
   "FEM": 1126,
   "MORPH": 40,
   "CITE": 7317,
-  "RESTRICT": 252
+  "RESTRICT": 304
  },
- "labelled_statements_before_dedup": 230788,
- "claims_total": 228259,
+ "labelled_statements_before_dedup": 230841,
+ "claims_total": 228311,
  "subtypes": {
   "CITE|": 7317,
   "CLASS|": 2359,
@@ -48,7 +48,7 @@
   "POSITION|final-member": 3368,
   "POSITION|in-compound": 1722,
   "POSITION|initial-member": 283,
-  "RESTRICT|": 252,
+  "RESTRICT|": 304,
   "VOICE|": 8706
  },
  "qualifiers": {
@@ -68,5 +68,13 @@
   "VOICE|Ved": 4,
   "VOICE|sometimes": 2,
   "POSITION|always": 2
+ },
+ "sampling": {
+  "_comment": "one reservoir per family, Algorithm R, claims in text order; a family listed in own_stream draws from its own random.Random(seed + offset), and the shared stream is paced by that family's first-frame draws so the other samples reproduce byte for byte (H8709)",
+  "seed": 6058,
+  "shared_stream": "random.Random(seed)",
+  "own_stream": {
+   "RESTRICT": 6060
+  }
  }
 }

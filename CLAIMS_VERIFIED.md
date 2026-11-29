@@ -11,7 +11,7 @@ Per-book registers of *verifiable grammatical assertions* (distinct from the typ
 | [ApteSyntax_1885](https://github.com/gasyoun/SanskritGrammar/blob/main/ApteSyntax_1885/CLAIMS_VERIFIED.md) | 40 | 40 | 10 |
 | [BuhlerLeitfaden_1923](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/CLAIMS_VERIFIED.md) | 403 | 403 | 17 |
 | [KocherginaUchebnik_1998](https://github.com/gasyoun/SanskritGrammar/blob/main/KocherginaUchebnik_1998/CLAIMS_VERIFIED.md) | 260 | 260 | 29 |
-| [MonierWilliams_1899](https://github.com/gasyoun/SanskritGrammar/blob/main/MonierWilliams_1899/CLAIMS_VERIFIED.md) | 655 | 655 | 96 |
+| [MonierWilliams_1899](https://github.com/gasyoun/SanskritGrammar/blob/main/MonierWilliams_1899/CLAIMS_VERIFIED.md) | 655 | 655 | 103 |
 | [WhitneyGrammar_1889](https://github.com/gasyoun/SanskritGrammar/blob/main/WhitneyGrammar_1889/CLAIMS_VERIFIED.md) | 15 | 15 | 1 |
 | [ZalizniakKonspekt_2004](https://github.com/gasyoun/SanskritGrammar/blob/main/ZalizniakKonspekt_2004/CLAIMS_VERIFIED.md) | 17 | 17 | 0 |
 | [ZalizniakOcherk_1978](https://github.com/gasyoun/SanskritGrammar/blob/main/ZalizniakOcherk_1978/CLAIMS_VERIFIED.md) | 96 | 96 | 5 |

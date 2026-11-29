@@ -3,7 +3,7 @@
 # Source of every entry: data/mw_claim_sample.jsonl (stage 1) × data/mw_claim_stats.json (stage 2).
 # ids MW-<family>-<n> are append-only and fixed by the harvester's text order.
 work: Monier-Williams, A Sanskrit-English Dictionary (Oxford 1899) — grammatical labels of the articles
-synthesis: '644 grammatical labels of Monier-Williams (1899), a seeded stratified sample of 655 drawn from a mechanical frame of 228,259 claims in 12 families, were run against the Digital Corpus of Sanskrit (pin 04e0778d3dc9, 5,688,416 tokens) under thresholds committed before the first probe ran. 185 labels could be tested: 89 are confirmed (48 % of the testable), 42 are overstated and 54 are false. The other 459 (91 % frame-weighted) the corpus cannot address — the word is not a DCS lemma (135) or occurs too seldom (263), the label is a rule citation and not a question of usage (25), or the corpus does not index the category (syntax trees cover 3.9 % of the tokens; desideratives and intensives are not lemmatised as such).
+synthesis: '646 grammatical labels of Monier-Williams (1899), a seeded stratified sample of 655 drawn from a mechanical frame of 228,311 claims in 12 families, were run against the Digital Corpus of Sanskrit (pin 04e0778d3dc9, 5,688,416 tokens) under thresholds committed before the first probe ran. 193 labels could be tested: 90 are confirmed (47 % of the testable), 44 are overstated and 59 are false. The other 453 (91 % frame-weighted) the corpus cannot address — the word is not a DCS lemma (134) or occurs too seldom (258), the label is a rule citation and not a question of usage (25), or the corpus does not index the category (syntax trees cover 3.9 % of the tokens; desideratives and intensives are not lemmatised as such).
 
 
   Where the corpus sees the word, the gender labels hold almost perfectly — pooled over the sampled gender claims, 20 of 2,233 gender-marked tokens (0.9 %, 95 % CI 0.6–1.4) carry a gender the label does not name — and so do the one-off analyses of inflected forms and the passive and causative wherever MW lists them. The weak labels are the usage labels: ''ifc.'' and ''in comp.'' for words that mostly stand free, ''m. pl.'' for words the corpus also uses in the singular, and the Ā. half of ''P. Ā.'', the middle voice thinning out after the Vedic period. Present classes disagree with the DCS lemma table in 14 of 24 testable cases and with Whitney in 5 of 12.
@@ -7381,21 +7381,9 @@ entries:
   number: sūtra reference v, 2, 135 well-formed
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
   note: '«mfn. containing all seed, Pāṇ. v, 2, 135, Vārtt. 2, Pat.» · UNTESTABLE — not a corpus question · Adjudication: a rule citation — the witness is the Aṣṭādhyāyī, not a corpus'
-- id: MW-RESTRICT-100
-  loc: col. 597,3 (article 118026)
-  claim_ru: paripṛcchika occurs only when asked for
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  number: 0 tokens
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«mfn. one who receives anything only when asked for, MBh. (Nīlak.)» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
-- id: MW-RESTRICT-105
-  loc: col. 1330,3 (article 132060.1)
-  claim_ru: pratyācchid occurs only in Caus. ind.p. -cchedya
+- id: MW-RESTRICT-109
+  loc: col. 588,1 (article 116464)
+  claim_ru: paramakaṇṭha occurs only in ˚ṭhena-√ kruś
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
@@ -7404,34 +7392,141 @@ entries:
   - dcs
   number: not a corpus category
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«(√ chid; only in Caus. ind.p. -cchedya), to break to pieces, Baudh.» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-123
-  loc: col. 836,2 (article 168656)
-  claim_ru: mauktika occurs only in MBh.
+  note: '«only in ˚ṭhena-√ kruś, to try with all one''s throat i.e. might, Lāṭy.» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
+- id: MW-RESTRICT-111
+  loc: col. 589,3 (article 116747)
+  claim_ru: parākāśa occurs only in āśā-parākāśa/n
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: UNTESTABLE
+  verdict_pedagogy: JUSTIFIED
+  sources:
+  - dcs
+  number: not a corpus category
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: '«m. (√ kāś) distant view, remote expectation (only in āśā-parākāśa/n), ŚBr.» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
+- id: MW-RESTRICT-142
+  loc: col. 837,3 (article 168904)
+  claim_ru: mlup occurs only in abhi-ni- and upa-mlupta
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: UNTESTABLE
+  verdict_pedagogy: JUSTIFIED
+  sources:
+  - dcs
+  number: not a corpus category
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: '«another form of √ mluc, only in abhi-ni- and upa-mlupta, q.v.» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
+- id: MW-RESTRICT-144
+  loc: col. 839,1 (article 169130)
+  claim_ru: yajatha occurs only in dat. = ˚thāya
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: 'TRUE'
+  verdict_pedagogy: JUSTIFIED
+  sources:
+  - dcs
+  number: DCS share 100.0 % over 13 tokens (case, dat); MW 'only in'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «(only in dat. = ˚thāya, construed like an inf.) worship, sacrifice, RV.»
+- id: MW-RESTRICT-146
+  loc: col. 841,2 (article 169628)
+  claim_ru: yati occurs only in pl. nom. acc. ya/ti
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: 'FALSE'
   verdict_pedagogy: MISLEADING
   sources:
   - dcs
-  number: DCS share 1.7 % over 177 tokens (text, Mahābhārata); MW 'only in'
+  number: DCS share 53.1 % over 275 tokens (number, Plur); MW 'only in'
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: «m. (only in MBh.) n. (fr. muktā; comp. f(ā).) a pearl (properly ‘a collection of p˚’),»
-- id: MW-RESTRICT-13
-  loc: col. 88,2 (article 15399)
-  claim_ru: aru occurs only in comp. with -ṃ-tuda
+  note: «(fr. 3. ya correlative of ta/ti; declined only in pl. nom. acc. ya/ti), as many as (= Lat. quot), as often, how many or ofte»
+- id: MW-RESTRICT-152
+  loc: col. 855,3 (article 172221)
+  claim_ru: yuṣmaya occurs only in pr. p. yuṣmaya/t
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
   verdict_pedagogy: JUSTIFIED
   sources:
   - dcs
-  number: 0 tokens
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«for arus n. only in comp. with -ṃ-tuda» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
-- id: MW-RESTRICT-130
-  loc: col. 855,2 (article 172139)
-  claim_ru: yup occurs only in pf. yuyo/pa
+  note: '«Nom. (fr. yuṣma) P. ˚yati (only in pr. p. yuṣmaya/t, seeking you, addressed to you), RV.» · UNTESTABLE — lemma not in the DCS lemma table · Adjudication: the MW lemma has no exact match in the DCS lemma table'
+- id: MW-RESTRICT-174
+  loc: col. 917,2 (article 185716)
+  claim_ru: van occurs only in gen. and loc. pl. vanā/m
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: 'FALSE'
+  verdict_pedagogy: MISLEADING
+  sources:
+  - dcs
+  number: DCS share 29.0 % over 224 tokens (number, Plur); MW 'only in'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «= va/na (only in gen. and loc. pl. vanā/m, va/ṃsu), ‘wood’ or ‘a wooden vessel’, RV.»
+- id: MW-RESTRICT-185
+  loc: col. 983,3 (article 199362)
+  claim_ru: virudh occurs only in -ro/dhat
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: 'FALSE'
+  verdict_pedagogy: MISLEADING
+  sources:
+  - dcs
+  number: DCS share 0.0 % over 467 tokens (text, Ṛgveda); MW 'only in'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «(only in -ro/dhat, RV. i, 67, 9), to shoot forth.»
+- id: MW-RESTRICT-196
+  loc: col. 1029,1 (article 208354)
+  claim_ru: vyac occurs only in cl. 3. pr. vivyakti
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: OVERSTATED
+  verdict_pedagogy: FREQUENCY-HIDDEN
+  sources:
+  - dcs
+  number: DCS share 70.0 % over 20 tokens (text, Ṛgveda); MW 'only in'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «ith 2. vy-√ ac) cl. 6. P. (Dhātup. xxviii, 12) vicati (only in cl. 3. pr. vivyakti, 3. du. vivikta/s, Subj. vivya/cat, RV.; impf. avivyak»
+- id: MW-RESTRICT-198
+  loc: col. 1032,2 (article 208871)
+  claim_ru: vyaya occurs only as opp. to or connected with a-vyaya
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: 'FALSE'
+  verdict_pedagogy: MISLEADING
+  sources:
+  - dcs
+  number: DCS share 15.7 % over 229 tokens (text, Mahābhārata); MW 'only as'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «. i) passing away, mutable, liable to change or decay (only as opp. to or connected with a-vyaya), Mn.; MBh.; Pur.»
+- id: MW-RESTRICT-199
+  loc: col. 1038,3 (article 209998)
+  claim_ru: vyāvap occurs only in pr. Subj. -vapāti w.r. in Pāṇ. iii
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: UNTESTABLE
+  verdict_pedagogy: JUSTIFIED
+  sources:
+  - dcs
+  number: not a corpus category
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: '«only in pr. Subj. -vapāti w.r. in Pāṇ. iii, 1, 34, Sch. (Kāś. & TS. cyāvayāti).» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
+- id: MW-RESTRICT-215
+  loc: col. 1086,3 (article 220376)
+  claim_ru: śūl occurs only occurring in Ā. śūlate and cl. 4. P. Ā. śūlyati
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: UNTESTABLE
+  verdict_pedagogy: JUSTIFIED
+  sources:
+  - dcs
+  number: not a corpus category
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: '«. 1. P. śūlati, to hurt, cause pain (Dhātup. xv, 19), (only occurring in Ā. śūlate and cl. 4. P. Ā. śūlyati, ˚te, Car.; accord. to Dhātup. also» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
+- id: MW-RESTRICT-222
+  loc: col. 1094,1 (article 221953)
+  claim_ru: śnath occurs only occurring in pr. Subj. śnathat
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
@@ -7440,34 +7535,81 @@ entries:
   - dcs
   number: 'a past tense — defect Д1: DCS Tense=Past lumps the preterites'
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«cl. 4. P. (Dhātup. xxvi, 124; cf. yūpa) yupyati (only in pf. yuyo/pa; Gr. also aor. ayupat; fut. yopitā, yopiṣyati), to debar, obst» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-151
-  loc: col. 956,1 (article 194297)
-  claim_ru: viklam occurs only in pf. -caklame
+  note: '«cl. 1. P. (Dhātup. xix, 37) śnathati (only occurring in pr. Subj. śnathat, Impv. śnathihi, and aor. śnathiṣṭam, ˚ṭana; Gr. also» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
+- id: MW-RESTRICT-223
+  loc: col. 1095,3 (article 222320)
+  claim_ru: śraṇ occurs only in vi-√ śraṇ
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
   verdict_pedagogy: JUSTIFIED
   sources:
   - dcs
-  number: 'a past tense — defect Д1: DCS Tense=Past lumps the preterites'
+  number: not a corpus category
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«(only in pf. -caklame), to become faint or weak, despond, despair, Śiś. xv, 127.» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-172
-  loc: col. 1086,1 (article 220262)
-  claim_ru: śūr occurs only in pf. śuśūre
+  note: '«(only in vi-√ śraṇ, q.v.) cl. 1. P. (Dhātup. xix, 36) śraṇati, or cl. 10. P. (xxxii» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
+- id: MW-RESTRICT-230
+  loc: col. 1111,2 (article 225593)
+  claim_ru: sa occurs only in the nom. sg. mf. [sa/ or sa/s
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: OVERSTATED
+  verdict_pedagogy: FREQUENCY-HIDDEN
+  sources:
+  - dcs
+  number: DCS share 83.3 % over 12 tokens (number, Sing); MW 'only in'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «nom. case of the 3rd pers. pron. ta/d, q.v. (occurring only in the nom. sg. mf. [sa/ or sa/s, sā], and in the Ved. loc. [sa/smin, RV. i,»
+- id: MW-RESTRICT-233
+  loc: col. 1124,3 (article 227840)
+  claim_ru: sakthi occurs only in the weakest cases
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: 'FALSE'
+  verdict_pedagogy: MISLEADING
+  sources:
+  - dcs
+  number: DCS share 52.6 % over 95 tokens (number, Sing); MW 'only in'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «pl. sakthāni, RV. v, 61, 3] appears in later language only in the weakest cases, e.g. sg. instr. sakthnā/ gen. abl. sakthna/s loc. sakth»
+- id: MW-RESTRICT-273
+  loc: col. 1258,2 (article 254508)
+  claim_ru: stabhūya occurs only in pr. p. stabhūya/t and ˚ya/māna
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
   verdict_pedagogy: JUSTIFIED
   sources:
   - dcs
-  number: 'a past tense — defect Д1: DCS Tense=Past lumps the preterites'
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«Ā. (Dhātup. xxvi, 48) śūryate, to hurt, injure, kill (only in pf. śuśūre, ‘he cut off [the head]’, Śiś. xix, 108); to be or make firm, D» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-184
-  loc: col. 1104,1 (article 224043)
-  claim_ru: śliṣ occurs only in the sense of ‘to embrace’
+  note: '«(fr. prec.) Nom. P. Ā. ˚ya/ti, ˚ya/te (only in pr. p. stabhūya/t and ˚ya/māna), to stand firm, RV.» · UNTESTABLE — lemma not in the DCS lemma table · Adjudication: the MW lemma has no exact match in the DCS lemma table'
+- id: MW-RESTRICT-276
+  loc: col. 1259,3 (article 254799)
+  claim_ru: stubh occurs only in pres. base
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: 'FALSE'
+  verdict_pedagogy: MISLEADING
+  sources:
+  - dcs
+  number: DCS share 23.2 % over 69 tokens (text, Ṛgveda); MW 'only in'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «stu and stumbh) cl. 1. P. (Naigh. iii, 14) sto/bhati (only in pres. base; 3. sg. stobdhi, JaimBr.; p. Ā. -stubhāna, RV.; Gr. also pf. tu»
+- id: MW-RESTRICT-281
+  loc: col. 1267,3 (article 256463)
+  claim_ru: snu occurs only in instr. abl. sg.
+  kind: rule
+  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
+  verdict_fact: 'FALSE'
+  verdict_pedagogy: MISLEADING
+  sources:
+  - dcs
+  number: DCS share 55.0 % over 20 tokens (number, Sing); MW 'only in'
+  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
+  note: «(accord. to L. also m. abridged fr. sānu and occurring only in instr. abl. sg., snu/nā, sno/s; and in instr. loc. pl. snu/bhis, snu/ṣu) t»
+- id: MW-RESTRICT-31
+  loc: col. 183,1 (article 32061)
+  claim_ru: uda occurs only at the beginning or end of a compound
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
@@ -7476,34 +7618,10 @@ entries:
   - dcs
   number: a sense or a position inside a text
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«f. śiśleṣa, Br. &c.; aor. aśliṣat, MBh. &c.; aślikṣat [only in the sense of ‘to embrace’, Pāṇ. iii, 1, 46] or aślaikṣīt [?] Gr.; fut. śle» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-2
-  loc: col. 1,2 (article 127)
-  claim_ru: aṃhu occurs only in Abl. aṃho/s
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: 'FALSE'
-  verdict_pedagogy: MISLEADING
-  sources:
-  - dcs
-  number: DCS share 60.0 % over 10 tokens (text, Ṛgveda); MW 'only in'
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: «(u/), n. (only in Abl. aṃho/s) anxiety, distress, RV.»
-- id: MW-RESTRICT-201
-  loc: col. 1140,3 (article 231023)
-  claim_ru: san occurs only in non-conjugational tenses
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  number: 'a past tense — defect Д1: DCS Tense=Past lumps the preterites'
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«; xxx, 2) sa/nati, ˚te or sano/ti, sanute (Ā. rare and only in non-conjugational tenses; pf. sasā/na, RV.; p. sasava/s, ib. f. sasanu/ṣī,» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-208
-  loc: col. 1151,1 (article 232855)
-  claim_ru: sabar occurs only in comp. and prob. connected with Germ. saf
+  note: '«n. (only at the beginning or end of a compound) water.» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
+- id: MW-RESTRICT-35
+  loc: col. 235,3 (article 40704)
+  claim_ru: om occurs only in later times oṃkāra
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
@@ -7511,10 +7629,10 @@ entries:
   sources:
   - dcs
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«(prob.) n. (accord. to Sāy. =) milk, nectar (only in comp. and prob. connected with Germ. saf, Saft; Angl.Sax. sæp; Eng. sap; p» · UNTESTABLE — lemma not in the DCS lemma table · Adjudication: the MW lemma has no exact match in the DCS lemma table'
-- id: MW-RESTRICT-213
-  loc: col. 1180,3 (article 237208)
-  claim_ru: sammud occurs only in pr. p. -modamāna
+  note: '«y called praṇava, more rarely akṣara, or ekākṣara, and only in later times oṃkāra), VS.; ŚBr.; ChUp. &c.» · UNTESTABLE — harvester false positive · Adjudication: ''usually called praṇava, more rarely akṣara, or ekākṣara, and only in later times oṃkāra'' — the restriction concerns the currency of the synonym oṃkāra, not the use of om'
+- id: MW-RESTRICT-51
+  loc: col. 337,3 (article 61490)
+  claim_ru: kharaṭakharaṭā occurs only in comp. with 1. -√ kṛ to make the sound kharaṭa
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
@@ -7523,33 +7641,10 @@ entries:
   - dcs
   number: 0 tokens
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«(only in pr. p. -modamāna, q.v.)» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
-- id: MW-RESTRICT-232
-  loc: col. 1260,2 (article 254884)
-  claim_ru: stai occurs only in pr. p. stāya/t [AV.] and in the following deriv
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«), Dhātup. xxii, 25; to steal, do anything stealthily (only in pr. p. stāya/t [AV.] and in the following derivatives).» · UNTESTABLE — lemma not in the DCS lemma table · Adjudication: the MW lemma has no exact match in the DCS lemma table'
-- id: MW-RESTRICT-240
-  loc: col. 1271,1 (article 257015)
-  claim_ru: sphul occurs only with prep. See ni-
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  number: not a corpus category
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«(later collateral of √ sphur; only with prep. See ni-, -niḥ, and vi/-√ sphul; cf. √ sphal) cl. 6. P. (Dhātup. xxvi» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-28
-  loc: col. 217,2 (article 37234.1)
-  claim_ru: urarī occurs only in comp. with √ kṛ and its derivations
+  note: '«ind. (onomat.) only in comp. with 1. -√ kṛ to make the sound kharaṭa, Pāṇ. v, 4, 57, Kāś.» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
+- id: MW-RESTRICT-54
+  loc: col. 342,3 (article 62519)
+  claim_ru: gaḍḍālikā occurs only in comp.
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
@@ -7558,66 +7653,8 @@ entries:
   - dcs
   number: 0 tokens
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«assent or admission (only in comp. with √ kṛ and its derivations; cf. urasi kṛtvā; also urī-√ kṛ and aṅ» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
-- id: MW-RESTRICT-32
-  loc: col. 248,1 (article 42894.40)
-  claim_ru: kadā occurs never at any time
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«na kadā cana, never at any time, RV.; AV. &c.» · UNTESTABLE — harvester false positive · Adjudication: a translation of the Sanskrit phrase na kadā cana'
-- id: MW-RESTRICT-38
-  loc: col. 284,2 (article 50602)
-  claim_ru: kilāta occurs only in comp.
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  number: 2 tokens
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«(g. bidā di), ‘N. of an Asura priest’, only in comp.» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
-- id: MW-RESTRICT-39
-  loc: col. 285,3 (article 50905.2)
-  claim_ru: ku occurs only in the lengthened form 3. kū/
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  number: not a corpus category
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«as a separate word ku occurs only in the lengthened form 3. kū/, q.v.» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-48
-  loc: col. 341,1 (article 62110)
-  claim_ru: 'khyā occurs only in Pass. and Caus.: Pass. khyāyate'
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  number: not a corpus category
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«iii, 1, 52), Dhātup. xxiv, 52; the simple verb occurs only in Pass. and Caus.: Pass. khyāyate, to be named, be known, MBh. iii; (aor. ak» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'
-- id: MW-RESTRICT-56
-  loc: col. 369,1 (article 68072)
-  claim_ru: gaukakṣī occurs only in comp.
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«f. of ˚kṣya, only in comp.» · UNTESTABLE — lemma not in the DCS lemma table · Adjudication: the MW lemma has no exact match in the DCS lemma table'
-- id: MW-RESTRICT-6
+  note: '«f. id. (only in comp.)» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
+- id: MW-RESTRICT-8
   loc: col. 47,3 (article 8930)
   claim_ru: ap occurs only in pl.
   kind: rule
@@ -7629,49 +7666,15 @@ entries:
   number: DCS share 99.6 % over 5386 tokens (number, Plur); MW 'only in'
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
   note: «. used in sing. and pl., but in the classical language only in pl., ā/pas) water»
-- id: MW-RESTRICT-7
-  loc: col. 50,2 (article 9407)
-  claim_ru: aparaspara occurs only in comp. with -sambhūta mfn. not produced one by t
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  number: 3 tokens
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«mfn. ‘not reciprocal, not one (by) the other’, only in comp. with -sambhūta mfn. not produced one by the other, Bhag.» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
-- id: MW-RESTRICT-75
-  loc: col. 465,1 (article 89306)
-  claim_ru: daṃsu occurs only in comp.
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  number: 4 tokens
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«mfn. only in comp., = δασύς, Lat. densus (for the change of meaning cf. guru/ & βαρύς &» · UNTESTABLE — below the pre-registered exposure · Adjudication: fewer classifiable tokens than the pre-registered minimum'
-- id: MW-RESTRICT-86
-  loc: col. 524,1 (article 102769)
-  claim_ru: nakta occurs only at n˚ (as a sort of penance
-  kind: rule
-  falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
-  verdict_fact: UNTESTABLE
-  verdict_pedagogy: JUSTIFIED
-  sources:
-  - dcs
-  ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«eating only at n˚ (as a sort of penance), Yājñ.; Hcat.» · UNTESTABLE — harvester false positive · Adjudication: a translation of the gloss, not a statement about nakta'
 - id: MW-RESTRICT-94
-  loc: col. 549,2 (article 108659)
-  claim_ru: nind occurs only in 3. pl. pf. ninidu/s
+  loc: col. 490,1 (article 95065)
+  claim_ru: dṛ occurs only with prep. ā cf. ā-√ dṛ
   kind: rule
   falsifiable_as: does the lemma occur only in the restricted category (number, participle, compound, neighbour, text)
   verdict_fact: UNTESTABLE
   verdict_pedagogy: JUSTIFIED
   sources:
   - dcs
+  number: not a corpus category
   ref: DCS pin 04e0778d3dc9 · verify_mw_claims_dcs.py · data/mw_claim_stats.json
-  note: '«cl. 1. P. ni/ndati, ep. also ˚te (the form nid only in 3. pl. pf. ninidu/s, in the Desid. and in some deriv. See under 1. nid and» · UNTESTABLE — harvester false positive · Adjudication: the restriction concerns the form nid, not the headword nind'
+  note: '«), to respect, honour (Dhātup. xxviii, 118); occurring only with prep. ā cf. ā-√ dṛ; Desid. didariṣate, Pāṇ. vii, 2, 75.» · UNTESTABLE — the restriction is not a corpus category · Adjudication: the restriction names a sense or a position inside a text'

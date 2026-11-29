@@ -22,7 +22,7 @@ def finding(stats: dict) -> str:
     n, v = g["window"]["counts"], g["validation"]
     dec = n["TRUE"] + n["OVERSTATED"] + n["FALSE"]
     tail = (f"и стал вердиктом: его валидация дала {v['false']} ложных из {v['n']} при пороге 10 %"
-            if g["status"] == "official" else f"но {v['false']} из {v['n']} попаданий ложны — прочтение остаётся черновиком")
+            if g["status"] == "official" else f"но {v['false']} из {v['n']} попаданий ложны — черновик")
     return (f"деревья проверили {g['tree']['judged']} из {per['sampled']}; "
             f"{per['counts']['FALSE']} FALSE говорят о других значениях слова. Оконный зонд (H8710) "
             f"прочёл {dec} из {per['sampled']}, {tail} (§ 6)")
@@ -35,10 +35,10 @@ def block(stats: dict) -> list[str]:
             "текстов; `gov_window` — до прогона):", "",
             "| прочтение | проверимо | TRUE | OVERSTATED | FALSE | UNTESTABLE |", "|---|---:|---:|---:|---:|---:|",
             *_rows(g), "",
-            f"- **Валидация по П4:** {v['sample_size']} попадание прочитано против предложений корпуса, ложных {v['false']} "
+            f"- **Валидация по П4:** {v['sample_size']} попадание прочитано в корпусе, ложных {v['false']} "
             f"({pc(v['false_share'], 0)}, ДИ {ci(v['wilson95'])} %) при пороге 10 % — "
             + ("окно стало вердиктом GOV." if g["status"] == "official" else "окно не прошло, вердикты — черновик")
-            + f"; все прочтения: [`{COMPANION}`]({COMPANION}).",
+            + f"; подробности: [`{COMPANION}`]({COMPANION}).",
             "- PERIOD `probe_gap` той же функцией: " + "; ".join(f"{x['id']} {x['verdict_fact']}" for x in g["period_probe_gap"])
             + "; adjudication остаётся."]
 
@@ -58,9 +58,10 @@ def report(stats: dict, val: dict) -> str:
          f"окне ±{g['window_size']} токенов от каждого токена заголовочного слова, во всех 270 текстах; доля заявленного падежа "
          "сравнивается с базой класса текстов (veda · sutra · epic · purāṇa · classical), избыток = (доля − база) / "
          f"(1 − база). Экспозиция — {g['exposure_min']} падёжных токенов окна; TRUE при избытке ≥ 0,10 и значимом "
-         "обогащении, OVERSTATED при ≥ 0,05, иначе FALSE. Всё записано в блоке `gov_window` "
-         "[`data/mw_preregistration.json`](data/mw_preregistration.json) до первого прогона; пороги после результата "
-         "не двигались.", "",
+         "обогащении, OVERSTATED при ≥ 0,05, иначе FALSE. Всё записано до первого прогона (коммит `0cf5b31`): параметры — "
+         "в блоке `gov_window` [`data/mw_preregistration.json`](data/mw_preregistration.json), зарегистрированный текст — "
+         "дословно в [`data/mw_preregistration_gov_window.json`](data/mw_preregistration_gov_window.json); пороги после "
+         "результата не двигались.", "",
          "## 2. Два прочтения", "",
          "| прочтение | проверимо | TRUE | OVERSTATED | FALSE | UNTESTABLE |", "|---|---:|---:|---:|---:|---:|",
          *_rows(g), "",
