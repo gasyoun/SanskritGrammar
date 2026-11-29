@@ -7,8 +7,25 @@ import random
 from collections import Counter
 from pathlib import Path
 
-from .extract import extract
+from .extract import extract, restrict_v1_matches
 from .markup import CONVERTER, FAMILIES, GENERATED, records
+
+OWN_STREAM = {"RESTRICT": 2}  # family → offset from the seed of its own sampling stream (H8709)
+
+
+class RestrictClock:
+    """The draws the first frame's RESTRICT claims made on the shared stream (H6058), replayed claim by
+    claim, so the published samples of the eleven other families reproduce byte for byte although
+    the RESTRICT frame changed and the family now draws from its own stream (H8709)."""
+
+    def __init__(self, alloc: int):
+        self.alloc, self.seq = alloc, 0
+
+    def replay(self, rec: dict, rng) -> None:
+        for _ in restrict_v1_matches(rec["ctx"]):
+            self.seq += 1
+            if self.seq > self.alloc:  # the first alloc claims filled the reservoir without a draw
+                rng.randrange(self.seq)
 
 
 def wilson(k: int, n: int, z: float = 1.96):
@@ -33,9 +50,13 @@ def run_frame(src: Path, alloc: dict | None = None, seed: int = 6058, examples: 
               frame=None):
     """Stream the source once. Returns (summary, sample, examples) where sample is
     {family: [claims]} drawn with Algorithm R — claim i (text order) enters a random slot with
-    probability k/i — under random.Random(seed); examples use a separate stream."""
+    probability k/i — under random.Random(seed); examples use a separate stream. A family with an
+    entry in OWN_STREAM draws from random.Random(seed + offset) instead, and the shared stream is
+    paced by the first frame's draws of that family (RestrictClock, H8709)."""
     alloc = {f: int(n) for f, n in (alloc or {}).items() if f in FAMILIES}
     rng, rngx = random.Random(seed), random.Random(seed + 1)
+    own = {f: random.Random(seed + off) for f, off in OWN_STREAM.items() if f in alloc}
+    clock = {f: RestrictClock(alloc[f]) for f in own}
     n_rec = n_verb_art = raw_total = 0
     counts, sub, qua = Counter(), Counter(), Counter()
     res, seq = {f: [] for f in alloc}, Counter()
@@ -70,9 +91,11 @@ def run_frame(src: Path, alloc: dict | None = None, seed: int = 6058, examples: 
                 if len(r) < alloc[fam]:
                     r.append(c)
                 else:  # Algorithm R: claim i replaces a random slot with probability k/i
-                    j = rng.randrange(seq[fam])
+                    j = own[fam].randrange(seq[fam]) if fam in own else rng.randrange(seq[fam])
                     if j < alloc[fam]:
                         r[j] = c
+        for fam, clk in clock.items():  # after the article's other claims, as in the first frame
+            clk.replay(rec, rng)
         if limit and n_rec >= limit:
             break
     summary = {
@@ -88,6 +111,15 @@ def run_frame(src: Path, alloc: dict | None = None, seed: int = 6058, examples: 
         "claims_total": sum(counts.values()),
         "subtypes": {f"{k[0]}|{k[1]}": v for k, v in sorted(sub.items())},
         "qualifiers": {f"{k[0]}|{k[1]}": v for k, v in sorted(qua.items(), key=lambda kv: -kv[1])},
+        "sampling": {
+            "_comment": "one reservoir per family, Algorithm R, claims in text order; a family listed in "
+                        "own_stream draws from its own random.Random(seed + offset), and the shared stream "
+                        "is paced by that family's first-frame draws so the other samples reproduce byte "
+                        "for byte (H8709)",
+            "seed": seed,
+            "shared_stream": "random.Random(seed)",
+            "own_stream": {f: seed + off for f, off in OWN_STREAM.items()},
+        },
     }
     return summary, res, ex
 

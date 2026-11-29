@@ -9,10 +9,14 @@ import re
 
 from .families import (C, CITE, CITE_REF, CLASS, DERIV, FEM, GOV_PAREN, GOV_TAIL, GOV_WITH, IFC_NEAR,
                        MORPH_CASE, MORPH_MOOD, MORPH_NAME, NUMBER, PASS, PERIOD_FORM, PERIOD_LABEL,
-                       POS_KEY, POSITION, POSITION_PHRASE, RESTRICT, RESTRICT_SCOPE, VOICE, VOICE_Q,
+                       POS_KEY, POSITION, POSITION_PHRASE, RESTRICT, RESTRICT_CONTINUES, RESTRICT_SCOPE,
+                       RESTRICT_SCOPE_V1, RESTRICT_SEGMENT, RESTRICT_WINDOW, VOICE, VOICE_Q,
                        VOICE_Q_CLASS, QUAL_CLASS)
 from .gender import parse_gender
-from .markup import after_bar
+from .markup import INNER, LEFTOVER, SELF_CLOSING, after_bar, from_slp1
+
+_WHITESPACE = re.compile(r"\s+")
+_TIGHT = re.compile(r"\s+([,.;:!?)\]])")
 
 
 def quote(ctx: str, a: int, b: int, before: int = 55, after: int = 75) -> str:
@@ -29,6 +33,109 @@ def depth_at(ctx: str, a: int) -> int:
 def in_quote(ctx: str, a: int) -> bool:
     """Position a lies inside a translated quotation ‘…’ (English words, not Sanskrit statements)."""
     return ctx[:a].count("‘") > ctx[:a].count("’")
+
+
+def _sub2(pat, s: str, f: str, rep):
+    """One substitution over two parallel strings of equal length; rep returns the text and its flags."""
+    out_s, out_f, pos = [], [], 0
+    for m in pat.finditer(s):
+        a, b = m.span()
+        rs, rf = rep(m)
+        out_s.append(s[pos:a])
+        out_f.append(f[pos:a])
+        out_s.append(rs)
+        out_f.append(rf)
+        pos = b
+    out_s.append(s[pos:])
+    out_f.append(f[pos:])
+    return "".join(out_s), "".join(out_f)
+
+
+def _strip2(s: str, f: str) -> tuple[str, str]:
+    a, b = len(s) - len(s.lstrip()), len(s.rstrip())
+    return s[a:b], f[a:b]
+
+
+def sanskrit_flags(rec: dict) -> str:
+    """A flag string parallel to rec['ctx']: 'S' where a character came out of a Sanskrit <s> span of
+    the CDSL source, ' ' elsewhere. The source keeps Sanskrit and English apart by markup; the
+    labelled text loses that boundary, and a translation ('na kadā cana, never at any time') reads
+    like a statement. Same steps as markup.labelled, in the same order; the rebuilt text must equal
+    the record's own — an article it does not rebuild is not what these rules assume (loud, never
+    silent)."""
+    s, f = rec["raw"], " " * len(rec["raw"])
+    s, f = _sub2(SELF_CLOSING, s, f, lambda _m: (" ", " "))
+    m = INNER.search(s)
+    while m:
+        rep = from_slp1(m.group(2)) if m.group(1) == "s" else m.group(2)
+        s = s[:m.start()] + rep + s[m.end():]
+        f = f[:m.start()] + ("S" if m.group(1) == "s" else " ") * len(rep) + f[m.end():]
+        m = INNER.search(s)
+    s, f = _sub2(LEFTOVER, s, f, lambda _m: (" ", " "))
+    s, f = _sub2(_WHITESPACE, s, f, lambda _m: (" ", " "))
+    s, f = _sub2(_TIGHT, s, f, lambda m: (m.group(1), f[m.end() - 1]))
+    s, f = _strip2(s, f)
+    head, bar, s = s.partition("¦")
+    s, f = _strip2(s, f[len(head) + 1:] if bar else "")
+    if s != rec["ctx"]:
+        raise ValueError(f"sanskrit_flags: the rebuilt text differs from the record's own "
+                         f"(article {rec['L']}, line {rec['line']})")
+    return f
+
+
+def restrict_v1_matches(ctx: str) -> list[str]:
+    """The RESTRICT triggers the first frame kept (H6058), one per distinct trigger text inside an
+    article, as the harvester deduplicated them. Frozen: frame.py replays their number so the
+    published sample of the eleven other families stays reproducible (H8709)."""
+    seen, out = set(), []
+    for m in RESTRICT.finditer(ctx):
+        if in_quote(ctx, m.start()):
+            continue
+        if m.group("w") not in ("followed", "preceded") and \
+                not RESTRICT_SCOPE_V1.search(ctx[m.end():m.end() + RESTRICT_WINDOW]):
+            continue
+        t = m.group(0).strip()
+        if t not in seen:
+            seen.add(t)
+            out.append(t)
+    return out
+
+
+def restrict_scope_window(ctx: str, end: int) -> str:
+    """The text after a trigger in which its scope is looked for: the trigger's own segment."""
+    after = ctx[end:]
+    if after.startswith(")"):  # '(only in) Pass. -bhrāmyate': the scope follows the closing bracket
+        after = after[1:]
+    pos = 0
+    while True:
+        m = RESTRICT_SEGMENT.search(after, pos)
+        if not m:
+            break
+        if after[m.start()] == "," and RESTRICT_CONTINUES.match(after, m.start()):
+            pos = m.end()
+            continue
+        after = after[:m.start()]
+        break
+    return after[:RESTRICT_WINDOW]
+
+
+def restrict_is_about_headword(ctx: str, flags: str | None, m) -> bool:
+    """v2 (H8709). A trigger is a claim only when the restriction is a statement about the headword's
+    use: it is not predicated of a quoted Sanskrit form standing right before it ('the form nid only
+    in 3. pl. pf.'), and its own segment names a grammatical category or a Sanskrit form. A
+    translation or a gloss fails the second test ('never at any time, RV.', 'eating only at n˚')."""
+    if flags is not None:
+        pre = ctx[:m.start()].rstrip()
+        k = len(pre[:-1].rstrip()) if pre.endswith("[") else len(pre)
+        if k and flags[k - 1] == "S":
+            return False
+    if m.group("w") in ("followed", "preceded"):
+        return True
+    win = restrict_scope_window(ctx, m.end())
+    if RESTRICT_SCOPE.search(win):
+        return True
+    a = m.end() + (1 if ctx[m.end():].startswith(")") else 0)
+    return flags is not None and "S" in flags[a:a + len(win)]
 
 
 def key_of(c: dict):
@@ -135,13 +242,23 @@ def extract(rec: dict) -> tuple[list[dict], int]:
             continue  # 'Pāṇ. viii, 4, 29, Kāś.': the commentary cites the same sūtra, one claim
         add("CITE", m, au=(m.group("au") or "P").rstrip("."), ref=ref.group(1))
         prev_end = m.end()
+    flags = None
+
+    def sanskrit():
+        """The record's Sanskrit flags, built on the first trigger that needs them."""
+        nonlocal flags
+        if flags is None:
+            flags = sanskrit_flags(rec)
+        return flags
+
     for m in RESTRICT.finditer(ctx):
         if in_quote(ctx, m.start()):
             continue
-        if m.group("w") not in ("followed", "preceded") and not RESTRICT_SCOPE.search(ctx[m.end():m.end() + 45]):
+        if not restrict_is_about_headword(ctx, sanskrit(), m):
             continue
         add("RESTRICT", m, w=m.group("w"))
     return out, raw
 
 
-__all__ = ["extract", "key_of", "quote", "depth_at", "in_quote", "after_bar"]
+__all__ = ["extract", "key_of", "quote", "depth_at", "in_quote", "after_bar", "sanskrit_flags",
+           "restrict_is_about_headword", "restrict_scope_window", "restrict_v1_matches"]

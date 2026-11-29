@@ -54,8 +54,10 @@ def main(argv=None) -> int:
         with open(a.sample, "w", encoding="utf-8") as fh:
             fh.write(json.dumps({"_generated": GENERATED, "seed": a.seed, "allocation": alloc,
                                  "source_sha256": summary["source_sha256"],
-                                 "method": "stratified reservoir sample per family (Algorithm R), "
-                                           "random.Random(seed), claims drawn in text order"}, ensure_ascii=False) + "\n")
+                                 "method": "stratified reservoir sample per family (Algorithm R), random.Random(seed), "
+                                           "claims drawn in text order; RESTRICT draws from its own stream "
+                                           "random.Random(seed + 2) while the shared stream is paced by the first "
+                                           "frame's RESTRICT draws (H8709)"}, ensure_ascii=False) + "\n")
             for f in FAMILIES:
                 for c in sorted(res.get(f, []), key=lambda c: c["id"]):
                     fh.write(json.dumps(c, ensure_ascii=False) + "\n")

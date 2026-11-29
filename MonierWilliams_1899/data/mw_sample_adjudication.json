@@ -1,24 +1,312 @@
 {
-  "_comment": "H6058 — manual adjudication of the seeded sample, written 29-11-2026 after reading every sampled claim of MORPH, PERIOD and RESTRICT and every decided (TRUE / OVERSTATED / FALSE) claim of the other families against its numbers. Three kinds of entry, and nothing else: harvest_fp — the item is not a grammatical statement about usage (the harvester's false positive); lemma — the DCS lemma or surface form the claim is really about; probe_gap — the corpus cannot see the phenomenon (a documented gap). No verdict a probe produced is changed by hand: flagged items leave the verdict denominators and are counted as what they are.",
-  "MW-MORPH-14": {"harvest_fp": "a general statement about the periphrastic perfect with cakre, not a form of the headword kṛ"},
-  "MW-MORPH-39": {"harvest_fp": "a rejected analysis ('rather fr. acc. … than fr. gen. pl.') — the article denies the construal"},
-  "MW-MORPH-15": {"lemma": "kṣāḥ", "_why": "kṣās is MW's graphic variant of the form kṣāḥ"},
-  "MW-MORPH-18": {"lemma": "gos", "_why": "gor is a graphic variant; the claim construes gos"},
-  "MW-MORPH-20": {"lemma": "japatām", "_why": "the claim construes the quoted form japatām, not the headword japatā"},
-  "MW-MORPH-29": {"lemma": "mayā", "_why": "mayakā is a graphic variant of mayā, the form construed"},
-  "MW-PERIOD-33": {"harvest_fp": "'with gen. of Vedic inf.' names a construction, not a claim about īśvara"},
-  "MW-PERIOD-341": {"harvest_fp": "the period marker is the conjunction 'Ved. ep.'; the pattern reads 'Ved.' alone"},
-  "MW-PERIOD-145": {"probe_gap": "a period-marked government claim (Ved. with gen.; Class. gen.); the PERIOD probe measures the lemma's own case, not its dependents' — and the trees cover 3.9 % of the tokens"},
-  "MW-PERIOD-224": {"probe_gap": "a period-marked government claim (Ved. gen.; Class. gen. acc.) — as MW-PERIOD-145"},
-  "MW-PERIOD-207": {"lemma": "yuṣmad", "_why": "the DCS lemma of the pronoun whose Vedic acc. pl. f. yuṣmās is claimed"},
-  "MW-PERIOD-228": {"lemma": "vṛ", "_why": "'Ved. inf. fr. √ 1. vṛ' — the claim is about the root"},
-  "MW-PERIOD-242": {"lemma": "vid", "_why": "'dat. vidmane as Ved. inf. to know' — the infinitive is of √ vid"},
-  "MW-RESTRICT-32": {"harvest_fp": "a translation of the Sanskrit phrase na kadā cana"},
-  "MW-RESTRICT-86": {"harvest_fp": "a translation of the gloss, not a statement about nakta"},
-  "MW-RESTRICT-94": {"harvest_fp": "the restriction concerns the form nid, not the headword nind"},
-  "MW-GEN-138485": {"probe_gap": "MW's second homonym of vidyādhara (a feminine proper name); the DCS lemma merges both homonyms, so its tokens are 87 % masculine"},
-  "MW-VOICE-873": {"probe_gap": "the P. is itself restricted ('only pf. in RV.'): perfect forms are defect Д1 territory"},
-  "MW-DERIV-4922": {"lemma": "sthā", "_why": "the noun is '(fr. Caus. of √ sthā)'; the causative witness is the root's"},
-  "MW-DERIV-2357": {"lemma": "jñā", "_why": "pra-√ jñā: the causative lemma is jñāpay / prajñāpay"},
-  "MW-DERIV-788": {"lemma": "śāsay", "_why": "the causative of √ śi is the irregular stem śāsay (DCS 10. P.), which the stem rule cannot derive"}
+  "_comment": "H6058 — manual adjudication of the seeded sample, written 29-11-2026 after reading every sampled claim of MORPH, PERIOD and RESTRICT and every decided (TRUE / OVERSTATED / FALSE) claim of the other families against its numbers. Three kinds of entry, and nothing else: harvest_fp — the item is not a grammatical statement about usage (the harvester's false positive); lemma — the DCS lemma or surface form the claim is really about; probe_gap — the corpus cannot see the phenomenon (a documented gap). No verdict a probe produced is changed by hand: flagged items leave the verdict denominators and are counted as what they are. H8709 (29-11-2026): every record carries its article key (L, pc, line and the matched trigger text) beside the positional id the verifier reads, so a re-drawn family re-links its records by key; the three RESTRICT records whose claims left the frame with the tightened pattern (kadā 'never at any time', nakta 'eating only at n˚', nind 'the form nid only in') are gone with them, and the re-drawn RESTRICT sample is read claim by claim in _readings — 1 of 25 flagged.",
+  "MW-MORPH-14": {
+    "key": {
+      "L": "54148",
+      "pc": "300,3",
+      "line": 186068,
+      "m": "perfect of"
+    },
+    "harvest_fp": "a general statement about the periphrastic perfect with cakre, not a form of the headword kṛ"
+  },
+  "MW-MORPH-39": {
+    "key": {
+      "L": "240034",
+      "pc": "1193,2",
+      "line": 797138,
+      "m": "gen. pl. of"
+    },
+    "harvest_fp": "a rejected analysis ('rather fr. acc. … than fr. gen. pl.') — the article denies the construal"
+  },
+  "MW-MORPH-15": {
+    "key": {
+      "L": "59265",
+      "pc": "327,3",
+      "line": 202436,
+      "m": "acc. pl. of"
+    },
+    "lemma": "kṣāḥ",
+    "_why": "kṣās is MW's graphic variant of the form kṣāḥ"
+  },
+  "MW-MORPH-18": {
+    "key": {
+      "L": "67779",
+      "pc": "367,3",
+      "line": 229897,
+      "m": "gen. sg. of"
+    },
+    "lemma": "gos",
+    "_why": "gor is a graphic variant; the claim construes gos"
+  },
+  "MW-MORPH-20": {
+    "key": {
+      "L": "77156",
+      "pc": "412,1",
+      "line": 260321,
+      "m": "gen. pl. of"
+    },
+    "lemma": "japatām",
+    "_why": "the claim construes the quoted form japatām, not the headword japatā"
+  },
+  "MW-MORPH-29": {
+    "key": {
+      "L": "158005",
+      "pc": "789,2",
+      "line": 528407,
+      "m": "instr. sg. of"
+    },
+    "lemma": "mayā",
+    "_why": "mayakā is a graphic variant of mayā, the form construed"
+  },
+  "MW-PERIOD-33": {
+    "key": {
+      "L": "29881",
+      "pc": "171,1",
+      "line": 105696,
+      "m": "Vedic inf."
+    },
+    "harvest_fp": "'with gen. of Vedic inf.' names a construction, not a claim about īśvara"
+  },
+  "MW-PERIOD-341": {
+    "key": {
+      "L": "264415",
+      "pc": "1305,2",
+      "line": 875643,
+      "m": "Ved. ep. also ˚ti"
+    },
+    "harvest_fp": "the period marker is the conjunction 'Ved. ep.'; the pattern reads 'Ved.' alone"
+  },
+  "MW-PERIOD-145": {
+    "key": {
+      "L": "131271",
+      "pc": "660,3",
+      "line": 440482,
+      "m": "Class. gen."
+    },
+    "probe_gap": "a period-marked government claim (Ved. with gen.; Class. gen.); the PERIOD probe measures the lemma's own case, not its dependents' — and the trees cover 3.9 % of the tokens"
+  },
+  "MW-PERIOD-224": {
+    "key": {
+      "L": "184632",
+      "pc": "912,2",
+      "line": 615212,
+      "m": "Class. gen."
+    },
+    "probe_gap": "a period-marked government claim (Ved. gen.; Class. gen. acc.) — as MW-PERIOD-145"
+  },
+  "MW-PERIOD-207": {
+    "key": {
+      "L": "172211",
+      "pc": "855,3",
+      "line": 575193,
+      "m": "Ved. also acc."
+    },
+    "lemma": "yuṣmad",
+    "_why": "the DCS lemma of the pronoun whose Vedic acc. pl. f. yuṣmās is claimed"
+  },
+  "MW-PERIOD-228": {
+    "key": {
+      "L": "186774",
+      "pc": "922,1",
+      "line": 622009,
+      "m": "Ved. inf."
+    },
+    "lemma": "vṛ",
+    "_why": "'Ved. inf. fr. √ 1. vṛ' — the claim is about the root"
+  },
+  "MW-PERIOD-242": {
+    "key": {
+      "L": "195686",
+      "pc": "963,3",
+      "line": 650966,
+      "m": "Ved. inf."
+    },
+    "lemma": "vid",
+    "_why": "'dat. vidmane as Ved. inf. to know' — the infinitive is of √ vid"
+  },
+  "MW-GEN-138485": {
+    "key": {
+      "L": "195736",
+      "pc": "964,1",
+      "line": 651134,
+      "m": "f(ā)"
+    },
+    "probe_gap": "MW's second homonym of vidyādhara (a feminine proper name); the DCS lemma merges both homonyms, so its tokens are 87 % masculine"
+  },
+  "MW-VOICE-873": {
+    "key": {
+      "L": "27213",
+      "pc": "156,1",
+      "line": 96278,
+      "m": "P."
+    },
+    "probe_gap": "the P. is itself restricted ('only pf. in RV.'): perfect forms are defect Д1 territory"
+  },
+  "MW-DERIV-4922": {
+    "key": {
+      "L": "255501",
+      "pc": "1263,3",
+      "line": 846853,
+      "m": "Caus."
+    },
+    "lemma": "sthā",
+    "_why": "the noun is '(fr. Caus. of √ sthā)'; the causative witness is the root's"
+  },
+  "MW-DERIV-2357": {
+    "key": {
+      "L": "130973",
+      "pc": "659,1",
+      "line": 439451,
+      "m": "Caus."
+    },
+    "lemma": "jñā",
+    "_why": "pra-√ jñā: the causative lemma is jñāpay / prajñāpay"
+  },
+  "MW-DERIV-788": {
+    "key": {
+      "L": "27491",
+      "pc": "157,3",
+      "line": 97238,
+      "m": "Caus."
+    },
+    "lemma": "śāsay",
+    "_why": "the causative of √ śi is the irregular stem śāsay (DCS 10. P.), which the stem rule cannot derive"
+  },
+  "MW-RESTRICT-35": {
+    "key": {
+      "L": "40704",
+      "pc": "235,3",
+      "line": 142608,
+      "m": "only in"
+    },
+    "harvest_fp": "'usually called praṇava, more rarely akṣara, or ekākṣara, and only in later times oṃkāra' — the restriction concerns the currency of the synonym oṃkāra, not the use of om"
+  },
+  "_readings": {
+    "_comment": "H8709 (29-11-2026): every claim of the re-drawn RESTRICT sample read against its article, keyed by article key <L>|<pc>|<line>|<m>. flag = none for a usage restriction of the headword (the claim stays with its probe verdict), or one of the three adjudication kinds — such a claim also has its entry at the top level.",
+    "116464|588,1|391313|only in": {
+      "id": "MW-RESTRICT-109",
+      "flag": "none",
+      "reading": "'only in ˚ṭhena-√ kruś' — the word occurs only inside one compound"
+    },
+    "116747|589,3|392483|only in": {
+      "id": "MW-RESTRICT-111",
+      "flag": "none",
+      "reading": "'(only in āśā-parākāśa/n)' — the word occurs only inside one compound"
+    },
+    "168904|837,3|563841|only in": {
+      "id": "MW-RESTRICT-142",
+      "flag": "none",
+      "reading": "'another form of √ mluc, only in abhi-ni- and upa-mlupta' — the root occurs only with these preverbs, in the perfect participle"
+    },
+    "169130|839,1|564575|only in": {
+      "id": "MW-RESTRICT-144",
+      "flag": "none",
+      "reading": "'(only in dat. = ˚thāya)' — a case restriction of the headword"
+    },
+    "169628|841,2|566315|only in": {
+      "id": "MW-RESTRICT-146",
+      "flag": "none",
+      "reading": "'declined only in pl. nom. acc.' — a number and case restriction of the headword"
+    },
+    "172221|855,3|575226|only in": {
+      "id": "MW-RESTRICT-152",
+      "flag": "none",
+      "reading": "'(only in pr. p. yuṣmayat …)' — a participle restriction of the headword"
+    },
+    "185716|917,2|618646|only in": {
+      "id": "MW-RESTRICT-174",
+      "flag": "none",
+      "reading": "'(only in gen. and loc. pl. vanām, vaṃsu)' — a case and number restriction"
+    },
+    "199362|983,3|663225|only in": {
+      "id": "MW-RESTRICT-185",
+      "flag": "none",
+      "reading": "'(only in -rodhat, RV. i, 67, 9)' — the prefixed verb is attested in one form"
+    },
+    "208354|1029,1|692864|only in": {
+      "id": "MW-RESTRICT-196",
+      "flag": "none",
+      "reading": "'(only in cl. 3. pr. vivyakti, 3. du. …)' — the verb occurs only in the listed forms"
+    },
+    "208871|1032,2|694605|only as": {
+      "id": "MW-RESTRICT-198",
+      "flag": "none",
+      "reading": "'(only as opp. to or connected with a-vyaya)' — the word is used only in opposition to a-vyaya"
+    },
+    "209998|1038,3|698433|only in": {
+      "id": "MW-RESTRICT-199",
+      "flag": "none",
+      "reading": "'only in pr. Subj. -vapāti' — the verb occurs in one form"
+    },
+    "220376|1086,3|731406|only occurring": {
+      "id": "MW-RESTRICT-215",
+      "flag": "none",
+      "reading": "'(only occurring in Ā. śūlate and cl. 4. P. Ā. śūlyati, ˚te)' — the listed forms"
+    },
+    "221953|1094,1|736263|only occurring": {
+      "id": "MW-RESTRICT-222",
+      "flag": "none",
+      "reading": "'(only occurring in pr. Subj. śnathat, Impv. śnathihi, and aor. …)' — the listed forms"
+    },
+    "222320|1095,3|737416|only in": {
+      "id": "MW-RESTRICT-223",
+      "flag": "none",
+      "reading": "'(only in vi-√ śraṇ)' — the root occurs only with the preverb vi"
+    },
+    "225593|1111,2|748219|only in": {
+      "id": "MW-RESTRICT-230",
+      "flag": "none",
+      "reading": "'(occurring only in the nom. sg. mf. …, and in the Ved. loc. …)' — a case restriction of the pronoun base"
+    },
+    "227840|1124,3|755772|only in": {
+      "id": "MW-RESTRICT-233",
+      "flag": "none",
+      "reading": "'the base sakta/n appears in later language only in the weakest cases' — a case restriction of the headword's own stem"
+    },
+    "254508|1258,2|843616|only in": {
+      "id": "MW-RESTRICT-273",
+      "flag": "none",
+      "reading": "'(only in pr. p. stabhūyat and ˚yamāna)' — a participle restriction"
+    },
+    "254799|1259,3|844544|only in": {
+      "id": "MW-RESTRICT-276",
+      "flag": "none",
+      "reading": "'(only in pres. base; …)' — the verb occurs only in the present base"
+    },
+    "256463|1267,3|849807|only in": {
+      "id": "MW-RESTRICT-281",
+      "flag": "none",
+      "reading": "'occurring only in instr. abl. sg. …; and in instr. loc. pl. …' — a case and number restriction"
+    },
+    "32061|183,1|113241|only at": {
+      "id": "MW-RESTRICT-31",
+      "flag": "none",
+      "reading": "'(only at the beginning or end of a compound)' — the compound position of the headword"
+    },
+    "40704|235,3|142608|only in": {
+      "id": "MW-RESTRICT-35",
+      "flag": "harvest_fp",
+      "reading": "'usually called praṇava, more rarely akṣara, or ekākṣara, and only in later times oṃkāra' — the restriction concerns the currency of the synonym oṃkāra, not the use of om"
+    },
+    "61490|337,3|209540|only in": {
+      "id": "MW-RESTRICT-51",
+      "flag": "none",
+      "reading": "'only in comp. with -√ kṛ' — a compound restriction of the headword"
+    },
+    "62519|342,3|212774|only in": {
+      "id": "MW-RESTRICT-54",
+      "flag": "none",
+      "reading": "'(only in comp.)' — a compound restriction of the headword"
+    },
+    "8930|47,3|32570|only in": {
+      "id": "MW-RESTRICT-8",
+      "flag": "none",
+      "reading": "'in Ved. used in sing. and pl., but in the classical language only in pl.' — a number restriction of the headword itself"
+    },
+    "95065|490,1|318995|only with": {
+      "id": "MW-RESTRICT-94",
+      "flag": "none",
+      "reading": "'occurring only with prep. ā' — the verb occurs only with the preverb ā"
+    }
+  }
 }

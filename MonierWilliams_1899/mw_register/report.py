@@ -2,7 +2,7 @@
 the verdict table so that no number in it is typed by hand (H6058 stage 2). Never hand-edited."""
 from __future__ import annotations
 
-from .entries import pc, ru, statement, tally
+from .entries import RESTRICT_STREAM_NOTE, harvester_precision, pc, ru, statement, tally
 
 FAMILY_RU = {
     "GEN": "род имени («m.», «m. n.», «mf(ā)n.»)", "CLASS": "презентный класс корня («cl. 4.»)",
@@ -81,12 +81,10 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         for k, x in v["untestable_reasons"].items():
             reasons[k] = reasons.get(k, 0) + x
     by_id = {c["id"]: c for c in sample}
-    adj = {k: v for k, v in adj.items() if isinstance(v, dict)}
+    adj = {k: v for k, v in adj.items() if isinstance(v, dict) and not k.startswith("_")}
     fp = sum(v["harvest_fp"] for v in per.values())
     gap = sum(v["probe_gap"] for v in per.values())
     fixes = sum(1 for x in adj.values() if "lemma" in x)
-    fp_by = {f: (v["harvest_fp"], v["sampled"]) for f, v in per.items()}
-    worst = max(fp_by, key=lambda f: fp_by[f][0] / max(fp_by[f][1], 1))
     period = s["period_attested_reading"]
 
     L = [
@@ -140,9 +138,10 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         "Ручная адъюдикация допускалась только трёх видов — «не утверждение об употреблении» (ложное срабатывание "
         "сборщика), «вот лемма или форма, о которой утверждение», «корпус этого не видит»; вердикт зонда рукой не менялся "
         f"ни разу. Помечено: ложных срабатываний {fp}, пробелов зонда {gap}, поправок леммы/формы {fixes} — "
-        "[`data/mw_sample_adjudication.json`](data/mw_sample_adjudication.json). Доля ложных срабатываний сборщика по "
-        f"семьям не выше 10 % (П4), кроме {worst}: {fp_by[worst][0]} из {fp_by[worst][1]} — паттерн этой семьи "
-        "(0,1 % рамки) остаётся черновым.",
+        "[`data/mw_sample_adjudication.json`](data/mw_sample_adjudication.json). "
+        + harvester_precision(per, frame, total_frame),
+        "",
+        RESTRICT_STREAM_NOTE,
         "",
         "## 3. Рамка",
         "",

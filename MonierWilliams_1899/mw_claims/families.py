@@ -61,7 +61,26 @@ CITE = re.compile(r"\b(?:(?P<au>Pāṇ\.|Kāś\.|Pat\.|Vārtt\.|Uṇ\.)|(?P<pan>
 CITE_REF = re.compile(r"\s*([IVXivx]+,\s*\d{1,2},\s*\d{1,3}(?:\s*(?:&|and|,)\s*\d{1,3})*)")
 RESTRICT = re.compile(r"\b(?P<v>only|always|never|exclusively)\s+"
                       r"(?P<w>in|at|before|after|with|when|as|followed|preceded|used|found|occurring|written)\b")
-RESTRICT_SCOPE = re.compile(r"comp|ifc\.|ibc\.|pl\.|du\.|sg\.|pf\.|pr\. p\.|aor\.|impf\.|fut\.|inf\.|Impv\.|Pot\.|"
-                            r"Pass\.|Caus\.|beginning|end of|the Veda|RV\.|AV\.|MBh\.|Bhaṭṭ\.|the forms|derivative|"
-                            r"weak stem|strong|Pāda|nominative|genitive|locative|instrumental|accusative|dative|"
-                            r"ablative|[123]\. |sf\.|the above|following|˚|sense|Ved\.|ep\.")
+# The scope list of the first frame (H6058), frozen: it still paces the shared sampling stream
+# (frame.py), so it must never change. The working list is RESTRICT_SCOPE below.
+RESTRICT_SCOPE_V1 = re.compile(r"comp|ifc\.|ibc\.|pl\.|du\.|sg\.|pf\.|pr\. p\.|aor\.|impf\.|fut\.|inf\.|Impv\.|Pot\.|"
+                               r"Pass\.|Caus\.|beginning|end of|the Veda|RV\.|AV\.|MBh\.|Bhaṭṭ\.|the forms|derivative|"
+                               r"weak stem|strong|Pāda|nominative|genitive|locative|instrumental|accusative|dative|"
+                               r"ablative|[123]\. |sf\.|the above|following|˚|sense|Ved\.|ep\.")
+# v2 (H8709): the categories MW writes in abbreviation are named as MW writes them — the cases,
+# strong/weak cases, the tense or base a form belongs to, the preverb, the Veda without the article.
+# Abbreviations are anchored at a word boundary ('ep.' no longer reaches into 'prep.', 'comp' into
+# 'company'), and the bare caret '˚' is gone from the list: inside a Sanskrit span it reaches the
+# trigger through the span itself, and in an English gloss ('eating only at n˚') it abbreviates the
+# headword, not a category.
+RESTRICT_SCOPE = re.compile(r"\bcomp\b|compound|compar\.|ifc\.|ibc\.|pl\.|du\.|sg\.|pf\.|pr\. p\.|aor\.|impf\.|fut\.|"
+                            r"inf\.|Impv\.|Pot\.|Pass\.|Caus\.|prep\.|beginning|end of|the Veda|\bVeda\b|Vedic|"
+                            r"\bRV\.|\bAV\.|\bMBh\.|Bhaṭṭ\.|the forms|derivative|weak(?:est)? cases|tenses|pres\.|"
+                            r"present (?:base|stem)|weak stem|strong|Pāda|nominative|genitive|locative|instrumental|"
+                            r"accusative|dative|ablative|[123]\. |sf\.|the above|following|sense|\bVed\.|\bep\.|" + C + r"\.")
+# The scope is read in the trigger's own segment: up to a comma, a semicolon, a colon or a closing
+# bracket — a comma followed by 'and' or 'or' continues the segment ('only in f. inī, and at the end
+# of a Śloka'). A literature citation after a comma ('never at any time, RV.') is not a scope.
+RESTRICT_SEGMENT = re.compile(r"[,;:\)\]]")
+RESTRICT_CONTINUES = re.compile(r",\s*(?:and|or)\b")
+RESTRICT_WINDOW = 45

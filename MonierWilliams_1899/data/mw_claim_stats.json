@@ -14671,37 +14671,15 @@
    "verdict_pedagogy": "JUSTIFIED"
   },
   {
-   "L": "118026",
-   "dcs_lemmas": [
-    "paripṛcchika"
-   ],
-   "ev": {
-    "kind": "text",
-    "n": 0,
-    "share": null,
-    "value": "Mahābhārata"
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-100",
-   "lemma": "paripṛcchika",
-   "m": "only when",
-   "n": 0,
-   "note": "fewer classifiable tokens than the pre-registered minimum",
-   "number": "0 tokens",
-   "reason": "below-exposure",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "132060.1",
+   "L": "116464",
    "dcs_lemmas": [],
    "ev": {
     "kind": "non_corpus",
     "value": "not a corpus category"
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-105",
-   "lemma": "pratyācchid",
+   "id": "MW-RESTRICT-109",
+   "lemma": "paramakaṇṭha",
    "m": "only in",
    "n": null,
    "note": "the restriction names a sense or a position inside a text",
@@ -14711,100 +14689,246 @@
    "verdict_pedagogy": "JUSTIFIED"
   },
   {
-   "L": "168656",
+   "L": "116747",
    "dcs_lemmas": [
-    "mauktika"
+    "parākāśa"
    ],
    "ev": {
-    "kind": "text",
-    "n": 177,
-    "share": 0.0169,
-    "value": "Mahābhārata"
+    "kind": "non_corpus",
+    "value": "not a corpus category"
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-123",
-   "lemma": "mauktika",
+   "id": "MW-RESTRICT-111",
+   "lemma": "parākāśa",
    "m": "only in",
-   "n": 177,
+   "n": null,
+   "note": "the restriction names a sense or a position inside a text",
+   "number": "not a corpus category",
+   "reason": "non-corpus-category",
+   "verdict_fact": "UNTESTABLE",
+   "verdict_pedagogy": "JUSTIFIED"
+  },
+  {
+   "L": "168904",
+   "dcs_lemmas": [],
+   "ev": {
+    "kind": "non_corpus",
+    "value": "not a corpus category"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-142",
+   "lemma": "mlup",
+   "m": "only in",
+   "n": null,
+   "note": "the restriction names a sense or a position inside a text",
+   "number": "not a corpus category",
+   "reason": "non-corpus-category",
+   "verdict_fact": "UNTESTABLE",
+   "verdict_pedagogy": "JUSTIFIED"
+  },
+  {
+   "L": "169130",
+   "dcs_lemmas": [
+    "yajatha"
+   ],
+   "ev": {
+    "kind": "case",
+    "n": 13,
+    "share": 1.0,
+    "value": "dat"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-144",
+   "lemma": "yajatha",
+   "m": "only in",
+   "n": 13,
    "note": "",
-   "number": "DCS share 1.7 % over 177 tokens (text, Mahābhārata); MW 'only in'",
+   "number": "DCS share 100.0 % over 13 tokens (case, dat); MW 'only in'",
+   "reason": null,
+   "verdict_fact": "TRUE",
+   "verdict_pedagogy": "JUSTIFIED"
+  },
+  {
+   "L": "169628",
+   "dcs_lemmas": [
+    "yati"
+   ],
+   "ev": {
+    "kind": "number",
+    "n": 275,
+    "share": 0.5309,
+    "value": "Plur"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-146",
+   "lemma": "yati",
+   "m": "only in",
+   "n": 275,
+   "note": "",
+   "number": "DCS share 53.1 % over 275 tokens (number, Plur); MW 'only in'",
    "reason": null,
    "verdict_fact": "FALSE",
    "verdict_pedagogy": "MISLEADING"
   },
   {
-   "L": "15399",
-   "dcs_lemmas": [
-    "aru"
-   ],
+   "L": "172221",
+   "dcs_lemmas": [],
    "ev": {
-    "kind": "comp",
+    "kind": "text",
     "n": 0,
     "share": null,
-    "value": null
+    "value": "Ṛgveda"
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-13",
-   "lemma": "aru",
+   "id": "MW-RESTRICT-152",
+   "lemma": "yuṣmaya",
    "m": "only in",
    "n": 0,
-   "note": "fewer classifiable tokens than the pre-registered minimum",
-   "number": "0 tokens",
-   "reason": "below-exposure",
+   "note": "the MW lemma has no exact match in the DCS lemma table",
+   "number": "",
+   "reason": "lemma-not-in-dcs",
    "verdict_fact": "UNTESTABLE",
    "verdict_pedagogy": "JUSTIFIED"
   },
   {
-   "L": "172139",
+   "L": "185716",
    "dcs_lemmas": [
-    "yup"
+    "van"
+   ],
+   "ev": {
+    "kind": "number",
+    "n": 224,
+    "share": 0.2902,
+    "value": "Plur"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-174",
+   "lemma": "van",
+   "m": "only in",
+   "n": 224,
+   "note": "",
+   "number": "DCS share 29.0 % over 224 tokens (number, Plur); MW 'only in'",
+   "reason": null,
+   "verdict_fact": "FALSE",
+   "verdict_pedagogy": "MISLEADING"
+  },
+  {
+   "L": "199362",
+   "dcs_lemmas": [
+    "virudh"
+   ],
+   "ev": {
+    "kind": "text",
+    "n": 467,
+    "share": 0.0,
+    "value": "Ṛgveda"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-185",
+   "lemma": "virudh",
+   "m": "only in",
+   "n": 467,
+   "note": "",
+   "number": "DCS share 0.0 % over 467 tokens (text, Ṛgveda); MW 'only in'",
+   "reason": null,
+   "verdict_fact": "FALSE",
+   "verdict_pedagogy": "MISLEADING"
+  },
+  {
+   "L": "208354",
+   "dcs_lemmas": [
+    "vyac"
+   ],
+   "ev": {
+    "kind": "text",
+    "n": 20,
+    "share": 0.7,
+    "value": "Ṛgveda"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-196",
+   "lemma": "vyac",
+   "m": "only in",
+   "n": 20,
+   "note": "",
+   "number": "DCS share 70.0 % over 20 tokens (text, Ṛgveda); MW 'only in'",
+   "reason": null,
+   "verdict_fact": "OVERSTATED",
+   "verdict_pedagogy": "FREQUENCY-HIDDEN"
+  },
+  {
+   "L": "208871",
+   "dcs_lemmas": [
+    "vyaya"
+   ],
+   "ev": {
+    "kind": "text",
+    "n": 229,
+    "share": 0.1572,
+    "value": "Mahābhārata"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-198",
+   "lemma": "vyaya",
+   "m": "only as",
+   "n": 229,
+   "note": "",
+   "number": "DCS share 15.7 % over 229 tokens (text, Mahābhārata); MW 'only as'",
+   "reason": null,
+   "verdict_fact": "FALSE",
+   "verdict_pedagogy": "MISLEADING"
+  },
+  {
+   "L": "209998",
+   "dcs_lemmas": [
+    "vyāvap"
    ],
    "ev": {
     "kind": "non_corpus",
-    "value": "a past tense — defect Д1: DCS Tense=Past lumps the preterites"
+    "value": "not a corpus category"
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-130",
-   "lemma": "yup",
+   "id": "MW-RESTRICT-199",
+   "lemma": "vyāvap",
    "m": "only in",
    "n": null,
    "note": "the restriction names a sense or a position inside a text",
-   "number": "a past tense — defect Д1: DCS Tense=Past lumps the preterites",
+   "number": "not a corpus category",
    "reason": "non-corpus-category",
    "verdict_fact": "UNTESTABLE",
    "verdict_pedagogy": "JUSTIFIED"
   },
   {
-   "L": "194297",
-   "dcs_lemmas": [
-    "viklam"
-   ],
-   "ev": {
-    "kind": "non_corpus",
-    "value": "a past tense — defect Д1: DCS Tense=Past lumps the preterites"
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-151",
-   "lemma": "viklam",
-   "m": "only in",
-   "n": null,
-   "note": "the restriction names a sense or a position inside a text",
-   "number": "a past tense — defect Д1: DCS Tense=Past lumps the preterites",
-   "reason": "non-corpus-category",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "220262",
+   "L": "220376",
    "dcs_lemmas": [],
    "ev": {
     "kind": "non_corpus",
+    "value": "not a corpus category"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-215",
+   "lemma": "śūl",
+   "m": "only occurring",
+   "n": null,
+   "note": "the restriction names a sense or a position inside a text",
+   "number": "not a corpus category",
+   "reason": "non-corpus-category",
+   "verdict_fact": "UNTESTABLE",
+   "verdict_pedagogy": "JUSTIFIED"
+  },
+  {
+   "L": "221953",
+   "dcs_lemmas": [
+    "śnath"
+   ],
+   "ev": {
+    "kind": "non_corpus",
     "value": "a past tense — defect Д1: DCS Tense=Past lumps the preterites"
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-172",
-   "lemma": "śūr",
-   "m": "only in",
+   "id": "MW-RESTRICT-222",
+   "lemma": "śnath",
+   "m": "only occurring",
    "n": null,
    "note": "the restriction names a sense or a position inside a text",
    "number": "a past tense — defect Д1: DCS Tense=Past lumps the preterites",
@@ -14813,18 +14937,144 @@
    "verdict_pedagogy": "JUSTIFIED"
   },
   {
-   "L": "224043",
+   "L": "222320",
+   "dcs_lemmas": [],
+   "ev": {
+    "kind": "non_corpus",
+    "value": "not a corpus category"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-223",
+   "lemma": "śraṇ",
+   "m": "only in",
+   "n": null,
+   "note": "the restriction names a sense or a position inside a text",
+   "number": "not a corpus category",
+   "reason": "non-corpus-category",
+   "verdict_fact": "UNTESTABLE",
+   "verdict_pedagogy": "JUSTIFIED"
+  },
+  {
+   "L": "225593",
    "dcs_lemmas": [
-    "śliṣ"
+    "sa"
+   ],
+   "ev": {
+    "kind": "number",
+    "n": 12,
+    "share": 0.8333,
+    "value": "Sing"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-230",
+   "lemma": "sa",
+   "m": "only in",
+   "n": 12,
+   "note": "",
+   "number": "DCS share 83.3 % over 12 tokens (number, Sing); MW 'only in'",
+   "reason": null,
+   "verdict_fact": "OVERSTATED",
+   "verdict_pedagogy": "FREQUENCY-HIDDEN"
+  },
+  {
+   "L": "227840",
+   "dcs_lemmas": [
+    "sakthi"
+   ],
+   "ev": {
+    "kind": "number",
+    "n": 95,
+    "share": 0.5263,
+    "value": "Sing"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-233",
+   "lemma": "sakthi",
+   "m": "only in",
+   "n": 95,
+   "note": "",
+   "number": "DCS share 52.6 % over 95 tokens (number, Sing); MW 'only in'",
+   "reason": null,
+   "verdict_fact": "FALSE",
+   "verdict_pedagogy": "MISLEADING"
+  },
+  {
+   "L": "254508",
+   "dcs_lemmas": [],
+   "ev": {
+    "kind": "text",
+    "n": 0,
+    "share": null,
+    "value": "Ṛgveda"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-273",
+   "lemma": "stabhūya",
+   "m": "only in",
+   "n": 0,
+   "note": "the MW lemma has no exact match in the DCS lemma table",
+   "number": "",
+   "reason": "lemma-not-in-dcs",
+   "verdict_fact": "UNTESTABLE",
+   "verdict_pedagogy": "JUSTIFIED"
+  },
+  {
+   "L": "254799",
+   "dcs_lemmas": [
+    "stubh"
+   ],
+   "ev": {
+    "kind": "text",
+    "n": 69,
+    "share": 0.2319,
+    "value": "Ṛgveda"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-276",
+   "lemma": "stubh",
+   "m": "only in",
+   "n": 69,
+   "note": "",
+   "number": "DCS share 23.2 % over 69 tokens (text, Ṛgveda); MW 'only in'",
+   "reason": null,
+   "verdict_fact": "FALSE",
+   "verdict_pedagogy": "MISLEADING"
+  },
+  {
+   "L": "256463",
+   "dcs_lemmas": [
+    "snu"
+   ],
+   "ev": {
+    "kind": "number",
+    "n": 20,
+    "share": 0.55,
+    "value": "Sing"
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-281",
+   "lemma": "snu",
+   "m": "only in",
+   "n": 20,
+   "note": "",
+   "number": "DCS share 55.0 % over 20 tokens (number, Sing); MW 'only in'",
+   "reason": null,
+   "verdict_fact": "FALSE",
+   "verdict_pedagogy": "MISLEADING"
+  },
+  {
+   "L": "32061",
+   "dcs_lemmas": [
+    "uda"
    ],
    "ev": {
     "kind": "non_corpus",
     "value": "a sense or a position inside a text"
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-184",
-   "lemma": "śliṣ",
-   "m": "only in",
+   "id": "MW-RESTRICT-31",
+   "lemma": "uda",
+   "m": "only at",
    "n": null,
    "note": "the restriction names a sense or a position inside a text",
    "number": "a sense or a position inside a text",
@@ -14833,227 +15083,23 @@
    "verdict_pedagogy": "JUSTIFIED"
   },
   {
-   "L": "127",
-   "dcs_lemmas": [
-    "aṃhu"
-   ],
-   "ev": {
-    "kind": "text",
-    "n": 10,
-    "share": 0.6,
-    "value": "Ṛgveda"
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-2",
-   "lemma": "aṃhu",
-   "m": "only in",
-   "n": 10,
-   "note": "",
-   "number": "DCS share 60.0 % over 10 tokens (text, Ṛgveda); MW 'only in'",
-   "reason": null,
-   "verdict_fact": "FALSE",
-   "verdict_pedagogy": "MISLEADING"
-  },
-  {
-   "L": "231023",
-   "dcs_lemmas": [
-    "san"
-   ],
-   "ev": {
-    "kind": "non_corpus",
-    "value": "a past tense — defect Д1: DCS Tense=Past lumps the preterites"
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-201",
-   "lemma": "san",
-   "m": "only in",
-   "n": null,
-   "note": "the restriction names a sense or a position inside a text",
-   "number": "a past tense — defect Д1: DCS Tense=Past lumps the preterites",
-   "reason": "non-corpus-category",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "232855",
-   "dcs_lemmas": [],
-   "ev": {
-    "kind": "comp",
-    "n": 0,
-    "share": null,
-    "value": null
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-208",
-   "lemma": "sabar",
-   "m": "only in",
-   "n": 0,
-   "note": "the MW lemma has no exact match in the DCS lemma table",
-   "number": "",
-   "reason": "lemma-not-in-dcs",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "237208",
-   "dcs_lemmas": [
-    "sammud"
-   ],
-   "ev": {
-    "kind": "part",
-    "n": 0,
-    "share": null,
-    "value": null
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-213",
-   "lemma": "sammud",
-   "m": "only in",
-   "n": 0,
-   "note": "fewer classifiable tokens than the pre-registered minimum",
-   "number": "0 tokens",
-   "reason": "below-exposure",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "254884",
-   "dcs_lemmas": [],
-   "ev": {
-    "kind": "text",
-    "n": 0,
-    "share": null,
-    "value": "Atharvaveda (Śaunaka)"
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-232",
-   "lemma": "stai",
-   "m": "only in",
-   "n": 0,
-   "note": "the MW lemma has no exact match in the DCS lemma table",
-   "number": "",
-   "reason": "lemma-not-in-dcs",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "257015",
-   "dcs_lemmas": [],
-   "ev": {
-    "kind": "non_corpus",
-    "value": "not a corpus category"
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-240",
-   "lemma": "sphul",
-   "m": "only with",
-   "n": null,
-   "note": "the restriction names a sense or a position inside a text",
-   "number": "not a corpus category",
-   "reason": "non-corpus-category",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "37234.1",
-   "dcs_lemmas": [
-    "urarī"
-   ],
-   "ev": {
-    "kind": "comp",
-    "n": 0,
-    "share": null,
-    "value": null
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-28",
-   "lemma": "urarī",
-   "m": "only in",
-   "n": 0,
-   "note": "fewer classifiable tokens than the pre-registered minimum",
-   "number": "0 tokens",
-   "reason": "below-exposure",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "42894.40",
+   "L": "40704",
    "family": "RESTRICT",
    "harvest_fp": true,
-   "id": "MW-RESTRICT-32",
-   "lemma": "kadā",
-   "m": "never at",
-   "note": "a translation of the Sanskrit phrase na kadā cana",
+   "id": "MW-RESTRICT-35",
+   "lemma": "om",
+   "m": "only in",
+   "note": "'usually called praṇava, more rarely akṣara, or ekākṣara, and only in later times oṃkāra' — the restriction concerns the currency of the synonym oṃkāra, not the use of om",
    "number": "",
    "reason": "harvest-fp",
    "verdict_fact": "UNTESTABLE",
    "verdict_pedagogy": "JUSTIFIED"
   },
   {
-   "L": "50602",
+   "L": "61490",
    "dcs_lemmas": [
-    "kilāta"
+    "kharaṭakharaṭā"
    ],
-   "ev": {
-    "kind": "comp",
-    "n": 2,
-    "share": 1.0,
-    "value": null
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-38",
-   "lemma": "kilāta",
-   "m": "only in",
-   "n": 2,
-   "note": "fewer classifiable tokens than the pre-registered minimum",
-   "number": "2 tokens",
-   "reason": "below-exposure",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "50905.2",
-   "dcs_lemmas": [
-    "ku"
-   ],
-   "ev": {
-    "kind": "non_corpus",
-    "value": "not a corpus category"
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-39",
-   "lemma": "ku",
-   "m": "only in",
-   "n": null,
-   "note": "the restriction names a sense or a position inside a text",
-   "number": "not a corpus category",
-   "reason": "non-corpus-category",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "62110",
-   "dcs_lemmas": [
-    "khyā"
-   ],
-   "ev": {
-    "kind": "non_corpus",
-    "value": "not a corpus category"
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-48",
-   "lemma": "khyā",
-   "m": "only in",
-   "n": null,
-   "note": "the restriction names a sense or a position inside a text",
-   "number": "not a corpus category",
-   "reason": "non-corpus-category",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "68072",
-   "dcs_lemmas": [],
    "ev": {
     "kind": "comp",
     "n": 0,
@@ -15061,13 +15107,35 @@
     "value": null
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-56",
-   "lemma": "gaukakṣī",
+   "id": "MW-RESTRICT-51",
+   "lemma": "kharaṭakharaṭā",
    "m": "only in",
    "n": 0,
-   "note": "the MW lemma has no exact match in the DCS lemma table",
-   "number": "",
-   "reason": "lemma-not-in-dcs",
+   "note": "fewer classifiable tokens than the pre-registered minimum",
+   "number": "0 tokens",
+   "reason": "below-exposure",
+   "verdict_fact": "UNTESTABLE",
+   "verdict_pedagogy": "JUSTIFIED"
+  },
+  {
+   "L": "62519",
+   "dcs_lemmas": [
+    "gaḍḍālikā"
+   ],
+   "ev": {
+    "kind": "comp",
+    "n": 0,
+    "share": null,
+    "value": null
+   },
+   "family": "RESTRICT",
+   "id": "MW-RESTRICT-54",
+   "lemma": "gaḍḍālikā",
+   "m": "only in",
+   "n": 0,
+   "note": "fewer classifiable tokens than the pre-registered minimum",
+   "number": "0 tokens",
+   "reason": "below-exposure",
    "verdict_fact": "UNTESTABLE",
    "verdict_pedagogy": "JUSTIFIED"
   },
@@ -15083,7 +15151,7 @@
     "value": "Plur"
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-6",
+   "id": "MW-RESTRICT-8",
    "lemma": "ap",
    "m": "only in",
    "n": 5386,
@@ -15094,86 +15162,36 @@
    "verdict_pedagogy": "JUSTIFIED"
   },
   {
-   "L": "9407",
+   "L": "95065",
    "dcs_lemmas": [
-    "aparaspara"
+    "dṛ"
    ],
    "ev": {
-    "kind": "comp",
-    "n": 3,
-    "share": 0.0,
-    "value": null
+    "kind": "non_corpus",
+    "value": "not a corpus category"
    },
    "family": "RESTRICT",
-   "id": "MW-RESTRICT-7",
-   "lemma": "aparaspara",
-   "m": "only in",
-   "n": 3,
-   "note": "fewer classifiable tokens than the pre-registered minimum",
-   "number": "3 tokens",
-   "reason": "below-exposure",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "89306",
-   "dcs_lemmas": [
-    "daṃsu"
-   ],
-   "ev": {
-    "kind": "comp",
-    "n": 4,
-    "share": 0.5,
-    "value": null
-   },
-   "family": "RESTRICT",
-   "id": "MW-RESTRICT-75",
-   "lemma": "daṃsu",
-   "m": "only in",
-   "n": 4,
-   "note": "fewer classifiable tokens than the pre-registered minimum",
-   "number": "4 tokens",
-   "reason": "below-exposure",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "102769",
-   "family": "RESTRICT",
-   "harvest_fp": true,
-   "id": "MW-RESTRICT-86",
-   "lemma": "nakta",
-   "m": "only at",
-   "note": "a translation of the gloss, not a statement about nakta",
-   "number": "",
-   "reason": "harvest-fp",
-   "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
-  },
-  {
-   "L": "108659",
-   "family": "RESTRICT",
-   "harvest_fp": true,
    "id": "MW-RESTRICT-94",
-   "lemma": "nind",
-   "m": "only in",
-   "note": "the restriction concerns the form nid, not the headword nind",
-   "number": "",
-   "reason": "harvest-fp",
+   "lemma": "dṛ",
+   "m": "only with",
+   "n": null,
+   "note": "the restriction names a sense or a position inside a text",
+   "number": "not a corpus category",
+   "reason": "non-corpus-category",
    "verdict_fact": "UNTESTABLE",
    "verdict_pedagogy": "JUSTIFIED"
   }
  ],
  "meta": {
-  "adjudicated_overrides": 21,
+  "adjudicated_overrides": 19,
   "corpus": "Digital Corpus of Sanskrit (O. Hellwig), mirror gasyoun/dcs-conllu, SQLite master built by VisualDCS; the C3 pin of the Sangram corpus-evidence contract",
   "imported_at": "2026-10-03T11:18:38+00:00",
-  "judged_claims": 644,
+  "judged_claims": 646,
   "n_texts": 270,
   "n_tokens": 5688416,
   "pin": "04e0778d3dc971030229179e25eea043d06ff397",
-  "preregistration_sha256": "9e07bd2a2f833ec8f6a65a4ba1830f9bd2de8fe28a7e98fdf8e49df66680e8d6",
-  "sample_sha256": "cf1a2573e6b8d2781ada0df8b3a9d02f0bc899b690eb67165218500f3b1f15d2",
+  "preregistration_sha256": "dbe798acc982da3ccf9e5a1968784ce82f5fd33eb3478b351f9f7ed103c01b6c",
+  "sample_sha256": "9f98ec7e11d56404bb92cf226e64d4476d34f60d975f6ad673b527105901af71",
   "sampled_claims": 655,
   "text_classes": {
    "classical": 173,
@@ -15192,10 +15210,10 @@
    "n/a": 21
   },
   "frame_weighted": {
-   "FALSE": 0.0135,
-   "OVERSTATED": 0.0125,
+   "FALSE": 0.0138,
+   "OVERSTATED": 0.0126,
    "TRUE": 0.0633,
-   "UNTESTABLE": 0.9107
+   "UNTESTABLE": 0.9103
   },
   "per_family": {
    "CITE": {
@@ -15618,44 +15636,44 @@
    },
    "RESTRICT": {
     "counts": {
-     "FALSE": 2,
-     "OVERSTATED": 0,
-     "TRUE": 1,
-     "UNTESTABLE": 19
+     "FALSE": 7,
+     "OVERSTATED": 2,
+     "TRUE": 2,
+     "UNTESTABLE": 13
     },
-    "frame": 252,
-    "harvest_fp": 3,
-    "judged": 22,
+    "frame": 304,
+    "harvest_fp": 1,
+    "judged": 24,
     "probe_gap": 0,
     "proxy_root": 0,
     "sampled": 25,
     "shares": {
-     "FALSE": 0.0909,
-     "OVERSTATED": 0.0,
-     "TRUE": 0.0455,
-     "UNTESTABLE": 0.8636
+     "FALSE": 0.2917,
+     "OVERSTATED": 0.0833,
+     "TRUE": 0.0833,
+     "UNTESTABLE": 0.5417
     },
     "untestable_reasons": {
-     "below-exposure": 7,
-     "lemma-not-in-dcs": 3,
+     "below-exposure": 2,
+     "lemma-not-in-dcs": 2,
      "non-corpus-category": 9
     },
     "wilson95": {
      "FALSE": [
-      2.5,
-      27.8
+      14.9,
+      49.2
      ],
      "OVERSTATED": [
-      0.0,
-      14.9
+      2.3,
+      25.8
      ],
      "TRUE": [
-      0.8,
-      21.8
+      2.3,
+      25.8
      ],
      "UNTESTABLE": [
-      66.7,
-      95.3
+      35.1,
+      72.1
      ]
     }
    },
@@ -15708,22 +15726,22 @@
    "overstated_or_false": 10
   },
   "pooled": {
-   "confirmed": 0.1382,
-   "refuted": 0.1491,
-   "unverifiable": 0.7127
+   "confirmed": 0.1393,
+   "refuted": 0.1594,
+   "unverifiable": 0.7012
   },
   "pooled_wilson95": {
    "confirmed": [
-    11.4,
-    16.7
+    11.5,
+    16.8
    ],
    "refuted": [
-    12.4,
-    17.9
+    13.3,
+    19.0
    ],
    "unverifiable": [
-    67.7,
-    74.6
+    66.5,
+    73.5
    ]
   },
   "supplementary_pooled_tokens": {
