@@ -1,184 +1,70 @@
 {
-  "_comment": "H6058 — manual adjudication of the seeded sample, written 29-11-2026 after reading every sampled claim of MORPH, PERIOD and RESTRICT and every decided (TRUE / OVERSTATED / FALSE) claim of the other families against its numbers. Three kinds of entry, and nothing else: harvest_fp — the item is not a grammatical statement about usage (the harvester's false positive); lemma — the DCS lemma or surface form the claim is really about; probe_gap — the corpus cannot see the phenomenon (a documented gap). No verdict a probe produced is changed by hand: flagged items leave the verdict denominators and are counted as what they are. H8709 (29-11-2026): every record carries its article key (L, pc, line and the matched trigger text) beside the positional id the verifier reads, so a re-drawn family re-links its records by key; the three RESTRICT records whose claims left the frame with the tightened pattern (kadā 'never at any time', nakta 'eating only at n˚', nind 'the form nid only in') are gone with them, and the re-drawn RESTRICT sample is read claim by claim in _readings — 1 of 25 flagged.",
-  "MW-MORPH-14": {
-    "key": {
-      "L": "54148",
-      "pc": "300,3",
-      "line": 186068,
-      "m": "perfect of"
-    },
+  "_comment": "H6058 — manual adjudication of the seeded sample, written 29-11-2026 after reading every sampled claim of MORPH, PERIOD and RESTRICT and every decided (TRUE / OVERSTATED / FALSE) claim of the other families against its numbers. Three kinds of entry, and nothing else: harvest_fp — the item is not a grammatical statement about usage (the harvester's false positive); lemma — the DCS lemma or surface form the claim is really about; probe_gap — the corpus cannot see the phenomenon (a documented gap). No verdict a probe produced is changed by hand: flagged items leave the verdict denominators and are counted as what they are. H8712 (29-11-2026): every record is addressed by its article key <L>|<pc>|<line>|<m> — the same address form as _readings, not the positional id — so a re-drawn family re-links its records by key; the three RESTRICT records whose claims left the frame with the tightened pattern (kadā 'never at any time', nakta 'eating only at n˚', nind 'the form nid only in') are gone with them, and the re-drawn RESTRICT sample is read claim by claim in _readings — 1 of 25 flagged.",
+  "54148|300,3|186068|perfect of": {
     "harvest_fp": "a general statement about the periphrastic perfect with cakre, not a form of the headword kṛ"
   },
-  "MW-MORPH-39": {
-    "key": {
-      "L": "240034",
-      "pc": "1193,2",
-      "line": 797138,
-      "m": "gen. pl. of"
-    },
+  "240034|1193,2|797138|gen. pl. of": {
     "harvest_fp": "a rejected analysis ('rather fr. acc. … than fr. gen. pl.') — the article denies the construal"
   },
-  "MW-MORPH-15": {
-    "key": {
-      "L": "59265",
-      "pc": "327,3",
-      "line": 202436,
-      "m": "acc. pl. of"
-    },
+  "59265|327,3|202436|acc. pl. of": {
     "lemma": "kṣāḥ",
     "_why": "kṣās is MW's graphic variant of the form kṣāḥ"
   },
-  "MW-MORPH-18": {
-    "key": {
-      "L": "67779",
-      "pc": "367,3",
-      "line": 229897,
-      "m": "gen. sg. of"
-    },
+  "67779|367,3|229897|gen. sg. of": {
     "lemma": "gos",
     "_why": "gor is a graphic variant; the claim construes gos"
   },
-  "MW-MORPH-20": {
-    "key": {
-      "L": "77156",
-      "pc": "412,1",
-      "line": 260321,
-      "m": "gen. pl. of"
-    },
+  "77156|412,1|260321|gen. pl. of": {
     "lemma": "japatām",
     "_why": "the claim construes the quoted form japatām, not the headword japatā"
   },
-  "MW-MORPH-29": {
-    "key": {
-      "L": "158005",
-      "pc": "789,2",
-      "line": 528407,
-      "m": "instr. sg. of"
-    },
+  "158005|789,2|528407|instr. sg. of": {
     "lemma": "mayā",
     "_why": "mayakā is a graphic variant of mayā, the form construed"
   },
-  "MW-PERIOD-33": {
-    "key": {
-      "L": "29881",
-      "pc": "171,1",
-      "line": 105696,
-      "m": "Vedic inf."
-    },
+  "29881|171,1|105696|Vedic inf.": {
     "harvest_fp": "'with gen. of Vedic inf.' names a construction, not a claim about īśvara"
   },
-  "MW-PERIOD-341": {
-    "key": {
-      "L": "264415",
-      "pc": "1305,2",
-      "line": 875643,
-      "m": "Ved. ep. also ˚ti"
-    },
+  "264415|1305,2|875643|Ved. ep. also ˚ti": {
     "harvest_fp": "the period marker is the conjunction 'Ved. ep.'; the pattern reads 'Ved.' alone"
   },
-  "MW-PERIOD-145": {
-    "key": {
-      "L": "131271",
-      "pc": "660,3",
-      "line": 440482,
-      "m": "Class. gen."
-    },
+  "131271|660,3|440482|Class. gen.": {
     "probe_gap": "a period-marked government claim (Ved. with gen.; Class. gen.); the PERIOD probe measures the lemma's own case, not its dependents' — and the trees cover 3.9 % of the tokens"
   },
-  "MW-PERIOD-224": {
-    "key": {
-      "L": "184632",
-      "pc": "912,2",
-      "line": 615212,
-      "m": "Class. gen."
-    },
+  "184632|912,2|615212|Class. gen.": {
     "probe_gap": "a period-marked government claim (Ved. gen.; Class. gen. acc.) — as MW-PERIOD-145"
   },
-  "MW-PERIOD-207": {
-    "key": {
-      "L": "172211",
-      "pc": "855,3",
-      "line": 575193,
-      "m": "Ved. also acc."
-    },
+  "172211|855,3|575193|Ved. also acc.": {
     "lemma": "yuṣmad",
     "_why": "the DCS lemma of the pronoun whose Vedic acc. pl. f. yuṣmās is claimed"
   },
-  "MW-PERIOD-228": {
-    "key": {
-      "L": "186774",
-      "pc": "922,1",
-      "line": 622009,
-      "m": "Ved. inf."
-    },
+  "186774|922,1|622009|Ved. inf.": {
     "lemma": "vṛ",
     "_why": "'Ved. inf. fr. √ 1. vṛ' — the claim is about the root"
   },
-  "MW-PERIOD-242": {
-    "key": {
-      "L": "195686",
-      "pc": "963,3",
-      "line": 650966,
-      "m": "Ved. inf."
-    },
+  "195686|963,3|650966|Ved. inf.": {
     "lemma": "vid",
     "_why": "'dat. vidmane as Ved. inf. to know' — the infinitive is of √ vid"
   },
-  "MW-GEN-138485": {
-    "key": {
-      "L": "195736",
-      "pc": "964,1",
-      "line": 651134,
-      "m": "f(ā)"
-    },
+  "195736|964,1|651134|f(ā)": {
     "probe_gap": "MW's second homonym of vidyādhara (a feminine proper name); the DCS lemma merges both homonyms, so its tokens are 87 % masculine"
   },
-  "MW-VOICE-873": {
-    "key": {
-      "L": "27213",
-      "pc": "156,1",
-      "line": 96278,
-      "m": "P."
-    },
+  "27213|156,1|96278|P.": {
     "probe_gap": "the P. is itself restricted ('only pf. in RV.'): perfect forms are defect Д1 territory"
   },
-  "MW-DERIV-4922": {
-    "key": {
-      "L": "255501",
-      "pc": "1263,3",
-      "line": 846853,
-      "m": "Caus."
-    },
+  "255501|1263,3|846853|Caus.": {
     "lemma": "sthā",
     "_why": "the noun is '(fr. Caus. of √ sthā)'; the causative witness is the root's"
   },
-  "MW-DERIV-2357": {
-    "key": {
-      "L": "130973",
-      "pc": "659,1",
-      "line": 439451,
-      "m": "Caus."
-    },
+  "130973|659,1|439451|Caus.": {
     "lemma": "jñā",
     "_why": "pra-√ jñā: the causative lemma is jñāpay / prajñāpay"
   },
-  "MW-DERIV-788": {
-    "key": {
-      "L": "27491",
-      "pc": "157,3",
-      "line": 97238,
-      "m": "Caus."
-    },
+  "27491|157,3|97238|Caus.": {
     "lemma": "śāsay",
     "_why": "the causative of √ śi is the irregular stem śāsay (DCS 10. P.), which the stem rule cannot derive"
   },
-  "MW-RESTRICT-35": {
-    "key": {
-      "L": "40704",
-      "pc": "235,3",
-      "line": 142608,
-      "m": "only in"
-    },
+  "40704|235,3|142608|only in": {
     "harvest_fp": "'usually called praṇava, more rarely akṣara, or ekākṣara, and only in later times oṃkāra' — the restriction concerns the currency of the synonym oṃkāra, not the use of om"
   },
   "_readings": {
