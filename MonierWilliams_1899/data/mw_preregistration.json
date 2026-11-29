@@ -1,0 +1,105 @@
+{
+  "_comment": "H6058 stage 2 — pre-registration, written 29-11-2026 BEFORE any probe ran. verify_mw_claims_dcs.py reads its thresholds from the 'thresholds' block; changing one after the run is a new pre-registration, never a silent edit. Verdict vocabulary follows the five-register programme: verdict_fact TRUE | OVERSTATED | FALSE | UNTESTABLE. A missing datum is UNTESTABLE (a data gap), never FALSE.",
+  "corpus": {
+    "source": "Digital Corpus of Sanskrit (O. Hellwig), mirror gasyoun/dcs-conllu, SQLite master built by VisualDCS; the C3 pin of the Sangram corpus-evidence contract",
+    "pin": "04e0778d3dc971030229179e25eea043d06ff397",
+    "expected": {"n_texts": 270, "n_tokens": 5688416},
+    "db_env": "DCS_SQLITE",
+    "db_default": "~/Documents/GitHub/VisualDCS/src/DCS-data-2026/dcs_full.sqlite",
+    "read_mode": "mode=ro&immutable=1 — the snapshot is never written to"
+  },
+  "lemma_resolution": {
+    "_comment": "MW lemma (IAST stem) → DCS lemma.lemma, exact. Verbal families try the full prefixed lemma first, then the bare root. MORPH matches the surface form (m_unsandhied). No fuzzy matching: an unmatched lemma is UNTESTABLE with the reason 'lemma not in DCS'.",
+    "verbal_families": ["CLASS", "VOICE", "DERIV", "PERIOD"],
+    "form_families": ["MORPH"]
+  },
+  "exposure_min": {
+    "_comment": "Fewer tokens than this → UNTESTABLE (data gap), whatever the shares are. Counts are of the tokens the probe classifies.",
+    "GEN": 20, "NUMBER": 10, "POSITION": 10, "GOV": 10, "VOICE": 10, "DERIV": 30, "FEM": 20, "PERIOD": 1, "MORPH": 3, "CLASS": 0, "RESTRICT": 5
+  },
+  "thresholds": {
+    "GEN": {"attested_min": 0.05, "false_min": 0.20, "variant_true_max": 0.10, "variant_false_min": 0.30, "variant_n_min": 50},
+    "NUMBER": {"main_true": 0.80, "main_over": 0.50, "also_true": 0.05, "also_over": 0.01},
+    "VOICE": {"single_true": 0.80, "single_over": 0.50, "both_true": 0.10, "both_over": 0.01, "rarely_true_max": 0.10, "rarely_false_min": 0.30, "also_true": 0.05, "also_over": 0.01},
+    "DERIV": {"tokens_true": 3, "false_base_min": 30},
+    "GOV": {"single_true": 0.50, "single_over": 0.25, "alt_each_min": 0.05},
+    "POSITION": {"true": 0.50, "over": 0.20, "only": 0.90, "mostly": 0.60, "sometimes": 0.15, "rarely_max": 0.25},
+    "PERIOD": {"share_true": 0.50},
+    "FEM": {"tokens_true": 3, "false_base_min": 20},
+    "MORPH": {"true": 0.80, "over": 0.50},
+    "RESTRICT": {"only_true": 0.95, "only_over": 0.70, "neighbour_true": 0.90, "neighbour_over": 0.50}
+  },
+  "families": {
+    "GEN": {
+      "probe": "tokens of the lemma with a non-null feat_gender: share per gender. Second witness: DCS lemma.grammar of the lemma rows (m | f | n | mn | mf | fn | mfn | adj).",
+      "rule": "T = genders with share ≥ attested_min. FALSE if a gender outside MW's set has share ≥ false_min; OVERSTATED if it has share attested_min–false_min; else TRUE. A claimed gender the corpus lacks is not held against the label (a dictionary states the systemic paradigm; DCS is the authority for attestation, rule D-B). Variant ('rarely n.'): TRUE if 0 < share ≤ variant_true_max; OVERSTATED if share = 0 (in ≥ variant_n_min tokens) or up to variant_false_min; FALSE above it.",
+      "expected": "Mostly TRUE. OVERSTATED on m/f nouns and on words whose compound feminine the label omits."
+    },
+    "NUMBER": {
+      "probe": "tokens of the lemma by feat_number.",
+      "rule": "Main label ('m. pl.'): TRUE if the claimed number has share ≥ main_true, OVERSTATED down to main_over, FALSE below. '(also pl.)': TRUE if share ≥ also_true, OVERSTATED down to also_over, FALSE below.",
+      "expected": "'(also pl.)' mostly TRUE; collectives OVERSTATED where the corpus also has the singular."
+    },
+    "VOICE": {
+      "probe": "finite tokens of the lemma (feat_verbform null, feat_person set, feat_mood Ind/Opt/Imp/Sub) whose unsandhied form ends in an unambiguous active (-ti, -nti, -si, -mas, -vas) or middle (-te, -nte, -ate, -ante, -se, -mhe, -vahe, -mahi, -vahi) ending; share of each voice over the classified tokens.",
+      "rule": "One voice claimed in the article: TRUE if its share ≥ single_true, OVERSTATED down to single_over, FALSE below. Both voices claimed: each TRUE at ≥ both_true, OVERSTATED down to both_over, FALSE below. 'rarely X': TRUE if 0 < share ≤ rarely_true_max; OVERSTATED if 0 or up to rarely_false_min; FALSE above. 'also X': TRUE at ≥ also_true, OVERSTATED down to also_over, FALSE below. 'ep. also X' is judged by the PERIOD rule.",
+      "expected": "P.-only labels mostly TRUE; the Ā. half of 'P. Ā.' labels often OVERSTATED — the middle voice thins out after the Vedic period."
+    },
+    "CLASS": {
+      "probe": "DCS lemma.grammar of the lemma rows (root and prefixed lemma): the set of present classes it lists ('1.P.,1.Ā.' → {1}). A cross-lexicon agreement, not a token count: DCS's dictionary is the witness for the systemic fact (rule D-B). The share of finite tokens with a causative -aya- stem is recorded beside it.",
+      "rule": "TRUE if the claimed class is among the classes DCS lists; FALSE if DCS lists classes for the lemma and not the claimed one; UNTESTABLE if the lemma has no class information in DCS.",
+      "expected": "Largely TRUE; disagreement where MW follows the Dhātupāṭha and DCS the attested present."
+    },
+    "DERIV": {
+      "probe": "Pass.: tokens with feat_voice = 'Pass'. Caus.: a class-10 entry in DCS lemma.grammar, or ≥ tokens_true finite tokens with a causative -aya- stem. Desid./Intens./Denom.: the matching tag in DCS lemma.grammar only — the forms cannot be told from class 4/10 without accent (defect Д2).",
+      "rule": "TRUE if the witness shows the derived conjugation; FALSE if the witness is silent while the lemma has ≥ false_base_min tokens; otherwise UNTESTABLE.",
+      "expected": "Pass. and Caus. mostly TRUE; Desid./Intens./Denom. mostly UNTESTABLE — the corpus does not index them."
+    },
+    "GOV": {
+      "probe": "syntactic dependents of the lemma's tokens in the 74 texts with dependency trees: tokens whose head is the lemma token, upos NOUN/PRON/ADJ/NUM/PROPN, deprel obj, iobj, nmod (not nmod:appos), dislocated or any obl:*; share per case over them.",
+      "rule": "One case: TRUE at ≥ single_true, OVERSTATED down to single_over, FALSE below. Alternation: TRUE if the union ≥ single_true and each alternative ≥ alt_each_min; OVERSTATED if the union ≥ single_true but one alternative is below it, or the union is single_over–single_true; FALSE if the union < single_over. '(comp.)' — a compound as complement — is UNTESTABLE: the parser has no relation for it.",
+      "expected": "acc./dat. mostly TRUE; instr./gen. of participles OVERSTATED because dependents include non-arguments."
+    },
+    "POSITION": {
+      "probe": "tokens of the lemma: compound-internal (feat_case = Cpd) = first or medial member; final member = a real-case token whose preceding token is Cpd; free = a real-case token after a non-Cpd token.",
+      "rule": "final-member ('ifc.'): share of final+internal over all tokens: TRUE at ≥ true, OVERSTATED down to over, FALSE below. in-compound ('in comp.'): internal+final. initial-member ('ibc.'): internal. Qualifier 'only': TRUE at ≥ only; 'mostly': ≥ mostly; 'sometimes'/'often': ≥ sometimes; 'rarely': ≤ rarely_max.",
+      "expected": "bare 'ifc.' labels mostly TRUE; 'in comp.' (first member) OVERSTATED for words that also stand free."
+    },
+    "PERIOD": {
+      "probe": "tokens of the lemma of the described kind (ending, verbform, case) counted per text class: veda (Saṃhitā, Brāhmaṇa, Āraṇyaka, Upaniṣad), sutra (Śrauta/Gṛhya/Dharma/Kalpa sūtras, Vedāṅga), epic (Mahābhārata, Rāmāyaṇa, Harivaṃśa, Bhāratamañjarī), purāṇa, classical.",
+      "rule": "TRUE if the kind is attested in the claimed class and the class holds ≥ share_true of the kind; OVERSTATED if attested in the class but below that share; FALSE if the kind occurs only outside the class; UNTESTABLE if the kind has no token.",
+      "expected": "'Ved. inf.' TRUE — the Vedic infinitive is a Vedic category; 'ep. also ˚te' mostly TRUE, OVERSTATED where the middle is no epic peculiarity."
+    },
+    "FEM": {
+      "probe": "DCS lemma rows for lemma+ā / lemma+ī with grammar f and their Fem tokens; for the compound feminine ('ifc. f(ā).') any f-lemma ending in lemma+ā.",
+      "rule": "TRUE if the feminine exists with ≥ tokens_true tokens; OVERSTATED with fewer; FALSE if it does not exist while the base lemma has ≥ false_base_min tokens; otherwise UNTESTABLE.",
+      "expected": "Mostly TRUE: the -ā feminine of -a stems and of compounds is regular."
+    },
+    "MORPH": {
+      "probe": "tokens whose unsandhied form equals the article's headword: their DCS case/number (or mood for 'Impv. … of').",
+      "rule": "TRUE if the claimed analysis covers ≥ true of the tokens, OVERSTATED down to over, FALSE below.",
+      "expected": "TRUE throughout: one-off form identifications."
+    },
+    "CITE": {
+      "probe": "none in the corpus: a rule citation is a statement about the grammar, not about usage. Structural check only: the sūtra reference parses into adhyāya 1–8 and pāda 1–4.",
+      "rule": "UNTESTABLE on the corpus — the witness is the Aṣṭādhyāyī, not a corpus. Reported as a separate stratum.",
+      "expected": "All UNTESTABLE by construction."
+    },
+    "RESTRICT": {
+      "probe": "tokens of the lemma by the restricted category where it is a corpus category: number (feat_number), participle (feat_verbform = Part), compound position (Cpd / final member), a fixed neighbour (previous or next token lemma), a named text.",
+      "rule": "'only in X': TRUE if share(X) ≥ only_true, OVERSTATED down to only_over, FALSE below. 'always/only preceded/followed by Y': TRUE if Y is the neighbour of ≥ neighbour_true of the tokens, OVERSTATED down to neighbour_over, FALSE below. A restriction that is not a corpus category (a sense, a position inside a verse) is UNTESTABLE with that reason.",
+      "expected": "Mixed: form restrictions TRUE, sense restrictions UNTESTABLE."
+    }
+  },
+  "harvester_precision": {
+    "_comment": "A sampled item that on reading is not a grammatical statement about usage (a translation, a negated analysis, a category name) is flagged harvest_fp with a reason in data/mw_sample_adjudication.json. Flagged items leave the verdict denominators and give the harvester's false-positive share per family (rule П4: above 10 % the family's pattern is reworked).",
+    "allowed": ["harvest_fp — not a usage statement", "lemma_fix — the DCS lemma to use, with the reason"],
+    "forbidden": ["changing a verdict a probe produced"]
+  },
+  "aggregation": {
+    "per_family": "share of TRUE / OVERSTATED / FALSE / UNTESTABLE among the adjudicated claims, with a 95 % Wilson interval",
+    "overall": "frame-weighted: each family weighted by its frame count N_h — the disproportionate allocation must not let the small families speak for MW",
+    "confirmed": "TRUE", "refuted": "FALSE + OVERSTATED",
+    "unverifiable": "UNTESTABLE, reasons reported separately: lemma not in DCS / below exposure / not a corpus question / known defect Д1–Д2"
+  }
+}
