@@ -68,15 +68,15 @@ def wilson(k: int, n: int) -> list | None:
     return w(k, n)
 
 
-def whitney_classes() -> dict | None:
-    """{root: {present classes}} from Whitney's root inventory (WhitneyRoots/crosswalk/roots.csv),
-    the systemic-fact witness of rule D-B; None when the clone is absent."""
+def roots_csv_classes(p) -> dict:
+    """The one parsing rule of the Whitney witness (H8708): over crosswalk/roots.csv rows,
+    the roman digits I/V/X of the non-empty `class` cell are summed into class numbers; any
+    other character (the `|` of multi-class cells) or an empty cell skips the row; the
+    `class_uncertain` cell is not read. Used by generate_whitney_root_classes.py to write
+    data/whitney_root_classes.json and by whitney_classes()' regeneration override — the
+    rule that produced the committed H6058 numbers, unchanged."""
     import csv  # noqa: PLC0415
 
-    p = Path(os.environ.get("WHITNEY_ROOTS") or Path.home() / "Documents" / "GitHub" / "WhitneyRoots" /
-             "crosswalk" / "roots.csv").expanduser()
-    if not p.is_file():
-        return None
     roman = {"I": 1, "V": 5, "X": 10}
     out = {}
     with open(p, encoding="utf-8", newline="") as fh:
@@ -88,6 +88,24 @@ def whitney_classes() -> dict | None:
                 continue
             out.setdefault(row["root_iast"], set()).add(n)
     return out
+
+
+def whitney_classes() -> dict | None:
+    """{root: {present classes}} — the systemic-fact witness of rule D-B. Reads the generated
+    in-repo table data/whitney_root_classes.json (written by generate_whitney_root_classes.py
+    from gasyoun/WhitneyRoots, Apache-2.0; provenance recorded in the file), so CI and a fresh
+    clone compute the same numbers with no WhitneyRoots checkout. WHITNEY_ROOTS stays the
+    regeneration override: when set, crosswalk/roots.csv is parsed from that clone instead.
+    None when no source is available."""
+    env = os.environ.get("WHITNEY_ROOTS")
+    if env:
+        p = Path(env).expanduser()
+        return roots_csv_classes(p) if p.is_file() else None
+    p = HERE / "data" / "whitney_root_classes.json"
+    if not p.is_file():
+        return None
+    table = json.loads(p.read_text(encoding="utf-8"))
+    return {root: set(v) for root, v in table["roots"].items()}
 
 
 def pooled_tokens(results: list[dict], by_id: dict) -> dict:
