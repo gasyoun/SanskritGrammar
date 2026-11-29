@@ -29,9 +29,13 @@ on:
     - cron: '17 3 * * *'
   workflow_dispatch:
 
+# `actions: write` (H8622) is what lets the orchestrator approve the parked
+# workflow runs of its own PR -- see the comment on the orchestrate step.
+
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 concurrency:
   group: consolidation-ledger-nightly
@@ -67,6 +71,17 @@ jobs:
       # a no-change run opens nothing. The single-file scope guard and the
       # never-touch-unowned-branches lease live in the orchestrator, proven
       # offline by tests/test_consolidation_ledger_pr_orchestrate.py.
+      #
+      # H8622 (26-11-2026): GitHub's recursion guard parks the pull_request runs
+      # of a PR that github-actions[bot] itself pushed (status `completed`,
+      # conclusion `action_required`, zero jobs). The required check never
+      # reported, auto-merge could not fire, main's stamp froze at 2026-11-17
+      # and every PR was red-gated for eight nights -- while this job stayed
+      # green. The orchestrator now ends by approving ONLY the parked runs of
+      # the one open rolling PR at its exact head SHA (every field must match:
+      # branch, head SHA, pull_request event, parked status, bot actor) and by
+      # making sure auto-merge is on. An approval that is needed and fails
+      # turns THIS run red instead of leaving the PR stuck in silence.
       - name: Orchestrate the rolling refresh PR
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
