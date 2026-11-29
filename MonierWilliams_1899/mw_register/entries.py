@@ -57,6 +57,25 @@ def pc(x, d: int = 1) -> str:
     return "—" if x is None else f"{100 * x:.{d}f}".replace(".", ",") + " %"
 
 
+def harvester_precision(per: dict, frame: dict, total_frame: int) -> str:
+    """Rule П4: the harvester's false-positive share of a family is not above 10 %. The sentence is
+    written from the table — a family above it is called a draft, otherwise none is (H8709)."""
+    by = {f: (v["harvest_fp"], v["sampled"]) for f, v in per.items()}
+    worst = max(by, key=lambda f: by[f][0] / max(by[f][1], 1))
+    share = by[worst][0] / max(by[worst][1], 1)
+    if share > 0.10:
+        return (f"Доля ложных срабатываний сборщика по семьям не выше 10 % (П4), кроме {worst}: {by[worst][0]} из "
+                f"{by[worst][1]} — паттерн этой семьи ({pc(frame[worst] / total_frame)} рамки) остаётся черновым.")
+    return (f"Доля ложных срабатываний сборщика не выше 10 % (П4) ни в одной семье; самая высокая — {worst}: "
+            f"{by[worst][0]} из {by[worst][1]} ({pc(share, 0)}).")
+
+
+RESTRICT_STREAM_NOTE = ("С 29-11-2026 (H8709) семья RESTRICT перевыбрана из своего потока `random.Random(6060)` при "
+                        "перекрытом шаблоне; общий поток расходует розыгрыши рамки первой версии, поэтому выборки "
+                        "остальных 11 семей байт в байт равны опубликованным (поправка — в `amendments`, прочтение — "
+                        "в `_readings` файла адъюдикации).")
+
+
 def root_of(c: dict) -> str:
     return c.get("root") or c["lemma"]
 

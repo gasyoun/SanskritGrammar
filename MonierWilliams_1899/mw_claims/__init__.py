@@ -15,7 +15,8 @@ from __future__ import annotations
 
 import sys
 
-from .extract import depth_at, extract, in_quote, key_of, quote
+from .extract import (depth_at, extract, in_quote, key_of, quote, restrict_is_about_headword,
+                      restrict_scope_window, restrict_v1_matches, sanskrit_flags)
 from .frame import run_frame, sha256_of, wilson
 from .markup import CONVERTER, FAMILIES, GENERATED, after_bar, from_slp1, labelled, mw_source, records
 from .gender import gender_set, info_genders, parse_gender, parse_verb
@@ -25,4 +26,5 @@ sys.stderr.reconfigure(encoding="utf-8")
 
 __all__ = ["CONVERTER", "FAMILIES", "GENERATED", "after_bar", "depth_at", "extract", "from_slp1", "gender_set",
            "in_quote", "info_genders", "key_of", "labelled", "mw_source", "parse_gender", "parse_verb", "quote",
-           "records", "run_frame", "sha256_of", "wilson"]
+           "records", "restrict_is_about_headword", "restrict_scope_window", "restrict_v1_matches", "run_frame",
+           "sanskrit_flags", "sha256_of", "wilson"]

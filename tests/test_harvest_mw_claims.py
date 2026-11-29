@@ -6,8 +6,10 @@ carry one or two families each; the expected extractions below were read off the
 eye before the test was written.
 """
 import json
+import random
 import subprocess
 import sys
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -147,3 +149,150 @@ def test_wilson(h):
     assert 40.3 < lo < 40.5 and 59.5 < hi < 59.7
     lo, hi = h.wilson(1, 5)
     assert lo < 5 < hi
+
+
+# ---- H8709: the RESTRICT pattern, v2 ----------------------------------------------------------------
+# Two fixtures copied verbatim from the source: the three articles adjudicated harvest_fp in H6058
+# (source lines 149863, 344602, 364408) and fifteen articles that show what the pattern keeps and
+# what it lets go. The expectations were read off the articles before the tests were written.
+
+FP_FIXTURE = ROOT / "tests" / "fixtures" / "mw" / "mw_restrict_false_positives.txt"
+PATTERN_FIXTURE = ROOT / "tests" / "fixtures" / "mw" / "mw_restrict_pattern_records.txt"
+
+
+def _claims_of(h, path):
+    """{L: [claims]} for the records of a fixture file."""
+    return {rec["L"]: h.extract(rec)[0] for rec in h.records(path)}
+
+
+def test_restrict_v2_drops_the_three_false_positives_and_touches_no_other_family(h):
+    claims = _claims_of(h, FP_FIXTURE)
+    assert sorted(claims) == ["102769", "108659", "42894.40"]
+    assert not [c for cs in claims.values() for c in cs if c["family"] == "RESTRICT"]
+    # the other families read as before the pattern changed (the committed harvester's output)
+    assert claims["42894.40"] == [] and claims["102769"] == []
+    assert [(c["family"], c["m"]) for c in claims["108659"]] == [
+        ("CLASS", "cl. 1."), ("VOICE", "P."), ("DERIV", "Desid."), ("PERIOD", "ep. also ˚te")]
+
+
+def test_restrict_v2_keeps_usage_statements_and_drops_translations(h):
+    """What stays is a restriction of the headword's use; what goes is a translation of a phrase or a
+    gloss, or a restriction predicated of a named Sanskrit form."""
+    got = {L: [c["m"] for c in cs if c["family"] == "RESTRICT"] for L, cs in _claims_of(h, PATTERN_FIXTURE).items()}
+    assert got == {
+        "127": ["only in"],            # (only in Abl. aṃho/s) — a case, written in abbreviation
+        "50602": ["only in"],          # only in comp.
+        "50905.2": ["only in"],        # ku occurs only in the lengthened form
+        "62110": ["only in"],          # the simple verb occurs only in Pass. and Caus.
+        "74138": ["only in"],          # only in ˚tnāyita — a Sanskrit span is a scope
+        "87400": ["always preceded"],  # always preceded by ha
+        "168656": ["only in"],         # (only in MBh.)
+        "172311": ["only in"],         # only in the weak cases
+        "235925": ["only in"],         # -ā-√ īr, only in 3. pl. pf. — after a comma the subject is the article
+        "237064": ["only in"],         # (only in) Pass. — the scope follows the closing bracket
+        "10133.6": [],                 # na kadācid api, never at any time — a translation
+        "10337": [],                   # ind. never before, AV. x, 8, 33 — a translation, its scope a citation
+        "20353": [],                   # rarely ās [only in RV. x] — predicated of the form ās
+        "49385": [],                   # kāle kāle, always in time — a translation
+        "102777": [],                  # the eating only at n˚ — a gloss; n˚ abbreviates the headword
+    }
+
+
+def test_sanskrit_flags_mark_the_sanskrit_spans(h):
+    """The source keeps Sanskrit in <s> spans; the flags rebuild the labelled text beside them."""
+    recs = {r["L"]: r for r in h.records(FP_FIXTURE)}
+    kad, nind = recs["42894.40"], recs["108659"]
+    flags = h.sanskrit_flags(kad)
+    assert len(flags) == len(kad["ctx"])
+    at = kad["ctx"].index("na kadā cana")
+    assert set(flags[at:at + 12]) - {" "} == {"S"} and set(flags[at + 12:]) == {" "}  # the gloss is English
+    f = h.sanskrit_flags(nind)
+    assert f[nind["ctx"].index("nid only in"):][:3] == "SSS"
+    trigger = h.families.RESTRICT.search(nind["ctx"], nind["ctx"].index("the form"))
+    assert trigger and h.restrict_is_about_headword(nind["ctx"], f, trigger) is False
+    # a scope is read in the trigger's own segment only
+    assert h.restrict_scope_window("never at any time, RV.; AV. &c.", len("never at")) == " any time"
+    assert h.restrict_scope_window("only in f. inī, and at the end of a Śloka), Mn.", len("only in")) == \
+        " f. inī, and at the end of a Śloka"
+
+
+def test_own_stream_leaves_the_other_families_where_the_first_frame_drew_them(h, tmp_path):
+    """RESTRICT draws from its own stream and the shared stream is paced by the first frame's RESTRICT
+    draws: the other families' samples equal what the first algorithm drew; RESTRICT's is its own."""
+    alloc = {"GEN": 2, "VOICE": 2, "POSITION": 1, "NUMBER": 1, "RESTRICT": 2}
+    src = tmp_path / "mw.txt"
+    src.write_text(FP_FIXTURE.read_text(encoding="utf-8") + PATTERN_FIXTURE.read_text(encoding="utf-8"),
+                   encoding="utf-8")
+    _summary, res, _examples = h.run_frame(src, alloc)
+
+    def v1_restrict(rec):  # the first frame's rule, from its frozen pieces
+        ctx, seen, out = rec["ctx"], set(), []
+        for m in h.families.RESTRICT.finditer(ctx):
+            if h.in_quote(ctx, m.start()):
+                continue
+            if m.group("w") not in ("followed", "preceded") and \
+                    not h.families.RESTRICT_SCOPE_V1.search(ctx[m.end():m.end() + 45]):
+                continue
+            if m.group(0).strip() not in seen:
+                seen.add(m.group(0).strip())
+                out.append(m)
+        return out
+
+    rng, seq = random.Random(6058), Counter()
+    ref = {f: [] for f in alloc}
+    for rec in h.records(src):
+        claims = h.extract(rec)[0]
+        # RESTRICT came last in an article, and only the first frame's claims drew on the shared stream
+        stream = [(c["family"], c["L"], c["m"]) for c in claims if c["family"] != "RESTRICT"] + \
+                 [("RESTRICT", rec["L"], m.group(0).strip()) for m in v1_restrict(rec)]
+        for fam, L, m in stream:
+            seq[fam] += 1
+            if fam not in alloc:
+                continue
+            r, item = ref[fam], (f"MW-{fam}-{seq[fam]}", (L, m))
+            if len(r) < alloc[fam]:
+                r.append(item)
+            else:
+                j = rng.randrange(seq[fam])
+                if j < alloc[fam]:
+                    r[j] = item
+    for fam in ("GEN", "VOICE", "POSITION", "NUMBER"):
+        assert [(c["id"], (c["L"], c["m"])) for c in res[fam]] == ref[fam], fam
+    rng_r, n, rr = random.Random(6060), 0, []  # Algorithm R over RESTRICT's own claims, own stream
+    for rec in h.records(src):
+        for c in (c for c in h.extract(rec)[0] if c["family"] == "RESTRICT"):
+            n += 1
+            if len(rr) < alloc["RESTRICT"]:
+                rr.append((f"MW-RESTRICT-{n}", (c["L"], c["m"])))
+            else:
+                j = rng_r.randrange(n)
+                if j < alloc["RESTRICT"]:
+                    rr[j] = (f"MW-RESTRICT-{n}", (c["L"], c["m"]))
+    assert [(c["id"], (c["L"], c["m"])) for c in res["RESTRICT"]] == rr
+
+
+def test_adjudication_is_on_article_keys_and_covers_the_restrict_sample():
+    """Every record carries the key of its article beside the positional id the verifier reads; a
+    record is one of the three kinds; the re-drawn RESTRICT sample is read claim by claim."""
+    book = ROOT / "MonierWilliams_1899" / "data"
+    adj = json.loads((book / "mw_sample_adjudication.json").read_text(encoding="utf-8"))
+    sample = [json.loads(x) for x in (book / "mw_claim_sample.jsonl").read_text(encoding="utf-8").splitlines()[1:]]
+    by_id = {c["id"]: c for c in sample}
+    records = {k: v for k, v in adj.items() if k.startswith("MW-")}
+    for k, v in records.items():
+        assert k in by_id and v["key"] == {f: by_id[k][f] for f in ("L", "pc", "line", "m")}, k
+        kinds = {"harvest_fp", "probe_gap", "lemma"}
+        assert set(v) - {"key"} and set(v) <= kinds | {"key", "_why"} and len(kinds & set(v)) == 1, k
+    readings = {k: v for k, v in adj["_readings"].items() if k != "_comment"}
+    restrict = [c for c in sample if c["family"] == "RESTRICT"]
+    assert set(readings) == {f"{c['L']}|{c['pc']}|{c['line']}|{c['m']}" for c in restrict}
+    for c in restrict:
+        r = readings[f"{c['L']}|{c['pc']}|{c['line']}|{c['m']}"]
+        assert r["id"] == c["id"] and r["reading"] and r["flag"] in ("none", "harvest_fp", "probe_gap", "lemma")
+        assert (c["id"] in records) == (r["flag"] != "none")
+        if r["flag"] != "none":
+            assert r["flag"] in records[c["id"]]
+    assert not {"42894.40", "102769", "108659"} & {c["L"] for c in restrict}  # the three named articles
+    flagged = sum(r["flag"] == "harvest_fp" for r in readings.values())
+    assert flagged / len(restrict) <= 0.10  # rule П4: the harvester's false-positive share of the family
+
