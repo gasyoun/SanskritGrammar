@@ -93,7 +93,8 @@ def test_position_fem_cite_morph_number(claims):
     assert [(c["fem"], c["ifc"]) for c in _fam(claims, "14537", "FEM")] == [("ā", True)]
     assert [(c["au"], c["ref"]) for c in _fam(claims, "88531", "CITE")] == [("Pāṇ", "v, 1, 59")]
     assert [c["num"] for c in _fam(claims, "88531", "NUMBER")] == ["pl"]  # '(pl. MBh. …)'
-    assert [(c["c"], c["n"]) for c in _fam(claims, "67783", "MORPH")] == [("loc", "pl")]
+    assert [c["cases"] for c in _fam(claims, "67783", "MORPH")] == [["loc"]]   # '(loc. pl. of go)'
+    assert _fam(claims, "67783", "MORPH")[0]["n"] == "pl"
 
 
 def test_converts_through_a_canonical_table(h):

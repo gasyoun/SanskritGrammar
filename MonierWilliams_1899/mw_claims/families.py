@@ -53,7 +53,7 @@ NUMBER = re.compile(r"\b(?P<g>" + G + r")\.\s*(?P<num>pl|du)\.|\(\s*(?:(?P<also>
                     r"(?P<num2>pl|du)\.(?=\s|\))")
 FEM = re.compile(r"f\((?P<t>ā|ī)\)\.")
 IFC_NEAR = re.compile(r"ifc\.\s*$")
-MORPH_CASE = re.compile(r"\b(?P<c>" + C + r")\.\s*(?P<n>sg|du|pl)\.?\s+of\b")
+MORPH_CASE = re.compile(r"\b(?P<cases>(?:" + C + r"\.\s*)+)(?P<n>sg|du|pl)\.?\s+of\b")  # 'acc. dat. gen. pl. of'
 MORPH_MOOD = re.compile(r"\b(?P<t>Impv|Pot|Prec|Subj|impf|perf|aor|fut|inf)\.\s+(?:[123]\.\s+)?(?P<n>sg|du|pl)\.?\s+of\b")
 MORPH_NAME = re.compile(r"\b(?P<k>imperative|infinitive|potential|precative|subjunctive|aorist|perfect|future|"
                         r"gerund|participle)\s+of\b")

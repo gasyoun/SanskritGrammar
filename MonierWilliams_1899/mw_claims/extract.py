@@ -121,7 +121,7 @@ def extract(rec: dict) -> tuple[list[dict], int]:
     for m in FEM.finditer(ctx):
         add("FEM", m, fem=m.group("t"), ifc=bool(IFC_NEAR.search(ctx[max(0, m.start() - 8):m.start()])))
     for m in MORPH_CASE.finditer(ctx):
-        add("MORPH", m, c=m.group("c").lower(), n=m.group("n"))
+        add("MORPH", m, cases=[c.lower() for c in re.findall(C, m.group("cases"))], n=m.group("n"))
     for m in MORPH_MOOD.finditer(ctx):
         add("MORPH", m, t=m.group("t"), n=m.group("n"))
     for m in MORPH_NAME.finditer(ctx):

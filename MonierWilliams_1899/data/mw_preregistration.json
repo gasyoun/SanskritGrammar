@@ -23,11 +23,13 @@
     "VOICE": {"single_true": 0.80, "single_over": 0.50, "both_true": 0.10, "both_over": 0.01, "rarely_true_max": 0.10, "rarely_false_min": 0.30, "also_true": 0.05, "also_over": 0.01},
     "DERIV": {"tokens_true": 3, "false_base_min": 30},
     "GOV": {"single_true": 0.50, "single_over": 0.25, "alt_each_min": 0.05},
-    "POSITION": {"true": 0.50, "over": 0.20, "only": 0.90, "mostly": 0.60, "sometimes": 0.15, "rarely_max": 0.25},
+    "POSITION": {"true": 0.50, "over": 0.20, "only": 0.90, "mostly": 0.60, "sometimes": 0.15, "sometimes_over": 0.05, "rarely_max": 0.25},
     "PERIOD": {"share_true": 0.50},
     "FEM": {"tokens_true": 3, "false_base_min": 20},
     "MORPH": {"true": 0.80, "over": 0.50},
-    "RESTRICT": {"only_true": 0.95, "only_over": 0.70, "neighbour_true": 0.90, "neighbour_over": 0.50}
+    "RESTRICT": {"only_true": 0.95, "only_over": 0.70, "neighbour_true": 0.90, "neighbour_over": 0.50},
+    "CLASS": {"_comment": "no numeric threshold: the claimed class is either among the classes the DCS lemma table lists or not"},
+    "CITE": {"_comment": "no numeric threshold: UNTESTABLE on the corpus by pre-registration"}
   },
   "families": {
     "GEN": {
@@ -52,7 +54,7 @@
     },
     "DERIV": {
       "probe": "Pass.: tokens with feat_voice = 'Pass'. Caus.: a class-10 entry in DCS lemma.grammar, or ≥ tokens_true finite tokens with a causative -aya- stem. Desid./Intens./Denom.: the matching tag in DCS lemma.grammar only — the forms cannot be told from class 4/10 without accent (defect Д2).",
-      "rule": "TRUE if the witness shows the derived conjugation; FALSE if the witness is silent while the lemma has ≥ false_base_min tokens; otherwise UNTESTABLE.",
+      "rule": "TRUE if the witness shows the derived conjugation; FALSE if the witness is silent while the lemma has ≥ false_base_min tokens — for Desid./Intens./Denom. silence is UNTESTABLE instead (defect Д2), because there the only witness is the dictionary tag; otherwise UNTESTABLE.",
       "expected": "Pass. and Caus. mostly TRUE; Desid./Intens./Denom. mostly UNTESTABLE — the corpus does not index them."
     },
     "GOV": {
@@ -62,7 +64,7 @@
     },
     "POSITION": {
       "probe": "tokens of the lemma: compound-internal (feat_case = Cpd) = first or medial member; final member = a real-case token whose preceding token is Cpd; free = a real-case token after a non-Cpd token.",
-      "rule": "final-member ('ifc.'): share of final+internal over all tokens: TRUE at ≥ true, OVERSTATED down to over, FALSE below. in-compound ('in comp.'): internal+final. initial-member ('ibc.'): internal. Qualifier 'only': TRUE at ≥ only; 'mostly': ≥ mostly; 'sometimes'/'often': ≥ sometimes; 'rarely': ≤ rarely_max.",
+      "rule": "final-member ('ifc.'): share of final-member tokens over all case-bearing tokens: TRUE at ≥ true, OVERSTATED down to over, FALSE below. in-compound ('in comp.'): internal+final. initial-member ('ibc.'): internal. Qualifier 'only': TRUE at ≥ only; 'mostly': ≥ mostly; 'sometimes'/'often': ≥ sometimes (OVERSTATED down to sometimes_over); 'rarely': ≤ rarely_max.",
       "expected": "bare 'ifc.' labels mostly TRUE; 'in comp.' (first member) OVERSTATED for words that also stand free."
     },
     "PERIOD": {
@@ -91,9 +93,13 @@
       "expected": "Mixed: form restrictions TRUE, sense restrictions UNTESTABLE."
     }
   },
+  "amendments": [
+    "29-11-2026, after commit 7831ac7 and BEFORE the first probe ran: POSITION final-member share = final-member tokens / all case-bearing tokens (was final+internal — the stricter reading of 'in fine compositi'); 'sometimes' gets an explicit OVERSTATED floor sometimes_over = 0.05; DERIV Desid./Intens./Denom. — a silent dictionary tag is UNTESTABLE (defect Д2), not FALSE. No threshold was changed after a probe had run.",
+    "29-11-2026, AFTER the first run — probe defects found by reading the first table (each fixed where the probe, not the claim, was wrong; the verdicts that moved are counted in the report): (1) the feminine lemma was built as cela+ā instead of celā; (2) DCS lemmatises a causative as a lemma of its own (pāyay, bodhay) — the Caus. witness now counts those lemmas; (3) a prefixed verb now uses its own DCS lemma when one exists and falls back to the bare root only otherwise, flagged proxy_root; (4) MORPH: tokens the corpus leaves untagged are a data gap and the share is taken over the tagged ones; (5) RESTRICT: a text siglum, a case and 'pf.' before 'pl.' are classified; (6) POSITION 'always' takes the 'only' threshold; (7) DERIV with one or two tokens is OVERSTATED, not FALSE. Adjudication gains a third allowed kind, probe_gap, beside harvest_fp and lemma_fix."
+  ],
   "harvester_precision": {
     "_comment": "A sampled item that on reading is not a grammatical statement about usage (a translation, a negated analysis, a category name) is flagged harvest_fp with a reason in data/mw_sample_adjudication.json. Flagged items leave the verdict denominators and give the harvester's false-positive share per family (rule П4: above 10 % the family's pattern is reworked).",
-    "allowed": ["harvest_fp — not a usage statement", "lemma_fix — the DCS lemma to use, with the reason"],
+    "allowed": ["harvest_fp — not a usage statement", "lemma_fix — the DCS lemma to use, with the reason", "probe_gap — the corpus cannot see the phenomenon (added after the first run, see amendments)"],
     "forbidden": ["changing a verdict a probe produced"]
   },
   "aggregation": {
