@@ -99,9 +99,9 @@
   },
   "arm_b": {
     "arm": "B-llm",
-    "blocker": "no Qwen3.5-9B weights reachable from this box: no local Ollama endpoint (127.0.0.1:11434 refused) and no sanctioned API lane for this model; Arm B therefore has no numbers and the comparison stays open.",
+    "blocker": "no Qwen3.5-9B weights reachable from this box: no local inference endpoint (probed again 29-11-2026: ports 11434/1234/8080/8000/5000/4891 all dead) and the OpenRouter lane is closed by policy — this box's key is pinned at a $0.00 monthly limit (probe receipt: data/h7248/armb_lane_probe_29-11-2026.json; the model itself, qwen/qwen3.5-9b, IS listed on OpenRouter). Arm B therefore has no numbers and the comparison stays open. The runner is ready to fire: python scripts/h7248_qwen_runner.py (both arms, checkpoint/resume, cost ledger) once a funded key is sanctioned.",
     "measured_here": false,
-    "runner": "python scripts/h7248_tagging_bench.py --predictions data/h7248/predictions/<arm>.jsonl",
+    "runner": "python scripts/h7248_qwen_runner.py  # then this bench with --predictions data/h7248/predictions/armB-zeroshot.jsonl --predictions-3shot data/h7248/predictions/armB-3shot.jsonl --cost-zeroshot ... --cost-3shot ...",
     "status": "NOT MEASURED"
   },
   "arm_c": {
