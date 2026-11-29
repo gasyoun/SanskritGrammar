@@ -37,8 +37,7 @@ def build() -> dict:
     stats["frame_articles"] = frame["records"]
     texts = {
         "claims": register_yaml(sample, stats, frame["families"], stats["meta"]["pin"]),  # header carries the marker
-        "report": f"<!-- {GENERATED} -->\n\n" + report(stats, frame["families"], sample,
-                                                       {k: v for k, v in adj.items() if k.startswith("MW-")}),
+        "report": f"<!-- {GENERATED} -->\n\n" + report(stats, frame["families"], sample,                                                       {k: v for k, v in adj.items() if k.startswith("MW-")}),
     }
     out = {}
     for k, path in OUT.items():
