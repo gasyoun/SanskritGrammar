@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-_Created: 20-07-2026 · Last updated: 28-11-2026 — H8659 claims pass: 9/9 CI validators + 10/10 npm scripts still match; ERRATA.mdx, tracked-MDX discovery, rolling nightly ledger PR, pre-push/token gates, rugram + llms.txt brought in_
+_Created: 20-07-2026 · Last updated: 30-11-2026 — H8659 claims pass: 9/9 CI validators + 10/10 npm scripts still match; ERRATA.mdx, tracked-MDX discovery, rolling nightly ledger PR, pre-push/token gates, rugram + llms.txt brought in; 30-11 close pass: commands-table errata row aligned with `ERRATA.mdx`_
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in
 this repository.
@@ -76,7 +76,7 @@ Three layers in one repo (full orientation:
 |---|---|
 | `npm run convert` | regenerate `.mdx` from the Word sources (Pandoc + postprocess) |
 | `npm run build` / `npm run start` | build / serve the Docusaurus site |
-| `npm run errata` | regenerate every book's `ERRATA.md` + the index from `errata.yml` |
+| `npm run errata` | regenerate every book's `ERRATA.mdx` + the root `ERRATA.md` index from `errata.yml` |
 | `npm run claims` / `npm run check-claims` | rebuild / consistency-check the grammar-claims layer (+ claims schema validate) |
 | `npm run bibtex` / `npm run check-bibtex` | rebuild / staleness-check the static BibTeX layer (`static/bibtex/*.bib` + `all.bib`, the `/id/` pages, the people registry) |
 | `uv run sg pipeline check sg-mo-021-future` | validate the pinned SG-MO-021 Slice C pipeline before generation |
