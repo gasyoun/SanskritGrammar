@@ -18,6 +18,7 @@ if str(BOOK) not in sys.path:
 
 from mw_verify import window as W  # noqa: E402
 from mw_verify import verdicts as V  # noqa: E402
+from mw_verify.adjkey import article_key  # noqa: E402
 
 PREREG = json.loads((BOOK / "data/mw_preregistration.json").read_text(encoding="utf-8"))
 REGISTERED = json.loads((BOOK / "data/mw_preregistration_gov_window.json").read_text(encoding="utf-8"))
@@ -178,10 +179,12 @@ def test_promotion_and_the_two_readings_side_by_side():
 
 
 def test_period_marked_government_claims_read_by_class(con):
-    row = {"id": "MW-PERIOD-1", "lemma": "gam", "m": "Class. acc.", "quote": "…to go (Ved. with dat. or voc.; Class. acc. or comp.)"}
-    adj = {"MW-PERIOD-1": {"probe_gap": "x"}}
+    row = {"id": "MW-PERIOD-1", "lemma": "gam", "L": "29881", "pc": "171,1", "line": 105696, "m": "Class. acc.",
+           "quote": "…to go (Ved. with dat. or voc.; Class. acc. or comp.)"}
+    adj = {article_key(row): {"probe_gap": "x"}}
     classes = {"Mahābhārata": "epic", "Ṛgveda": "veda"}
-    gap = W.period_gap(con, [row, dict(row, id="MW-PERIOD-2", lemma="lopas")], adj, WG, W.baselines(con), classes)
+    gap = W.period_gap(con, [row, dict(row, id="MW-PERIOD-2", lemma="lopas", line=105697)], adj,
+                       WG, W.baselines(con), classes)   # the second row's own article key misses the dict
     assert len(gap) == 1 and gap[0]["verdict_fact"] == "UNTESTABLE"   # both classes are far below the exposure of 100
     assert [(r["class"], r["cases"]) for r in gap[0]["classes"]] == [("veda", ["dat", "voc"]), ("classical", ["acc"])]
     rs = [{"id": "MW-PERIOD-1", "family": "PERIOD", "verdict_fact": "UNTESTABLE", "reason": "probe-gap", "harvest_fp": False}]

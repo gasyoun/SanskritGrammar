@@ -18,6 +18,7 @@ sys.stderr.reconfigure(encoding="utf-8")
 from . import db  # noqa: E402
 from . import probes as P
 from . import verdicts as V
+from .adjkey import article_key as adj_key
 from .pooled import pooled_tokens
 from . import window as W
 from .periods import text_classes
@@ -147,7 +148,7 @@ def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, fr
     results = []
     by_id = {c["id"]: c for c in sample}
     for c in sample:
-        fam, o = c["family"], adj.get(c["id"], {})
+        fam, o = c["family"], adj.get(adj_key(c), {})
         res = {"id": c["id"], "family": fam, "lemma": c["lemma"], "m": c["m"], "L": c["L"]}
         if "harvest_fp" in o or "probe_gap" in o:
             fp = "harvest_fp" in o
@@ -293,7 +294,7 @@ def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, fr
             "corpus": prereg["corpus"]["source"], "pin": prov.get("source_commit"), "n_texts": int(prov.get("n_texts")),
             "n_tokens": int(prov.get("n_tokens")), "imported_at": prov.get("imported_at"),
             "preregistration_sha256": sha256_of(prereg_path), "sample_sha256": sha256_of(sample_path),
-            "adjudicated_overrides": len([k for k in adj if k.startswith("MW-")]), "judged_claims": ng,
+            "adjudicated_overrides": len([k for k in adj if not k.startswith("_")]), "judged_claims": ng,
             "sampled_claims": len(results), "whitney_witness": bool(whitney),
             "text_classes": dict(sorted(Counter(classes.values()).items())),
         },

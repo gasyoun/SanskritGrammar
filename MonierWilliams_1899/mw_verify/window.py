@@ -20,6 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 from . import db
+from .adjkey import article_key as adj_key
 from .periods import CLAIMED
 from .probes import CASE_KEY
 from .verdicts import v_gov_window
@@ -212,7 +213,7 @@ def period_gap(con, sample_rows, adj: dict, WG, base, classes) -> list[dict]:
     out = []
     for c in sample_rows:
         m = re.search(r"\((Ved[^()]*)\)", c["quote"])
-        if "probe_gap" not in adj.get(c["id"], {}) or not m or not db.lemma_rows(con, [c["lemma"]]):
+        if "probe_gap" not in adj.get(adj_key(c), {}) or not m or not db.lemma_rows(con, [c["lemma"]]):
             continue
         cnt = counts(con, [c["lemma"]], WG["window"])
         read = []

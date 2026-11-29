@@ -272,26 +272,33 @@ def test_own_stream_leaves_the_other_families_where_the_first_frame_drew_them(h,
 
 
 def test_adjudication_is_on_article_keys_and_covers_the_restrict_sample():
-    """Every record carries the key of its article beside the positional id the verifier reads; a
-    record is one of the three kinds; the re-drawn RESTRICT sample is read claim by claim."""
+    """Every record is addressed by its article key <L>|<pc>|<line>|<m> (H8712) — the four fields
+    of exactly one sample claim, and no two sample claims share a key; a record is one of the
+    three kinds; the re-drawn RESTRICT sample is read claim by claim."""
+    if str(BOOK) not in sys.path:
+        sys.path.insert(0, str(BOOK))
+    from mw_verify.adjkey import article_key  # noqa: PLC0415
+
     book = ROOT / "MonierWilliams_1899" / "data"
     adj = json.loads((book / "mw_sample_adjudication.json").read_text(encoding="utf-8"))
     sample = [json.loads(x) for x in (book / "mw_claim_sample.jsonl").read_text(encoding="utf-8").splitlines()[1:]]
-    by_id = {c["id"]: c for c in sample}
-    records = {k: v for k, v in adj.items() if k.startswith("MW-")}
+    keys = [article_key(c) for c in sample]
+    assert len(set(keys)) == len(keys)  # a resample that ever takes both claims of a pair needs an ordinal suffix
+    by_key = dict(zip(keys, sample))
+    records = {k: v for k, v in adj.items() if not k.startswith("_")}
+    kinds = {"harvest_fp", "probe_gap", "lemma"}
     for k, v in records.items():
-        assert k in by_id and v["key"] == {f: by_id[k][f] for f in ("L", "pc", "line", "m")}, k
-        kinds = {"harvest_fp", "probe_gap", "lemma"}
-        assert set(v) - {"key"} and set(v) <= kinds | {"key", "_why"} and len(kinds & set(v)) == 1, k
+        assert k in by_key and set(v) <= kinds | {"_why"} and len(kinds & set(v)) == 1, k
     readings = {k: v for k, v in adj["_readings"].items() if k != "_comment"}
     restrict = [c for c in sample if c["family"] == "RESTRICT"]
-    assert set(readings) == {f"{c['L']}|{c['pc']}|{c['line']}|{c['m']}" for c in restrict}
+    assert set(readings) == {article_key(c) for c in restrict}
     for c in restrict:
-        r = readings[f"{c['L']}|{c['pc']}|{c['line']}|{c['m']}"]
-        assert r["id"] == c["id"] and r["reading"] and r["flag"] in ("none", "harvest_fp", "probe_gap", "lemma")
-        assert (c["id"] in records) == (r["flag"] != "none")
+        k = article_key(c)
+        r = readings[k]
+        assert r["id"] == c["id"] and r["reading"] and r["flag"] in ("none", *kinds)
+        assert (k in records) == (r["flag"] != "none")
         if r["flag"] != "none":
-            assert r["flag"] in records[c["id"]]
+            assert r["flag"] in records[k]
     assert not {"42894.40", "102769", "108659"} & {c["L"] for c in restrict}  # the three named articles
     flagged = sum(r["flag"] == "harvest_fp" for r in readings.values())
     assert flagged / len(restrict) <= 0.10  # rule П4: the harvester's false-positive share of the family
