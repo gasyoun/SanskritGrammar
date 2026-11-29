@@ -16,3 +16,7 @@ rugram/**
 .githooks/pre-commit
 .githooks/pre-push
 .githooks/token_size_gate.py
+
+# per-book claims.json — written by scripts/build_claims.py out of claims.yml, the same
+# generator as CLAIMS_VERIFIED.md (whose "auto-generated" stamp the gate already reads)
+*/claims.json
