@@ -1,0 +1,384 @@
+{
+  "corpus": {
+    "citation": "Hellwig, Oliver (2010-2024). The Digital Corpus of Sanskrit (DCS).",
+    "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+    "commit_date": "2026-08-24T18:22:25Z",
+    "license": "CC BY 4.0",
+    "repo": "OliverHellwig/sanskrit",
+    "route": "dcs/data/conllu/files"
+  },
+  "created": "29-11-2026",
+  "examples": [
+    {
+      "chapter": "Hitopadeśa-0002-Hitop, 2-2251.conllu",
+      "chapter_fallback_same_as_manifest": false,
+      "chapter_sha256": "e9b3c7bc37985751ceb33a43a6c44d3cd2d00e373395586ee132e5c44a38cfef",
+      "selection_rule": "min sha256(seed|order|text|chapter|sent_index) over usable, non-manifest-id sentences",
+      "sent_id": "0fadb5bd0b98de6a90c8",
+      "sent_index": 64,
+      "stratum": "classical",
+      "text": "Hitopadeśa",
+      "tokens": [
+        {
+          "feats": "Case=Cpd",
+          "form": "kuśa",
+          "lemma": "kuśa",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Ins|Gender=Neut|Number=Sing",
+          "form": "agreṇa",
+          "lemma": "agra",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "",
+          "form": "eva",
+          "lemma": "eva",
+          "upos": "PART",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part",
+          "form": "saṃspṛṣṭaḥ",
+          "lemma": "saṃspṛś",
+          "upos": "VERB",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Cpd|VerbForm=Part",
+          "form": "prāpta",
+          "lemma": "prāp",
+          "upos": "VERB",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "kālaḥ",
+          "lemma": "kāla",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "",
+          "form": "na",
+          "lemma": "na",
+          "upos": "PART",
+          "xpos": "_"
+        },
+        {
+          "feats": "Tense=Pres|Mood=Ind|Person=3|Number=Sing",
+          "form": "jīvati",
+          "lemma": "jīv",
+          "upos": "VERB",
+          "xpos": "_"
+        }
+      ]
+    },
+    {
+      "chapter": "Harivaṃśa-0030-HV, 31-16870.conllu",
+      "chapter_fallback_same_as_manifest": false,
+      "chapter_sha256": "cbc5588ca6aa2a3852f994d04b2246fc8bf76a19ff8f422bbba8fa4aba9d6fe4",
+      "selection_rule": "min sha256(seed|order|text|chapter|sent_index) over usable, non-manifest-id sentences",
+      "sent_id": "a0a5e872ae0f8a24d77d",
+      "sent_index": 33,
+      "stratum": "epic",
+      "text": "Harivaṃśa",
+      "tokens": [
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "sanatkumāraś",
+          "lemma": "sanatkumāra",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "",
+          "form": "ca",
+          "lemma": "ca",
+          "upos": "CONJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Cpd",
+          "form": "mahā",
+          "lemma": "mahat",
+          "upos": "ADJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "anubhāvaḥ",
+          "lemma": "anubhāva",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "manur",
+          "lemma": "manu",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "mahātmā",
+          "lemma": "mahātman",
+          "upos": "ADJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "bhagavān",
+          "lemma": "bhagavat",
+          "upos": "ADJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Cpd",
+          "form": "prajā",
+          "lemma": "prajā",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "karaḥ",
+          "lemma": "kara",
+          "upos": "ADJ",
+          "xpos": "_"
+        }
+      ]
+    },
+    {
+      "chapter": "Arthaśāstra-0031-ArthaŚ, 2, 11-7292.conllu",
+      "chapter_fallback_same_as_manifest": false,
+      "chapter_sha256": "9a6c085ea22f8461c42746820819cfae63f943722ead6b6e3dbb43ed77f7c13b",
+      "selection_rule": "min sha256(seed|order|text|chapter|sent_index) over usable, non-manifest-id sentences",
+      "sent_id": "a1045c12efb6451b4ddd",
+      "sent_index": 94,
+      "stratum": "shastra",
+      "text": "Arthaśāstra",
+      "tokens": [
+        {
+          "feats": "Case=Nom|Gender=Fem|Number=Sing",
+          "form": "cīnasī",
+          "lemma": "cīnasī",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Cpd",
+          "form": "rakta",
+          "lemma": "rakta",
+          "upos": "ADJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Fem|Number=Sing",
+          "form": "kālā",
+          "lemma": "kāla",
+          "upos": "ADJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Cpd",
+          "form": "pāṇḍu",
+          "lemma": "pāṇḍu",
+          "upos": "ADJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Fem|Number=Sing",
+          "form": "kālā",
+          "lemma": "kāla",
+          "upos": "ADJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "",
+          "form": "vā",
+          "lemma": "vā",
+          "upos": "CONJ",
+          "xpos": "_"
+        }
+      ]
+    },
+    {
+      "chapter": "Atharvaveda (Śaunaka)-0514-AVŚ, 18, 3-12412.conllu_parsed",
+      "chapter_fallback_same_as_manifest": false,
+      "chapter_sha256": "a94c72d961bc9c131cf8d6383b5b972015d934e47cf7ed913e7ea1da5cc2a0f3",
+      "selection_rule": "min sha256(seed|order|text|chapter|sent_index) over usable, non-manifest-id sentences",
+      "sent_id": "d0699a4d0f2a684221ee",
+      "sent_index": 165,
+      "stratum": "vedic",
+      "text": "Atharvaveda (Śaunaka)",
+      "tokens": [
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "ayaṃ",
+          "lemma": "idam",
+          "upos": "PRON",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "yaś",
+          "lemma": "yad",
+          "upos": "PRON",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "camaso",
+          "lemma": "camasa",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Cpd",
+          "form": "_",
+          "lemma": "deva",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Sing",
+          "form": "_",
+          "lemma": "pāna",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Loc|Gender=Masc|Number=Sing",
+          "form": "tasmin",
+          "lemma": "tad",
+          "upos": "PRON",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Plur",
+          "form": "devā",
+          "lemma": "deva",
+          "upos": "NOUN",
+          "xpos": "_"
+        },
+        {
+          "feats": "Case=Nom|Gender=Masc|Number=Plur",
+          "form": "amṛtā",
+          "lemma": "amṛta",
+          "upos": "ADJ",
+          "xpos": "_"
+        },
+        {
+          "feats": "Tense=Pres|Mood=Imp|Person=3|Number=Plur",
+          "form": "mādayantām",
+          "lemma": "māday",
+          "upos": "VERB",
+          "xpos": "_"
+        }
+      ]
+    }
+  ],
+  "feats_key_inventory": [
+    "Case",
+    "Formation",
+    "Gender",
+    "Mood",
+    "Number",
+    "Person",
+    "Tense",
+    "VerbForm",
+    "Voice"
+  ],
+  "feats_pair_inventory": [
+    "Case=Abl",
+    "Case=Acc",
+    "Case=Cpd",
+    "Case=Dat",
+    "Case=Gen",
+    "Case=Ins",
+    "Case=Loc",
+    "Case=Nom",
+    "Case=Voc",
+    "Formation=is",
+    "Formation=peri",
+    "Formation=root",
+    "Formation=them",
+    "Gender=Fem",
+    "Gender=Masc",
+    "Gender=Neut",
+    "Mood=Imp",
+    "Mood=Ind",
+    "Mood=Jus",
+    "Mood=Opt",
+    "Mood=Prec",
+    "Mood=Sub",
+    "Number=Dual",
+    "Number=Plur",
+    "Number=Sing",
+    "Person=1",
+    "Person=2",
+    "Person=3",
+    "Tense=Fut",
+    "Tense=Impf",
+    "Tense=Past",
+    "Tense=Plp",
+    "Tense=Pres",
+    "VerbForm=Conv",
+    "VerbForm=Gdv",
+    "VerbForm=Inf",
+    "VerbForm=Part",
+    "Voice=Pass"
+  ],
+  "feats_pair_inventory_size": 38,
+  "handoff": "H7248",
+  "inventory_sources": [
+    {
+      "chapter": "Hitopadeśa-0002-Hitop, 2-2251.conllu",
+      "chapter_sha256": "e9b3c7bc37985751ceb33a43a6c44d3cd2d00e373395586ee132e5c44a38cfef",
+      "sentences_parsed": 874,
+      "stratum": "classical",
+      "text": "Hitopadeśa"
+    },
+    {
+      "chapter": "Harivaṃśa-0030-HV, 31-16870.conllu",
+      "chapter_sha256": "cbc5588ca6aa2a3852f994d04b2246fc8bf76a19ff8f422bbba8fa4aba9d6fe4",
+      "sentences_parsed": 321,
+      "stratum": "epic",
+      "text": "Harivaṃśa"
+    },
+    {
+      "chapter": "Arthaśāstra-0031-ArthaŚ, 2, 11-7292.conllu",
+      "chapter_sha256": "9a6c085ea22f8461c42746820819cfae63f943722ead6b6e3dbb43ed77f7c13b",
+      "sentences_parsed": 126,
+      "stratum": "shastra",
+      "text": "Arthaśāstra"
+    },
+    {
+      "chapter": "Atharvaveda (Śaunaka)-0514-AVŚ, 18, 3-12412.conllu_parsed",
+      "chapter_sha256": "a94c72d961bc9c131cf8d6383b5b972015d934e47cf7ed913e7ea1da5cc2a0f3",
+      "sentences_parsed": 227,
+      "stratum": "vedic",
+      "text": "Atharvaveda (Śaunaka)"
+    }
+  ],
+  "purpose": "Arm B in-context examples, drawn ONLY from the training side (chapters disjoint from the frozen evaluation sample), plus the tag inventories the Arm B prompt carries.",
+  "seed": "h7248-armb-fewshot-2026-11-29",
+  "upos_inventory": [
+    "ADJ",
+    "ADP",
+    "ADV",
+    "CCONJ",
+    "CONJ",
+    "INTJ",
+    "NOUN",
+    "NUM",
+    "PART",
+    "PRON",
+    "SCONJ",
+    "VERB"
+  ]
+}

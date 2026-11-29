@@ -310,7 +310,10 @@ def main() -> int:
             print("FAIL: sample artifacts missing", file=sys.stderr)
             return 1
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
-        actual = hashlib.sha256(GOLD.read_bytes()).hexdigest()
+        # canonical artifact is the LF git blob; a CRLF-smudged checkout (Windows
+        # autocrlf) must still verify, so hash LF-normalised bytes (H7248 29-11-2026)
+        raw = GOLD.read_bytes()
+        actual = hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest()
         ok = actual == manifest["gold_sample"]["sha256"]
         print(f"gold_sample sha256 {'MATCH' if ok else 'MISMATCH'} {actual}")
         return 0 if ok else 1
