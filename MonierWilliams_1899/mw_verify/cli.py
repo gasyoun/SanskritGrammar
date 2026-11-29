@@ -130,7 +130,7 @@ def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, fr
     prov = db.check_pin(con, prereg["corpus"]["pin"], prereg["corpus"]["expected"])
     classes = text_classes(con)
     WG = prereg.get("gov_window")
-    base = W.baselines(con) if WG else {}
+    baselines = W.baselines(con) if WG else {}
     sample = load_sample(sample_path)
     adj = json.loads(adj_path.read_text(encoding="utf-8")) if adj_path and adj_path.is_file() else {}
     sib = sibling_voices(sample, src)
@@ -225,7 +225,7 @@ def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, fr
             ev = P.ev_gov(dep, tree, have)
             v = V.v_gov(c, ev, T["GOV"], EX["GOV"], found)
             if WG:  # H8710: read by the window too; which reading rules is decided after the pass
-                res["tree"], res["window"] = W.readings(c, v, found, con, have, WG, base, classes, len(rows))
+                res["tree"], res["window"] = W.readings(c, v, found, con, have, WG, baselines, classes, len(rows))
         elif fam == "POSITION":
             ev = P.ev_position(rows, c["pos"])
             v = V.v_position(c, ev, T["POSITION"], EX["POSITION"], found)
@@ -267,7 +267,7 @@ def run(sample_path: Path, prereg_path: Path, adj_path: Path | None, db_path, fr
         res.update(dcs_lemmas=have, n=ev.get("n", ev.get("n_dep")), ev=ev, **v)
         results.append(res)
     if WG:
-        val = W.finish(con, results, sample, adj, WG, base, classes, val_path, sample_out)
+        val = W.finish(con, results, sample, adj, WG, baselines, classes, val_path, sample_out)
     con.close()
 
     fams = sorted({r["family"] for r in results})

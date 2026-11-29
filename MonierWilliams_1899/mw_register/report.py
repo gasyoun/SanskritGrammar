@@ -2,6 +2,7 @@
 the verdict table so that no number in it is typed by hand (H6058 stage 2). Never hand-edited."""
 from __future__ import annotations
 
+from . import gov_window as gw
 from .entries import pc, ru, statement, tally
 
 FAMILY_RU = {
@@ -29,7 +30,7 @@ def ci(pair) -> str:
         f"{pair[0]:.1f}–{pair[1]:.1f}".replace(".", ",")
 
 
-def finding(f: str, per: dict, pooled: dict, t: dict) -> str:
+def finding(f: str, per: dict, pooled: dict, t: dict, stats: dict) -> str:
     v, c = per[f], per[f]["counts"]
     dec = c["TRUE"] + c["OVERSTATED"] + c["FALSE"]
     n = lambda k: per[f]["counts"][k]  # noqa: E731
@@ -60,9 +61,7 @@ def finding(f: str, per: dict, pooled: dict, t: dict) -> str:
         "POSITION": lambda: f"самый слабый ярлык: из {dec} проверимых только {n('TRUE')} TRUE, {n('OVERSTATED')} "
                             f"OVERSTATED, {n('FALSE')} FALSE; в пуле {pc(pooled['POSITION']['outside_share'])} токенов "
                             "стоят не там, где сказано",
-        "GOV": lambda: f"деревья покрывают 3,9 % токенов — проверимы {dec} из {v['sampled']}; утверждение "
-                       f"смысле-специфично, зонд лемм-уровневый, и {n('FALSE')} FALSE здесь столько же говорят о "
-                       "других значениях слова, сколько о ярлыке",
+        "GOV": lambda: gw.finding(stats),
         "RESTRICT": lambda: f"проверимы {dec} из {v['sampled']}: только те ограничения, что называют корпусную категорию",
         "CITE": lambda: "ссылки на сутры — не вопрос употребления; вне корпуса по определению",
     }[f]()
@@ -113,8 +112,8 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         "",
         f"Среди проверимых ({t['tested']} из {t['judged']}): подтверждено **{cnt['TRUE']}** "
         f"({pc(cnt['TRUE'] / t['tested'], 0)}), завышено {cnt['OVERSTATED']}, опровергнуто {cnt['FALSE']}. "
-        f"Непроверяемо {cnt['UNTESTABLE']}: леммы нет в DCS — {reasons.get('lemma-not-in-dcs', 0)}; слово встречается "
-        f"реже предрегистрационного порога — {reasons.get('below-exposure', 0)}; не корпусный вопрос (ссылки на сутры) — "
+        f"Непроверяемо {cnt['UNTESTABLE']}: леммы нет в DCS — {reasons.get('lemma-not-in-dcs', 0)}; мало токенов — "
+        f"{reasons.get('below-exposure', 0)}; не корпусный вопрос (ссылки на сутры) — "
         f"{reasons.get('not-a-corpus-question', 0)}; корпус не индексирует категорию — {reasons.get('known-defect-d2', 0)}; "
         f"вида формы нет — {reasons.get('kind-not-attested', 0)}; нет отношения в дереве — "
         f"{reasons.get('no-relation', 0)}; не корпусная категория — {reasons.get('non-corpus-category', 0)}; прочее — "
@@ -137,12 +136,11 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         "Оси те же, что в программе из пяти реестров: факт (TRUE · OVERSTATED · FALSE · UNTESTABLE) × подача (для "
         "справочника: TRUE → JUSTIFIED, OVERSTATED → FREQUENCY-HIDDEN, FALSE → MISLEADING, UNTESTABLE → JUSTIFIED).",
         "",
-        "Ручная адъюдикация допускалась только трёх видов — «не утверждение об употреблении» (ложное срабатывание "
-        "сборщика), «вот лемма или форма, о которой утверждение», «корпус этого не видит»; вердикт зонда рукой не менялся "
-        f"ни разу. Помечено: ложных срабатываний {fp}, пробелов зонда {gap}, поправок леммы/формы {fixes} — "
-        "[`data/mw_sample_adjudication.json`](data/mw_sample_adjudication.json). Доля ложных срабатываний сборщика по "
-        f"семьям не выше 10 % (П4), кроме {worst}: {fp_by[worst][0]} из {fp_by[worst][1]} — паттерн этой семьи "
-        "(0,1 % рамки) остаётся черновым.",
+        "Ручная адъюдикация — только трёх видов («не утверждение об употреблении», «вот лемма или форма, о которой "
+        "утверждение», «корпус этого не видит»); вердикт зонда рукой не менялся ни разу. Помечено: ложных срабатываний "
+        f"{fp}, пробелов зонда {gap}, поправок леммы/формы {fixes} — [`data/mw_sample_adjudication.json`](data/mw_sample_adjudication.json). "
+        f"Доля ложных срабатываний сборщика по семьям не выше 10 % (П4), кроме {worst}: {fp_by[worst][0]} из "
+        f"{fp_by[worst][1]} — паттерн этой семьи остаётся черновым.",
         "",
         "## 3. Рамка",
         "",
@@ -168,7 +166,7 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         v = per[f]
         if not v["judged"]:
             continue
-        L.append(f"**{f} — {FAMILY_RU[f]}.** {finding(f, per, pooled, t)}.")
+        L.append(f"**{f} — {FAMILY_RU[f]}.** {finding(f, per, pooled, t, stats)}.")
         for want in ("TRUE", "OVERSTATED", "FALSE"):
             hit = next((r for r in stats["claims"] if r["family"] == f and r["verdict_fact"] == want), None)
             if hit:
@@ -191,19 +189,20 @@ def report(stats: dict, frame: dict, sample: list[dict], adj: dict) -> str:
         f"называет Уитни. Под Уитни: TRUE {w.get('TRUE', 0)} · FALSE {w.get('FALSE', 0)} · непроверяемо "
         f"{w.get('UNTESTABLE', 0)} (корня нет в инвентаре — {w.get('n/a', 0)}).",
         f"- **Прокси.** {sum(v['proxy_root'] for v in per.values())} вердиктов вынесены по голому корню — у префиксного "
-        "глагола нет своей леммы в DCS; они помечены `proxy_root`.",
+           "глагола нет своей леммы в DCS; они помечены `proxy_root`.",
+        *gw.block(stats),
         "",
         "## 7. Ограничения", "",
         "- Выборка неравномерна по замыслу: род — 82 % рамки, и пропорциональная выборка не сказала бы ничего об "
         "остальных одиннадцати семьях; общая доля поэтому дана с весами рамки.",
         "- Утверждения смысле-специфичны, зонды лемм-уровневые: «(instr.)» при одном значении слова не значит, что все "
-        "зависимые идут в инструменталисе. Первым от этого страдает GOV.",
+        f"зависимые идут в инструменталисе. Первым от этого страдает GOV.",
         "- Синтаксические деревья покрывают 223 751 токен из 5 688 416 (3,9 %); дезидеративы и интенсивы корпус не "
         "индексирует; прошедшие времена слиты (Д1).",
         "- Свидетель класса — таблица лемм DCS: это словарь, а не подсчёт. Чтение по Уитни приведено рядом.",
-        "- Ярлык, который корпус не подтверждает и не опровергает (например, «mfn.» у прилагательного, встретившегося "
-        "только в мужском роде), засчитан TRUE: словарь описывает парадигму, а не частоту. Обратное верно для женских "
-        "форм: не встретившаяся в корпусе форма при частотном слове засчитана FALSE.",
+        "- Ярлык, который корпус не подтверждает и не опровергает («mfn.» у прилагательного, встретившегося только в "
+        "мужском роде), засчитан TRUE: словарь описывает парадигму, а не частоту; для женских форм наоборот — "
+        "не встретившаяся в корпусе форма при частотном слове засчитана FALSE.",
         "- Семь дефектов зондов найдено чтением первой таблицы и исправлено; они перечислены с причинами в блоке "
         "`amendments` предрегистрации. Порог ни разу не подгонялся под результат.",
         "",

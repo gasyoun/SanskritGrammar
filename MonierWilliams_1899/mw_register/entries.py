@@ -108,10 +108,18 @@ def statement(c: dict) -> str:
     return f"{lem} occurs {c['m']} {scope}"  # RESTRICT
 
 
-def note_of(c: dict, r: dict) -> str:
+def note_of(c: dict, r: dict, official: bool = False) -> str:
+    """official: the window reading is the GOV verdict (its validation passed), so the tree reading is reported."""
     parts = ["«" + c["quote"].strip("…") + "»"]
     if r.get("verdict_fact") == "UNTESTABLE" and r.get("reason"):
         parts.append("UNTESTABLE — " + REASON_TEXT.get(r["reason"], r["reason"]))
+    if r.get("window"):  # GOV is read twice (H8710); the reading that does not rule is reported beside the verdict
+        other = r["tree"] if official else r["window"]
+        parts.append(f"{'tree' if official else 'window (draft)'} reading: {other['verdict_fact']}"
+                     + (f" — {REASON_TEXT.get(other['reason'], other['reason'])}" if other["reason"] else ""))
+    if r.get("window_period"):
+        parts.append("window by text class (draft): " + ", ".join(f"{x['class']} {x['verdict_fact']}"
+                                                                for x in r["window_period"]["classes"]))
     if r.get("note"):
         parts.append("Adjudication: " + r["note"])
     if r.get("whitney"):
@@ -127,6 +135,7 @@ def note_of(c: dict, r: dict) -> str:
 
 def entries(sample: list[dict], stats: dict, pin: str) -> list[dict]:
     by_id = {r["id"]: r for r in stats["claims"]}
+    official = (stats["summary"].get("gov_window") or {}).get("status") == "official"
     out = []
     for c in sample:
         r = by_id[c["id"]]
@@ -140,7 +149,7 @@ def entries(sample: list[dict], stats: dict, pin: str) -> list[dict]:
         if r.get("number"):
             e["number"] = r["number"]
         e["ref"] = f"DCS pin {pin[:12]} · verify_mw_claims_dcs.py · data/mw_claim_stats.json"
-        e["note"] = note_of(c, r)
+        e["note"] = note_of(c, r, official)
         out.append(e)
     return out
 

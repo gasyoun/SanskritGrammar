@@ -98,7 +98,8 @@ def readings(c, vt: dict, found: bool, con, lemmas, WG, base, classes, tokens) -
     ev = (evidence(counts(con, lemmas, WG["window"]), c["cases"], base, classes, WG["window"], tokens)
           if found and c["cases"] else {"window": WG["window"], "tokens": tokens, "n": 0})
     vw = v_gov_window(c, ev, WG["thresholds"], WG["exposure_min"], found)
-    return tree, {"verdict_fact": vw["verdict_fact"], "reason": vw["reason"], "number": vw["number"], **ev}
+    return tree, {"verdict_fact": vw["verdict_fact"], "reason": vw["reason"], "number": vw["number"],
+                  "cases": list(c["cases"]), **ev}
 
 
 def hits(con, lemmas, dcs_cases, n, seed, limit) -> list[tuple]:
@@ -123,7 +124,8 @@ def sample(con, results, WG) -> list[dict]:
         prev, lim, out = len(out), lim + 1, []
         for r in testable:
             for sent, hidx, hform, tidx, tform, case, text, _k in hits(
-                    con, r["dcs_lemmas"], [ours[x] for x in r["cases"]], WG["window"], WG["validation"]["seed"], lim):
+                    con, r["dcs_lemmas"], [ours[x] for x in r["window"]["cases"]], WG["window"],
+                    WG["validation"]["seed"], lim):
                 out.append({"claim": r["id"], "lemma": r["lemma"], "case": CASE_KEY[case], "sentence_id": sent,
                             "head_idx": hidx, "head": hform, "hit_idx": tidx, "token": tform, "text": text})
     return out
@@ -193,11 +195,14 @@ def summary(results, val: dict, WG) -> dict:
                 "untestable_reasons": dict(sorted(Counter(r[k]["reason"] for r in gov
                                                              if r[k]["verdict_fact"] == "UNTESTABLE").items()))}
     w = {r["id"]: r for r in gov if r["window"]["verdict_fact"] != "UNTESTABLE"}
-    return {"status": "official" if val["accepted"] else "draft", "window": WG["window"],
+    return {"status": "official" if val["accepted"] else "draft", "window_size": WG["window"],
             "exposure_min": WG["exposure_min"], "tree": reading("tree"), "window": reading("window"), "validation": val,
             "gained": sum(1 for r in w.values() if r["tree"]["verdict_fact"] == "UNTESTABLE"),
             "conflict": sum(1 for r in gov if r["tree"]["verdict_fact"] != "UNTESTABLE"
-                            and r["id"] in w and r["window"]["verdict_fact"] != r["tree"]["verdict_fact"])}
+                            and r["id"] in w and r["window"]["verdict_fact"] != r["tree"]["verdict_fact"]),
+            "period_probe_gap": [{"id": r["id"], "lemma": r["window_period"]["lemma"],
+                                  "verdict_fact": r["window_period"]["verdict_fact"], "classes": r["window_period"]["classes"]}
+                                 for r in results if "window_period" in r]}
 
 
 def period_gap(con, sample_rows, adj: dict, WG, base, classes) -> list[dict]:
@@ -228,17 +233,20 @@ def period_gap(con, sample_rows, adj: dict, WG, base, classes) -> list[dict]:
 
 
 def promote_gap(results, gap: list[dict], official: bool) -> None:
-    """with a validated window reading the period-marked government claims leave probe_gap for it."""
+    """the period-marked government claims carry their window reading beside the probe_gap
+    adjudication; with a validated window reading they leave it for the reading."""
     by = {r["id"]: r for r in results}
     for g in gap:
+        r = by[g["id"]]
+        r["window_period"] = g
         if official and g["verdict_fact"] != "UNTESTABLE":
-            by[g["id"]].update(verdict_fact=g["verdict_fact"], verdict_pedagogy=PEDAGOGY[g["verdict_fact"]], reason=None,
-                               note="read by the window inside the claimed classes (H8710)",
-                               number="; ".join(f"{r['class']}: {r['verdict_fact']} — {r['number']}" for r in g["classes"]))
+            r.update(verdict_fact=g["verdict_fact"], verdict_pedagogy=PEDAGOGY[g["verdict_fact"]], reason=None,
+                     note="read by the window inside the claimed classes (H8710)",
+                     number="; ".join(f"{x['class']}: {x['verdict_fact']} — {x['number']}" for x in g["classes"]))
 
 
-def show(con, sentence_id: int, hit_idx=None) -> str:
-    """one sentence token by token, for reading a hit against it."""
+def show(con, sentence_id: int, hit_idx=None, head_idx=None) -> str:
+    """one sentence token by token, for reading a hit against its headword."""
     row = con.execute("select x.name, s.text_sandhied from sentence s join chapter c on c.chapter_id = s.chapter_id "
                       "join text x on x.text_id = c.text_id where s.id = ?", (sentence_id,)).fetchone()
     if not row:
@@ -249,15 +257,16 @@ def show(con, sentence_id: int, hit_idx=None) -> str:
     L = [f"[{sentence_id}] {row[0]}", row[1]]
     for idx, form, uns, lem, upos, case, head, deprel in toks:
         L.append(f"{idx:3d} {form:<22} {uns or '':<22} {lem or '—':<18} {upos or '':<5} {case or '':<5} "
-                 f"{('→ ' + str(head) + ' ' + (deprel or '')) if head else ''}{'   << HIT' if idx == hit_idx else ''}")
+                 f"{('→ ' + str(head) + ' ' + (deprel or '')) if head else ''}"
+                 f"{'   << HEAD' if idx == head_idx else ''}{'   << HIT' if idx == hit_idx else ''}")
     return "\n".join(L)
 
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     args = [a for a in sys.argv[1:] if a != "show"]
-    if len(args) in (1, 2):
+    if len(args) in (1, 2, 3):
         con = db.open_dcs()
-        print(show(con, int(args[0]), int(args[1]) if len(args) == 2 else None))
+        print(show(con, *map(int, args)))
     else:
         sys.exit(__doc__)

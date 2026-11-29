@@ -124,9 +124,9 @@ def test_preregistration_of_the_window_is_what_the_code_reads():
 
 
 def gov(i, lemmas, cases, verdict="TRUE"):
-    return {"id": f"MW-GOV-{i}", "family": "GOV", "lemma": lemmas[0], "cases": cases, "dcs_lemmas": lemmas,
+    return {"id": f"MW-GOV-{i}", "family": "GOV", "lemma": lemmas[0], "dcs_lemmas": lemmas,
             "ev": {"n_dep": 4}, "tree": {"verdict_fact": "UNTESTABLE", "reason": "below-exposure", "number": "t", "note": ""},
-            "window": {"verdict_fact": verdict, "reason": None, "number": "w", "n": 300},
+            "window": {"verdict_fact": verdict, "reason": None, "number": "w", "n": 300, "cases": cases},
             "verdict_fact": "UNTESTABLE", "verdict_pedagogy": "JUSTIFIED", "reason": "below-exposure", "number": "t"}
 
 
@@ -164,7 +164,7 @@ def test_promotion_and_the_two_readings_side_by_side():
     W.promote(rs, official=False)
     assert [r["verdict_fact"] for r in rs] == ["UNTESTABLE"] * 3 and rs[0]["n"] == 4    # the trees still rule
     s = W.summary(rs, {"accepted": False}, WG)
-    assert s["status"] == "draft" and s["tree"]["judged"] == 0 and s["window"] == {
+    assert s["status"] == "draft" and s["window_size"] == 5 and s["tree"]["judged"] == 0 and s["window"] == {
         "judged": 2, "counts": {"TRUE": 1, "OVERSTATED": 0, "FALSE": 1, "UNTESTABLE": 1},
         "untestable_reasons": {None: 1}} and s["gained"] == 2 and s["conflict"] == 0
     W.promote(rs, official=True)
@@ -182,9 +182,11 @@ def test_period_marked_government_claims_read_by_class(con):
     rs = [{"id": "MW-PERIOD-1", "family": "PERIOD", "verdict_fact": "UNTESTABLE", "reason": "probe-gap", "harvest_fp": False}]
     gap[0]["verdict_fact"] = "OVERSTATED"
     W.promote_gap(rs, gap, official=False)
-    assert rs[0]["reason"] == "probe-gap"                    # a draft changes nothing …
+    assert rs[0]["reason"] == "probe-gap" and rs[0]["window_period"] is gap[0]   # a draft only shows the reading …
     W.promote_gap(rs, gap, official=True)
-    assert rs[0]["verdict_fact"] == "OVERSTATED" and rs[0]["reason"] is None   # … a validated reading does
+    assert rs[0]["verdict_fact"] == "OVERSTATED" and rs[0]["reason"] is None   # … a validated reading rules
+    assert W.summary(rs + [gov(1, ["gam"], ["acc"])], {"accepted": False}, WG)["period_probe_gap"] == [
+        {"id": "MW-PERIOD-1", "lemma": "gam", "verdict_fact": "OVERSTATED", "classes": gap[0]["classes"]}]
 
 
 def test_show_prints_a_sentence_token_by_token(con):

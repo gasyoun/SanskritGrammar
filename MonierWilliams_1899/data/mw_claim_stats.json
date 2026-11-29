@@ -7844,8 +7844,53 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {
+     "classical": 8,
+     "epic": 3
+    },
+    "counts": {
+     "acc": 3,
+     "gen": 1,
+     "instr": 2,
+     "loc": 2,
+     "nom": 2,
+     "voc": 1
+    },
+    "each": {
+     "loc": {
+      "baseline": 0.086,
+      "excess": 0.1048,
+      "hit": 2,
+      "share": 0.1818,
+      "significant": false
+     }
+    },
+    "n": 11,
+    "number": "11 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 3,
+    "union": {
+     "baseline": 0.086,
+     "excess": 0.1048,
+     "hit": 2,
+     "share": 0.1818,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "35263",
@@ -7864,8 +7909,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "dat"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "63779",
@@ -7890,8 +7952,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "1 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "1 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {
+     "classical": 166,
+     "epic": 255,
+     "purāṇa": 74,
+     "sutra": 36,
+     "veda": 39
+    },
+    "counts": {
+     "abl": 65,
+     "acc": 67,
+     "dat": 4,
+     "gen": 87,
+     "instr": 24,
+     "loc": 38,
+     "nom": 275,
+     "voc": 10
+    },
+    "each": {
+     "abl": {
+      "baseline": 0.0257,
+      "excess": 0.0907,
+      "hit": 65,
+      "share": 0.114,
+      "significant": true
+     }
+    },
+    "n": 570,
+    "number": "DCS 181 tokens, 570 cased tokens in their windows (±5): abl 11.4 % against baseline 2.6 %; excess 9.1 %; MW '(abl.)'",
+    "reason": null,
+    "tokens": 181,
+    "union": {
+     "baseline": 0.0257,
+     "excess": 0.0907,
+     "hit": 65,
+     "share": 0.114,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "66999",
@@ -7910,8 +8022,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "7644",
@@ -7932,8 +8061,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 120,
+     "epic": 256,
+     "purāṇa": 98,
+     "sutra": 9,
+     "veda": 12
+    },
+    "counts": {
+     "abl": 5,
+     "acc": 266,
+     "dat": 3,
+     "gen": 52,
+     "instr": 28,
+     "loc": 27,
+     "nom": 94,
+     "voc": 20
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2392,
+      "excess": 0.3919,
+      "hit": 266,
+      "share": 0.5374,
+      "significant": true
+     }
+    },
+    "n": 495,
+    "number": "DCS 180 tokens, 495 cased tokens in their windows (±5): acc 53.7 % against baseline 23.9 %; excess 39.2 %; MW '(with acc.)'",
+    "reason": null,
+    "tokens": 180,
+    "union": {
+     "baseline": 0.2392,
+     "excess": 0.3919,
+     "hit": 266,
+     "share": 0.5374,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "79442",
@@ -7954,8 +8133,55 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 6,
+     "epic": 27
+    },
+    "counts": {
+     "abl": 2,
+     "acc": 14,
+     "dat": 2,
+     "gen": 3,
+     "instr": 2,
+     "loc": 3,
+     "nom": 6,
+     "voc": 1
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2518,
+      "excess": 0.2305,
+      "hit": 14,
+      "share": 0.4242,
+      "significant": true
+     }
+    },
+    "n": 33,
+    "number": "33 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 12,
+    "union": {
+     "baseline": 0.2518,
+     "excess": 0.2305,
+     "hit": 14,
+     "share": 0.4242,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "87566",
@@ -7976,8 +8202,55 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 14,
+     "epic": 42,
+     "purāṇa": 3,
+     "veda": 6
+    },
+    "counts": {
+     "abl": 1,
+     "acc": 15,
+     "gen": 21,
+     "instr": 3,
+     "loc": 3,
+     "nom": 22
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0937,
+      "excess": 0.2531,
+      "hit": 21,
+      "share": 0.3231,
+      "significant": true
+     }
+    },
+    "n": 65,
+    "number": "65 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 25,
+    "union": {
+     "baseline": 0.0937,
+     "excess": 0.2531,
+     "hit": 21,
+     "share": 0.3231,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "91414",
@@ -8002,8 +8275,66 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "2 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "2 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen",
+     "loc"
+    ],
+    "classes": {
+     "classical": 80,
+     "epic": 242,
+     "purāṇa": 184,
+     "sutra": 22,
+     "veda": 10
+    },
+    "counts": {
+     "abl": 13,
+     "acc": 47,
+     "dat": 2,
+     "gen": 147,
+     "instr": 23,
+     "loc": 22,
+     "nom": 274,
+     "voc": 10
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0916,
+      "excess": 0.1999,
+      "hit": 147,
+      "share": 0.2732,
+      "significant": true
+     },
+     "loc": {
+      "baseline": 0.079,
+      "excess": -0.0414,
+      "hit": 22,
+      "share": 0.0409,
+      "significant": false
+     }
+    },
+    "n": 538,
+    "number": "DCS 207 tokens, 538 cased tokens in their windows (±5): gen 27.3 % against baseline 9.2 %, loc 4.1 % against baseline 7.9 %; excess 17.3 %; MW 'with gen. or loc.'",
+    "reason": null,
+    "tokens": 207,
+    "union": {
+     "baseline": 0.1706,
+     "excess": 0.173,
+     "hit": 169,
+     "share": 0.3141,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "106558.1",
@@ -8022,8 +8353,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "108517",
@@ -8042,8 +8390,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "109120",
@@ -8074,8 +8439,58 @@
    "note": "",
    "number": "DCS 693 tokens in tree texts, 13 argument-like dependents: abl 15.4 %, acc 46.2 %, dat 23.1 %, loc 15.4 %; MW '(loc.)'",
    "reason": null,
+   "tree": {
+    "note": "",
+    "number": "DCS 693 tokens in tree texts, 13 argument-like dependents: abl 15.4 %, acc 46.2 %, dat 23.1 %, loc 15.4 %; MW '(loc.)'",
+    "reason": null,
+    "verdict_fact": "FALSE"
+   },
    "verdict_fact": "FALSE",
-   "verdict_pedagogy": "MISLEADING"
+   "verdict_pedagogy": "MISLEADING",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {
+     "classical": 695,
+     "epic": 1389,
+     "purāṇa": 405,
+     "sutra": 109,
+     "veda": 429
+    },
+    "counts": {
+     "abl": 94,
+     "acc": 749,
+     "dat": 45,
+     "gen": 231,
+     "instr": 254,
+     "loc": 281,
+     "nom": 1321,
+     "voc": 52
+    },
+    "each": {
+     "loc": {
+      "baseline": 0.0768,
+      "excess": 0.0173,
+      "hit": 281,
+      "share": 0.0928,
+      "significant": true
+     }
+    },
+    "n": 3027,
+    "number": "DCS 1013 tokens, 3027 cased tokens in their windows (±5): loc 9.3 % against baseline 7.7 %; excess 1.7 %; MW '(loc.)'",
+    "reason": null,
+    "tokens": 1013,
+    "union": {
+     "baseline": 0.0768,
+     "excess": 0.0173,
+     "hit": 281,
+     "share": 0.0928,
+     "significant": true
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "111001",
@@ -8096,8 +8511,57 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {
+     "classical": 6,
+     "epic": 6,
+     "sutra": 8,
+     "veda": 9
+    },
+    "counts": {
+     "abl": 2,
+     "acc": 5,
+     "dat": 2,
+     "gen": 1,
+     "instr": 9,
+     "loc": 1,
+     "nom": 8,
+     "voc": 1
+    },
+    "each": {
+     "abl": {
+      "baseline": 0.0257,
+      "excess": 0.0444,
+      "hit": 2,
+      "share": 0.069,
+      "significant": false
+     }
+    },
+    "n": 29,
+    "number": "29 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 10,
+    "union": {
+     "baseline": 0.0257,
+     "excess": 0.0444,
+     "hit": 2,
+     "share": 0.069,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "111119",
@@ -8118,8 +8582,52 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {
+     "epic": 5,
+     "purāṇa": 3,
+     "veda": 3
+    },
+    "counts": {
+     "abl": 1,
+     "acc": 6,
+     "gen": 1,
+     "nom": 3
+    },
+    "each": {
+     "abl": {
+      "baseline": 0.0227,
+      "excess": 0.0698,
+      "hit": 1,
+      "share": 0.0909,
+      "significant": false
+     }
+    },
+    "n": 11,
+    "number": "11 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 4,
+    "union": {
+     "baseline": 0.0227,
+     "excess": 0.0698,
+     "hit": 1,
+     "share": 0.0909,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "112961",
@@ -8140,8 +8648,47 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {
+     "veda": 3
+    },
+    "counts": {
+     "nom": 3
+    },
+    "each": {
+     "abl": {
+      "baseline": 0.0233,
+      "excess": -0.0239,
+      "hit": 0,
+      "share": 0.0,
+      "significant": false
+     }
+    },
+    "n": 3,
+    "number": "3 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 1,
+    "union": {
+     "baseline": 0.0233,
+     "excess": -0.0239,
+     "hit": 0,
+     "share": 0.0,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "117918",
@@ -8170,8 +8717,57 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "5 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "5 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 22,
+     "epic": 34,
+     "purāṇa": 21,
+     "sutra": 19,
+     "veda": 58
+    },
+    "counts": {
+     "abl": 1,
+     "acc": 57,
+     "gen": 12,
+     "instr": 6,
+     "loc": 21,
+     "nom": 55,
+     "voc": 2
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2517,
+      "excess": 0.1583,
+      "hit": 57,
+      "share": 0.3701,
+      "significant": true
+     }
+    },
+    "n": 154,
+    "number": "DCS 42 tokens, 154 cased tokens in their windows (±5): acc 37.0 % against baseline 25.2 %; excess 15.8 %; MW '(acc.)'",
+    "reason": null,
+    "tokens": 42,
+    "union": {
+     "baseline": 0.2517,
+     "excess": 0.1583,
+     "hit": 57,
+     "share": 0.3701,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "118458",
@@ -8196,8 +8792,54 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "2 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "2 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 4,
+     "epic": 20,
+     "purāṇa": 3,
+     "sutra": 1,
+     "veda": 28
+    },
+    "counts": {
+     "acc": 32,
+     "dat": 1,
+     "gen": 4,
+     "nom": 19
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2538,
+      "excess": 0.4257,
+      "hit": 32,
+      "share": 0.5714,
+      "significant": true
+     }
+    },
+    "n": 56,
+    "number": "56 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 20,
+    "union": {
+     "baseline": 0.2538,
+     "excess": 0.4257,
+     "hit": 32,
+     "share": 0.5714,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "10365.1",
@@ -8218,8 +8860,23 @@
    "note": "the parser has no relation for a compound complement",
    "number": "'(comp.)'",
    "reason": "no-relation",
+   "tree": {
+    "note": "the parser has no relation for a compound complement",
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "tokens": 10,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "119835",
@@ -8246,8 +8903,57 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "4 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "4 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 4,
+     "epic": 6,
+     "sutra": 64,
+     "veda": 77
+    },
+    "counts": {
+     "abl": 11,
+     "acc": 60,
+     "dat": 7,
+     "gen": 10,
+     "instr": 12,
+     "loc": 9,
+     "nom": 37,
+     "voc": 5
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.281,
+      "excess": 0.1618,
+      "hit": 60,
+      "share": 0.3974,
+      "significant": true
+     }
+    },
+    "n": 151,
+    "number": "DCS 67 tokens, 151 cased tokens in their windows (±5): acc 39.7 % against baseline 28.1 %; excess 16.2 %; MW '(acc.)'",
+    "reason": null,
+    "tokens": 67,
+    "union": {
+     "baseline": 0.281,
+     "excess": 0.1618,
+     "hit": 60,
+     "share": 0.3974,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "122483",
@@ -8268,8 +8974,23 @@
    "note": "the parser has no relation for a compound complement",
    "number": "'(comp.)'",
    "reason": "no-relation",
+   "tree": {
+    "note": "the parser has no relation for a compound complement",
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "131143",
@@ -8290,8 +9011,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 113,
+     "epic": 148,
+     "purāṇa": 23,
+     "sutra": 5,
+     "veda": 82
+    },
+    "counts": {
+     "abl": 11,
+     "acc": 128,
+     "dat": 4,
+     "gen": 23,
+     "instr": 27,
+     "loc": 55,
+     "nom": 116,
+     "voc": 7
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2393,
+      "excess": 0.139,
+      "hit": 128,
+      "share": 0.345,
+      "significant": true
+     }
+    },
+    "n": 371,
+    "number": "DCS 125 tokens, 371 cased tokens in their windows (±5): acc 34.5 % against baseline 23.9 %; excess 13.9 %; MW '(acc.)'",
+    "reason": null,
+    "tokens": 125,
+    "union": {
+     "baseline": 0.2393,
+     "excess": 0.139,
+     "hit": 128,
+     "share": 0.345,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "132183",
@@ -8316,8 +9087,49 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "1 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "1 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "veda": 28
+    },
+    "counts": {
+     "acc": 14,
+     "instr": 9,
+     "nom": 5
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2561,
+      "excess": 0.3279,
+      "hit": 14,
+      "share": 0.5,
+      "significant": true
+     }
+    },
+    "n": 28,
+    "number": "28 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 6,
+    "union": {
+     "baseline": 0.2561,
+     "excess": 0.3279,
+     "hit": 14,
+     "share": 0.5,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "132406",
@@ -8338,8 +9150,29 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {},
+    "counts": {},
+    "each": {},
+    "n": 0,
+    "number": "0 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 0,
+    "union": null,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "132713",
@@ -8358,8 +9191,23 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "133304",
@@ -8378,8 +9226,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "134296",
@@ -8398,8 +9263,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "135383",
@@ -8430,8 +9312,58 @@
    "note": "",
    "number": "DCS 218 tokens in tree texts, 29 argument-like dependents: acc 37.9 %, dat 48.3 %, instr 10.3 %, loc 3.5 %; MW '(dat.)'",
    "reason": null,
+   "tree": {
+    "note": "",
+    "number": "DCS 218 tokens in tree texts, 29 argument-like dependents: acc 37.9 %, dat 48.3 %, instr 10.3 %, loc 3.5 %; MW '(dat.)'",
+    "reason": null,
+    "verdict_fact": "OVERSTATED"
+   },
    "verdict_fact": "OVERSTATED",
-   "verdict_pedagogy": "FREQUENCY-HIDDEN"
+   "verdict_pedagogy": "FREQUENCY-HIDDEN",
+   "window": {
+    "cases": [
+     "dat"
+    ],
+    "classes": {
+     "classical": 54,
+     "epic": 390,
+     "purāṇa": 79,
+     "sutra": 198,
+     "veda": 162
+    },
+    "counts": {
+     "abl": 19,
+     "acc": 325,
+     "dat": 108,
+     "gen": 104,
+     "instr": 34,
+     "loc": 23,
+     "nom": 201,
+     "voc": 69
+    },
+    "each": {
+     "dat": {
+      "baseline": 0.0278,
+      "excess": 0.0973,
+      "hit": 108,
+      "share": 0.1223,
+      "significant": true
+     }
+    },
+    "n": 883,
+    "number": "DCS 244 tokens, 883 cased tokens in their windows (±5): dat 12.2 % against baseline 2.8 %; excess 9.7 %; MW '(dat.)'",
+    "reason": null,
+    "tokens": 244,
+    "union": {
+     "baseline": 0.0278,
+     "excess": 0.0973,
+     "hit": 108,
+     "share": 0.1223,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "135570",
@@ -8458,8 +9390,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "2 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "2 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 983,
+     "epic": 3123,
+     "purāṇa": 2318,
+     "sutra": 15,
+     "veda": 107
+    },
+    "counts": {
+     "abl": 143,
+     "acc": 1642,
+     "dat": 116,
+     "gen": 871,
+     "instr": 461,
+     "loc": 423,
+     "nom": 2684,
+     "voc": 206
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0918,
+      "excess": 0.0454,
+      "hit": 871,
+      "share": 0.1331,
+      "significant": true
+     }
+    },
+    "n": 6546,
+    "number": "DCS 2333 tokens, 6546 cased tokens in their windows (±5): gen 13.3 % against baseline 9.2 %; excess 4.5 %; MW '(gen.)'",
+    "reason": null,
+    "tokens": 2333,
+    "union": {
+     "baseline": 0.0918,
+     "excess": 0.0454,
+     "hit": 871,
+     "share": 0.1331,
+     "significant": true
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "135641",
@@ -8480,8 +9462,55 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {
+     "classical": 25,
+     "epic": 17,
+     "purāṇa": 10,
+     "veda": 21
+    },
+    "counts": {
+     "abl": 7,
+     "acc": 7,
+     "gen": 5,
+     "instr": 13,
+     "loc": 8,
+     "nom": 33
+    },
+    "each": {
+     "abl": {
+      "baseline": 0.0267,
+      "excess": 0.071,
+      "hit": 7,
+      "share": 0.0959,
+      "significant": true
+     }
+    },
+    "n": 73,
+    "number": "73 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 22,
+    "union": {
+     "baseline": 0.0267,
+     "excess": 0.071,
+     "hit": 7,
+     "share": 0.0959,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "136404",
@@ -8506,8 +9535,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "1 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "1 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "instr"
+    ],
+    "classes": {
+     "classical": 504,
+     "epic": 134,
+     "purāṇa": 62,
+     "sutra": 30,
+     "veda": 178
+    },
+    "counts": {
+     "abl": 48,
+     "acc": 93,
+     "dat": 18,
+     "gen": 135,
+     "instr": 132,
+     "loc": 96,
+     "nom": 361,
+     "voc": 25
+    },
+    "each": {
+     "instr": {
+      "baseline": 0.0938,
+      "excess": 0.0569,
+      "hit": 132,
+      "share": 0.1454,
+      "significant": true
+     }
+    },
+    "n": 908,
+    "number": "DCS 339 tokens, 908 cased tokens in their windows (±5): instr 14.5 % against baseline 9.4 %; excess 5.7 %; MW 'with instr.'",
+    "reason": null,
+    "tokens": 339,
+    "union": {
+     "baseline": 0.0938,
+     "excess": 0.0569,
+     "hit": 132,
+     "share": 0.1454,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "137180",
@@ -8534,8 +9613,58 @@
    "note": "",
    "number": "DCS 98 tokens in tree texts, 18 argument-like dependents: acc 55.6 %, instr 44.4 %; MW '(acc.)'",
    "reason": null,
+   "tree": {
+    "note": "",
+    "number": "DCS 98 tokens in tree texts, 18 argument-like dependents: acc 55.6 %, instr 44.4 %; MW '(acc.)'",
+    "reason": null,
+    "verdict_fact": "TRUE"
+   },
    "verdict_fact": "TRUE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 4,
+     "epic": 36,
+     "purāṇa": 23,
+     "sutra": 141,
+     "veda": 172
+    },
+    "counts": {
+     "abl": 5,
+     "acc": 153,
+     "dat": 12,
+     "gen": 24,
+     "instr": 61,
+     "loc": 26,
+     "nom": 74,
+     "voc": 21
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2771,
+      "excess": 0.1796,
+      "hit": 153,
+      "share": 0.4069,
+      "significant": true
+     }
+    },
+    "n": 376,
+    "number": "DCS 107 tokens, 376 cased tokens in their windows (±5): acc 40.7 % against baseline 27.7 %; excess 18.0 %; MW '(acc.)'",
+    "reason": null,
+    "tokens": 107,
+    "union": {
+     "baseline": 0.2771,
+     "excess": 0.1796,
+     "hit": 153,
+     "share": 0.4069,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "137344",
@@ -8554,8 +9683,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "instr"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "138173",
@@ -8584,8 +9730,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "5 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "5 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 8,
+     "epic": 45,
+     "purāṇa": 6,
+     "sutra": 16,
+     "veda": 27
+    },
+    "counts": {
+     "abl": 4,
+     "acc": 41,
+     "dat": 4,
+     "gen": 7,
+     "instr": 4,
+     "loc": 3,
+     "nom": 37,
+     "voc": 2
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2624,
+      "excess": 0.1892,
+      "hit": 41,
+      "share": 0.402,
+      "significant": true
+     }
+    },
+    "n": 102,
+    "number": "DCS 34 tokens, 102 cased tokens in their windows (±5): acc 40.2 % against baseline 26.2 %; excess 18.9 %; MW '(acc.)'",
+    "reason": null,
+    "tokens": 34,
+    "union": {
+     "baseline": 0.2624,
+     "excess": 0.1892,
+     "hit": 41,
+     "share": 0.402,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "139868",
@@ -8606,8 +9802,48 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 4
+    },
+    "counts": {
+     "acc": 2,
+     "gen": 2
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0833,
+      "excess": 0.4546,
+      "hit": 2,
+      "share": 0.5,
+      "significant": true
+     }
+    },
+    "n": 4,
+    "number": "4 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 1,
+    "union": {
+     "baseline": 0.0833,
+     "excess": 0.4546,
+     "hit": 2,
+     "share": 0.5,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "148664",
@@ -8626,8 +9862,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "156578",
@@ -8648,8 +9901,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 739,
+     "epic": 163,
+     "purāṇa": 154,
+     "sutra": 7,
+     "veda": 57
+    },
+    "counts": {
+     "abl": 24,
+     "acc": 465,
+     "dat": 8,
+     "gen": 72,
+     "instr": 94,
+     "loc": 73,
+     "nom": 355,
+     "voc": 29
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0863,
+      "excess": -0.024,
+      "hit": 72,
+      "share": 0.0643,
+      "significant": false
+     }
+    },
+    "n": 1120,
+    "number": "DCS 533 tokens, 1120 cased tokens in their windows (±5): gen 6.4 % against baseline 8.6 %; excess -2.4 %; MW 'with gen.'",
+    "reason": null,
+    "tokens": 533,
+    "union": {
+     "baseline": 0.0863,
+     "excess": -0.024,
+     "hit": 72,
+     "share": 0.0643,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "163591",
@@ -8670,8 +9973,29 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {},
+    "counts": {},
+    "each": {},
+    "n": 0,
+    "number": "0 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 0,
+    "union": null,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "164183",
@@ -8690,8 +10014,23 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "171106",
@@ -8712,8 +10051,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {
+     "classical": 827,
+     "epic": 649,
+     "purāṇa": 211,
+     "sutra": 164,
+     "veda": 437
+    },
+    "counts": {
+     "abl": 60,
+     "acc": 620,
+     "dat": 26,
+     "gen": 202,
+     "instr": 265,
+     "loc": 182,
+     "nom": 854,
+     "voc": 79
+    },
+    "each": {
+     "loc": {
+      "baseline": 0.08,
+      "excess": -0.0005,
+      "hit": 182,
+      "share": 0.0795,
+      "significant": false
+     }
+    },
+    "n": 2288,
+    "number": "DCS 810 tokens, 2288 cased tokens in their windows (±5): loc 8.0 % against baseline 8.0 %; excess -0.1 %; MW '(loc. or comp.)'",
+    "reason": null,
+    "tokens": 810,
+    "union": {
+     "baseline": 0.08,
+     "excess": -0.0005,
+     "hit": 182,
+     "share": 0.0795,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "178755",
@@ -8742,8 +10131,58 @@
    "note": "",
    "number": "DCS 233 tokens in tree texts, 14 argument-like dependents: acc 85.7 %, gen 7.1 %, instr 7.1 %; MW '(instr.)'",
    "reason": null,
+   "tree": {
+    "note": "",
+    "number": "DCS 233 tokens in tree texts, 14 argument-like dependents: acc 85.7 %, gen 7.1 %, instr 7.1 %; MW '(instr.)'",
+    "reason": null,
+    "verdict_fact": "FALSE"
+   },
    "verdict_fact": "FALSE",
-   "verdict_pedagogy": "MISLEADING"
+   "verdict_pedagogy": "MISLEADING",
+   "window": {
+    "cases": [
+     "instr"
+    ],
+    "classes": {
+     "classical": 1595,
+     "epic": 261,
+     "purāṇa": 98,
+     "sutra": 13,
+     "veda": 397
+    },
+    "counts": {
+     "abl": 39,
+     "acc": 796,
+     "dat": 2,
+     "gen": 121,
+     "instr": 430,
+     "loc": 503,
+     "nom": 463,
+     "voc": 10
+    },
+    "each": {
+     "instr": {
+      "baseline": 0.0951,
+      "excess": 0.096,
+      "hit": 430,
+      "share": 0.1819,
+      "significant": true
+     }
+    },
+    "n": 2364,
+    "number": "DCS 894 tokens, 2364 cased tokens in their windows (±5): instr 18.2 % against baseline 9.5 %; excess 9.6 %; MW '(instr.)'",
+    "reason": null,
+    "tokens": 894,
+    "union": {
+     "baseline": 0.0951,
+     "excess": 0.096,
+     "hit": 430,
+     "share": 0.1819,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "183017",
@@ -8762,8 +10201,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "184334",
@@ -8790,8 +10246,56 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "2 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "2 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 50,
+     "epic": 25,
+     "purāṇa": 57,
+     "sutra": 10
+    },
+    "counts": {
+     "abl": 2,
+     "acc": 29,
+     "gen": 21,
+     "instr": 5,
+     "loc": 9,
+     "nom": 72,
+     "voc": 4
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0877,
+      "excess": 0.0659,
+      "hit": 21,
+      "share": 0.1479,
+      "significant": true
+     }
+    },
+    "n": 142,
+    "number": "DCS 52 tokens, 142 cased tokens in their windows (±5): gen 14.8 % against baseline 8.8 %; excess 6.6 %; MW '(gen.)'",
+    "reason": null,
+    "tokens": 52,
+    "union": {
+     "baseline": 0.0877,
+     "excess": 0.0659,
+     "hit": 21,
+     "share": 0.1479,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "184615",
@@ -8828,8 +10332,58 @@
    "note": "",
    "number": "DCS 20516 tokens in tree texts, 272 argument-like dependents: abl 1.8 %, acc 68.4 %, dat 11.0 %, gen 1.8 %, instr 9.6 %, loc 6.2 %, nom 1.1 %; MW 'with nom.'",
    "reason": null,
+   "tree": {
+    "note": "",
+    "number": "DCS 20516 tokens in tree texts, 272 argument-like dependents: abl 1.8 %, acc 68.4 %, dat 11.0 %, gen 1.8 %, instr 9.6 %, loc 6.2 %, nom 1.1 %; MW 'with nom.'",
+    "reason": null,
+    "verdict_fact": "FALSE"
+   },
    "verdict_fact": "FALSE",
-   "verdict_pedagogy": "MISLEADING"
+   "verdict_pedagogy": "MISLEADING",
+   "window": {
+    "cases": [
+     "nom"
+    ],
+    "classes": {
+     "classical": 26128,
+     "epic": 29560,
+     "purāṇa": 13025,
+     "sutra": 1975,
+     "veda": 12103
+    },
+    "counts": {
+     "abl": 1578,
+     "acc": 18148,
+     "dat": 1209,
+     "gen": 5007,
+     "instr": 7435,
+     "loc": 3714,
+     "nom": 43119,
+     "voc": 2581
+    },
+    "each": {
+     "nom": {
+      "baseline": 0.4283,
+      "excess": 0.1619,
+      "hit": 43119,
+      "share": 0.5208,
+      "significant": true
+     }
+    },
+    "n": 82791,
+    "number": "DCS 33950 tokens, 82791 cased tokens in their windows (±5): nom 52.1 % against baseline 42.8 %; excess 16.2 %; MW 'with nom.'",
+    "reason": null,
+    "tokens": 33950,
+    "union": {
+     "baseline": 0.4283,
+     "excess": 0.1619,
+     "hit": 43119,
+     "share": 0.5208,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "188432",
@@ -8854,8 +10408,48 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "1 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "1 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "veda": 6
+    },
+    "counts": {
+     "acc": 4,
+     "gen": 2
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0881,
+      "excess": 0.2689,
+      "hit": 2,
+      "share": 0.3333,
+      "significant": true
+     }
+    },
+    "n": 6,
+    "number": "6 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 2,
+    "union": {
+     "baseline": 0.0881,
+     "excess": 0.2689,
+     "hit": 2,
+     "share": 0.3333,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "197011",
@@ -8876,8 +10470,29 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {},
+    "counts": {},
+    "each": {},
+    "n": 0,
+    "number": "0 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 0,
+    "union": null,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "4153",
@@ -8902,8 +10517,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "1 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "1 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 344,
+     "epic": 51,
+     "purāṇa": 66,
+     "sutra": 37,
+     "veda": 174
+    },
+    "counts": {
+     "abl": 12,
+     "acc": 182,
+     "dat": 12,
+     "gen": 49,
+     "instr": 59,
+     "loc": 72,
+     "nom": 282,
+     "voc": 4
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2252,
+      "excess": 0.0589,
+      "hit": 182,
+      "share": 0.2708,
+      "significant": true
+     }
+    },
+    "n": 672,
+    "number": "DCS 225 tokens, 672 cased tokens in their windows (±5): acc 27.1 % against baseline 22.5 %; excess 5.9 %; MW '(acc.)'",
+    "reason": null,
+    "tokens": 225,
+    "union": {
+     "baseline": 0.2252,
+     "excess": 0.0589,
+     "hit": 182,
+     "share": 0.2708,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "198796",
@@ -8932,8 +10597,58 @@
    "note": "",
    "number": "DCS 787 tokens in tree texts, 13 argument-like dependents: abl 23.1 %, acc 46.2 %, instr 30.8 %; MW '(abl.)'",
    "reason": null,
+   "tree": {
+    "note": "",
+    "number": "DCS 787 tokens in tree texts, 13 argument-like dependents: abl 23.1 %, acc 46.2 %, instr 30.8 %; MW '(abl.)'",
+    "reason": null,
+    "verdict_fact": "FALSE"
+   },
    "verdict_fact": "FALSE",
-   "verdict_pedagogy": "MISLEADING"
+   "verdict_pedagogy": "MISLEADING",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {
+     "classical": 671,
+     "epic": 1305,
+     "purāṇa": 422,
+     "sutra": 284,
+     "veda": 507
+    },
+    "counts": {
+     "abl": 257,
+     "acc": 989,
+     "dat": 49,
+     "gen": 186,
+     "instr": 399,
+     "loc": 208,
+     "nom": 988,
+     "voc": 113
+    },
+    "each": {
+     "abl": {
+      "baseline": 0.025,
+      "excess": 0.057,
+      "hit": 257,
+      "share": 0.0806,
+      "significant": true
+     }
+    },
+    "n": 3189,
+    "number": "DCS 1119 tokens, 3189 cased tokens in their windows (±5): abl 8.1 % against baseline 2.5 %; excess 5.7 %; MW '(abl.)'",
+    "reason": null,
+    "tokens": 1119,
+    "union": {
+     "baseline": 0.025,
+     "excess": 0.057,
+     "hit": 257,
+     "share": 0.0806,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "199369",
@@ -8954,8 +10669,23 @@
    "note": "the parser has no relation for a compound complement",
    "number": "'(comp.)'",
    "reason": "no-relation",
+   "tree": {
+    "note": "the parser has no relation for a compound complement",
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "tokens": 18,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "12495",
@@ -8976,8 +10706,53 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 10,
+     "epic": 4,
+     "purāṇa": 1,
+     "veda": 1
+    },
+    "counts": {
+     "acc": 4,
+     "instr": 1,
+     "loc": 3,
+     "nom": 8
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0876,
+      "excess": -0.096,
+      "hit": 0,
+      "share": 0.0,
+      "significant": false
+     }
+    },
+    "n": 16,
+    "number": "16 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 12,
+    "union": {
+     "baseline": 0.0876,
+     "excess": -0.096,
+     "hit": 0,
+     "share": 0.0,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "200582",
@@ -8998,8 +10773,66 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen",
+     "loc"
+    ],
+    "classes": {
+     "classical": 697,
+     "epic": 685,
+     "purāṇa": 192,
+     "sutra": 53,
+     "veda": 117
+    },
+    "counts": {
+     "abl": 199,
+     "acc": 203,
+     "dat": 12,
+     "gen": 164,
+     "instr": 166,
+     "loc": 145,
+     "nom": 807,
+     "voc": 48
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0901,
+      "excess": 0.0043,
+      "hit": 164,
+      "share": 0.094,
+      "significant": false
+     },
+     "loc": {
+      "baseline": 0.0806,
+      "excess": 0.0027,
+      "hit": 145,
+      "share": 0.0831,
+      "significant": false
+     }
+    },
+    "n": 1744,
+    "number": "DCS 629 tokens, 1744 cased tokens in their windows (±5): gen 9.4 % against baseline 9.0 %, loc 8.3 % against baseline 8.1 %; excess 0.8 %; MW '(gen. or loc.)'",
+    "reason": null,
+    "tokens": 629,
+    "union": {
+     "baseline": 0.1708,
+     "excess": 0.0077,
+     "hit": 309,
+     "share": 0.1772,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "200858",
@@ -9020,8 +10853,23 @@
    "note": "the parser has no relation for a compound complement",
    "number": "'(comp.)'",
    "reason": "no-relation",
+   "tree": {
+    "note": "the parser has no relation for a compound complement",
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "200910",
@@ -9042,8 +10890,57 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 80,
+     "epic": 15,
+     "purāṇa": 21,
+     "veda": 3
+    },
+    "counts": {
+     "abl": 3,
+     "acc": 24,
+     "dat": 1,
+     "gen": 12,
+     "instr": 23,
+     "loc": 14,
+     "nom": 39,
+     "voc": 3
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0859,
+      "excess": 0.0163,
+      "hit": 12,
+      "share": 0.1008,
+      "significant": false
+     }
+    },
+    "n": 119,
+    "number": "DCS 45 tokens, 119 cased tokens in their windows (±5): gen 10.1 % against baseline 8.6 %; excess 1.6 %; MW 'with gen.'",
+    "reason": null,
+    "tokens": 45,
+    "union": {
+     "baseline": 0.0859,
+     "excess": 0.0163,
+     "hit": 12,
+     "share": 0.1008,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "210157",
@@ -9068,8 +10965,53 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "2 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "2 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "instr"
+    ],
+    "classes": {
+     "classical": 11,
+     "epic": 19
+    },
+    "counts": {
+     "abl": 4,
+     "acc": 8,
+     "gen": 2,
+     "instr": 2,
+     "nom": 13,
+     "voc": 1
+    },
+    "each": {
+     "instr": {
+      "baseline": 0.0978,
+      "excess": -0.0346,
+      "hit": 2,
+      "share": 0.0667,
+      "significant": false
+     }
+    },
+    "n": 30,
+    "number": "30 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 8,
+    "union": {
+     "baseline": 0.0978,
+     "excess": -0.0346,
+     "hit": 2,
+     "share": 0.0667,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "222491",
@@ -9090,8 +11032,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 40,
+     "epic": 18,
+     "purāṇa": 9,
+     "sutra": 3,
+     "veda": 5
+    },
+    "counts": {
+     "abl": 5,
+     "acc": 5,
+     "dat": 1,
+     "gen": 9,
+     "instr": 6,
+     "loc": 7,
+     "nom": 40,
+     "voc": 2
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0879,
+      "excess": 0.0352,
+      "hit": 9,
+      "share": 0.12,
+      "significant": false
+     }
+    },
+    "n": 75,
+    "number": "75 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 24,
+    "union": {
+     "baseline": 0.0879,
+     "excess": 0.0352,
+     "hit": 9,
+     "share": 0.12,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "226630",
@@ -9110,8 +11102,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "instr"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "226699",
@@ -9132,8 +11141,49 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {
+     "classical": 1,
+     "purāṇa": 3
+    },
+    "counts": {
+     "dat": 3,
+     "instr": 1
+    },
+    "each": {
+     "loc": {
+      "baseline": 0.0872,
+      "excess": -0.0956,
+      "hit": 0,
+      "share": 0.0,
+      "significant": false
+     }
+    },
+    "n": 4,
+    "number": "4 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 2,
+    "union": {
+     "baseline": 0.0872,
+     "excess": -0.0956,
+     "hit": 0,
+     "share": 0.0,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "227325",
@@ -9154,8 +11204,57 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 70,
+     "epic": 247,
+     "purāṇa": 171,
+     "veda": 7
+    },
+    "counts": {
+     "abl": 5,
+     "acc": 239,
+     "dat": 3,
+     "gen": 41,
+     "instr": 28,
+     "loc": 41,
+     "nom": 117,
+     "voc": 21
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0921,
+      "excess": -0.0102,
+      "hit": 41,
+      "share": 0.0828,
+      "significant": false
+     }
+    },
+    "n": 495,
+    "number": "DCS 168 tokens, 495 cased tokens in their windows (±5): gen 8.3 % against baseline 9.2 %; excess -1.0 %; MW '(gen.)'",
+    "reason": null,
+    "tokens": 168,
+    "union": {
+     "baseline": 0.0921,
+     "excess": -0.0102,
+     "hit": 41,
+     "share": 0.0828,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "227501",
@@ -9182,8 +11281,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "2 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "2 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {
+     "classical": 253,
+     "epic": 335,
+     "purāṇa": 328,
+     "sutra": 18,
+     "veda": 73
+    },
+    "counts": {
+     "abl": 24,
+     "acc": 417,
+     "dat": 4,
+     "gen": 52,
+     "instr": 98,
+     "loc": 79,
+     "nom": 301,
+     "voc": 32
+    },
+    "each": {
+     "abl": {
+      "baseline": 0.026,
+      "excess": -0.0022,
+      "hit": 24,
+      "share": 0.0238,
+      "significant": false
+     }
+    },
+    "n": 1007,
+    "number": "DCS 326 tokens, 1007 cased tokens in their windows (±5): abl 2.4 % against baseline 2.6 %; excess -0.2 %; MW '(abl.)'",
+    "reason": null,
+    "tokens": 326,
+    "union": {
+     "baseline": 0.026,
+     "excess": -0.0022,
+     "hit": 24,
+     "share": 0.0238,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "1291",
@@ -9204,8 +11353,29 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {},
+    "counts": {},
+    "each": {},
+    "n": 0,
+    "number": "0 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 0,
+    "union": null,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "233272.2",
@@ -9226,8 +11396,74 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc",
+     "instr",
+     "gen"
+    ],
+    "classes": {
+     "classical": 18,
+     "epic": 2,
+     "purāṇa": 1,
+     "sutra": 44,
+     "veda": 82
+    },
+    "counts": {
+     "abl": 2,
+     "acc": 76,
+     "dat": 1,
+     "gen": 13,
+     "instr": 15,
+     "loc": 8,
+     "nom": 30,
+     "voc": 2
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.267,
+      "excess": 0.3411,
+      "hit": 76,
+      "share": 0.517,
+      "significant": true
+     },
+     "gen": {
+      "baseline": 0.0879,
+      "excess": 0.0006,
+      "hit": 13,
+      "share": 0.0884,
+      "significant": false
+     },
+     "instr": {
+      "baseline": 0.0834,
+      "excess": 0.0203,
+      "hit": 15,
+      "share": 0.102,
+      "significant": false
+     }
+    },
+    "n": 147,
+    "number": "DCS 53 tokens, 147 cased tokens in their windows (±5): acc 51.7 % against baseline 26.7 %, instr 10.2 % against baseline 8.3 %, gen 8.8 % against baseline 8.8 %; excess 47.9 %; MW '(acc. or instr. or gen.)'",
+    "reason": null,
+    "tokens": 53,
+    "union": {
+     "baseline": 0.4383,
+     "excess": 0.4792,
+     "hit": 104,
+     "share": 0.7075,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "233488",
@@ -9248,8 +11484,52 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 24,
+     "epic": 11
+    },
+    "counts": {
+     "abl": 1,
+     "acc": 18,
+     "gen": 1,
+     "instr": 6,
+     "nom": 9
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2169,
+      "excess": 0.3798,
+      "hit": 18,
+      "share": 0.5143,
+      "significant": true
+     }
+    },
+    "n": 35,
+    "number": "35 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 22,
+    "union": {
+     "baseline": 0.2169,
+     "excess": 0.3798,
+     "hit": 18,
+     "share": 0.5143,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "234298",
@@ -9268,8 +11548,25 @@
    "note": "the MW lemma has no exact match in the DCS lemma table",
    "number": "",
    "reason": "lemma-not-in-dcs",
+   "tree": {
+    "note": "the MW lemma has no exact match in the DCS lemma table",
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "instr"
+    ],
+    "n": 0,
+    "number": "",
+    "reason": "lemma-not-in-dcs",
+    "tokens": 0,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "234378",
@@ -9298,8 +11595,58 @@
    "note": "",
    "number": "DCS 171 tokens in tree texts, 12 argument-like dependents: acc 50.0 %, instr 8.3 %, loc 41.7 %; MW '(acc.)'",
    "reason": null,
+   "tree": {
+    "note": "",
+    "number": "DCS 171 tokens in tree texts, 12 argument-like dependents: acc 50.0 %, instr 8.3 %, loc 41.7 %; MW '(acc.)'",
+    "reason": null,
+    "verdict_fact": "TRUE"
+   },
    "verdict_fact": "TRUE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 104,
+     "epic": 344,
+     "purāṇa": 26,
+     "sutra": 113,
+     "veda": 84
+    },
+    "counts": {
+     "abl": 13,
+     "acc": 309,
+     "dat": 18,
+     "gen": 26,
+     "instr": 75,
+     "loc": 82,
+     "nom": 135,
+     "voc": 13
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2598,
+      "excess": 0.2711,
+      "hit": 309,
+      "share": 0.4605,
+      "significant": true
+     }
+    },
+    "n": 671,
+    "number": "DCS 228 tokens, 671 cased tokens in their windows (±5): acc 46.1 % against baseline 26.0 %; excess 27.1 %; MW '(acc.)'",
+    "reason": null,
+    "tokens": 228,
+    "union": {
+     "baseline": 0.2598,
+     "excess": 0.2711,
+     "hit": 309,
+     "share": 0.4605,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "234571",
@@ -9320,8 +11667,56 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {
+     "classical": 31,
+     "epic": 17,
+     "purāṇa": 6,
+     "veda": 3
+    },
+    "counts": {
+     "acc": 31,
+     "dat": 1,
+     "gen": 1,
+     "instr": 2,
+     "loc": 2,
+     "nom": 18,
+     "voc": 2
+    },
+    "each": {
+     "loc": {
+      "baseline": 0.0832,
+      "excess": -0.0525,
+      "hit": 2,
+      "share": 0.0351,
+      "significant": false
+     }
+    },
+    "n": 57,
+    "number": "57 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 19,
+    "union": {
+     "baseline": 0.0832,
+     "excess": -0.0525,
+     "hit": 2,
+     "share": 0.0351,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "235677",
@@ -9348,8 +11743,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "2 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "2 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 44,
+     "epic": 305,
+     "purāṇa": 76,
+     "sutra": 3,
+     "veda": 7
+    },
+    "counts": {
+     "abl": 9,
+     "acc": 107,
+     "dat": 13,
+     "gen": 34,
+     "instr": 19,
+     "loc": 81,
+     "nom": 154,
+     "voc": 18
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2496,
+      "excess": -0.0048,
+      "hit": 107,
+      "share": 0.246,
+      "significant": false
+     }
+    },
+    "n": 435,
+    "number": "DCS 145 tokens, 435 cased tokens in their windows (±5): acc 24.6 % against baseline 25.0 %; excess -0.5 %; MW '(acc.)'",
+    "reason": null,
+    "tokens": 145,
+    "union": {
+     "baseline": 0.2496,
+     "excess": -0.0048,
+     "hit": 107,
+     "share": 0.246,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "235910",
@@ -9370,8 +11815,48 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "instr"
+    ],
+    "classes": {
+     "veda": 4
+    },
+    "counts": {
+     "acc": 3,
+     "nom": 1
+    },
+    "each": {
+     "instr": {
+      "baseline": 0.0801,
+      "excess": -0.0871,
+      "hit": 0,
+      "share": 0.0,
+      "significant": false
+     }
+    },
+    "n": 4,
+    "number": "4 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 1,
+    "union": {
+     "baseline": 0.0801,
+     "excess": -0.0871,
+     "hit": 0,
+     "share": 0.0,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "235911",
@@ -9400,8 +11885,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "5 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "5 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 271,
+     "epic": 1293,
+     "purāṇa": 150,
+     "sutra": 97,
+     "veda": 198
+    },
+    "counts": {
+     "abl": 21,
+     "acc": 525,
+     "dat": 24,
+     "gen": 136,
+     "instr": 281,
+     "loc": 159,
+     "nom": 809,
+     "voc": 54
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0941,
+      "excess": -0.0291,
+      "hit": 136,
+      "share": 0.0677,
+      "significant": false
+     }
+    },
+    "n": 2009,
+    "number": "DCS 641 tokens, 2009 cased tokens in their windows (±5): gen 6.8 % against baseline 9.4 %; excess -2.9 %; MW '(gen.)'",
+    "reason": null,
+    "tokens": 641,
+    "union": {
+     "baseline": 0.0941,
+     "excess": -0.0291,
+     "hit": 136,
+     "share": 0.0677,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "236022",
@@ -9422,8 +11957,52 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {
+     "classical": 2,
+     "epic": 9,
+     "purāṇa": 4
+    },
+    "counts": {
+     "acc": 2,
+     "gen": 1,
+     "loc": 6,
+     "nom": 6
+    },
+    "each": {
+     "loc": {
+      "baseline": 0.0764,
+      "excess": 0.3504,
+      "hit": 6,
+      "share": 0.4,
+      "significant": true
+     }
+    },
+    "n": 15,
+    "number": "15 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 6,
+    "union": {
+     "baseline": 0.0764,
+     "excess": 0.3504,
+     "hit": 6,
+     "share": 0.4,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "236108",
@@ -9448,8 +12027,55 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "1 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "1 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc"
+    ],
+    "classes": {
+     "classical": 14,
+     "epic": 50,
+     "purāṇa": 5,
+     "veda": 4
+    },
+    "counts": {
+     "acc": 5,
+     "gen": 10,
+     "instr": 1,
+     "loc": 14,
+     "nom": 39,
+     "voc": 4
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2475,
+      "excess": -0.2379,
+      "hit": 5,
+      "share": 0.0685,
+      "significant": false
+     }
+    },
+    "n": 73,
+    "number": "73 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 21,
+    "union": {
+     "baseline": 0.2475,
+     "excess": -0.2379,
+     "hit": 5,
+     "share": 0.0685,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "236697",
@@ -9470,8 +12096,55 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {
+     "classical": 10,
+     "epic": 26,
+     "purāṇa": 14,
+     "veda": 2
+    },
+    "counts": {
+     "acc": 20,
+     "gen": 5,
+     "instr": 6,
+     "loc": 3,
+     "nom": 15,
+     "voc": 3
+    },
+    "each": {
+     "loc": {
+      "baseline": 0.0777,
+      "excess": -0.0217,
+      "hit": 3,
+      "share": 0.0577,
+      "significant": false
+     }
+    },
+    "n": 52,
+    "number": "52 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 21,
+    "union": {
+     "baseline": 0.0777,
+     "excess": -0.0217,
+     "hit": 3,
+     "share": 0.0577,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "236954",
@@ -9492,8 +12165,23 @@
    "note": "the parser has no relation for a compound complement",
    "number": "'(comp.)'",
    "reason": "no-relation",
+   "tree": {
+    "note": "the parser has no relation for a compound complement",
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "tokens": 1,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "237087",
@@ -9514,8 +12202,23 @@
    "note": "the parser has no relation for a compound complement",
    "number": "'(comp.)'",
    "reason": "no-relation",
+   "tree": {
+    "note": "the parser has no relation for a compound complement",
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "tokens": 16,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "237749",
@@ -9536,8 +12239,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 62,
+     "epic": 7,
+     "purāṇa": 14,
+     "sutra": 25,
+     "veda": 152
+    },
+    "counts": {
+     "abl": 4,
+     "acc": 77,
+     "dat": 1,
+     "gen": 53,
+     "instr": 15,
+     "loc": 22,
+     "nom": 83,
+     "voc": 5
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0872,
+      "excess": 0.1278,
+      "hit": 53,
+      "share": 0.2038,
+      "significant": true
+     }
+    },
+    "n": 260,
+    "number": "DCS 71 tokens, 260 cased tokens in their windows (±5): gen 20.4 % against baseline 8.7 %; excess 12.8 %; MW '(gen. or comp.)'",
+    "reason": null,
+    "tokens": 71,
+    "union": {
+     "baseline": 0.0872,
+     "excess": 0.1278,
+     "hit": 53,
+     "share": 0.2038,
+     "significant": true
+    },
+    "verdict_fact": "TRUE",
+    "window": 5
+   }
   },
   {
    "L": "239512",
@@ -9558,8 +12311,58 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 163,
+     "epic": 84,
+     "purāṇa": 53,
+     "sutra": 29,
+     "veda": 53
+    },
+    "counts": {
+     "abl": 12,
+     "acc": 69,
+     "dat": 3,
+     "gen": 44,
+     "instr": 26,
+     "loc": 46,
+     "nom": 178,
+     "voc": 4
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0882,
+      "excess": 0.0296,
+      "hit": 44,
+      "share": 0.1152,
+      "significant": false
+     }
+    },
+    "n": 382,
+    "number": "DCS 158 tokens, 382 cased tokens in their windows (±5): gen 11.5 % against baseline 8.8 %; excess 3.0 %; MW '(gen. or comp.)'",
+    "reason": null,
+    "tokens": 158,
+    "union": {
+     "baseline": 0.0882,
+     "excess": 0.0296,
+     "hit": 44,
+     "share": 0.1152,
+     "significant": false
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "240377",
@@ -9580,8 +12383,50 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "instr"
+    ],
+    "classes": {
+     "purāṇa": 2,
+     "veda": 5
+    },
+    "counts": {
+     "acc": 2,
+     "instr": 4,
+     "nom": 1
+    },
+    "each": {
+     "instr": {
+      "baseline": 0.0831,
+      "excess": 0.5326,
+      "hit": 4,
+      "share": 0.5714,
+      "significant": true
+     }
+    },
+    "n": 7,
+    "number": "7 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 3,
+    "union": {
+     "baseline": 0.0831,
+     "excess": 0.5326,
+     "hit": 4,
+     "share": 0.5714,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "245364",
@@ -9602,8 +12447,56 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {
+     "classical": 105,
+     "epic": 17,
+     "veda": 16
+    },
+    "counts": {
+     "abl": 9,
+     "acc": 11,
+     "dat": 4,
+     "gen": 22,
+     "instr": 11,
+     "loc": 12,
+     "nom": 63,
+     "voc": 6
+    },
+    "each": {
+     "gen": {
+      "baseline": 0.0857,
+      "excess": 0.0806,
+      "hit": 22,
+      "share": 0.1594,
+      "significant": true
+     }
+    },
+    "n": 138,
+    "number": "DCS 47 tokens, 138 cased tokens in their windows (±5): gen 15.9 % against baseline 8.6 %; excess 8.1 %; MW '(gen.)'",
+    "reason": null,
+    "tokens": 47,
+    "union": {
+     "baseline": 0.0857,
+     "excess": 0.0806,
+     "hit": 22,
+     "share": 0.1594,
+     "significant": true
+    },
+    "verdict_fact": "OVERSTATED",
+    "window": 5
+   }
   },
   {
    "L": "256529",
@@ -9624,8 +12517,23 @@
    "note": "the parser has no relation for a compound complement",
    "number": "'(comp.)'",
    "reason": "no-relation",
+   "tree": {
+    "note": "the parser has no relation for a compound complement",
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [],
+    "n": 0,
+    "number": "'(comp.)'",
+    "reason": "no-relation",
+    "tokens": 52,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "256729",
@@ -9646,8 +12554,29 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "gen"
+    ],
+    "classes": {},
+    "counts": {},
+    "each": {},
+    "n": 0,
+    "number": "0 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 0,
+    "union": null,
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "4662",
@@ -9668,8 +12597,63 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "acc",
+     "loc"
+    ],
+    "classes": {
+     "classical": 51,
+     "epic": 25,
+     "purāṇa": 2
+    },
+    "counts": {
+     "abl": 1,
+     "acc": 24,
+     "gen": 1,
+     "instr": 11,
+     "loc": 5,
+     "nom": 34,
+     "voc": 2
+    },
+    "each": {
+     "acc": {
+      "baseline": 0.2179,
+      "excess": 0.1148,
+      "hit": 24,
+      "share": 0.3077,
+      "significant": false
+     },
+     "loc": {
+      "baseline": 0.0847,
+      "excess": -0.0225,
+      "hit": 5,
+      "share": 0.0641,
+      "significant": false
+     }
+    },
+    "n": 78,
+    "number": "78 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 23,
+    "union": {
+     "baseline": 0.3026,
+     "excess": 0.0992,
+     "hit": 29,
+     "share": 0.3718,
+     "significant": false
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "18124",
@@ -9690,8 +12674,50 @@
    "note": "fewer classifiable tokens than the pre-registered minimum",
    "number": "0 argument-like dependents in the 74 tree texts",
    "reason": "below-exposure",
+   "tree": {
+    "note": "fewer classifiable tokens than the pre-registered minimum",
+    "number": "0 argument-like dependents in the 74 tree texts",
+    "reason": "below-exposure",
+    "verdict_fact": "UNTESTABLE"
+   },
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window": {
+    "cases": [
+     "loc"
+    ],
+    "classes": {
+     "veda": 7
+    },
+    "counts": {
+     "abl": 1,
+     "acc": 2,
+     "loc": 3,
+     "nom": 1
+    },
+    "each": {
+     "loc": {
+      "baseline": 0.0649,
+      "excess": 0.3889,
+      "hit": 3,
+      "share": 0.4286,
+      "significant": true
+     }
+    },
+    "n": 7,
+    "number": "7 cased tokens in the windows",
+    "reason": "below-exposure",
+    "tokens": 2,
+    "union": {
+     "baseline": 0.0649,
+     "excess": 0.3889,
+     "hit": 3,
+     "share": 0.4286,
+     "significant": true
+    },
+    "verdict_fact": "UNTESTABLE",
+    "window": 5
+   }
   },
   {
    "L": "22530",
@@ -9724,8 +12750,58 @@
    "note": "",
    "number": "DCS 2637 tokens in tree texts, 81 argument-like dependents: abl 4.9 %, acc 77.8 %, instr 7.4 %, loc 6.2 %, nom 3.7 %; MW '(abl.)'",
    "reason": null,
+   "tree": {
+    "note": "",
+    "number": "DCS 2637 tokens in tree texts, 81 argument-like dependents: abl 4.9 %, acc 77.8 %, instr 7.4 %, loc 6.2 %, nom 3.7 %; MW '(abl.)'",
+    "reason": null,
+    "verdict_fact": "FALSE"
+   },
    "verdict_fact": "FALSE",
-   "verdict_pedagogy": "MISLEADING"
+   "verdict_pedagogy": "MISLEADING",
+   "window": {
+    "cases": [
+     "abl"
+    ],
+    "classes": {
+     "classical": 4622,
+     "epic": 4925,
+     "purāṇa": 1835,
+     "sutra": 574,
+     "veda": 2088
+    },
+    "counts": {
+     "abl": 411,
+     "acc": 4672,
+     "dat": 165,
+     "gen": 1146,
+     "instr": 1141,
+     "loc": 766,
+     "nom": 5065,
+     "voc": 678
+    },
+    "each": {
+     "abl": {
+      "baseline": 0.0263,
+      "excess": 0.003,
+      "hit": 411,
+      "share": 0.0293,
+      "significant": true
+     }
+    },
+    "n": 14044,
+    "number": "DCS 4640 tokens, 14044 cased tokens in their windows (±5): abl 2.9 % against baseline 2.6 %; excess 0.3 %; MW '(abl.)'",
+    "reason": null,
+    "tokens": 4640,
+    "union": {
+     "baseline": 0.0263,
+     "excess": 0.003,
+     "hit": 411,
+     "share": 0.0293,
+     "significant": true
+    },
+    "verdict_fact": "FALSE",
+    "window": 5
+   }
   },
   {
    "L": "75028",
@@ -11280,7 +14356,31 @@
    "number": "",
    "reason": "probe-gap",
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window_period": {
+    "classes": [
+     {
+      "cases": [
+       "gen",
+       "acc"
+      ],
+      "class": "veda",
+      "number": "76 cased tokens in the windows",
+      "verdict_fact": "UNTESTABLE"
+     },
+     {
+      "cases": [
+       "gen"
+      ],
+      "class": "classical",
+      "number": "57 cased tokens in the windows",
+      "verdict_fact": "UNTESTABLE"
+     }
+    ],
+    "id": "MW-PERIOD-145",
+    "lemma": "praṇetṛ",
+    "verdict_fact": "UNTESTABLE"
+   }
   },
   {
    "L": "140888",
@@ -11483,7 +14583,31 @@
    "number": "",
    "reason": "probe-gap",
    "verdict_fact": "UNTESTABLE",
-   "verdict_pedagogy": "JUSTIFIED"
+   "verdict_pedagogy": "JUSTIFIED",
+   "window_period": {
+    "classes": [
+     {
+      "cases": [
+       "gen"
+      ],
+      "class": "veda",
+      "number": "82 cased tokens in the windows",
+      "verdict_fact": "UNTESTABLE"
+     },
+     {
+      "cases": [
+       "gen",
+       "acc"
+      ],
+      "class": "classical",
+      "number": "DCS — tokens, 195 cased tokens in their windows (±5): gen 13.3 % against baseline 8.3 %, acc 8.2 % against baseline 19.5 %; excess -8.7 %; MW 'Class. gen. acc., or comp.'",
+      "verdict_fact": "FALSE"
+     }
+    ],
+    "id": "MW-PERIOD-224",
+    "lemma": "vaktṛ",
+    "verdict_fact": "FALSE"
+   }
   },
   {
    "L": "186774",
@@ -15172,7 +18296,7 @@
   "n_texts": 270,
   "n_tokens": 5688416,
   "pin": "04e0778d3dc971030229179e25eea043d06ff397",
-  "preregistration_sha256": "9e07bd2a2f833ec8f6a65a4ba1830f9bd2de8fe28a7e98fdf8e49df66680e8d6",
+  "preregistration_sha256": "f3aa4f19c5588017b0927ee1572d28287414bae13fb936d2f35cdd1865a4d50c",
   "sample_sha256": "cf1a2573e6b8d2781ada0df8b3a9d02f0bc899b690eb67165218500f3b1f15d2",
   "sampled_claims": 655,
   "text_classes": {
@@ -15196,6 +18320,105 @@
    "OVERSTATED": 0.0125,
    "TRUE": 0.0633,
    "UNTESTABLE": 0.9107
+  },
+  "gov_window": {
+   "conflict": 3,
+   "exposure_min": 100,
+   "gained": 23,
+   "period_probe_gap": [
+    {
+     "classes": [
+      {
+       "cases": [
+        "gen",
+        "acc"
+       ],
+       "class": "veda",
+       "number": "76 cased tokens in the windows",
+       "verdict_fact": "UNTESTABLE"
+      },
+      {
+       "cases": [
+        "gen"
+       ],
+       "class": "classical",
+       "number": "57 cased tokens in the windows",
+       "verdict_fact": "UNTESTABLE"
+      }
+     ],
+     "id": "MW-PERIOD-145",
+     "lemma": "praṇetṛ",
+     "verdict_fact": "UNTESTABLE"
+    },
+    {
+     "classes": [
+      {
+       "cases": [
+        "gen"
+       ],
+       "class": "veda",
+       "number": "82 cased tokens in the windows",
+       "verdict_fact": "UNTESTABLE"
+      },
+      {
+       "cases": [
+        "gen",
+        "acc"
+       ],
+       "class": "classical",
+       "number": "DCS — tokens, 195 cased tokens in their windows (±5): gen 13.3 % against baseline 8.3 %, acc 8.2 % against baseline 19.5 %; excess -8.7 %; MW 'Class. gen. acc., or comp.'",
+       "verdict_fact": "FALSE"
+      }
+     ],
+     "id": "MW-PERIOD-224",
+     "lemma": "vaktṛ",
+     "verdict_fact": "FALSE"
+    }
+   ],
+   "status": "draft",
+   "tree": {
+    "counts": {
+     "FALSE": 5,
+     "OVERSTATED": 1,
+     "TRUE": 2,
+     "UNTESTABLE": 72
+    },
+    "judged": 8,
+    "untestable_reasons": {
+     "below-exposure": 52,
+     "lemma-not-in-dcs": 13,
+     "no-relation": 7
+    }
+   },
+   "validation": {
+    "accepted": false,
+    "false": 22,
+    "false_share": 0.7097,
+    "file": "/Users/mac/Documents/GitHub-worktrees/SanskritGrammar/SanskritGrammar-h8710-54928/MonierWilliams_1899/data/mw_gov_window_validation.json",
+    "matches_sample": true,
+    "n": 31,
+    "sample_size": 31,
+    "tally_fresh": true,
+    "wilson95": [
+     53.4,
+     83.9
+    ]
+   },
+   "window": {
+    "counts": {
+     "FALSE": 12,
+     "OVERSTATED": 10,
+     "TRUE": 9,
+     "UNTESTABLE": 49
+    },
+    "judged": 31,
+    "untestable_reasons": {
+     "below-exposure": 29,
+     "lemma-not-in-dcs": 13,
+     "no-relation": 7
+    }
+   },
+   "window_size": 5
   },
   "per_family": {
    "CITE": {
