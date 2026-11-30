@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Validate data/contrastive/loci.tsv (and categories.yml) against the digitized sources.
 
-Usage:  python scripts/validate_contrastive.py [--root .] [--data data/contrastive] [--panini PATH]
-Exit 1 on errors; warnings never fail. Panini check is skipped (warning) if sutrANi.tsv is not found.
+Usage:  python scripts/validate_contrastive.py [--root .] [--data data/contrastive]
+        [--panini-ids FILE] [--panini PATH]
+Exit 1 on errors. Panini references must exist in the checked-in ID snapshot;
+--panini optionally checks them against a local sutrANi.tsv as an additional source check.
 """
 import argparse, csv, os, re, sys
 
@@ -77,6 +79,7 @@ def letters(loc):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--root', default='.'); ap.add_argument('--data', default='data/contrastive'); ap.add_argument('--panini', default=None)
+    ap.add_argument('--panini-ids', default=None)
     a = ap.parse_args()
     data = a.data if os.path.isabs(a.data) else os.path.join(a.root, a.data)
     errs, warns = [], []
@@ -100,12 +103,29 @@ def main():
         if r['locus_id'] in ids: errs.append(f"duplicate locus_id {r['locus_id']}")
         ids[r['locus_id']] = r
     W = whitney_sections(a.root); Z = zal1978_sections(a.root); Z4 = zal2004_slugs(a.root); AG = ag80_sections(a.root)
-    pan = a.panini or os.path.join(a.root, '..', 'ashtadhyayi', 'data', 'sutrANi.tsv')
-    sut = None
-    if os.path.exists(pan):
-        sut = {l.split('\t')[0] for l in open(pan, encoding='utf-8') if '\t' in l}
+    pan_ids_path = a.panini_ids or os.path.join(data, 'panini_sutra_ids.txt')
+    pan_ids = set()
+    if not os.path.isfile(pan_ids_path):
+        errs.append(f'Panini ID snapshot not found: {pan_ids_path}')
     else:
-        warns.append(f'Panini check skipped: {pan} not found')
+        with open(pan_ids_path, encoding='utf-8') as f:
+            for line_no, line in enumerate(f, 1):
+                value = line.strip()
+                if not value or value.startswith('#'):
+                    continue
+                if not re.fullmatch(r'\d+\.\d+\.\d+', value):
+                    errs.append(f'{pan_ids_path}:{line_no}: invalid sutra ID {value!r}')
+                elif value in pan_ids:
+                    errs.append(f'{pan_ids_path}:{line_no}: duplicate sutra ID {value}')
+                else:
+                    pan_ids.add(value)
+    live_pan_ids = None
+    if a.panini:
+        if not os.path.isfile(a.panini):
+            errs.append(f'Panini source file not found: {a.panini}')
+        else:
+            with open(a.panini, encoding='utf-8') as f:
+                live_pan_ids = {line.split('\t', 1)[0] for line in f if '\t' in line}
     seen = set()
     for r in rows:
         lid = r['locus_id']
@@ -161,8 +181,14 @@ def main():
             mm = re.match(r'^zalizniak-2004:([A-Za-z0-9_\-]+)$', ref)
             if not mm or mm.group(1) not in Z4: errs.append(f'{lid}: Zalizniak 2004 locus {ref} not in registry')
         elif r['book'] == 'panini' or ref.startswith('panini:'):
-            s = ref.split(':', 1)[1]
-            if sut is not None and s not in sut: errs.append(f'{lid}: sutra {s} not in sutrANi.tsv')
+            mm = re.fullmatch(r'panini:(\d+\.\d+\.\d+)', ref)
+            if not mm:
+                errs.append(f'{lid}: invalid Panini reference {ref}')
+            else:
+                s = mm.group(1)
+                if s not in pan_ids: errs.append(f'{lid}: sutra {s} not in pinned Panini ID snapshot')
+                if live_pan_ids is not None and s not in live_pan_ids:
+                    errs.append(f'{lid}: sutra {s} not in {a.panini}')
     rp = os.path.join(data, 'roots.tsv')
     if os.path.exists(rp):
         rr = list(csv.DictReader(open(rp, encoding='utf-8'), delimiter='\t'))

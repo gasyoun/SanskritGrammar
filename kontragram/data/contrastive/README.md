@@ -16,6 +16,7 @@ _Created: 26-11-2026 · Статус: черновик, пилот: сандхи
 | `root_lists.tsv` | списки корней по каждому автору и комментатору (кто какие корни относит к классу и как: назван в сутре, пример, закрытый список, умолчание) |
 | строки `book = ag80_1980_v1` в `loci.tsv` | русская сторона: `ag80-1980-v1:<§>` + `locator` «начальная фраза абзаца» (проверяется по тексту в `rugram/derived/doc/*_I.txt`) |
 | `evidence.tsv` | корпусные проверки (DCS, НКРЯ); пока только выборка DCS со статусом `probe` |
+| `panini_sutra_ids.txt` | закреплённый список ID сутр, упомянутых в `loci.tsv`; текста сутр нет |
 
 ## Правила
 
@@ -34,10 +35,13 @@ python scripts/build_relations_stubs.py data/contrastive
 python scripts/validate_contrastive.py                       # проверка ссылок (CI, exit 1 при ошибках)
 python scripts/extract_terms_visarga.py . ../ashtadhyayi/data/sutrANi.tsv ../ashdata/sutraani/vasu_english.txt data/contrastive/terms.tsv
 python scripts/dcs_probe.py ../dcs data/contrastive/evidence.tsv visarga:40:7 nasal:150:11 stop:150:5 vowel:150:3   # выборка DCS (долго: запускайте блоками)
-pytest tests/test_contrastive.py
+python -m pytest ../tests/test_contrastive.py
 ```
 
-Проверка сутр пропускается с предупреждением, если рядом нет клона `sanskrit/ashtadhyayi`.
+Ссылки на сутры Панини проверяются по списку ID в `panini_sutra_ids.txt` (только
+идентификаторы, без текста сутр). Дополнительную проверку по локальному
+`sutrANi.tsv` можно запустить через `--panini PATH`; отсутствие внешнего клона
+не пропускает проверку и не меняет CI-результат.
 
 _Dr. Mārcis Gasūns_
 
