@@ -417,3 +417,76 @@ def test_contrastive_data_rejects_unknown_ag80_locus_section(tmp_path):
 
     assert result.returncode == 1
     assert 'АГ-80 section ag80-1980-v1:99999 not found' in result.stdout
+
+
+def test_contrastive_data_rejects_commentary_link_to_non_rule(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def point_to_primary(rows):
+        row = next(r for r in rows if r['role'].startswith('commentary_on:'))
+        row['role'] = 'commentary_on:PL0001'
+
+    edit_loci(data, point_to_primary)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'role points to non-rule PL0001' in result.stdout
+
+
+def test_contrastive_data_rejects_malformed_commentary_role(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def break_role(rows):
+        row = next(r for r in rows if r['role'].startswith('commentary_on:'))
+        row['role'] = 'commentary_on:not-a-locus-id'
+
+    edit_loci(data, break_role)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'bad role commentary_on:not-a-locus-id' in result.stdout
+
+
+def test_contrastive_data_rejects_malformed_whitney_reference(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def break_reference(rows):
+        row = next(r for r in rows if r['book'] == 'whitney')
+        row['ref'] = 'whitney:67'
+
+    edit_loci(data, break_reference)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'Whitney ref whitney:67 not found' in result.stdout
+
+
+def test_contrastive_data_rejects_loci_header_with_extra_column(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+    path = data / 'loci.tsv'
+    content = path.read_text(encoding='utf-8')
+    path.write_text(content.replace('\n', '\textra\n', 1), encoding='utf-8')
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'loci.tsv header differs' in result.stdout
+
+
+def test_contrastive_data_warns_when_zalizniak_subitem_is_absent(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def set_absent_subitem(rows):
+        row = next(
+            r for r in rows
+            if r['book'] == 'zalizniak_ocherk_1978'
+            and r['ref'] == 'zalizniak-1978-sec:41'
+            and r['locator'] == 'п.2'
+        )
+        row['locator'] = 'п.2 а)'
+
+    edit_loci(data, set_absent_subitem)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'WARN ' in result.stdout and 'sub-item а) not found in §41' in result.stdout
