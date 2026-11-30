@@ -1,0 +1,185 @@
+list_id	class	source	source_kind	root	role	locator	note
+RL0001	j2_sa_class	panini	rule	vraśc	named_in_rule	8.2.36	
+RL0002	j2_sa_class	panini	rule	bhrasj	named_in_rule	8.2.36	
+RL0003	j2_sa_class	panini	rule	sṛj	named_in_rule	8.2.36	
+RL0004	j2_sa_class	panini	rule	mṛj	named_in_rule	8.2.36	
+RL0005	j2_sa_class	panini	rule	yaj	named_in_rule	8.2.36	
+RL0006	j2_sa_class	panini	rule	rāj	named_in_rule	8.2.36	
+RL0007	j2_sa_class	panini	rule	bhrāj	named_in_rule	8.2.36	
+RL0008	j2_sa_class	panini	rule	ch-final and ś-final roots	open_class	8.2.36	chaśām ṣaḥ
+RL0009	j2_sa_class	kashika	commentary	vraśc	example_form	8.2.36	vraṣṭā, mūlavṛṭ
+RL0010	j2_sa_class	kashika	commentary	bhrasj	example_form	8.2.36	bhraṣṭā, dhānābhṛṭ
+RL0011	j2_sa_class	kashika	commentary	sṛj	example_form	8.2.36	sraṣṭā, rajjusṛṭ
+RL0012	j2_sa_class	kashika	commentary	mṛj	example_form	8.2.36	mārṣṭā, kaṃsaparimṛṭ
+RL0013	j2_sa_class	kashika	commentary	yaj	example_form	8.2.36	yaṣṭā, upayaṭ
+RL0014	j2_sa_class	kashika	commentary	rāj	example_form	8.2.36	samrāṭ, svarāṭ, virāṭ
+RL0015	j2_sa_class	kashika	commentary	bhrāj	example_form	8.2.36	vibhrāṭ
+RL0016	j2_sa_class	kashika	commentary	rāj, bhrāj	restriction	8.2.36	named for the pada-final case; before jhal they are seṭ; some accept kti forms rāṣṭi, bhrāṣṭi
+RL0017	j2_sa_class	nyaas	commentary	vraśc	identified_in_dhatupatha	8.2.36	Dhātupāṭha 1292
+RL0018	j2_sa_class	nyaas	commentary	bhrasj	identified_in_dhatupatha	8.2.36	Dhātupāṭha 1284
+RL0019	j2_sa_class	nyaas	commentary	sṛj	identified_in_dhatupatha	8.2.36	Dhātupāṭha 1178
+RL0020	j2_sa_class	nyaas	commentary	mṛj	identified_in_dhatupatha	8.2.36	Dhātupāṭha 1066
+RL0021	j2_sa_class	nyaas	commentary	yaj	identified_in_dhatupatha	8.2.36	Dhātupāṭha 1002
+RL0022	j2_sa_class	nyaas	commentary	rāj	identified_in_dhatupatha	8.2.36	Dhātupāṭha 822
+RL0023	j2_sa_class	nyaas	commentary	bhrāj	identified_in_dhatupatha	8.2.36	Dhātupāṭha 823–825 (bhrāj, bhrāś, bhlāś: three Dhātupāṭha entries)
+RL0024	j2_sa_class	balamanorama	commentary	vraśc … (seven roots)	closed_list	8.2.36	states that the list has seven roots; chaśau varṇau → tadantavidhi
+RL0025	j2_sa_class	kaumudi	commentary	vraśc … (seven roots)	closed_list	8.2.36	vraścādīnāṃ saptānām
+RL0026	j2_sa_class	laghukaumudi	commentary	rāj	example_form	8.2.36	rāṭ; vibhrāṭ; deveṭ; viśvasṛṭ
+RL0027	j2_sa_class	laghukaumudi	commentary	bhrāj	example_form	8.2.36	rāṭ; vibhrāṭ; deveṭ; viśvasṛṭ
+RL0028	j2_sa_class	laghukaumudi	commentary	yaj	example_form	8.2.36	rāṭ; vibhrāṭ; deveṭ; viśvasṛṭ
+RL0029	j2_sa_class	laghukaumudi	commentary	sṛj	example_form	8.2.36	rāṭ; vibhrāṭ; deveṭ; viśvasṛṭ
+RL0030	j2_sa_class	laghukaumudi	commentary	vraj	vartika_addition	8.2.36	vārttika: after pari, in pada-final position only (parivrāṭ)
+RL0031	j2_sa_class	sutrartha	modern_commentary	vraśc	class_member	8.2.36	
+RL0032	j2_sa_class	sutrartha	modern_commentary	bhrasj	class_member	8.2.36	
+RL0033	j2_sa_class	sutrartha	modern_commentary	sṛj	class_member	8.2.36	
+RL0034	j2_sa_class	sutrartha	modern_commentary	mṛj	class_member	8.2.36	
+RL0035	j2_sa_class	sutrartha	modern_commentary	yaj	class_member	8.2.36	
+RL0036	j2_sa_class	sutrartha	modern_commentary	rāj	class_member	8.2.36	
+RL0037	j2_sa_class	sutrartha	modern_commentary	bhrāj	class_member	8.2.36	
+RL0038	j2_sa_class	whitney	grammar	yaj	class_member	§219 b	mṛj-class: “about one third as many” as the yuj-class
+RL0039	j2_sa_class	whitney	grammar	bhrajj	class_member	§219 b	mṛj-class: “about one third as many” as the yuj-class
+RL0040	j2_sa_class	whitney	grammar	vraj	class_member	§219 b	mṛj-class: “about one third as many” as the yuj-class
+RL0041	j2_sa_class	whitney	grammar	rāj	class_member	§219 b	mṛj-class: “about one third as many” as the yuj-class
+RL0042	j2_sa_class	whitney	grammar	bhrāj	class_member	§219 b	mṛj-class: “about one third as many” as the yuj-class
+RL0043	j2_sa_class	whitney	grammar	mṛj	class_member	§219 b	mṛj-class: “about one third as many” as the yuj-class
+RL0044	j2_sa_class	whitney	grammar	sṛj	class_member	§219 b	mṛj-class: “about one third as many” as the yuj-class
+RL0045	j2_sa_class	whitney	grammar	vraçc	special	§221 b	single anomalous root: çc follows ç; vrakṣyati, vṛṣṭvā (AV), vṛktvī (RV), vṛkṇá
+RL0046	j2_sa_class	whitney	grammar	other j-roots	unassigned	§219 c	many j-roots do not show the distinction; assigned by comparison with related languages where possible
+RL0047	j2_sa_class	zalizniak_1978	grammar	yaj	class_member	§34	list of j2; spelling as in the book (maj, sarj, bharjj)
+RL0048	j2_sa_class	zalizniak_1978	grammar	vraj	class_member	§34	list of j2; spelling as in the book (maj, sarj, bharjj)
+RL0049	j2_sa_class	zalizniak_1978	grammar	rāj	class_member	§34	list of j2; spelling as in the book (maj, sarj, bharjj)
+RL0050	j2_sa_class	zalizniak_1978	grammar	bhrāj	class_member	§34	list of j2; spelling as in the book (maj, sarj, bharjj)
+RL0051	j2_sa_class	zalizniak_1978	grammar	maj	class_member	§34	list of j2; spelling as in the book (maj, sarj, bharjj)
+RL0052	j2_sa_class	zalizniak_1978	grammar	sarj	class_member	§34	list of j2; spelling as in the book (maj, sarj, bharjj)
+RL0053	j2_sa_class	zalizniak_1978	grammar	bharjj (bhrajj)	class_member	§34	list of j2; spelling as in the book (maj, sarj, bharjj)
+RL0054	j2_sa_class	zalizniak_1978	grammar	vraj	restriction	root-type section	listed as seṭ: the j2 behaviour shows only in pada-final position
+RL0055	j2_sa_class	zalizniak_1978	grammar	vraśc	special	notes to §§34, 36	çc behaves as simple c, i.e. unlike Pāṇini 8.2.36 (ṣa)
+RL0056	j2_sa_class	zalizniak_1978	grammar	all other j-roots	default	§30	j1
+RL0057	j2_sa_class	vidyut_derived	derived	yaj	derived_output	luṭ	ṣṭ-type; the other members are seṭ or have no form in the data
+RL0058	j2_sa_class	vidyut_derived	derived	sṛj	derived_output	luṭ	ṣṭ-type; the other members are seṭ or have no form in the data
+RL0059	j2_sa_class	vidyut_derived	derived	bhrasj	derived_output	luṭ	ṣṭ-type; the other members are seṭ or have no form in the data
+RL0060	h_gha_d_initial	panini	rule	d-initial h-roots	open_class	8.2.32	dādeḥ dhātor ghaḥ
+RL0061	h_gha_d_initial	kashika	commentary	dah	example_form	8.2.32	dagdhā, kāṣṭhadhak; dogdhā, godhuk
+RL0062	h_gha_d_initial	kashika	commentary	duh	example_form	8.2.32	dagdhā, kāṣṭhadhak; dogdhā, godhuk
+RL0063	h_gha_d_initial	kashika	commentary	lih	counterexample	8.2.32	leḍhā, guḍaliṭ: not d-initial; also denominative dāmalihyati: upadeśa condition
+RL0064	h_gha_d_initial	nyaas	commentary	dah	example_form	8.2.32	dagdhā, kāṣṭhadhak; adhok discussed
+RL0065	h_gha_d_initial	nyaas	commentary	duh	example_form	8.2.32	dagdhā, kāṣṭhadhak; adhok discussed
+RL0066	h_gha_d_initial	bhashya	commentary	duh	example_form	8.2.32	dogdhā, adhok: the scope of dādeḥ (root part vs whole word)
+RL0067	h_gha_d_initial	whitney	grammar	dah	class_member	§223 a	duh-class (6 roots); muh both (§223 c)
+RL0068	h_gha_d_initial	whitney	grammar	dih	class_member	§223 a	duh-class (6 roots); muh both (§223 c)
+RL0069	h_gha_d_initial	whitney	grammar	duh	class_member	§223 a	duh-class (6 roots); muh both (§223 c)
+RL0070	h_gha_d_initial	whitney	grammar	druh	class_member	§223 a	duh-class (6 roots); muh both (§223 c)
+RL0071	h_gha_d_initial	whitney	grammar	snuh	class_member	§223 a	duh-class (6 roots); muh both (§223 c)
+RL0072	h_gha_d_initial	whitney	grammar	snih	class_member	§223 a	duh-class (6 roots); muh both (§223 c)
+RL0073	h_gha_d_initial	zalizniak_1978	grammar	all roots in h not in the h2 list	default	§34	h1; examples dah₁, duh₁, doh₁
+RL0074	h_gha_d_initial	vidyut_derived	derived	dah	derived_output	luṭ	gdh-type
+RL0075	h_gha_d_initial	vidyut_derived	derived	dih	derived_output	luṭ	gdh-type
+RL0076	h_gha_d_initial	vidyut_derived	derived	druh	derived_output	luṭ	gdh-type
+RL0077	h_gha_d_initial	vidyut_derived	derived	duh	derived_output	luṭ	gdh-type
+RL0078	h_gha_optional	panini	rule	druh	named_in_rule	8.2.33	vā druhamuhaṣṇuhaṣṇihām
+RL0079	h_gha_optional	panini	rule	muh	named_in_rule	8.2.33	vā druhamuhaṣṇuhaṣṇihām
+RL0080	h_gha_optional	panini	rule	ṣṇuh	named_in_rule	8.2.33	vā druhamuhaṣṇuhaṣṇihām
+RL0081	h_gha_optional	panini	rule	ṣṇih	named_in_rule	8.2.33	vā druhamuhaṣṇuhaṣṇihām
+RL0082	h_gha_optional	kashika	commentary	druh	example_form	8.2.33	drogdhā/droḍhā; unmogdhā/unmoḍhā; utsnogdhā/utsnoḍhā; snegdhā/sneḍhā; druh would have obligatory gh by 8.2.32, the others get a new option
+RL0083	h_gha_optional	kashika	commentary	muh	example_form	8.2.33	drogdhā/droḍhā; unmogdhā/unmoḍhā; utsnogdhā/utsnoḍhā; snegdhā/sneḍhā; druh would have obligatory gh by 8.2.32, the others get a new option
+RL0084	h_gha_optional	kashika	commentary	ṣṇuh	example_form	8.2.33	drogdhā/droḍhā; unmogdhā/unmoḍhā; utsnogdhā/utsnoḍhā; snegdhā/sneḍhā; druh would have obligatory gh by 8.2.32, the others get a new option
+RL0085	h_gha_optional	kashika	commentary	ṣṇih	example_form	8.2.33	drogdhā/droḍhā; unmogdhā/unmoḍhā; utsnogdhā/utsnoḍhā; snegdhā/sneḍhā; druh would have obligatory gh by 8.2.32, the others get a new option
+RL0086	h_gha_optional	nyaas	commentary	druh	identified_in_dhatupatha	8.2.33	Dhātupāṭha 1197
+RL0087	h_gha_optional	nyaas	commentary	muh	identified_in_dhatupatha	8.2.33	Dhātupāṭha 1198
+RL0088	h_gha_optional	nyaas	commentary	ṣṇuh	identified_in_dhatupatha	8.2.33	Dhātupāṭha 1199
+RL0089	h_gha_optional	nyaas	commentary	ṣṇih	identified_in_dhatupatha	8.2.33	Dhātupāṭha 1200
+RL0090	h_gha_optional	padamanjari	commentary	druh, muh, ṣṇuh, ṣṇih	closed_list	8.2.33	read together in the divādi section; named one by one so that yaṅluk forms (dodhruk, dodhruṭ) work
+RL0091	h_gha_optional	laghukaumudi	commentary	druh	example_form	8.2.33	dhruk, dhrug, dhruṭ, dhruḍ; muk, mug
+RL0092	h_gha_optional	laghukaumudi	commentary	muh	example_form	8.2.33	dhruk, dhrug, dhruṭ, dhruḍ; muk, mug
+RL0093	h_gha_optional	whitney	grammar	muh	class_member	§223 c	both mūḍha and mugdha
+RL0094	h_gha_optional	whitney	grammar	snuh	class_member	§223 a	put in the duh-class without the option
+RL0095	h_gha_optional	whitney	grammar	snih	class_member	§223 a	put in the duh-class without the option
+RL0096	h_gha_optional	zalizniak_1978	grammar	muh	class_member	§34	h1 and h2 both
+RL0097	h_gha_optional	vidyut_derived	derived	druh	derived_output	luṭ	first form gdh-type; the optional ḍh form not recorded as first form
+RL0098	h_gha_optional	vidyut_derived	derived	muh	derived_output	luṭ	first form gdh-type; the optional ḍh form not recorded as first form
+RL0099	h_gha_optional	vidyut_derived	derived	ṣṇuh	derived_output	luṭ	first form gdh-type; the optional ḍh form not recorded as first form
+RL0100	h_gha_optional	vidyut_derived	derived	ṣṇih	derived_output	luṭ	first form gdh-type; the optional ḍh form not recorded as first form
+RL0101	h_dha_nah	panini	rule	nah	named_in_rule	8.2.34	naho dhaḥ
+RL0102	h_dha_nah	kashika	commentary	nah	example_form	8.2.34	naddham, upānat, parīṇat
+RL0103	h_dha_nah	balamanorama	commentary	nah	example_form	8.2.34	upānat; the text sits under the key 82031 in the data, see README
+RL0104	h_dha_nah	whitney	grammar	nah	special	§223 g	from dh
+RL0105	h_dha_nah	zalizniak_1978	grammar	nah	special	notes to §§34, 36	as nadh
+RL0106	h_dha_nah	vidyut_derived	derived	nah	derived_output	luṭ	ddh-type
+RL0107	h_tha_ah	panini	rule	āh	named_in_rule	8.2.35	āho ’thaḥ (reading of the rule not checked against the text)
+RL0108	h_tha_ah	kashika	commentary	hṛ	vartika_addition	8.2.35	Vedic vārttika: h → bh (gardabhena sambharati, grabhītā, jabhrire)
+RL0109	h_tha_ah	kashika	commentary	grah	vartika_addition	8.2.35	Vedic vārttika: h → bh (gardabhena sambharati, grabhītā, jabhrire)
+RL0110	h_ddha_default	panini	rule	all h-roots	default	8.2.31	ho ḍhaḥ: the default; exceptions 8.2.32–35
+RL0111	h_ddha_default	kashika	commentary	sah	example_form	8.2.31	soḍhā, jalāṣāṭ; voḍhā, prāṣṭhavāṭ, dityavāṭ
+RL0112	h_ddha_default	kashika	commentary	vah	example_form	8.2.31	soḍhā, jalāṣāṭ; voḍhā, prāṣṭhavāṭ, dityavāṭ
+RL0113	h_ddha_default	kaumudi	commentary	lih	example_form	8.2.31	liṭ, liḍbhyām, liṭsu
+RL0114	h_ddha_default	sutrartha	modern_commentary	lih	example_form	8.2.31	madhuliḍbhyām; gūḍha; soḍhum
+RL0115	h_ddha_default	sutrartha	modern_commentary	guh	example_form	8.2.31	madhuliḍbhyām; gūḍha; soḍhum
+RL0116	h_ddha_default	sutrartha	modern_commentary	sah	example_form	8.2.31	madhuliḍbhyām; gūḍha; soḍhum
+RL0117	h_ddha_default	whitney	grammar	vah	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0118	h_ddha_default	whitney	grammar	sah	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0119	h_ddha_default	whitney	grammar	mih	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0120	h_ddha_default	whitney	grammar	rih / lih	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0121	h_ddha_default	whitney	grammar	guh	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0122	h_ddha_default	whitney	grammar	ruh	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0123	h_ddha_default	whitney	grammar	dṛṅh	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0124	h_ddha_default	whitney	grammar	tṛṅh	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0125	h_ddha_default	whitney	grammar	bṛh	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0126	h_ddha_default	whitney	grammar	baṅh	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0127	h_ddha_default	whitney	grammar	spṛh (?)	class_member	§223 b	ruh-class (11); spṛh with a question mark by Whitney
+RL0128	h_ddha_default	zalizniak_1978	grammar	vah	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0129	h_ddha_default	zalizniak_1978	grammar	sah	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0130	h_ddha_default	zalizniak_1978	grammar	lih (rih)	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0131	h_ddha_default	zalizniak_1978	grammar	mih	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0132	h_ddha_default	zalizniak_1978	grammar	guh (gūh)	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0133	h_ddha_default	zalizniak_1978	grammar	ruh	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0134	h_ddha_default	zalizniak_1978	grammar	tarh	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0135	h_ddha_default	zalizniak_1978	grammar	darh (dṛṁh)	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0136	h_ddha_default	zalizniak_1978	grammar	varh (barh)	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0137	h_ddha_default	zalizniak_1978	grammar	baṁh	class_member	§34	h2 list (10); uh₂ in §36 is the weak stem of vah
+RL0138	h_ddha_default	vidyut_derived	derived	gluh	derived_output	luṭ	ḍh-type; gluh and stṛh are in neither Whitney nor Zalizniak lists; sah, guh not visible (seṭ or no form)
+RL0139	h_ddha_default	vidyut_derived	derived	lih	derived_output	luṭ	ḍh-type; gluh and stṛh are in neither Whitney nor Zalizniak lists; sah, guh not visible (seṭ or no form)
+RL0140	h_ddha_default	vidyut_derived	derived	mih	derived_output	luṭ	ḍh-type; gluh and stṛh are in neither Whitney nor Zalizniak lists; sah, guh not visible (seṭ or no form)
+RL0141	h_ddha_default	vidyut_derived	derived	ruh	derived_output	luṭ	ḍh-type; gluh and stṛh are in neither Whitney nor Zalizniak lists; sah, guh not visible (seṭ or no form)
+RL0142	h_ddha_default	vidyut_derived	derived	stṛh	derived_output	luṭ	ḍh-type; gluh and stṛh are in neither Whitney nor Zalizniak lists; sah, guh not visible (seṭ or no form)
+RL0143	h_ddha_default	vidyut_derived	derived	vah	derived_output	luṭ	ḍh-type; gluh and stṛh are in neither Whitney nor Zalizniak lists; sah, guh not visible (seṭ or no form)
+RL0144	aspirate_transfer	panini	rule	monosyllabic root parts ending in an aspirate, initial b/g/ḍ/d	open_class	8.2.37	structural condition, not a list; contexts: s, dhv, pada-final
+RL0145	aspirate_transfer	kashika	commentary	budh	example_form	8.2.37	bhotsyate, abhuddhvam; nighokṣyate, nyaghūḍhvam; dhokṣyate, adhugdhvam; ajarghāḥ (yaṅluk of gṛdh)
+RL0146	aspirate_transfer	kashika	commentary	guh	example_form	8.2.37	bhotsyate, abhuddhvam; nighokṣyate, nyaghūḍhvam; dhokṣyate, adhugdhvam; ajarghāḥ (yaṅluk of gṛdh)
+RL0147	aspirate_transfer	kashika	commentary	duh	example_form	8.2.37	bhotsyate, abhuddhvam; nighokṣyate, nyaghūḍhvam; dhokṣyate, adhugdhvam; ajarghāḥ (yaṅluk of gṛdh)
+RL0148	aspirate_transfer	kashika	commentary	gṛdh	example_form	8.2.37	bhotsyate, abhuddhvam; nighokṣyate, nyaghūḍhvam; dhokṣyate, adhugdhvam; ajarghāḥ (yaṅluk of gṛdh)
+RL0149	aspirate_transfer	nyaas	commentary	budh	example_form	8.2.37	budh = Dhātupāṭha 858
+RL0150	aspirate_transfer	nyaas	commentary	duh	example_form	8.2.37	budh = Dhātupāṭha 858
+RL0151	aspirate_transfer	sutrartha	modern_commentary	gṛdh	example_form	8.2.37	explains ekāc and jhaṣanta with gṛdh
+RL0152	aspirate_transfer	whitney	grammar	dagh	class_member	§155 b	closed list of 12
+RL0153	aspirate_transfer	whitney	grammar	dah	class_member	§155 b	closed list of 12
+RL0154	aspirate_transfer	whitney	grammar	dih	class_member	§155 b	closed list of 12
+RL0155	aspirate_transfer	whitney	grammar	duh	class_member	§155 b	closed list of 12
+RL0156	aspirate_transfer	whitney	grammar	druh	class_member	§155 b	closed list of 12
+RL0157	aspirate_transfer	whitney	grammar	dṛṅh	class_member	§155 b	closed list of 12
+RL0158	aspirate_transfer	whitney	grammar	guh	class_member	§155 b	closed list of 12
+RL0159	aspirate_transfer	whitney	grammar	grah	class_member	§155 b	closed list of 12
+RL0160	aspirate_transfer	whitney	grammar	bandh	class_member	§155 b	closed list of 12
+RL0161	aspirate_transfer	whitney	grammar	bādh	class_member	§155 b	closed list of 12
+RL0162	aspirate_transfer	whitney	grammar	budh	class_member	§155 b	closed list of 12
+RL0163	aspirate_transfer	whitney	grammar	dabh	class_member	§155 b	closed list of 12
+RL0164	aspirate_transfer	zalizniak_1978	grammar	roots b/d/g … bh/dh/gh/h1/h2	open_class	§34 Б	structural condition; the dhv environment is only in a note in §127
+RL0165	aspirate_transfer	vidyut_derived	derived	dah	derived_output	luṭ/lṛṭ	transfer visible in the shuddha forms; bṛh and gluh are not in Whitney list; 34 candidate roots in total, most are seṭ
+RL0166	aspirate_transfer	vidyut_derived	derived	dih	derived_output	luṭ/lṛṭ	transfer visible in the shuddha forms; bṛh and gluh are not in Whitney list; 34 candidate roots in total, most are seṭ
+RL0167	aspirate_transfer	vidyut_derived	derived	duh	derived_output	luṭ/lṛṭ	transfer visible in the shuddha forms; bṛh and gluh are not in Whitney list; 34 candidate roots in total, most are seṭ
+RL0168	aspirate_transfer	vidyut_derived	derived	druh	derived_output	luṭ/lṛṭ	transfer visible in the shuddha forms; bṛh and gluh are not in Whitney list; 34 candidate roots in total, most are seṭ
+RL0169	aspirate_transfer	vidyut_derived	derived	guh	derived_output	luṭ/lṛṭ	transfer visible in the shuddha forms; bṛh and gluh are not in Whitney list; 34 candidate roots in total, most are seṭ
+RL0170	aspirate_transfer	vidyut_derived	derived	bandh	derived_output	luṭ/lṛṭ	transfer visible in the shuddha forms; bṛh and gluh are not in Whitney list; 34 candidate roots in total, most are seṭ
+RL0171	aspirate_transfer	vidyut_derived	derived	bṛh	derived_output	luṭ/lṛṭ	transfer visible in the shuddha forms; bṛh and gluh are not in Whitney list; 34 candidate roots in total, most are seṭ
+RL0172	aspirate_transfer	vidyut_derived	derived	gluh	derived_output	luṭ/lṛṭ	transfer visible in the shuddha forms; bṛh and gluh are not in Whitney list; 34 candidate roots in total, most are seṭ
+RL0173	vowel_o_sah_vah	panini	rule	sah	named_in_rule	6.3.112	sahivahor od avarṇasya, against 6.3.111 (lengthening only of aṇ: a, i, u)
+RL0174	vowel_o_sah_vah	panini	rule	vah	named_in_rule	6.3.112	sahivahor od avarṇasya, against 6.3.111 (lengthening only of aṇ: a, i, u)
+RL0175	vowel_o_sah_vah	kashika	commentary	sah	example_form	6.3.112	soḍhā; voḍhā, udavoḍhām (after vṛddhi)
+RL0176	vowel_o_sah_vah	kashika	commentary	vah	example_form	6.3.112	soḍhā; voḍhā, udavoḍhām (after vṛddhi)
+RL0177	vowel_o_sah_vah	kashika	commentary	vah	counterexample	6.3.112	ūḍhaḥ: avarṇasya kim — the weak stem ūḍha
+RL0178	vowel_o_sah_vah	bhashya	commentary	sah	restriction	6.3.112	discusses varṇagrahaṇa (so that o follows vṛddhi too) and avarṇa (ūḍha)
+RL0179	vowel_o_sah_vah	bhashya	commentary	vah	restriction	6.3.112	discusses varṇagrahaṇa (so that o follows vṛddhi too) and avarṇa (ūḍha)
+RL0180	vowel_o_sah_vah	sutrartha	modern_commentary	sah	example_form	6.3.112	sah: soḍhum etc.
+RL0181	vowel_o_sah_vah	sutrartha	modern_commentary	vah	example_form	6.3.112	sah: soḍhum etc.
+RL0182	vowel_o_sah_vah	whitney	grammar	vah	class_member	§224 b	called irregular
+RL0183	vowel_o_sah_vah	whitney	grammar	sah	class_member	§224 b	called irregular
+RL0184	vowel_o_sah_vah	zalizniak_1978	grammar	class h2	default	§36 п.2	i, u, a → ī, ū, o as a property of the class
