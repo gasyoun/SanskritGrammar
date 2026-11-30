@@ -201,3 +201,14 @@ def test_show_prints_a_sentence_token_by_token(con):
     text = W.show(con, 1, 6)
     assert "[1] Mahābhārata" in text and "<< HIT" in text.splitlines()[7] and "  6 gacchati" in text.splitlines()[7]
     assert W.show(con, 999) == "sentence 999: not in the snapshot"
+
+
+def test_validation_file_is_book_relative(tmp_path):
+    """H8717 — the committed table must not pin the worktree that first wrote it."""
+    default = BOOK / "data/mw_gov_window_validation.json"
+    assert W.validation_file(default) == "data/mw_gov_window_validation.json"
+    assert W.validation_file(str(default)) == "data/mw_gov_window_validation.json"
+    assert W.validation_file(None) is None
+    assert W.validation_file(tmp_path / "val.json") == "val.json"   # outside the book: bare name, never a machine path
+    stats = json.loads((BOOK / "data/mw_claim_stats.json").read_text(encoding="utf-8"))
+    assert stats["summary"]["gov_window"]["validation"]["file"] == "data/mw_gov_window_validation.json"
