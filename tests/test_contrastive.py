@@ -4,6 +4,8 @@ import shutil
 import subprocess
 import sys
 
+import pytest
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PACKAGE = ROOT / 'kontragram'
 DATA = PACKAGE / 'data' / 'contrastive'
@@ -31,8 +33,8 @@ def copy_contrastive_data(tmp_path):
     return copied
 
 
-def edit_loci(data, edit):
-    path = data / 'loci.tsv'
+def edit_tsv(data, filename, edit):
+    path = data / filename
     with path.open(encoding='utf-8', newline='') as f:
         reader = csv.DictReader(f, delimiter='\t')
         fieldnames = reader.fieldnames
@@ -42,6 +44,10 @@ def edit_loci(data, edit):
         writer = csv.DictWriter(f, fieldnames=fieldnames, delimiter='\t', lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
+
+
+def edit_loci(data, edit):
+    edit_tsv(data, 'loci.tsv', edit)
 
 
 def test_contrastive_data_valid():
@@ -154,3 +160,95 @@ def test_contrastive_data_rejects_malformed_panini_reference(tmp_path):
 
     assert result.returncode == 1
     assert 'invalid Panini reference' in result.stdout
+
+
+@pytest.mark.parametrize(
+    ('field', 'value', 'message'),
+    [
+        ('status', 'approved', 'bad status approved'),
+        ('layer', 'historical', 'bad layer historical'),
+        ('q', 'maybe', 'q must be empty or (?)'),
+        ('rule_status', 'general_rule', 'bad rule_status general_rule'),
+    ],
+)
+def test_contrastive_data_rejects_invalid_locus_fields(tmp_path, field, value, message):
+    data = copy_contrastive_data(tmp_path)
+    edit_loci(data, lambda rows: rows[0].__setitem__(field, value))
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert message in result.stdout
+
+
+def test_contrastive_data_rejects_unknown_category_parent(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+    path = data / 'categories.yml'
+    content = path.read_text(encoding='utf-8')
+    content = content.replace('parent: SANDHI.visarga\n', 'parent: SANDHI.missing\n', 1)
+    path.write_text(content, encoding='utf-8')
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'parent SANDHI.missing' in result.stdout
+
+
+def test_contrastive_data_rejects_bad_whitney_locator(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def break_locator(rows):
+        row = next(r for r in rows if r['book'] == 'whitney')
+        row['locator'] = 'zz'
+
+    edit_loci(data, break_locator)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'bad Whitney locator zz' in result.stdout
+
+
+def test_contrastive_data_rejects_bad_relation_ag80_reference(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def break_reference(rows):
+        rows[0]['ag80_ref'] = 'ag80-1980-v1:99999'
+
+    edit_tsv(data, 'relations.tsv', break_reference)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'bad ag80_ref ag80-1980-v1:99999' in result.stdout
+
+
+def test_contrastive_data_rejects_duplicate_root_ids(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def duplicate_root(rows):
+        rows[1]['root_id'] = rows[0]['root_id']
+
+    edit_tsv(data, 'roots.tsv', duplicate_root)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'roots.tsv: duplicate root_id' in result.stdout
+
+
+def test_contrastive_data_rejects_invalid_root_question_marker(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+    edit_tsv(data, 'roots.tsv', lambda rows: rows[0].__setitem__('q', 'maybe'))
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'roots.tsv R0001: q must be empty or (?)' in result.stdout
+
+
+def test_contrastive_data_rejects_bad_root_list_role(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+    edit_tsv(data, 'root_lists.tsv', lambda rows: rows[0].__setitem__('role', 'invented_role'))
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'root_lists.tsv RL0001: bad role invented_role' in result.stdout
