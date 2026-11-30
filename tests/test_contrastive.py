@@ -252,3 +252,98 @@ def test_contrastive_data_rejects_bad_root_list_role(tmp_path):
 
     assert result.returncode == 1
     assert 'root_lists.tsv RL0001: bad role invented_role' in result.stdout
+
+
+def test_contrastive_data_rejects_duplicate_root_list_ids(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+    edit_tsv(data, 'root_lists.tsv', lambda rows: rows.append(dict(rows[0])))
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'root_lists.tsv: duplicate list_id' in result.stdout
+
+
+def test_contrastive_data_rejects_unknown_zalizniak_1978_section(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def break_reference(rows):
+        row = next(r for r in rows if r['book'] == 'zalizniak_ocherk_1978')
+        row['ref'] = 'zalizniak-1978-sec:99999'
+
+    edit_loci(data, break_reference)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'Zalizniak 1978 ref zalizniak-1978-sec:99999 not found' in result.stdout
+
+
+def test_contrastive_data_rejects_bad_zalizniak_1978_locator(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def break_locator(rows):
+        row = next(r for r in rows if r['book'] == 'zalizniak_ocherk_1978')
+        row['locator'] = 'nonsense'
+
+    edit_loci(data, break_locator)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'bad locator nonsense' in result.stdout
+
+
+def test_contrastive_data_rejects_unregistered_zalizniak_2004_locus(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def break_reference(rows):
+        row = next(r for r in rows if r['book'] == 'zalizniak_konspekt_2004')
+        row['ref'] = 'zalizniak-2004:missing_slug'
+
+    edit_loci(data, break_reference)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'Zalizniak 2004 locus zalizniak-2004:missing_slug not in registry' in result.stdout
+
+
+def test_contrastive_data_reports_question_without_note_as_warning(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def remove_question_note(rows):
+        row = next(r for r in rows if r['q'] == '(?)')
+        row['note'] = ''
+
+    edit_loci(data, remove_question_note)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'WARN ' in result.stdout and '(?) without note' in result.stdout
+
+
+def test_contrastive_data_reports_duplicate_source_locus_as_warning(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def duplicate_source(rows):
+        duplicate = dict(next(r for r in rows if r['role'] in ('primary', 'rule')))
+        duplicate['locus_id'] = 'PLTEST99999'
+        rows.append(duplicate)
+
+    edit_loci(data, duplicate_source)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'duplicate (cat, book, ref, locator)' in result.stdout
+
+
+def test_contrastive_data_reports_root_question_without_note_as_warning(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def remove_question_note(rows):
+        row = next(r for r in rows if r['q'] == '(?)')
+        row['note'] = ''
+
+    edit_tsv(data, 'roots.tsv', remove_question_note)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'roots.tsv ' in result.stdout and '(?) without note' in result.stdout
