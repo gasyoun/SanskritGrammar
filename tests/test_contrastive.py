@@ -347,3 +347,73 @@ def test_contrastive_data_reports_root_question_without_note_as_warning(tmp_path
 
     assert result.returncode == 0
     assert 'roots.tsv ' in result.stdout and '(?) without note' in result.stdout
+
+
+def test_contrastive_data_accepts_live_panini_source_with_all_cited_sutras(tmp_path):
+    source = tmp_path / 'sutrANi.tsv'
+    snapshot = (DATA / 'panini_sutra_ids.txt').read_text(encoding='utf-8')
+    source.write_text(
+        ''.join(f'{line}\tfixture\n' for line in snapshot.splitlines() if line and not line.startswith('#')),
+        encoding='utf-8',
+    )
+
+    result = run_validator('--panini', str(source))
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert 'not in ' + str(source) not in result.stdout
+
+
+def test_contrastive_data_warns_when_whitney_locator_letter_is_absent(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def set_absent_letter(rows):
+        row = next(r for r in rows if r['book'] == 'whitney')
+        row['locator'] = 'z'
+
+    edit_loci(data, set_absent_letter)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'WARN ' in result.stdout and 'letter z. not found in whitney §' in result.stdout
+
+
+def test_contrastive_data_warns_when_zalizniak_1978_point_is_absent(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def set_absent_point(rows):
+        row = next(r for r in rows if r['book'] == 'zalizniak_ocherk_1978')
+        row['locator'] = 'п.999999'
+
+    edit_loci(data, set_absent_point)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'WARN ' in result.stdout and 'point п.999999 not found as numbered line' in result.stdout
+
+
+def test_contrastive_data_warns_when_ag80_locus_phrase_is_absent(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def set_absent_phrase(rows):
+        row = next(r for r in rows if r['book'] == 'ag80_1980_v1')
+        row['locator'] = 'контрольная фраза отсутствует в источнике'
+
+    edit_loci(data, set_absent_phrase)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'WARN ' in result.stdout and 'phrase not found in АГ-80' in result.stdout
+
+
+def test_contrastive_data_rejects_unknown_ag80_locus_section(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def set_unknown_section(rows):
+        row = next(r for r in rows if r['book'] == 'ag80_1980_v1')
+        row['ref'] = 'ag80-1980-v1:99999'
+
+    edit_loci(data, set_unknown_section)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'АГ-80 section ag80-1980-v1:99999 not found' in result.stdout
