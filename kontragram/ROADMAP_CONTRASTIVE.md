@@ -8,7 +8,7 @@ Build a source-grounded Russian–Sanskrit contrastive grammar, organized by ato
 
 The first public release is reviewed contrastive data with generated category pages. It starts with one atomic leaf category and expands only after the complete pilot passes review and reproducibility gates. Learner-facing products, Grammar Lab exports, and papers are downstream work; they are not deliverables of the first release.
 
-The contrastive package landed in SanskritGrammar in H8722 / PR #1217. That completes the file-copy portion of C-01, but **Phase 0 is not complete**: the package test is outside root pytest discovery and passes the wrong source root. CI has not yet demonstrated the contrastive gate.
+The contrastive package landed in SanskritGrammar in H8722 / PR #1217. The repository-root contrastive tests and CI evidence landed in [PR #1223](https://github.com/gasyoun/SanskritGrammar/pull/1223), merged 30-11-2026. C-01's test-discovery and CI condition is met; **Phase 0 remains open** for its other acceptance gates.
 
 ## Current state (snapshot: 30-11-2026)
 
@@ -20,7 +20,7 @@ The contrastive package landed in SanskritGrammar in H8722 / PR #1217. That comp
 | Terms | 152 rows; Russian labels are not yet populated |
 | Roots and root lists | 46 root rows and 184 list rows |
 | Corpus evidence | 78 dated DCS probe rows; probes are samples, not verdicts; no examples file |
-| Validation | A validator and package-local pytest test exist; the root test suite does not currently collect that test |
+| Validation | The repository-root suite includes `tests/test_contrastive.py`; the required CI gate passed on PR #1223 |
 | Sandhi fence | Grammar Lab sandhi remains fenced; no fence patch is applied |
 
 Counts are an inventory, not a quality claim. Refresh them when the data inventory changes; never infer reviewed or accepted status from row counts.
@@ -30,6 +30,7 @@ Counts are an inventory, not a quality claim. Refresh them when the data invento
 ### Comparison and evidence
 
 - Compare **primary grammars in pairs**. A category summary is derived from those pairwise comparisons; do not collapse disagreement into a language-level verdict.
+- State a shared basis of comparison before judging a pair. Record the source form, meaning or function, paradigmatic position, and relevant limits or variation on both sides. Keep the starting basis stable across pairs within a category; distinguish central from peripheral values where the sources do so. If the sources do not support a commensurable basis, keep the pair open as incommensurable and do not infer a category verdict from it. Pilot this procedure in Phase 1 and refine it before scaling. This operationalizes Yartseva's methodological discussion (1981, pp. 29, 54–55, 85).
 - Use primary sources for comparison units. Commentaries and translations may explain Panini but are supporting evidence, not independent grammar sources.
 - Keep normative statements separate from corpus usage. Label a grammar-to-grammar comparison as normative. Make a usage claim only after its own evidence gate passes.
 - Do not claim Russian speech behavior from an orthographic grammar or corpus. Require appropriate phonetic or spoken evidence.
@@ -60,7 +61,7 @@ Effort is indicative: S = one session, M = two to four sessions, L = five or mor
 
 | ID | Work | Acceptance |
 |---|---|---|
-| C-01 | Keep the H8722 package; move or adapt its test so the repository-root pytest command discovers it. Pass the repository root and `kontragram/data/contrastive` explicitly to the validator. | The root CI test command collects and passes the contrastive test; a CI run proves it. Until then C-01 is partial and Phase 0 remains open. |
+| C-01 | Keep the H8722 package; ensure its test is discovered by repository-root pytest and pass the repository root and `kontragram/data/contrastive` explicitly to the validator. | Met by the repository-root contrastive test suite and required CI run in [PR #1223](https://github.com/gasyoun/SanskritGrammar/pull/1223). Phase 0 remains open until its other gates pass. |
 | C-02 | Preserve the Grammar Lab sandhi fence. Remove the proposed fence patch from the roadmap; do not alter Grammar Lab policy as part of this project. | Grammar Lab behavior and tests remain unchanged; contrastive builders operate independently. |
 | C-03 | Make validation CI-safe using the repository root and a small pinned Panini ID snapshot. Validate source references and fail on missing or unexpected IDs; never skip the Panini check silently. | CI validates categories, loci, repository source references, and the pinned ID snapshot with actionable failures. |
 | C-04 | Pin the revisions of the external repositories actually consumed by deterministic builders, including the Ashtadhyayi sources. Refuse drift until a reviewed pin update is made. | Rebuild inputs are immutable and recorded beside the data; a changed revision fails clearly. No unused dependency is pinned. |
@@ -75,7 +76,7 @@ Effort is indicative: S = one session, M = two to four sessions, L = five or mor
 | ID | Work | Acceptance |
 |---|---|---|
 | P-01 | Resolve the atomic category against the primary grammars: AG-80 §29, Whitney §159, Panini 8.4.55, and Zalizniak 1978 §43.1. Verify locators against the checked source files. | The category has verified source loci, with commentary used only to interpret the Panini rule. The missing Zalizniak locus is added if source verification confirms it. |
-| P-02 | Record three pairwise comparisons: AG-80 × Whitney, AG-80 × Panini, and AG-80 × Zalizniak 1978. Keep unresolved judgments explicit. | Each relation cites its pair's source loci and has its own status, rationale, and review trail. No pair is inferred from another pair. |
+| P-02 | Record the three pairwise comparisons (AG-80 × Whitney, AG-80 × Panini, and AG-80 × Zalizniak 1978) in a separate pilot comparison ledger; keep `relations.tsv` for category-level summaries. Define one stable basis tuple for the pilot—environment, operation, outcome—and use it for all three pairs. For each source, record its formal realization, meaning or function, paradigmatic position, limits or variation, and mapping to the tuple as match, mismatch, or uncertain. Keep unresolved judgments explicit. | Each pair has source loci, its own status, rationale, and review trail. Any pair for which no commensurable basis can be established is explicitly open/incommensurable and excluded from a category verdict. No pair is inferred from another pair. The ledger cites Yartseva (1981, pp. 29, 54–55, 85) for the method; the source loci support the grammatical claims. |
 | P-03 | Apply stable semantic IDs and the leaf-only relation model to the pilot; retain an old-ID crosswalk. Keep source variation separate from historical layer and statement type. | IDs survive a reorder/rebuild; all cross-references resolve; parent summaries are generated from the leaf. |
 | P-04 | Separate the normative comparison from empirical usage evidence. Do not make a Russian speech claim without phonetic evidence. | The pilot page labels the normative scope and states whether a separate usage gate is open, passed, or unsupported. |
 | P-05 | Build the generated category page and conduct a full independent review of the pilot data, citations, and summary. | Page renders from the reviewed data; review issues are resolved or visibly retained as open; no learner-facing output is implied. |
@@ -136,5 +137,9 @@ These outputs follow reviewed data releases and require their own acceptance cri
 - AG-80 authorization is recorded, but a public licence document is not attached; Zalizniak rights remain unresolved.
 - DCS `Unsandhied` is partly reconstructed and current probes do not distinguish all vowel-junction phenomena.
 - Panini sutra-to-category mapping is interpretive; commentary may support interpretation but does not become an independent primary comparison row.
+
+## Method reference
+
+- Ярцева В. Н. *Контрастивная грамматика*. Москва: Наука, 1981. Relevant discussion: pp. 29, 54–55, 85. [Full text (PDF)](https://www.booksite.ru/fulltext/kontrgram/text.pdf).
 
 _Dr. Mārcis Gasūns_
