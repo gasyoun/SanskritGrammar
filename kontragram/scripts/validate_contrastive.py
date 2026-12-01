@@ -9,6 +9,9 @@ Exit 1 on errors. Panini references must exist in the checked-in ID snapshot;
 import argparse, csv, os, re, sys
 
 LOCI_COLS = ['locus_id', 'cat_id', 'book', 'ref', 'locator', 'layer', 'role', 'rule_status', 'q', 'status', 'note']
+ROOT_COLS = ['root_id', 'whitney', 'zalizniak', 'panini_root', 'class_whitney', 'class_zalizniak', 'class_panini', 'derived_luT', 'q', 'note']
+RELATION_COLS = ['cat_id', 'relation', 'direction', 'ru_analog_hypothesis', 'ag80_ref', 'status', 'q', 'note']
+ROOT_LIST_COLS = ['list_id', 'class', 'source', 'source_kind', 'root', 'role', 'locator', 'note']
 RULE_STATUS = {'', 'rule', 'default', 'class_property', 'exception_rule', 'special_rule', 'optional', 'vedic_variant', 'irregularity', 'scope_definition'}
 STATUS = {'draft', 'reviewed', 'accepted'}
 LAYER = {'vedic', 'classical', 'both', 'modern_ru'}
@@ -73,7 +76,18 @@ def letters(loc):
     if not m:
         return None
     a, b = m.group(1), m.group(2) or m.group(1)
+    if ord(b) < ord(a):
+        return None
     return [chr(c) for c in range(ord(a), ord(b) + 1)]
+
+
+def read_tsv(path, expected_cols, label, errs):
+    with open(path, encoding='utf-8', newline='') as f:
+        reader = csv.DictReader(f, delimiter='\t')
+        if reader.fieldnames != expected_cols:
+            errs.append(f'{label} header differs: {reader.fieldnames}')
+            return []
+        return list(reader)
 
 
 def main():
@@ -88,16 +102,16 @@ def main():
     cur = None
     for l in open(os.path.join(data, 'categories.yml'), encoding='utf-8'):
         m = re.match(r'-\s*cat_id:\s*(\S+)', l)
-        if m: cur = m.group(1); cats.add(cur)
+        if m:
+            cur = m.group(1)
+            if cur in cats: errs.append(f'categories: duplicate cat_id {cur}')
+            cats.add(cur)
         m = re.match(r'\s+parent:\s*(\S+)', l)
         if m and cur: parents[cur] = m.group(1)
     for c, p in parents.items():
         if p not in cats: errs.append(f'categories: parent {p} of {c} is not defined')
     # loci
-    rows = list(csv.DictReader(open(os.path.join(data, 'loci.tsv'), encoding='utf-8'), delimiter='\t'))
-    with open(os.path.join(data, 'loci.tsv'), encoding='utf-8') as f:
-        hdr = f.readline().rstrip('\n').split('\t')
-    if hdr != LOCI_COLS: errs.append(f'loci.tsv header differs: {hdr}')
+    rows = read_tsv(os.path.join(data, 'loci.tsv'), LOCI_COLS, 'loci.tsv', errs)
     ids = {}
     for r in rows:
         if r['locus_id'] in ids: errs.append(f"duplicate locus_id {r['locus_id']}")
@@ -191,23 +205,23 @@ def main():
                     errs.append(f'{lid}: sutra {s} not in {a.panini}')
     rp = os.path.join(data, 'roots.tsv')
     if os.path.exists(rp):
-        rr = list(csv.DictReader(open(rp, encoding='utf-8'), delimiter='\t'))
+        rr = read_tsv(rp, ROOT_COLS, 'roots.tsv', errs)
         rids = [x['root_id'] for x in rr]
         if len(rids) != len(set(rids)): errs.append('roots.tsv: duplicate root_id')
         for x in rr:
             if x['q'] not in ('', '(?)'): errs.append(f"roots.tsv {x['root_id']}: q must be empty or (?)")
             if x['q'] == '(?)' and not x['note']: warns.append(f"roots.tsv {x['root_id']}: (?) without note")
     rlp = os.path.join(data, 'relations.tsv')
-    if os.path.exists(rlp) and AG:
-        for x in csv.DictReader(open(rlp, encoding='utf-8'), delimiter='\t'):
+    if os.path.exists(rlp):
+        for x in read_tsv(rlp, RELATION_COLS, 'relations.tsv', errs):
             for ref in [s for s in x['ag80_ref'].split(';') if s.strip()]:
                 mm = re.match(r'^ag80-1980-v1:(\d+)$', ref.strip())
-                if not mm or int(mm.group(1)) not in AG: errs.append(f"relations.tsv {x['cat_id']}: bad ag80_ref {ref}")
+                if AG and (not mm or int(mm.group(1)) not in AG): errs.append(f"relations.tsv {x['cat_id']}: bad ag80_ref {ref}")
     lp = os.path.join(data, 'root_lists.tsv')
     if os.path.exists(lp):
         ROLES = {'named_in_rule', 'open_class', 'example_form', 'restriction', 'identified_in_dhatupatha', 'closed_list', 'vartika_addition',
                  'class_member', 'special', 'unassigned', 'default', 'derived_output', 'counterexample'}
-        ll = list(csv.DictReader(open(lp, encoding='utf-8'), delimiter='\t'))
+        ll = read_tsv(lp, ROOT_LIST_COLS, 'root_lists.tsv', errs)
         if len({x['list_id'] for x in ll}) != len(ll): errs.append('root_lists.tsv: duplicate list_id')
         for x in ll:
             if x['role'] not in ROLES: errs.append(f"root_lists.tsv {x['list_id']}: bad role {x['role']}")

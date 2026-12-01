@@ -134,6 +134,21 @@ def test_contrastive_data_rejects_unknown_category(tmp_path):
     assert 'unknown cat_id SANDHI.unknown' in result.stdout
 
 
+def test_contrastive_data_rejects_duplicate_category_ids(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+    path = data / 'categories.yml'
+    lines = path.read_text(encoding='utf-8').splitlines()
+    category_lines = [i for i, line in enumerate(lines) if line.startswith('- cat_id: ')]
+    second_id = lines[category_lines[1]].split(': ', 1)[1]
+    lines[category_lines[0]] = f'- cat_id: {second_id}'
+    path.write_text('\n'.join(lines) + '\n', encoding='utf-8')
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert f'duplicate cat_id {second_id}' in result.stdout
+
+
 def test_contrastive_data_rejects_broken_commentary_link(tmp_path):
     data = copy_contrastive_data(tmp_path)
 
@@ -206,6 +221,20 @@ def test_contrastive_data_rejects_bad_whitney_locator(tmp_path):
 
     assert result.returncode == 1
     assert 'bad Whitney locator zz' in result.stdout
+
+
+def test_contrastive_data_rejects_descending_whitney_locator_range(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def reverse_range(rows):
+        row = next(r for r in rows if r['book'] == 'whitney')
+        row['locator'] = 'd-a'
+
+    edit_loci(data, reverse_range)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'bad Whitney locator d-a' in result.stdout
 
 
 def test_contrastive_data_rejects_bad_relation_ag80_reference(tmp_path):
@@ -471,6 +500,30 @@ def test_contrastive_data_rejects_loci_header_with_extra_column(tmp_path):
 
     assert result.returncode == 1
     assert 'loci.tsv header differs' in result.stdout
+
+
+@pytest.mark.parametrize(
+    ('filename', 'missing_column'),
+    [
+        ('loci.tsv', 'note'),
+        ('roots.tsv', 'q'),
+        ('relations.tsv', 'ag80_ref'),
+        ('root_lists.tsv', 'role'),
+    ],
+)
+def test_contrastive_data_rejects_missing_required_tsv_column(tmp_path, filename, missing_column):
+    data = copy_contrastive_data(tmp_path)
+    path = data / filename
+    lines = path.read_text(encoding='utf-8').splitlines()
+    header = lines[0].split('\t')
+    header.remove(missing_column)
+    path.write_text('\t'.join(header) + '\n' + '\n'.join(lines[1:]) + '\n', encoding='utf-8')
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert f'{filename} header differs' in result.stdout
+    assert 'Traceback' not in result.stderr
 
 
 def test_contrastive_data_warns_when_zalizniak_subitem_is_absent(tmp_path):
