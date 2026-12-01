@@ -87,7 +87,13 @@ def read_tsv(path, expected_cols, label, errs):
         if reader.fieldnames != expected_cols:
             errs.append(f'{label} header differs: {reader.fieldnames}')
             return []
-        return list(reader)
+        rows = []
+        for row in reader:
+            if None in row or any(row.get(column) is None for column in expected_cols):
+                errs.append(f'{label}:{reader.line_num}: row has wrong number of columns')
+                continue
+            rows.append(row)
+        return rows
 
 
 def main():
@@ -214,8 +220,8 @@ def main():
     rlp = os.path.join(data, 'relations.tsv')
     if os.path.exists(rlp):
         for x in read_tsv(rlp, RELATION_COLS, 'relations.tsv', errs):
-            for ref in [s for s in x['ag80_ref'].split(';') if s.strip()]:
-                mm = re.match(r'^ag80-1980-v1:(\d+)$', ref.strip())
+            for ref in [s.strip() for s in x['ag80_ref'].split(';') if s.strip()]:
+                mm = re.match(r'^ag80-1980-v1:(\d+)$', ref)
                 if AG and (not mm or int(mm.group(1)) not in AG): errs.append(f"relations.tsv {x['cat_id']}: bad ag80_ref {ref}")
     lp = os.path.join(data, 'root_lists.tsv')
     if os.path.exists(lp):
