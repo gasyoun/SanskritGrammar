@@ -250,6 +250,19 @@ def test_contrastive_data_rejects_bad_relation_ag80_reference(tmp_path):
     assert 'bad ag80_ref ag80-1980-v1:99999' in result.stdout
 
 
+def test_contrastive_data_checks_each_semicolon_separated_relation_reference(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def add_bad_second_reference(rows):
+        rows[0]['ag80_ref'] = 'ag80-1980-v1:28; ag80-1980-v1:99999'
+
+    edit_tsv(data, 'relations.tsv', add_bad_second_reference)
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert 'bad ag80_ref ag80-1980-v1:99999' in result.stdout
+
+
 def test_contrastive_data_rejects_duplicate_root_ids(tmp_path):
     data = copy_contrastive_data(tmp_path)
 
@@ -420,6 +433,20 @@ def test_contrastive_data_warns_when_zalizniak_1978_point_is_absent(tmp_path):
     assert 'WARN ' in result.stdout and 'point п.999999 not found as numbered line' in result.stdout
 
 
+def test_contrastive_data_warns_when_zalizniak_1978_heading_is_absent(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def set_absent_heading(rows):
+        row = next(r for r in rows if r['book'] == 'zalizniak_ocherk_1978')
+        row['locator'] = 'Я'
+
+    edit_loci(data, set_absent_heading)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'WARN ' in result.stdout and 'heading Я. not found in §' in result.stdout
+
+
 def test_contrastive_data_warns_when_ag80_locus_phrase_is_absent(tmp_path):
     data = copy_contrastive_data(tmp_path)
 
@@ -432,6 +459,20 @@ def test_contrastive_data_warns_when_ag80_locus_phrase_is_absent(tmp_path):
 
     assert result.returncode == 0
     assert 'WARN ' in result.stdout and 'phrase not found in АГ-80' in result.stdout
+
+
+def test_contrastive_data_normalizes_ag80_locus_phrase(tmp_path):
+    data = copy_contrastive_data(tmp_path)
+
+    def add_soft_hyphen_and_extra_spacing(rows):
+        row = next(r for r in rows if r['book'] == 'ag80_1980_v1' and r['locator'])
+        row['locator'] = row['locator'].replace(' ', ' \u00ad  ', 1)
+
+    edit_loci(data, add_soft_hyphen_and_extra_spacing)
+    result = run_validator(data=data)
+
+    assert result.returncode == 0
+    assert 'phrase not found in АГ-80' not in result.stdout
 
 
 def test_contrastive_data_rejects_unknown_ag80_locus_section(tmp_path):
@@ -523,6 +564,31 @@ def test_contrastive_data_rejects_missing_required_tsv_column(tmp_path, filename
 
     assert result.returncode == 1
     assert f'{filename} header differs' in result.stdout
+    assert 'Traceback' not in result.stderr
+
+
+@pytest.mark.parametrize(
+    ('filename', 'row_shape'),
+    [
+        (filename, row_shape)
+        for filename in ('loci.tsv', 'roots.tsv', 'relations.tsv', 'root_lists.tsv')
+        for row_shape in ('extra', 'missing')
+    ],
+)
+def test_contrastive_data_rejects_tsv_row_with_wrong_column_count(tmp_path, filename, row_shape):
+    data = copy_contrastive_data(tmp_path)
+    path = data / filename
+    lines = path.read_text(encoding='utf-8').splitlines()
+    if row_shape == 'extra':
+        lines[1] += '\textra-value'
+    else:
+        lines[1] = lines[1].rsplit('\t', 1)[0]
+    path.write_text('\n'.join(lines) + '\n', encoding='utf-8')
+
+    result = run_validator(data=data)
+
+    assert result.returncode == 1
+    assert f'{filename}:2: row has wrong number of columns' in result.stdout
     assert 'Traceback' not in result.stderr
 
 
