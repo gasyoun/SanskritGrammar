@@ -246,7 +246,7 @@ def main():
     out.append("Для каждого урока [Бюлера-1923](https://gasyoun.github.io/SanskritGrammar/grammars/BuhlerLeitfaden_1923/Buhler_Unicode/)"
                " и каждой темы внутри него — соответствующий локус в остальных оцифрованных"
                " источниках сайта; план и решения D1–D16 + адденда перелинковки E1–E9: "
-               "[BUHLER_LESSON_CONCORDANCE_PLAN_2026.md](https://github.com/gasyoun/SanskritGrammar/blob/main/BUHLER_LESSON_CONCORDANCE_PLAN_2026.md)."
+               "[docs/BUHLER_LESSON_CONCORDANCE_PLAN_2026/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/BUHLER_LESSON_CONCORDANCE_PLAN_2026)."
                " Гипотеза МГ об исключениях проверяется по каждой теме (блок «Исключения»);"
                " карта связей книг — [GrammarRelations](https://gasyoun.github.io/SanskritGrammar/grammars/GrammarRelations/grammar-relations-map).")
     out.append("")
