@@ -12,14 +12,36 @@
 # (Russian translation of the Leitfaden für den Elementarcursus des Sanskrit, 1883; electronic
 # version N. P. Likhushina, 2008) — Buhler_Unicode.mdx, 48 уроков.
 #
-# Ground truth (triangulation, D2): DCS-2021 corpus statistics (Oliver Hellwig, CC BY, via
-#   ../VisualDCS) reproduced by the shared battery KocherginaUchebnik_1998/verify_claims_dcs.py
-#   (HB-* metrics added for this register); Whitney 1889 (systemic grammatical fact, by §);
-#   Tolchelnikov-Talmud 2026 (root morphoclass).
-# SOURCE-CONFLICT TIE-BREAK (D-B, CONFIRMED by MG 12-07-2026): when Talmud, Whitney and DCS
-#   disagree, DCS is authority for *frequency/attestation*, Whitney for *systemic grammatical
-#   fact*, Talmud for *root-morphoclass* — and flag the disagreement in the entry, never silently
-#   pick.
+# Ground truth (triangulation, D2): Pāṇini's Aṣṭādhyāyī (the text in data/panini_sutra_graph,
+#   with the word-level citations of data/pwg_panini_crosswalk) as the *norm*; DCS-2021 corpus
+#   statistics (Oliver Hellwig, CC BY, via ../VisualDCS) reproduced by the shared battery
+#   KocherginaUchebnik_1998/verify_claims_dcs.py (HB-* metrics added for this register);
+#   Whitney 1889 (systemic grammatical fact, by §); Tolchelnikov-Talmud 2026 (root morphoclass).
+# FRAME (correction of 02-12-2026, MG): Bühler is a PĀṆINIAN, and the Leitfaden teaches the
+#   Indian system (he worked from the Siddhāntakaumudī and the native commentators). So a
+#   Bühler row is argued in the generative frame — sūtra first.
+#
+#   But Pāṇini and Whitney are NOT rivals and NOT ranked. They answer two questions that
+#   never meet, and both must be carried or the row is half-blind:
+#     PĀṆINI  — GENERATIVE: is this form derivable, and by which sūtra? (what the grammar
+#               licenses). The sūtra order is itself the argument — anuvṛtti, adhikāra,
+#               paribhāṣā carry information a re-ordered list destroys.
+#     WHITNEY — DISTRIBUTIONAL: how often is the licensed form actually used, and is it the
+#               one a learner will meet? (what the corpus shows). Organised for the
+#               classroom, which is exactly why it is useful and exactly why it is not a
+#               derivation.
+#   The two can both be right about the same word and still not converge, because neither is
+#   about the other's subject. A Whitney §-number cannot overturn a derivation; a sūtra
+#   cannot settle a frequency question. The 02-12-2026 pass erred not by citing Whitney but
+#   by using a Whitney §-number AS IF it were a derivation — see HB-244's `note`.
+#
+# SOURCE-CONFLICT TIE-BREAK (D-B, CONFIRMED by MG 12-07-2026; reframed 02-12-2026): the
+#   witnesses are not on one ladder. Each is authority INSIDE its own question — Pāṇini for
+#   *derivability* (what the grammar generates), DCS for *attestation* (what the corpus
+#   holds), Whitney for *usage distribution* (what is common, what is rare), Talmud for
+#   *root-morphoclass*. When two appear to disagree, first ask whether they are answering the
+#   same question; if they are not, record BOTH answers side by side and never pick — the
+#   entry gains from carrying the tension, not from resolving it.
 #
 # verdict_fact:     TRUE | OVERSTATED | FALSE | UNTESTABLE | PENDING (harvested, not yet verified)
 # verdict_pedagogy: JUSTIFIED | MISLEADING | RARE-AS-CENTRAL | FREQUENCY-HIDDEN | ORDER-QUESTIONABLE
@@ -256,10 +278,10 @@ entries:
       objectivus и partitivus).
     kind: universality
     falsifiable_as: "do all genitive uses reduce to possession-type relations"
-    sources: [whitney, dcs]
+    sources: [panini, whitney, dcs]
     verdict_fact: OVERSTATED
-    number: "the adnominal-possessive account covers the majority, but standard non-possessive genitives exist: genitive with verbs, genitive absolute, genitive of time; DCS case tokens: Gen = 1,050,398 (sg 725,761 / pl 300,296), the 3rd most frequent case"
-    ref: "Whitney §§294-300 (esp. §300b genitive absolute); DCS tense_case_data.json cases"
+    number: "the adnominal-possessive account covers the majority, but standard non-possessive genitives exist: genitive with verbs, genitive absolute, genitive of time. In Pāṇini the genitive is not defined by 'possession' at all — 2.3.50 (ṣaṣṭhī śeṣe) assigns it residually, as the case left over once the kāraka roles (1.4.23ff) have claimed the others, which is precisely why a possessive gloss cannot cover the class. DCS case tokens: Gen = 1,050,398 (sg 725,761 / pl 300,296), the 3rd most frequent case"
+    ref: "Pāṇini 1.4.23 · 2.3.50 (ṣaṣṭhī śeṣe — residual genitive, not a possessive rule); Whitney §§294-300 (esp. §300b genitive absolute); DCS tense_case_data.json cases"
     verdict_pedagogy: JUSTIFIED
     note: >-
       'Всякого рода принадлежность' is a serviceable Урок-III approximation, but the quantifier
@@ -292,10 +314,10 @@ entries:
       Предлог ā «до, вплоть до, начиная от» согласуется с Acc. или Abl.
     kind: rule
     falsifiable_as: "does adpositional ā govern the accusative in addition to the ablative"
-    sources: [whitney]
+    sources: [panini, whitney]
     verdict_fact: OVERSTATED
-    number: "Whitney gives ā ('hither from; all the way to') with the ABLATIVE only (ā samudrāt); accusative government of ā is not the classical norm"
-    ref: "Whitney §1128"
+    number: "āṅ is a karmapravacanīya (P. 1.4.89) whose case-rule gives the ABLATIVE (ā samudrāt); the Aṣṭādhyāyī licenses no accusative ā. Whitney §1128 agrees, but as a usage witness, not as the norm"
+    ref: "Pāṇini 1.4.88 · 1.4.89 · 1.4.90 (karmapravacanīya; case assignment); Whitney §1128 (usage distribution — parallel, not a check)"
     verdict_pedagogy: MISLEADING
     mg_footnote: >-
       Оговорка: у Уитни (§ 1128) предлог ā «до, вплоть до, начиная от» дан только с аблативом
@@ -305,14 +327,18 @@ entries:
     note: >-
       The ablative half is standard; the accusative half lacks support in the reference
       grammar. Possibly an editorial slip of the Russian edition (cf. German prepositional
-      habits) — worth an errata check against the 1923 print. Flagged per the D-B rule: Whitney
-      is the systemic authority here. Closes the @WAITING GTD row (viza card HB-10, «сверить
+      habits) — worth an errata check against the 1923 print. The frame that settles it is
+      Pāṇini's, not Whitney's: āṅ is a karmapravacanīya (1.4.89) and the karmapravacanīya
+      case-rules give it the ablative; nothing in the Aṣṭādhyāyī licenses an accusative ā.
+      Whitney §1128 is a distributional witness that happens to agree — it is not the reason
+      the accusative half fails. Closes the @WAITING GTD row (viza card HB-10, «сверить
       с данными Шерцля» — MG supplied index_Shertsl_Byuler_dopoln_180721.xlsx 17-07-2026):
       the «структура» sheet's Ablative-preposition list («Abl. в соединении с предлогами и
       наречиями», pp. 216-221) names ā among the adpositions taking the ablative
       (bṛhataḥ parvatād ā «with a high mountain, all the way»); ā appears in NO
       accusative-governing list anywhere in the sheet. Independent 19th-century corroboration
-      of Whitney §1128: two sources, zero accusative attestation for adpositional ā.
+      of Whitney §1128 — usage-side only: two sources, zero accusative attestation for
+      adpositional ā.
 
       A65-ЗАМЕТКА АВТОРА (лист sanskritgrammar-a65-verdict-validation-disagreements_16.07.26;
       исполнено H1049 + H1205): сноска-оговорка про Уитни § 1128 дана в отчете (сноска
@@ -833,10 +859,10 @@ entries:
       к part. perf. pass. Это причастие также часто заменяет verbum finitum.
     kind: rule
     falsifiable_as: "-tavat = ppp + vat; how frequent is its finite use really"
-    sources: [dcs, whitney]
+    sources: [panini, dcs, whitney]
     verdict_fact: TRUE
-    number: "formation systemic (kṛtavat, dattavat); DCS-2021 frequency: Past Active Participle 2,350 tokens vs PPP 233,080 — the active construction is ~100x rarer than its passive twin"
-    ref: "Whitney §§959-960; DCS timws.csv code 20 via verify_claims_dcs.py"
+    number: "formation systemic (kṛtavat, dattavat): 3.2.102 (niṣṭhā) makes the kta participle a kṛt form, and 3.2.94ff supply the vat-suffix (kvanip) that attaches to it — hence -tavat. DCS-2021 frequency: Past Active Participle 2,350 tokens vs PPP 233,080 — the active construction is ~100x rarer than its passive twin"
+    ref: "Pāṇini 3.2.94 · 3.2.102 (kta + vat = -tavat; derivability); DCS timws.csv code 20 via verify_claims_dcs.py (usage distribution); Whitney §§959-960 (usage distribution — parallel)"
     verdict_pedagogy: FREQUENCY-HIDDEN
     mg_footnote: >-
       Частотность по DCS-2021: активное причастие на -tavat — 2 350 словоупотреблений против
@@ -1222,10 +1248,10 @@ entries:
       Второй аорист образуется также как impf. VII кл., имеет P. и Ā.
     kind: rule
     falsifiable_as: "does the a-aorist conjugate like a class VII imperfect"
-    sources: [whitney]
+    sources: [panini, whitney]
     verdict_fact: FALSE
-    number: "the a-aorist is THEMATIC — it conjugates like a class VI imperfect (asicam, asicaḥ, asicat...), which is exactly the paradigm Bühler prints beside the rule; a class VII imperfect is athematic nasal-infixing (aruṇadham) and matches nothing in the paradigm shown"
-    ref: "Whitney §§846-847; Bühler's own paradigm at Урок XLV"
+    number: "the a-aorist is THEMATIC — it conjugates like a class VI imperfect (asicam, asicaḥ, asicat...), which is exactly the paradigm Bühler prints beside the rule; a class VII imperfect is athematic nasal-infixing (aruṇadham) and matches nothing in the paradigm shown. Derivationally: 3.1.43 (cli in luṅ) leaves aṅ as the default replacement, and aṅ is an ārdhadhātuka śap-type suffix carrying the thematic vowels, so the endings of 3.4.78 attach to a thematic stem — the same shape as the class-VI present"
+    ref: "Pāṇini 3.1.43 · 3.1.52 · 3.4.78 (aṅ = thematic a-aorist; derivability); Whitney §§846-847 (usage distribution — parallel, not a check); Bühler's own paradigm at Урок XLV"
     verdict_pedagogy: MISLEADING
     note: >-
       Almost certainly a misprint (VII for VI) inherited from the 1923 print or its German
@@ -2337,11 +2363,11 @@ entries:
       Существ. м. и ж. р. на ā, ī и ū, последним слогом которых является неизмененный глагольный корень, принимают те же окончания, что и nau. Те из них, которые оканчиваются на ā, теряют гласный перед гласными окончаниями, за искл. N. sing. pl. и Асc. pl.
     kind: allomorphy
     falsifiable_as: "Root-noun compounds in -ā (viśvapā type) drop ā before vowel endings except N.sg/pl and Acc.pl (viśvapaḥ acc.pl.)"
-    sources: [whitney]
+    sources: [panini, whitney]
     verdict_fact: FALSE
     number: >-
-      systemic: the paradigm printed immediately below (mdx 2230) contradicts the stated exception list — Acc.sg. viśvapām retains ā before the vowel ending -am (not listed), while Acc.pl. viśvapaḥ loses it (yet is listed as an exception)
-    ref: "Whitney 1889 (root-stems in ā: ā retained in the strong cases)"
+      systemic: the paradigm printed immediately below (mdx 2230) contradicts the stated exception list — Acc.sg. viśvapām retains ā before the vowel ending -am (not listed), while Acc.pl. viśvapaḥ loses it (yet is listed as an exception). Derivationally the retention set is exactly the sarvanāmasthāna endings (N.sg/du/pl, Acc.sg/du): 6.4.8 (sarvanāmasthāne cāsaṃbuddhau) is what lengthens the stem before those endings, and it does not apply before -am in the accusative plural
+    ref: "Pāṇini 1.1.43 · 6.4.8 (sarvanāmasthāna = the retention set; derivability); Whitney 1889 (usage distribution — parallel, not a check)"
     verdict_pedagogy: MISLEADING
     note: >-
       Errata (HB-60 precedent): 'за искл. N. sing. pl. и Асc. pl.' should read '... и Асc. sing.' — retention holds exactly in the strong cases (sarvanāmasthāna: N.sg/du/pl, Acc.sg/du). The loss rule itself is sound; the printed exception list is the defect, contradicted by the book's own table.
@@ -2472,11 +2498,11 @@ entries:
       Конечные краткие или долгие i, u и ṛ повышаются в vṛddhi, напр. nī, nāyayati; śru, śrāvayati; bhū, bhāvayati; kṛ, kārayati.
     kind: allomorphy
     falsifiable_as: "Root-final i/u/ṛ (short or long) take vṛddhi in causatives (nāyayati, śrāvayati, kārayati)"
-    sources: [whitney]
+    sources: [panini, whitney]
     verdict_fact: OVERSTATED
     number: >-
-      systemic counter-class: labial-preceded final ṝ gives ūr, not vṛddhi — pṝ forms the high-frequency pūrayati (the same ūr rule as OCH-14); nī/śru/bhū/kṛ/tṝ do take vṛddhi as stated
-    ref: "Whitney 1889 (causative stem); cf. OCH-14"
+      systemic counter-class: labial-preceded final ṝ gives ūr, not vṛddhi — pṝ forms the high-frequency pūrayati (the same ūr rule as OCH-14); nī/śru/bhū/kṛ/tṝ do take vṛddhi as stated. Derivationally the stated cases are 3.1.26 (hetumati ca → ṇic) followed by 7.2.115 (aco ñṇiti: vṛddhi of a final vowel before a ṇit suffix, ṇic being ñit); the pṝ exception is a separate ūr-replacement, not a defect in the vṛddhi rule — which is why the claim is OVERSTATED (a stated universal) rather than FALSE
+    ref: "Pāṇini 3.1.26 · 7.2.115 (ṇic + vṛddhi of the final vowel; derivability); Whitney 1889 (usage distribution — parallel, not a check); cf. OCH-14"
     verdict_pedagogy: JUSTIFIED
     note: >-
       The rule covers the overwhelming majority of final-vowel roots; pūrayati is the standing exception Bühler does not flag. The i-final p-takers (jāpayati, adhyāpayati) are already carved out by his own paya-clause, so they do not count against him.
@@ -4011,22 +4037,6 @@ entries:
       Частотность по DCS-2021: среди герундивных типов -ya — 1046 различных форм, -tavya — 523, -anīya — 230.
     note: >-
       Form rules are exceptionless as stated. The necessity-semantics of śravya vs. śrāvya is the grammarians' yat/ṇyat gloss; verifying that semantic split in usage would need semantic tagging, but the formal doublet itself is real.
-
-  - id: HB-244
-    loc: "Урок XXX / mdx line 4265"
-    claim_ru: >-
-      i, u, ḷ стоящие на предпоследнем месте изменяются в guṇa, между тем как ṛ при тех же условиях остается без изменения, напр. vid — vedya; budh — bodhya; tṛd разрушать — tṛdya. a, стоящий на предпоследнем месте, изменяется в vṛddhi, за исключением корней, оканчивающихся на губной и jan, yat, śak, sah, напр. vac — vācya, labh — labhya, śak — śakya.
-    kind: allomorphy
-    falsifiable_as: "In ya-gerundives penultimate i/u take guṇa (vedya, bodhya), ṛ stays (tṛdya), penultimate a takes vṛddhi (vācya) except labial-final roots and jan/yat/śak/sah (labhya, śakya) — attested gerundives confirm"
-    sources: [whitney]
-    verdict_fact: TRUE
-    number: >-
-      systemic: mirrors the Paninian yat/ṇyat/kyap distribution — kyap without guṇa for ṛ-penultimate roots (Pāṇini 3.1.110), yat for labial-final a-penultimate roots (labhya, śapya) and śak (śakya), ṇyat with vṛddhi elsewhere (vācya)
-    ref: "Whitney 1889 (ya-gerundive vowel treatment); Pāṇini 3.1.98-110"
-    verdict_pedagogy: JUSTIFIED
-    note: >-
-      Bühler compresses three Paninian suffix classes into one surface rule; the exception list (labials + jan/yat/śak/sah) is the traditional one and every cited form is standard.
-
   - id: HB-245
     loc: "Урок XXX / mdx line 4267"
     claim_ru: >-
@@ -4041,6 +4051,108 @@ entries:
     verdict_pedagogy: JUSTIFIED
     note: >-
       Both example forms (sekya, aṅgya) and all seven exception forms are the attested standard gerundives.
+
+  # ── Урок XXX, проход 02-12-2026: спорные УТВЕРЖДЕНИЯ (не опечатки) ────────────
+  #    Отдельный список, подпункт эрраты: errata.yml правит формы, эти записи
+  #    оценивают правила. У HB-244 verdict_fact понижен TRUE → OVERSTATED: сам
+  #    перечень предпоследних гласных в книге назван неверно (ḷ в него не входит),
+  #    хотя примеры ниже верны. Остальные — новые записи, не пере-прогон.
+
+  - id: HB-244
+    loc: "Урок XXX / mdx line 4265"
+    claim_ru: >-
+      i, u, ḷ стоящие на предпоследнем месте изменяются в guṇa, между тем как ṛ при тех же условиях остается без изменения, напр. vid — vedya; budh — bodhya; tṛd разрушать — tṛdya. a, стоящий на предпоследнем месте, изменяется в vṛddhi, за исключением корней, оканчивающихся на губной и jan, yat, śak, sah, напр. vac — vācya, labh — labhya, śak — śakya.
+    kind: allomorphy
+    falsifiable_as: "In ya-gerundives penultimate i/u take guṇa (vedya, bodhya), ṛ stays (tṛdya), penultimate a takes vṛddhi (vācya) except labial-final roots and jan/yat/śak/sah (labhya, śakya) — attested gerundives confirm"
+    sources: [panini, whitney]
+    verdict_fact: OVERSTATED
+    number: >-
+      measured against the sūtras Bühler is actually teaching, the a-rule and every cited form are right and the ṛ-rule is right; the i/u/ḷ clause is stated too strongly. Pāṇini splits the gerundive three ways — 3.1.97 (aco yat, after any vowel-final root), 3.1.110 (ṛdupādhāc cākḷpicṛteḥ, kyap after a root with ṛ as upadhā, except kḷp, cṛt), 3.1.124 (ṛhalor ṇyat, ṇyat after ṛ-final and consonant-final roots) — and strengthening then comes from 7.2.116 (ata upadhāyāḥ, vṛddhi of a penultimate a in a ṇit kṛt) versus 7.3.86 (pugantalaghūpadhasya ca, guṇa of a light penultimate). So the penultimate vowels do NOT behave alike: a → vṛddhi under ṇit (vācya, pākya), i/u → guṇa only where the suffix is ṇit and the vowel is light (bodhya, vedya) but stay elsewhere (guhya, duhya, śiṣya, itya, dṛtya, śasya — all listed under 3.1.109/110 in the PWG sūtra index), and ḷ is not a penultimate class of its own: kḷp is expressly carved out of 3.1.110 and takes yat, giving kalpya with NO strengthening (P.3.1.110; kalpya is cited in PWG under that sūtra)
+    ref: "Pāṇini 3.1.97 · 3.1.110 · 3.1.124 · 7.2.116 · 7.3.86 (derivability); Whitney §963b.4 (usage distribution — a different question, not a check on the above)"
+    verdict_pedagogy: MISLEADING
+    note: >-
+      Проход 02-12-2026, пересмотр HB-244; пере-сверка 02-12-2026 по Аштадхьяи
+      (data/panini_sutra_graph) и по цитатам слов в PWG (data/pwg_panini_crosswalk).
+      Здесь важно, ЧТО именно было не так в первом проходе. Не то, что цитировали
+      Уитни, — Уитни цитировать полезно, он отвечает на другой вопрос. Не так было
+      то, что §-номером Уитни оценивали ВЫВОДИМОСТЬ: «у Уитни i и u остаются или
+      получают guṇa» — это описание употребления, и оно не может подтвердить или
+      опровергнуть правило, которое решает, какая форма порождается. Ступени
+      предпоследнего гласного — вопрос панинийский (7.2.116 против 7.3.86 при
+      ṇit/лёгком слоге), частота guhya рядом с bodhya — вопрос уитниевский; оба
+      верны и не встречаются.
+      По существу: Бюлер сжимает три панинийских класса суффиксов (3.1.97 yat ·
+      3.1.110 kyap · 3.1.124 ṇyat) в одно поверхностное правило; список исключений
+      (губные + jan/yat/śak/sah) — традиционный, и каждая приведённая форма
+      стандартна. Не выдерживает проверки замкнутый список предпоследних гласных:
+      i и u получают guṇa только при ṇit-суффиксе и лёгком слоге, а иначе остаются
+      (guhya, duhya, śiṣya), и ḷ в списке нет вовсе, хотя kḷp — как раз тот корень,
+      ради которого 3.1.110 делает оговорку: он берёт yat и даёт kalpya без подъёма.
+      Формы верны; объём правила — нет. И заметь: то, что guhya и duhya часты
+      (Уитни), а правило предсказывает их лишь как остаточный случай, — не
+      противоречие, а ровно тот сигнал, что Бюлер описывает исключение как норму.
+
+  - id: HB-404
+    loc: "Урок XXX / mdx line 4269"
+    claim_ru: >-
+      Неправильны между прочим ... śaṅs — śasya или śaṅsya
+    kind: allomorphy
+    falsifiable_as: "If śaṃsya is a regular gerundive, then 'śasya' cannot be one of the irregulars the book flags — the regular formation must be śaṃsya, with śasya a sanctioned variant or a separate lexeme"
+    sources: [panini, whitney]
+    verdict_fact: PENDING
+    number: >-
+      the Pāṇinian picture is unambiguous, the text's is not: BOTH śasya and śaṃsya are licit, but under different sūtras and from different roots. 3.1.109 (etistuśāsvṛdṛjuṣaḥ kyap) gives kyap after √śas — hence śasya, the form Bühler prints; śaṃsya is a regular yat/ṇyat formation of √śaṃs (3.1.97/3.1.124) and PWG's sūtra index cites śaṃsya under 3.1.109 as well. So the pair is not "regular vs irregular" but two roots that the 1923 line has collapsed into one; which root Bühler meant is not decidable from the text alone
+    ref: "Pāṇini 3.1.97 · 3.1.109 · 3.1.124; PWG sūtra index cites śasya, śaṃsya under P.3.1.109"
+    verdict_pedagogy: MISLEADING
+    note: >-
+      Two defects sit on one line: the spelling śaṅs (for śaṃs, see errata) and the
+      classification — śasya is the kyap-gerundive of √śas, not an irregular form of
+      √śaṃs, so listing it under śaṃs fuses two roots that Pāṇini keeps apart
+      (3.1.109 lists them side by side, which is exactly why the confusion is easy).
+      Left PENDING rather than FALSE because the defect is in the label, and a DCS
+      count of śasya/śaṃsya by root is what would settle whether the book meant one
+      root or two — this pass did not run it.
+
+  - id: HB-405
+    loc: "Урок XXX / mdx line 4269"
+    claim_ru: >-
+      Неправильны между прочим i идти — itya; kṛ также kṛtya; khan — khāya; dṛ чтить — dṛtya; bhṛ — bhṛtya
+    kind: allomorphy
+    falsifiable_as: "Every member of the 'irregular' list must be an attested gerundive of the root named; dṛtya is unattested and no root dṛ 'honour' exists, so at least one member is a wrong lexeme rather than an irregular form"
+    sources: [panini, whitney]
+    verdict_fact: FALSE
+    number: >-
+      dṛtya is not derivable from any root under the Aṣṭādhyāyī, and the root it is attributed to does not exist: the Sanskrit root is √dṛś 'see' (gerundive dṛśya by 3.1.124, ṛ-final → ṇyat with vṛddhi, exactly as kṛ → kārya on the previous line), and no √dṛ 'honour' is listed in the Dhātupāṭha appendix in this repo (which does list √dṛś IV 'see', 14 866 occurrences). dṛtya itself is attested only as a kyap-form under 3.1.109 (PWG cites it there) — i.e. the FORM exists, the LEXEME the book assigns to it does not
+    ref: "Pāṇini 3.1.109 · 3.1.124; PWG sūtra index cites dṛtya under P.3.1.109; Dhātupāṭha √dṛś"
+    verdict_pedagogy: MISLEADING
+    note: >-
+      Errata has this as a `lemma` row (dṛ чтить — dṛtya → dṛś — dṛśya). Registered
+      here as well because the defect is in the *classification* (a non-existent root
+      presented as an irregular member), not only in a spelling — the two registers
+      answer different questions and both need the row. Note the shape of the error:
+      the form dṛtya is real, so the book's list is not a fabrication; what is wrong
+      is the lexeme behind it, which is why this is a lemma-class row and not a print
+      typo.
+
+  - id: HB-406
+    loc: "Урок XXX / mdx line 4263"
+    claim_ru: >-
+      ... но gūhanīya, mārjanīya
+    kind: allomorphy
+    falsifiable_as: "If -anīya takes ṇ after r (Pāṇini 3.1.96), then mārjanīya is the REGULAR form and not an exception — the book's framing of its own two counter-examples would be wrong"
+    sources: [panini, whitney]
+    verdict_fact: UNTESTABLE
+    number: >-
+      the sūtras decide the forms, not the label: anīya comes from 3.1.96 (tavyattavyānīyar) with no ṇ of its own, and ṇ enters only through the general retroflexion rule 8.4.1 (raṣābhyāṃ no ṇaḥ samānapade) when the word contains r/ṣ in the same pada. gūh has neither → gūhanīya is correct unconditionally; mṛj contains r → mārjaṇīya is correct, and 8.4.34 (na bhābhūpūkamigamipyāyīvepām) does not exempt it (that list covers bhū/pū/kami/gami/pyāyi/vep, which is why śrāvaṇīya has ṇ and bhāvanīya does not). So both forms are right and the book's 'но' is what fails: mārjanīya is not an exception, it is the regular form
+    ref: "Pāṇini 3.1.96 · 8.4.1 · 8.4.34 (derivability); Whitney §965 (usage distribution — parallel evidence, not a check)"
+    verdict_pedagogy: ORDER-QUESTIONABLE
+    note: >-
+      Raised as a question, not a verdict, because the label is an editorial choice and
+      not a form: the two words are spelled correctly either way. What the Pāṇinian rule
+      shows is that calling mārjanīya an exception is backwards — the ṇ is exactly what
+      8.4.1 predicts. Errata carries the same point as a `possible`-confidence lemma row;
+      a printed copy of the 1923 edition would settle whether Bühler's own 'но' means
+      "these two resist the guṇa" (defensible) or "these two are irregular" (not).
 
   - id: HB-246
     loc: "Урок XXXI / mdx line 4457"
@@ -5948,11 +6060,11 @@ entries:
       Начинающиеся с гласного корни удваивают конечный гласный, если они оканчиваются на один согласный или на группу, начинающуюся с r или n. При других сочетаниях удваивается большей частью первый согласный. Между согласными основы и удвоения вставляется i, очень редко a
     kind: allomorphy
     falsifiable_as: "Vowel-initial roots reduplicate the final consonant (asisat, arjijat) with inserted i, 'very rarely' a (artathat) (Whitney 865)"
-    sources: [whitney]
+    sources: [panini, whitney]
     verdict_fact: FALSE
     number: >-
-      systemic: the printed «удваивают конечный гласный» contradicts every adjacent example — āśayati→āśiśat, arjayati→arjijat, īkṣayati→aicikṣat all double a CONSONANT
-    ref: "Whitney 1889 (reduplication of vowel-initial causative aorists, §865 territory)"
+      systemic: the printed «удваивают конечный гласный» contradicts every adjacent example — āśayati→āśiśat, arjayati→arjijat, īkṣayati→aicikṣat all double a CONSONANT. Derivationally: reduplication doubles the first SYLLABLE (6.1.1 ekāco dve prathamasya) and what is copied is that syllable's consonant frame, not a final vowel — a vowel-initial root has no initial consonant to copy as a vowel; the lengthened initial (āśiśat from aś) is the vṛddhi of the causative stem, not a copied vowel
+    ref: "Pāṇini 6.1.1 · 6.1.4 (first syllable doubled; pūrvo 'bhyāsaḥ — the copy, not a vowel); Whitney 1889 (usage distribution — parallel, not a check)"
     verdict_pedagogy: MISLEADING
     note: >-
       HB-60-style errata: read «согласный» for «гласный» (either a 1923 printing error or a digitization error — the scan should be checked). With that correction the rule (final consonant doubled after a single consonant or an r/n-initial cluster, otherwise usually the first consonant, with inserted i, very rarely a: ārtathat) is sound Whitney §865 doctrine.
