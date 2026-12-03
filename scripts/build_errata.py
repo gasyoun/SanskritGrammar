@@ -40,6 +40,7 @@ Usage:
 
 import sys
 import re
+import json
 import difflib
 import datetime
 import hashlib
@@ -73,9 +74,47 @@ DEFAULT_TIER = "erratum"
 # column exists so they can be filtered apart when the distinction matters
 # (e.g. when reconciling against a physical copy: a `digitization` row says
 # nothing about what the 1998 print shows).
-KINDS = ("print", "digitization")
+KINDS = ("print", "digitization", "lemma")
 DEFAULT_KIND = "print"
 CHECKSUM_LEN = 12
+
+# `confidence` says how sure we are that this is a defect at all, not how sure we
+# are of the fix. The 1923/2008 text has no second witness in the repo, so most
+# rows rest on the book's own sandhi and on parallel pairs printed beside them —
+# that is strong but not the same as an outside edition. Ordered highest first.
+CONFIDENCES = ("certain", "probable", "possible")
+DEFAULT_CONFIDENCE = "certain"
+CONFIDENCE_LABEL = {"certain": "● certain", "probable": "◐ probable",
+                    "possible": "○ possible"}
+# `evidence` — where the correction is argued from, so a reader can re-check it
+# instead of trusting the row. Free text; rendered as a second line under the row.
+#
+# `panini` comes first — NOT because it beats `whitney`, but because the two answer
+# questions that never meet, and the order records which one a row is answering.
+#
+#   panini  — GENERATIVE: is this form derivable, and by which sūtra? (what the
+#             grammar licenses). Bühler teaches this, so it is the frame a Bühler
+#             row is argued in.
+#   whitney — DISTRIBUTIONAL: how often is the licensed form actually used, and is
+#             it the one learners meet? (what the corpus shows).
+#
+# Both can be right about the same word and still not agree, because they are not
+# about the same thing: Pāṇini's system is a generative description (anuvṛtti,
+# adhikāra, paribhāṣā — the sūtra order IS the argument), Whitney's is a
+# distributional one organised for the classroom. A Whitney §-number can never
+# overturn a derivation (it is not about derivation), and a sūtra can never settle
+# a frequency question (it is not about frequency). Rank them and you lose whichever
+# you ranked second.
+EVIDENCE_ORDER = ("panini", "inner-sandhi", "parallel-forms", "whitney", "konspekt",
+                  "kochergina", "dhatu", "dict", "manual")
+
+# Which claim verdicts count as "disputed" — the shared definition of the
+# `## Disputed assertions` section in CLAIMS_VERIFIED.md. Duplicated in
+# scripts/build_claims.py (same tuples); tests/test_build_errata.py asserts the
+# two agree so the errata pointer can never drift from the section it points at.
+DISPUTED_FACT_VERDICTS = ("OVERSTATED", "FALSE", "UNTESTABLE")
+DISPUTED_PEDAGOGY_VERDICTS = ("MISLEADING", "RARE-AS-CENTRAL", "FREQUENCY-HIDDEN",
+                              "ORDER-QUESTIONABLE")
 
 
 def ddmmyyyy(d: datetime.date) -> str:
@@ -83,11 +122,36 @@ def ddmmyyyy(d: datetime.date) -> str:
 
 
 def line_sort_key(line: str):
-    """Sort key for a Russian line-ref like '8 сн.' / '13 св.' / '14, 12 сн.'."""
+    """Sort key for a Russian line-ref like '8 сн.' / '13 св.' / '14, 12 сн.'.
+
+    Base shape is (top, n): `св.` (from top) sorts before `сн.` (from bottom),
+    then by the first number — that is the whole contract for ordinary rows.
+
+    A per-lesson locator ('Урок XXX / mdx line 4207') is a *different kind* of
+    row and must not interleave with those, so it is keyed on lesson-then-line.
+    Both key shapes start with an int, so the first element doubles as the kind
+    discriminator (lesson rows get 0, page rows 1) and Python's tuple comparison
+    never needs to compare an int with a string.
+    """
+    m = re.match(r"\s*Урок\s+([IVXL]+)\b", line or "")
+    if m:
+        nums = re.findall(r"\d+", line or "")
+        return (0, romanish(m.group(1)), int(nums[0]) if nums else 0)
     nums = re.findall(r"\d+", line or "")
     n = int(nums[0]) if nums else 0
     top = 0 if "св" in (line or "") else 1  # from-top (св.) before from-bottom (сн.)
     return (top, n)
+
+
+def romanish(s: str) -> int:
+    """Value of a Roman numeral string — enough for I..XLVIII (book lessons)."""
+    vals = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+    total, prev = 0, 0
+    for ch in reversed(s.upper()):
+        v = vals.get(ch, 0)
+        total += -v if v < prev else v
+        prev = max(prev, v)
+    return total
 
 
 def dedup_key(e: dict):
@@ -131,6 +195,43 @@ def book_slug_year(book_dir: str):
     return slug, year
 
 
+SUTRA_GRAPH = ROOT / "data" / "panini_sutra_graph" / "graph.json"
+_SUTRA_RE = re.compile(r"(?<![\d.])(?:P\.)?([1-8])\.([1-4])\.(\d{1,3})(?![\d.])")
+
+
+def _sutra_index():
+    """{ref: devanagari} for the Aṣṭādhyāyī, or {} if the graph isn't checked out.
+
+    Used only to validate citations: a row that argues from `panini` and names a
+    sūtra must name one that exists. Missing data is not an error (the graph is a
+    large generated artefact), but a WRONG number is — the 02-12-2026 pass cited
+    3.2.187 for `kt` when that sūtra is ñītaḥ ktaḥ, and 3.1.96 twice for two
+    different rules, purely because nothing checked the numbers.
+    """
+    if not SUTRA_GRAPH.exists():
+        return {}
+    data = json.loads(SUTRA_GRAPH.read_text(encoding="utf-8"))
+    return {n["ref"]: n.get("s", "") for n in data.get("nodes", [])}
+
+
+def validate_sutra_citations(entries: list, book_dir: str, index: dict):
+    """Fail the build when an evidence line cites a sūtra that does not exist."""
+    if not index:
+        return 0
+    checked = 0
+    for e in entries:
+        for ev in e.get("evidence") or []:
+            for m in _SUTRA_RE.finditer(ev):
+                ref = f"{m.group(1)}.{m.group(2)}.{m.group(3)}"
+                checked += 1
+                if ref not in index:
+                    sys.exit(
+                        f"{book_dir}: SUTRA-FAIL — {ref} cited in the evidence of "
+                        f"page {e.get('page')}, line {e.get('line')!r} does not exist "
+                        f"in the Aṣṭādhyāyī ({SUTRA_GRAPH.relative_to(ROOT)})")
+    return checked
+
+
 def assign_tiers(entries: list, book_dir: str):
     """Assign each entry its ACL-style `tier`, `id`, `date`, `checksum`.
 
@@ -155,6 +256,12 @@ def assign_tiers(entries: list, book_dir: str):
         if e["kind"] not in KINDS:
             sys.exit(f"{book_dir}: unknown kind {e['kind']!r} (page {e.get('page')}, "
                       f"line {e.get('line')!r}) — must be one of {KINDS}")
+        e["confidence"] = e.get("confidence") or DEFAULT_CONFIDENCE
+        if e["confidence"] not in CONFIDENCES:
+            sys.exit(f"{book_dir}: unknown confidence {e['confidence']!r} "
+                      f"(page {e.get('page')}, line {e.get('line')!r}) — "
+                      f"must be one of {CONFIDENCES}")
+        e["evidence"] = e.get("evidence") or []
         e["date"] = e.get("date_added", "")
         e["checksum"] = checksum(e)
         if e["tier"] == "retraction" and not e.get("reason"):
@@ -217,6 +324,8 @@ def load_book(yml: Path):
                 "note": e.get("note"),
                 "tier": e.get("tier") or DEFAULT_TIER,
                 "kind": e.get("kind") or DEFAULT_KIND,
+                "confidence": e.get("confidence") or DEFAULT_CONFIDENCE,
+                "evidence": as_list(e.get("evidence")),
                 "locus": e.get("locus"),
                 "revises": e.get("revises"),
                 "reason": e.get("reason"),
@@ -270,7 +379,8 @@ def md_cell(s: str) -> str:
 
 
 TIER_LABEL = {"erratum": "erratum", "revision": "↻ revision", "retraction": "🚫 retraction"}
-KIND_LABEL = {"print": "print", "digitization": "⚙ digitization"}
+KIND_LABEL = {"print": "print", "digitization": "⚙ digitization",
+              "lemma": "🔤 lemma"}
 
 
 def render_book(work, entries, versions, book_dir):
@@ -281,6 +391,30 @@ def render_book(work, entries, versions, book_dir):
     kind_counts = {k: sum(1 for e in entries if (e.get("kind") or DEFAULT_KIND) == k)
                    for k in KINDS}
     kinds_present = [k for k in KINDS if kind_counts[k]]
+    conf_counts = {c: sum(1 for e in entries
+                          if (e.get("confidence") or DEFAULT_CONFIDENCE) == c)
+                   for c in CONFIDENCES}
+    conf_summary = " · ".join(f"{CONFIDENCE_LABEL[c]} {conf_counts[c]}"
+                              for c in CONFIDENCES if conf_counts[c])
+    # Pointer to the disputed-assertions subsection of CLAIMS_VERIFIED.md, counted
+    # from claims.yml so the link says how many rows it leads to (and disappears
+    # when there are none).
+    claims_link = ""
+    claims_yml = ROOT / book_dir / "claims.yml"
+    if claims_yml.exists():
+        try:
+            cdata = yaml.safe_load(claims_yml.read_text(encoding="utf-8")) or {}
+            # Same predicate as build_claims.render_disputed — keep the two in
+            # lockstep or this pointer undercounts (it missed UNTESTABLE and two
+            # pedagogy flags before 02-12-2026).
+            disputed = sum(1 for c in (cdata.get("entries") or [])
+                           if str(c.get("verdict_fact")).upper()
+                           in DISPUTED_FACT_VERDICTS
+                           or c.get("verdict_pedagogy") in DISPUTED_PEDAGOGY_VERDICTS)
+            if disputed:
+                claims_link = f" — {disputed} rows there"
+        except Exception:  # a malformed claims.yml must not break the errata build
+            claims_link = ""
     header = [
         f"# Errata — {work}",
         "",
@@ -314,7 +448,21 @@ def render_book(work, entries, versions, book_dir):
         f"_Generated: {ddmmyyyy(TODAY)} · {n} errata "
         f"({openc} open · {fixed} fixed in the digital edition) · tiers: "
         f"{', '.join(TIER_LABEL[t] for t in tiers_present)} · kinds: "
-        f"{', '.join(f'{KIND_LABEL[k]} {kind_counts[k]}' for k in kinds_present)}_",
+        f"{', '.join(f'{KIND_LABEL[k]} {kind_counts[k]}' for k in kinds_present)} · "
+        f"confidence: {conf_summary}_",
+        "",
+        "**Confidence** is a separate axis from kind: it says how sure we are that the "
+        "passage is *defective at all* — **● certain** (the book's own rule or an adjacent "
+        "example contradicts it), **◐ probable** (the form is unattested and the parallel "
+        "case is attested, but no second witness of this passage exists), **○ possible** "
+        "(a competing reading is equally admissible). Every row below carries its "
+        "**evidence** line, so a reader can re-check the argument instead of trusting it.",
+        "",
+        f"**Disputed assertions** — places where a *rule* rather than a form is wrong — are "
+        f"not rows here: they live in [`claims.yml`](claims.yml) and are listed under "
+        f"*Disputed assertions* in [`CLAIMS_VERIFIED.md`](CLAIMS_VERIFIED.md)"
+        f"{claims_link}. A form-level typo and a mis-stated rule need different "
+        f"evidence and different repair, so they are kept in separate registers.",
         "",
         "**Kind** separates two things that must not be conflated: a **print** row "
         "corrects the printed edition, a **⚙ digitization** row corrects our own "
@@ -330,8 +478,8 @@ def render_book(work, entries, versions, book_dir):
         "— **erratum** (note alongside), **revision** (replacement, id gains `.v2`), "
         "**retraction** (withdrawn, never deleted).",
         "",
-        "| # | ID | Tier | Kind | Page | Line / locus | Read | Instead of | Found by | Added | Checksum | Status |",
-        "|--:|--|--|--|--:|--|--|--|--|--|--|--|",
+        "| # | ID | Tier | Kind | Confidence | Page | Line / locus | Read | Instead of | Found by | Added | Checksum | Status |",
+        "|--:|--|--|--|--|--:|--|--|--|--|--|--|--|",
     ]
     for i, e in enumerate(entries, 1):
         fx = e.get("fixed_in")
@@ -351,16 +499,20 @@ def render_book(work, entries, versions, book_dir):
         # (file + line, docx paraId) instead, shown in the same column
         line_cell = md_cell(e["line"]) or md_cell(str(e.get("locus") or ""))
         row = (f"| {i} | `{md_cell(e['id'])}` | {TIER_LABEL[tier]} | {KIND_LABEL[kind]} | "
+               f"{CONFIDENCE_LABEL.get(e.get('confidence') or DEFAULT_CONFIDENCE, '')} | "
                f"{md_cell(str(e['page']))} | "
                f"{line_cell} | {read_cell} | {instead_cell} | {found} | "
                f"{md_cell(e['date_added'])} | `{e['checksum']}` | {status} |")
         lines.append(row)
+        ev = e.get("evidence") or []
+        if ev:
+            lines.append(f"| | | | | | | | | | | | | _evidence: {md_cell(' · '.join(ev))}_ |")
         if tier == "revision":
-            lines.append(f"| | | | | | | | | | | | _replaces `{md_cell(e['revises'])}`_ |")
+            lines.append(f"| | | | | | | | | | | | | _replaces `{md_cell(e['revises'])}`_ |")
         if tier == "retraction":
-            lines.append(f"| | | | | | | | | | | | _reason: {md_cell(str(e['reason']))}_ |")
+            lines.append(f"| | | | | | | | | | | | | _reason: {md_cell(str(e['reason']))}_ |")
         if e.get("note"):
-            lines.append(f"| | | | | | | | | | | | _{md_cell(str(e['note']))}_ |")
+            lines.append(f"| | | | | | | | | | | | | _{md_cell(str(e['note']))}_ |")
 
     hints = (changelog_hints(ROOT / book_dir / "CHANGELOG.md")
              + changelog_hints(ROOT / "CHANGELOG.md", book_dir))
@@ -476,11 +628,13 @@ def main():
             sys.exit("No */errata.yml found.")
 
     root_versions = changelog_versions(ROOT / "CHANGELOG.md")
+    sutra_index = _sutra_index()
     index_rows = []
     for yml in ymls:
         book_dir = yml.parent.name
         work, entries = load_book(yml)
         assign_tiers(entries, book_dir)
+        validate_sutra_citations(entries, book_dir, sutra_index)
         # Each book's own CHANGELOG.md is authoritative for its fixed_in versions
         # (per-book release scheme, H318); fall back to the root CHANGELOG for any
         # fixed_in set before the split.
@@ -489,7 +643,7 @@ def main():
         old = yml.parent / "ERRATA.md"
         if old.exists():
             old.unlink()  # superseded by ERRATA.mdx (docs-site auto-discovery)
-        (yml.parent / "ERRATA.mdx").write_text(md, encoding="utf-8")
+        (yml.parent / "ERRATA.mdx").write_text(md, encoding="utf-8", newline="\n")
         index_rows.append((book_dir, n, openc, fixed))
         print(f"  {book_dir}: {n} errata ({openc} open, {fixed} fixed) -> "
               f"{book_dir}/ERRATA.mdx")
@@ -500,7 +654,7 @@ def main():
         work, entries = load_book(yml)
         fixed = sum(1 for e in entries if e.get("fixed_in"))
         all_rows.append((yml.parent.name, len(entries), len(entries) - fixed, fixed))
-    (ROOT / "ERRATA.md").write_text(absolutize(render_index(all_rows)), encoding="utf-8")
+    (ROOT / "ERRATA.md").write_text(absolutize(render_index(all_rows)), encoding="utf-8", newline="\n")
     print(f"  index -> ERRATA.md ({len(all_rows)} book(s))")
 
 
