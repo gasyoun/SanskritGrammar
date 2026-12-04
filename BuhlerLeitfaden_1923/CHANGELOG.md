@@ -1,4 +1,4 @@
-_Created: 25-08-2026 · Last updated: 13-10-2026_
+_Created: 25-08-2026 · Last updated: 04-12-2026_
 
 # Changelog — BuhlerLeitfaden_1923
 
@@ -12,6 +12,9 @@ and this book adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 ## [Unreleased]
 
 ### Added
+- **К уроку XXX методички добавлены одиннадцать чтений с ключами (H8795).**
+  В [METODICHKA_BUHLER_V1_UPRAZHNENIIA_2026.md](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/METODICHKA_BUHLER_V1_UPRAZHNENIIA_2026.md) — раздел «К уроку XXX (инфинитив на -tum)»: одиннадцать деванагарских упражнений урока (`XXX.647`–`XXX.657`), три разбора и одиннадцать ключей в формате «перевод → решающая форма → параллель». Помечены три дефекта набора в строке упражнений (`अपाकर्तंु` → `अपाकर्तुं`, `माेक्तव्य` → `मोक्तव्य`, `पुष्टावन ड्व ाहौ` → `पुष्टावनड्वाहौ`), найдены две порчи в списке aniṭ (`bandh, banddhum`; `ruh, roddhum`) и три некаталогизированные параллели Кнауэра. DeepSeek V4.1 Flash 1017 (`deepseek-flash`).
+- **Новый рабочий инвентарь** [INVENTORY_BUHLER_XXX_UNSCOPED_2026.md](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/INVENTORY_BUHLER_XXX_UNSCOPED_2026.md) (`.md`, на сайт не публикуется): провенанс пяти источников с SHA-256, локализованный ключ к одиннадцати задачам на перевод урока XXX (11/11), три пары Кнауэра вне каталога конкорданса, два кандидата в errata. DeepSeek V4.1 Flash 1017 (`deepseek-flash`).
 - **Пометы о сквозной нумерации II класса в уроках XXXVII–XL (H6674).**
   Параграфы §§1–14 идут сквозь четыре урока (§1 — XXXVII; §§2–5 — XXXVIII;
   §§6–10 — XXXIX; §§11–14 — XL): под каждый заголовок добавлена однострочная
