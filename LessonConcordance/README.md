@@ -1,6 +1,6 @@
 # LessonConcordance — поурочный конкорданс Бюлера (урок × все источники)
 
-_Created: 01-10-2026 · Last updated: 01-10-2026_
+_Created: 01-10-2026 · Last updated: 04-12-2026_
 
 Для каждого урока [Бюлера-1923](https://gasyoun.github.io/SanskritGrammar/grammars/BuhlerLeitfaden_1923/Buhler_Unicode/)
 (48 уроков) и каждой темы внутри него — связи с локусами всех остальных
@@ -24,6 +24,11 @@ _Created: 01-10-2026 · Last updated: 01-10-2026_
   лемма-таблица урока (корень × З-1975 × З-1978 × crosswalk-покрытие).
 - [catalog.mdx](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/catalog.mdx) —
   сгенерированная студенческая страница (генератор, не руки).
+- [occurrence_roundtrip.mdx](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/occurrence_roundtrip.mdx) —
+  пилот «вхождение → статья MW → источник»: `kāraya` (корпус, Hitop 3.102.5, урок XVIII) и
+  `taptum` (учебник, C0045, урок XXX); индекс статей ключуется нативным MW L
+  ([mw_entries.tsv](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/occurrence_roundtrip/mw_entries.tsv)).
+  Проверка round-trip и якорей — [check_occurrence_roundtrip.py](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/check_occurrence_roundtrip.py).
 
 ## Указатели на существующие регистры (D3 — индекс, не дубль)
 
