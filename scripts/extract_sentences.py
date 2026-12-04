@@ -79,6 +79,12 @@ DEVANAGARI_RUN = re.compile(r"[ऀ-ॿ][ऀ-ॿ\s]*[ऀ-ॿ]")
 FOOTNOTE_MARK = re.compile(r"\^\d+\^|\[\^\d+\]")
 DEVA_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 
+# Matcher contract — one place, so every retriever (H8795 benchmark included)
+# uses the exact thresholds that produced scripts/data/matches.json.
+MATCH_THRESHOLD = 0.82          # SequenceMatcher ratio >= this = candidate match
+MAX_LENGTH_DIFF_RATIO = 0.4     # reject pairs longer/shorter than max * 0.4
+MIN_NORMALIZED_LEN = 6          # reject normalized strings shorter than this
+
 # IAST diacritics — a run of Latin text must contain at least one of these to
 # count as Sanskrit (filters out plain English/German glosses, "Nr.", "УРОК",
 # footnote Latin abbreviations, etc.)
@@ -257,7 +263,24 @@ def normalize_for_match(text, script):
     return text
 
 
-def match(threshold=0.82):
+def pair_match_score(na, nb):
+    """SequenceMatcher ratio for two *already normalized* strings.
+
+    This is the single implementation of the upstream prefilter: strings
+    shorter than ``MIN_NORMALIZED_LEN`` or differing in length by more than
+    ``MAX_LENGTH_DIFF_RATIO`` of the longer one are rejected (``None``).
+    Anything else gets the raw ``difflib`` ratio; the caller compares it
+    against ``MATCH_THRESHOLD``. ``match()`` and the H8795 retrieval
+    benchmark both go through this function, so the thresholds cannot drift.
+    """
+    if len(na) < MIN_NORMALIZED_LEN or len(nb) < MIN_NORMALIZED_LEN:
+        return None
+    if abs(len(na) - len(nb)) > max(len(na), len(nb)) * MAX_LENGTH_DIFF_RATIO:
+        return None
+    return SequenceMatcher(None, na, nb).ratio()
+
+
+def match(threshold=MATCH_THRESHOLD):
     with open(os.path.join(DATA_DIR, "sentences.json"), encoding="utf-8") as f:
         sentences = json.load(f)
     by_key = {}  # (book, script) -> [sentence, ...]
@@ -272,23 +295,18 @@ def match(threshold=0.82):
         for script in ("deva", "iast"):
             for sa in by_key.get((a, script), []):
                 na = normalize_for_match(sa["text"], script)
-                if len(na) < 6:
-                    continue
                 for sb in by_key.get((b, script), []):
                     nb = normalize_for_match(sb["text"], script)
-                    if len(nb) < 6:
+                    ratio = pair_match_score(na, nb)
+                    if ratio is None or ratio < threshold:
                         continue
-                    if abs(len(na) - len(nb)) > max(len(na), len(nb)) * 0.4:
-                        continue
-                    ratio = SequenceMatcher(None, na, nb).ratio()
-                    if ratio >= threshold:
-                        results.append({
-                            "score": round(ratio, 3),
-                            "exact": na == nb,
-                            "script": script,
-                            "a": sa,
-                            "b": sb,
-                        })
+                    results.append({
+                        "score": round(ratio, 3),
+                        "exact": na == nb,
+                        "script": script,
+                        "a": sa,
+                        "b": sb,
+                    })
     results.sort(key=lambda r: -r["score"])
     out_path = os.path.join(DATA_DIR, "matches.json")
     with open(out_path, "w", encoding="utf-8") as f:
