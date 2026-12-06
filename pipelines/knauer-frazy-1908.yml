@@ -1,0 +1,107 @@
+# KnauerFrazy_1908 — the work's build graph as a first-class contract.
+#
+# H8797 Slice B1 (staging): declares the producer chain that H1912 froze as a
+# B0 baseline. The renderers still live in scripts/build_errata.py,
+# scripts/build_errata_print_sheet.py and KnauerFrazy_1908/build_parse_audit.py;
+# the pilot module
+# packages/sg_tooling/src/sg_tooling/generators/knauer.py registers the three
+# commands below and owns ONLY the I/O + the command names, so output bytes are
+# produced by the same code path as the pre-cutover scripts (byte identity by
+# construction, not by assertion).
+#
+# Determinism: the three outputs each carry a generated-date token
+# (_Generated: DD-MM-YYYY …), so byte identity holds for a same-day double run;
+# across days the ONLY permitted difference is that token. The rehearsal
+# (scripts/knauer_b1_b4_rehearsal.py) proves exactly that and refuses any other
+# byte.
+
+contract_version: 1
+pipeline_id: pipeline:knauer-frazy-1908
+owner: SanskritGrammar maintainers
+context: work:knauer-frazy-1908
+generator: knauer
+description: >-
+  Regenerates the KnauerFrazy_1908 errata page, its print sheet and the parse
+  audit from the hand-edited YAML registers. The reader page
+  Frazy-Knauer-03.05.2023.mdx is a hash-pinned frozen output, not regenerated
+  here (docx->mdx converter is not yet behind sg_tooling).
+
+inputs:
+  - id: errata-register
+    path: KnauerFrazy_1908/errata.yml
+    rights: publishable
+    version: hand-edited
+  - id: parse-audit-register
+    path: KnauerFrazy_1908/parse_audit.yml
+    rights: publishable
+    version: hand-edited
+  - id: authoritative-docx
+    path: KnauerFrazy_1908/Frazy-Knauer-03.05.2023.docx
+    rights: publishable
+    version: sha256-pinned-in-B0
+
+steps:
+  - id: errata
+    command: knauer.errata
+    inputs:
+      - errata-register
+    outputs:
+      - KnauerFrazy_1908/ERRATA.mdx
+
+  - id: errata-print-sheet
+    command: knauer.errata_print_sheet
+    needs:
+      - errata
+    inputs:
+      - errata-register
+    outputs:
+      - KnauerFrazy_1908/ERRATA_PRINT_SHEET.html
+
+  - id: parse-audit
+    command: knauer.parse_audit
+    inputs:
+      - parse-audit-register
+    outputs:
+      - KnauerFrazy_1908/PARSE_AUDIT.md
+
+verification:
+  # Same-day double run is byte identical; cross-day drift confined to the
+  # generated-date token (V-B evidence, H8797).
+  - knauer.determinism-double-run
+  # B0 invariants unchanged: scripts/knauer_b0_freeze.py re-run, JSON diffed.
+  - knauer.b0-invariant-parity
+  # Both public routes and all 20 anchors still resolve.
+  - knauer.route-anchor-parity
+  # Named consumer: the errata register consumer round-trips the staged outputs.
+  - knauer.consumer-smoke
+
+external_consumers:
+  - name: errata index refresh
+    repo: gasyoun/SanskritGrammar
+    path: scripts/build_errata.py
+    owner: SanskritGrammar maintainers
+    contract: >-
+      Refreshes the repo-level ERRATA.md index over every */errata.yml; out of
+      this bounded context, so it stays a repo-level step (`npm run errata`)
+      and is NOT a pipeline output.
+    smoke: python scripts/build_errata.py KnauerFrazy_1908
+    status: merged
+  - name: subject concordance
+    repo: gasyoun/SanskritGrammar
+    path: scripts/build_subject_concordance.py
+    owner: SanskritGrammar maintainers
+    contract: cites Knauer paragraphs by lesson; reads the reader page, not the errata outputs
+    status: merged
+
+rollback:
+  procedure: >-
+    Delete content/works/knauer-frazy-1908/work.yml, pipelines/knauer-frazy-1908.yml
+    and packages/sg_tooling/src/sg_tooling/generators/knauer.py, then restore the
+    three generated outputs byte-for-byte from the pre-cutover commit below
+    (git checkout <commit> -- KnauerFrazy_1908/ERRATA.mdx
+    KnauerFrazy_1908/ERRATA_PRINT_SHEET.html KnauerFrazy_1908/PARSE_AUDIT.md) and
+    re-run python scripts/knauer_b1_b4_rehearsal.py to confirm the pre-cutover
+    hashes. No production data moves in the rehearsal, so the rollback is a
+    Git-level restore, rehearsed and receipted by the script.
+  commit: 80a7fc3b8c2ee5e44de8be2a3e0c6d73a0e3c0b6
+  artifact: docs/architecture/baseline/h1912_b0_invariants.json
