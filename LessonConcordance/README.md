@@ -1,6 +1,6 @@
 # LessonConcordance — поурочный конкорданс Бюлера (урок × все источники)
 
-_Created: 01-10-2026 · Last updated: 04-12-2026_
+_Created: 01-10-2026 · Last updated: 06-12-2026_
 
 Для каждого урока [Бюлера-1923](https://gasyoun.github.io/SanskritGrammar/grammars/BuhlerLeitfaden_1923/Buhler_Unicode/)
 (48 уроков) и каждой темы внутри него — связи с локусами всех остальных
@@ -29,6 +29,11 @@ _Created: 01-10-2026 · Last updated: 04-12-2026_
   `taptum` (учебник, C0045, урок XXX); индекс статей ключуется нативным MW L
   ([mw_entries.tsv](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/occurrence_roundtrip/mw_entries.tsv)).
   Проверка round-trip и якорей — [check_occurrence_roundtrip.py](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/check_occurrence_roundtrip.py).
+- [COMPARISON_METHOD.md](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/COMPARISON_METHOD.md) —
+  методика четырёхуровневого сравнения (дословно · орфографический вариант ·
+  адаптация · неразрешимо), разобранное сравнение 30-1 ↔ Кнауэр 19.5 и три контроля
+  (положительный, отрицательный, опровергающий); отделяет измеренные величины от
+  неизмеренной точности переводов. Проверка — [check_comparison_method.py](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/check_comparison_method.py).
 
 ## Указатели на существующие регистры (D3 — индекс, не дубль)
 

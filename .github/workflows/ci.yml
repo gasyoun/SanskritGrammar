@@ -57,6 +57,7 @@ jobs:
           uv run python scripts/consolidation_ledger_refresh.py --check
           uv run python scripts/build_grammar_lab.py --check
           uv run python scripts/build_bibtex.py --check
+          uv run python scripts/check_comparison_method.py
       - name: Frontend and plugin tests
         run: npm run test:site
       - name: TypeScript seam
