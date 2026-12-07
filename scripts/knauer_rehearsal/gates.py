@@ -17,6 +17,7 @@ from .common import (
     GENERATED,
     GENERATOR,
     INCONCLUSIVE,
+    Ledger,
     PASS,
     PIPELINE_CONTRACT,
     REPO,
