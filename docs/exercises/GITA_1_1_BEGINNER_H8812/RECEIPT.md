@@ -31,6 +31,7 @@ existing Systema homework flow, and the gate that keeps assessed release closed.
 | Systema worktree | `~/Documents/GitHub-worktrees/Systema-Sanscriticum/systema-h8812-staging` |
 | Systema branch | `h8812-gita-staging` |
 | Systema PR | <https://github.com/gasyoun/Systema-Sanscriticum/pull/4698> |
+| SanskritGrammar PR | <https://github.com/gasyoun/SanskritGrammar/pull/1245> |
 
 Source entries read from the local kosha pages:
 
