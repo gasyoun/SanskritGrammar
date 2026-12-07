@@ -49,7 +49,7 @@ from pathlib import Path
 
 import yaml
 
-from blob_links import absolutize
+from blob_links import absolutize, BLOB_BASE
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -399,9 +399,29 @@ def render_book(work, entries, versions, book_dir):
     # Pointer to the disputed-assertions subsection of CLAIMS_VERIFIED.md, counted
     # from claims.yml so the link says how many rows it leads to (and disappears
     # when there are none).
+    #
+    # The whole paragraph is emitted ONLY when the book has a claims register.
+    # It used to be unconditional, which broke `npm run build` on all three books
+    # that ship `errata.yml` but no `claims.yml` (GasunsDhatu_2014,
+    # KnauerFrazy_1908, TolchelnikovTalmud_2026): the prose linked to files that
+    # do not exist there. The site's `onBrokenLinks: 'throw'` then failed the
+    # build — and it failed only *locally*, because CI never runs the site build
+    # for a docs-only change, so 929dc55 shipped green and red at once.
+    #
+    # Link targets are page routes, never raw repo files: `claims.yml` and
+    # `CLAIMS_VERIFIED.md` are not Docusaurus routes (only `*.mdx` is, see
+    # src/discovery.mjs `include`), so a relative link to either resolves to a
+    # URL no route serves. `CLAIMS_VERIFIED.mdx` does not exist either —
+    # build_claims.py writes `.md`. Hence the two working targets below: the
+    # repo-file links go to GitHub blobs (the same absolute-URL rule
+    # scripts/blob_links.py applies to the generated `.md` files), and the
+    # human-readable page is the per-book claims overlay, which is a real route
+    # wherever a book has one.
     claims_link = ""
+    claims_para = ""
     claims_yml = ROOT / book_dir / "claims.yml"
-    if claims_yml.exists():
+    claims_md = ROOT / book_dir / "CLAIMS_VERIFIED.md"
+    if claims_yml.exists() and claims_md.exists():
         try:
             cdata = yaml.safe_load(claims_yml.read_text(encoding="utf-8")) or {}
             # Same predicate as build_claims.render_disputed — keep the two in
@@ -413,8 +433,18 @@ def render_book(work, entries, versions, book_dir):
                            or c.get("verdict_pedagogy") in DISPUTED_PEDAGOGY_VERDICTS)
             if disputed:
                 claims_link = f" — {disputed} rows there"
+            claims_para = (
+                f"**Disputed assertions** — places where a *rule* rather than a form is wrong — are "
+                f"not rows here: they live in "
+                f"[`claims.yml`]({BLOB_BASE}{book_dir}/claims.yml) and are listed under "
+                f"*Disputed assertions* in "
+                f"[`CLAIMS_VERIFIED.md`]({BLOB_BASE}{book_dir}/CLAIMS_VERIFIED.md)"
+                f"{claims_link}. A form-level typo and a mis-stated rule need different "
+                f"evidence and different repair, so they are kept in separate registers."
+            )
         except Exception:  # a malformed claims.yml must not break the errata build
             claims_link = ""
+            claims_para = ""
     header = [
         f"# Errata — {work}",
         "",
@@ -457,12 +487,13 @@ def render_book(work, entries, versions, book_dir):
         "case is attested, but no second witness of this passage exists), **○ possible** "
         "(a competing reading is equally admissible). Every row below carries its "
         "**evidence** line, so a reader can re-check the argument instead of trusting it.",
-        "",
-        f"**Disputed assertions** — places where a *rule* rather than a form is wrong — are "
-        f"not rows here: they live in [`claims.yml`](claims.yml) and are listed under "
-        f"*Disputed assertions* in [`CLAIMS_VERIFIED.md`](CLAIMS_VERIFIED.md)"
-        f"{claims_link}. A form-level typo and a mis-stated rule need different "
-        f"evidence and different repair, so they are kept in separate registers.",
+    ]
+    # Omitted entirely for a book with no claims register (see claims_para above).
+    # Spacing is emitted once, by whoever writes the last block: appending "" to
+    # both the list above and this paragraph produced a doubled blank line.
+    if claims_para:
+        lines += ["", claims_para]
+    lines += [
         "",
         "**Kind** separates two things that must not be conflated: a **print** row "
         "corrects the printed edition, a **⚙ digitization** row corrects our own "
