@@ -2,7 +2,7 @@
   "handoff": "H8797",
   "work": "work:knauer-frazy-1908",
   "slice": "B1–B4 (staging rehearsal)",
-  "generated_at": "2026-12-06T08:30:36Z",
+  "generated_at": "2026-12-06T08:33:06Z",
   "verdict": "INCONCLUSIVE",
   "gates": {
     "B1": "PASS",
@@ -11,8 +11,8 @@
     "B4": "PASS"
   },
   "pins": {
-    "head": "80a7fc35371e12c3dfa3037e4d76d25792dfd8b5",
-    "origin_main": "80a7fc35371e12c3dfa3037e4d76d25792dfd8b5",
+    "head": "5fbbd923363cbb192c71ef7531cd6712752113be",
+    "origin_main": "5fbbd923363cbb192c71ef7531cd6712752113be",
     "b0_frozen_at": "acc37412c16d3500425726af67b03d5f0862c113",
     "routes": [
       "/SanskritGrammar/KnauerFrazy_1908/Frazy-Knauer-03.05.2023",
@@ -318,7 +318,7 @@
       "gate": "B4",
       "check": "timed cutover+rollback window",
       "verdict": "PASS",
-      "detail": "elapsed 2.1s (whole rehearsal)"
+      "detail": "elapsed 2.5s (whole rehearsal)"
     }
   ]
 }

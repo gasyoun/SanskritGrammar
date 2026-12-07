@@ -2,13 +2,13 @@
 
 _Created: 06-12-2026 · Last updated: 06-12-2026_
 
-**Verdict: INCONCLUSIVE** · generated 2026-12-06T08:30:36Z by [`scripts/knauer_b1_b4_rehearsal.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/knauer_b1_b4_rehearsal.py).
+**Verdict: INCONCLUSIVE** · generated 2026-12-06T08:33:06Z by [`scripts/knauer_b1_b4_rehearsal.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/knauer_b1_b4_rehearsal.py).
 
 Staging rehearsal only: no production cutover, no January 2027 exercise rollout. That authorization is separate (handoff § Edit scope).
 
 ## Pins
 
-- repository HEAD `80a7fc35371e12c3dfa3037e4d76d25792dfd8b5` · origin/main `80a7fc35371e12c3dfa3037e4d76d25792dfd8b5`
+- repository HEAD `5fbbd923363cbb192c71ef7531cd6712752113be` · origin/main `5fbbd923363cbb192c71ef7531cd6712752113be`
 - B0 record frozen at `acc37412c16d3500425726af67b03d5f0862c113` ([h1912_b0_invariants.json](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/architecture/baseline/h1912_b0_invariants.json))
 - routes: /SanskritGrammar/KnauerFrazy_1908/Frazy-Knauer-03.05.2023 · /SanskritGrammar/KnauerFrazy_1908/ERRATA
 - anchors: 19 on the reader page + 1 on the errata page
@@ -44,7 +44,7 @@ Staging rehearsal only: no production cutover, no January 2027 exercise rollout.
 | B4 | consumer smoke: repo-level errata index agrees | PASS | exit=0; index_unchanged=True; errata_matches_pipeline=True |
 | B4 | rollback: pre-cutover bytes restored exactly | PASS | git show HEAD:<path> restored all outputs; sha256 == B0 pins |
 | B4 | rollback: work tree clean for the bounded context | PASS | no modified generated outputs remain |
-| B4 | timed cutover+rollback window | PASS | elapsed 2.1s (whole rehearsal) |
+| B4 | timed cutover+rollback window | PASS | elapsed 2.5s (whole rehearsal) |
 
 ## Gate verdicts
 
