@@ -17,8 +17,7 @@ _Created: 07-12-2026 · Last updated: 07-12-2026_
 | выбираете, **по какому учебнику** заниматься | [`LEARNER_MATERIALS.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LEARNER_MATERIALS.md) | лестница: Кочергина → Конспект → Кнауэр → Очерк/Талмуд → Бюлер → Apte |
 | **преподаёте** и готовите программу | [COMPANION Бюлера](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/METODICHKA_BUHLER_COMPANION_2026.md) | последовательность, темп, что можно пропустить |
 | готовите **исправленное издание** | [`ERRATA.mdx`](https://gasyoun.github.io/SanskritGrammar/grammars/BuhlerLeitfaden_1923/ERRATA/) | 8 строк по уроку XXX из 17 по репозиторию |
-| проверяете **грамматические утверждения** | [`claims.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/claims.yml) → `loc: "Урок XXX"` | 18 записей HB-*, 6 из них с привязкой к Панини |
-| планируете **развитие направления** | [ROADMAP_DIGITAL_SANSKRIT_PEDAGOGY_2026_2028.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/ROADMAP_DIGITAL_SANSKRIT_PEDAGOGY_2026_2028.md) | волны 0–4 и что осталось открытым |
+| проверяете **грамматические утверждения** | [`claims.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/claims.yml) → `loc: "Урок XXX"` | 18 записей HB-*, 6 из них с привязкой к Панини || планируете **развитие направления** | [ROADMAP_DIGITAL_SANSKRIT_PEDAGOGY_2026_2028.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/ROADMAP_DIGITAL_SANSKRIT_PEDAGOGY_2026_2028.md) | волны 0–4 и что осталось открытым |
 
 ## Правило, без которого остальное читается неверно
 
@@ -69,16 +68,17 @@ XXV, XXVI, XXVIII, XXXIV, XXXVIII, XLIII–XLV, XLVIII. Для XXX есть от
 ## 3. Справочник по уроку XXX
 
 [Урок XXX Бюлера — как пользоваться всем, что по нему есть](BUHLER_LESSON_XXX_GUIDE_2026-12-07.md)
-(221 строка). Урок XXX — инфинитив на `-tum` и герундив `tavya/anīya/ya`,
+(234 строки). Урок XXX — инфинитив на `-tum` и герундив `tavya/anīya/ya`,
 `BuhlerLeitfaden_1923/Buhler_Unicode.mdx`, строки 4123–4330. Первый урок, проведённый
 целиком по методу «урок-первым», поэтому на нём видны все слои сразу. Внутри: маршрут
-чтения из 10 шагов, пять тем конкорданса (32 строки-связи), 18 записей реестра, 8 строк
-опечаток, корпусные числа и команды их перепроверки, раздел «что осталось открытым».
+чтения из 10 шагов, пять тем конкорданса (32 строки-связи), 18 записей реестра (6 из
+них с привязкой к Панини), 8 строк опечаток, корпусные числа и команды их
+перепроверки, раздел «что осталось открытым».
 
 Маршрут чтения отрендерен на сайте:
 [каталог конкорданса](https://gasyoun.github.io/SanskritGrammar/grammars/LessonConcordance/catalog),
 раздел «Урок XXX» → «Маршрут чтения». Тот же порядок слоёв повторяется на остальных
-47 уроках — всего в конкордансе 48 уроков.
+47 уроках — всего в конкордансе 48 уроков и 895 строк-связей.
 
 ## 4. Документы, на которых стоит метод
 
@@ -102,10 +102,10 @@ XXV, XXVI, XXVIII, XXXIV, XXXVIII, XLIII–XLV, XLVIII. Для XXX есть от
 Правки в этом наборе проверяются так (подробности — в §7 справочника по уроку XXX):
 
 ```bash
-python scripts/build_claims.py                  # 406 утверждений, индекс по 6 книгам
+python scripts/build_claims.py                  # 406 утверждений, индекс по 7 книгам
 python scripts/check_claims_consistency.py      # ни одна устаревшая цифра не цитируется
 python scripts/build_errata.py                  # 17 опечаток, индекс по 8 книгам
-python scripts/build_lesson_concordance.py      # 48 уроков, 904 строки-связи
+python scripts/build_lesson_concordance.py      # 48 уроков, 895 строк-связей
 python -m pytest tests/test_build_claims.py tests/test_build_errata.py -q
 npm run build                                   # onBrokenLinks: 'throw' — единственный гейт,
                                                 # который ловит битые ссылки

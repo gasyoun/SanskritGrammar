@@ -90,7 +90,10 @@ _Created: 07-12-2026 · Last updated: 07-12-2026_
 
 Вердикты по факту: **14 TRUE, 1 OVERSTATED** (HB-244 — carve-out jan/yat/śak/sah
 подано как исключение, тогда как 3.1.109/3.1.124 дают регулярный путь), плюс три
-записи §6в выше. По подаче: 15 JUSTIFIED, 1 MISLEADING (HB-244).
+записи §6в выше: HB-404 PENDING, HB-405 FALSE, HB-406 UNTESTABLE. Итого по факту
+**14 TRUE / 1 OVERSTATED / 1 PENDING / 1 FALSE / 1 UNTESTABLE**. По подаче:
+**14 JUSTIFIED, 3 MISLEADING** (HB-244, HB-404, HB-405) и **1
+ORDER-QUESTIONABLE** (HB-406).
 
 **Шесть записей урока несут привязку к Панини** в `ref:` — проверено подсчётом по
 `claims.yml` (`loc` начинается с «Урок XXX» **и** в `ref` есть `Pāṇini`; суффикс
