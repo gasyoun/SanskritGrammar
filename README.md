@@ -212,6 +212,12 @@ infra release.
 
 ## Reading the archive
 
+**Russian documentation has one entry point:**
+[`docs/RU_START_HERE_2026-12-07.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/RU_START_HERE_2026-12-07.md) —
+routes a reader by role (student · teacher · editor · planner) to the Lesson XXX
+guide, the five-part Bühler методичка, the roadmap set and the method documents.
+Everything under `docs/` is GitHub-only: only `*.mdx` becomes a site route.
+
 This repo is itself a small Docusaurus site over the book `.mdx` files directly
 (no copy into a `docs/` folder), configured in
 [`docusaurus.config.mjs`](https://github.com/gasyoun/SanskritGrammar/blob/main/docusaurus.config.mjs).
@@ -222,7 +228,7 @@ registered automatically, so adding a work needs no `include` edit:
 ```sh
 npm install
 npm start          # dev server with hot reload
-npm run build      # production build (onBrokenLinks: 'warn')
+npm run build      # production build (onBrokenLinks: 'throw' — a dead link fails the build)
 ```
 
 [`src/remark/rstTable.mjs`](https://github.com/gasyoun/SanskritGrammar/blob/main/src/remark/rstTable.mjs)
