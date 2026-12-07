@@ -38,7 +38,7 @@ All 27 check rows match on gate, check name and verdict. Only `generated_at`, th
 
 - **B2 remainder** — the legacy renderer entry points and the docx→mdx converter are still outside `sg_tooling`; the single INCONCLUSIVE row is unchanged. This is the remaining B2 unit, not a regression.
 - **B0 anchor record** — the 19 anchors pass by slug text while heading levels moved h1→h2; the frozen record needs re-freezing. Tracked as GTD `Z82` (minted 07-12-2026).
-- **`F821` in** [`scripts/knauer_rehearsal/gates.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/knauer_rehearsal/gates.py) — `Ledger` appears in annotations without an import; the `undefined-names` gate is red on `main` independently of this re-run. Tracked as GTD `Z6J` (minted 06-12-2026).
+- **`F821` in** [`scripts/knauer_rehearsal/gates.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/knauer_rehearsal/gates.py) — `Ledger` appears in annotations without an import; the `undefined-names` gate was red on `main` independently of this re-run. Fixed in this PR (the missing import is added), so GTD `Z6J` (minted 06-12-2026) closes on merge.
 - No production cutover and no assessed-exercise rollout: both still require separate authorization.
 
 ## Reproduce
