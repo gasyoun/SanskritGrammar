@@ -5,6 +5,7 @@ load_book is the load-bearing bit: it dedupes errata entries, unions their
 line-ref. These tests pin that behavior against a synthetic errata.yml fixture.
 """
 import datetime
+from pathlib import Path
 
 import pytest
 
@@ -163,6 +164,17 @@ class TestLineSortKey:
         assert be.line_sort_key("") == (1, 0)
         assert be.line_sort_key(None) == (1, 0)
 
+    def test_lesson_locator_sorts_by_lesson_then_line(self):
+        # A per-lesson row ('Урок XXX / mdx line 4207') is its own kind: lesson in
+        # Roman order first, then the mdx line, so rows read in book order instead
+        # of clustering every 'Урок …' row under page 0.
+        assert be.line_sort_key("Урок XXX / mdx line 4207") == (0, 30, 4207)
+        assert be.line_sort_key("Урок XXXI / mdx line 4457") == (0, 31, 4457)
+        assert be.line_sort_key("Урок V / mdx line 900") == (0, 5, 900)
+        # lesson rows before page rows, and both keys start with an int so the
+        # tuple comparison never mixes int with str
+        assert be.line_sort_key("Урок I / mdx line 10") < be.line_sort_key("1 сн.")
+
 
 class TestLoadBook:
     def _write(self, tmp_path, body):
@@ -212,3 +224,117 @@ class TestChangelogVersions:
 
     def test_missing_file_returns_empty(self, tmp_path):
         assert be.changelog_versions(tmp_path / "nope.md") == {}
+
+
+class TestSutraCitations:
+    """A row that argues from `panini` must name a sūtra that exists.
+
+    Regression for the 02-12-2026 pass, which cited P.3.2.187 for `kt` (that
+    sūtra is ñītaḥ ktaḥ) and 3.1.96 for two different rules, because nothing
+    checked the numbers.
+    """
+
+    IDX = {"3.1.96": "तव्यत्तव्यानीयरः", "3.1.124": "ऋहलोर्ण्यत्",
+           "8.2.31": "हो ढः", "8.4.1": "रषाभ्यां नो णः समानपदे"}
+
+    def _e(self, ev):
+        return [{"page": 0, "line": "Урок XXX / mdx line 4263", "evidence": ev}]
+
+    def test_real_sutras_pass(self):
+        n = be.validate_sutra_citations(
+            self._e(["panini: 3.1.124 и 8.2.31, ср. P.8.4.1"]), "T", self.IDX)
+        assert n == 3
+
+    def test_nonexistent_sutra_exits(self):
+        with pytest.raises(SystemExit):
+            be.validate_sutra_citations(self._e(["panini: см. 3.1.999"]), "T", self.IDX)
+
+    def test_impossible_pada_is_not_a_citation(self):
+        # 3.9.99 is not sūtra-shaped at all (pāda 9 does not exist), so it is
+        # prose, not a citation — it must not trip the validator.
+        assert be.validate_sutra_citations(self._e(["3.9.99"]), "T", self.IDX) == 0
+
+    def test_missing_graph_skips_check(self):
+        assert be.validate_sutra_citations(self._e(["3.1.999"]), "T", {}) == 0
+
+    def test_evidence_order_labels_frames_it_does_not_rank_them(self):
+        # `panini` sorts first only because a Bühler row is argued in the
+        # generative frame; that is a display label, not a rank. The two frames
+        # answer different questions and never meet, so relative position must
+        # not be read as precedence: both sources stay present and no source is
+        # dropped, and the order is a permutation-free total listing.
+        assert be.EVIDENCE_ORDER[0] == "panini"
+        assert "whitney" in be.EVIDENCE_ORDER
+        assert len(set(be.EVIDENCE_ORDER)) == len(be.EVIDENCE_ORDER)
+        # The rendered note in the builder must say so in words, not just ordering.
+        src = Path(be.__file__).read_text(encoding="utf-8")
+        assert "Rank them and you lose whichever" in src
+
+
+def test_disputed_predicate_matches_build_claims():
+    """The errata page says 'N rows there' — N must equal the section it links to."""
+    import build_claims as bc
+    assert be.DISPUTED_FACT_VERDICTS == bc.DISPUTED_FACT_VERDICTS
+    assert be.DISPUTED_PEDAGOGY_VERDICTS == bc.DISPUTED_PEDAGOGY_VERDICTS
+
+
+# --- Rendered-page link safety ------------------------------------------------
+# The site runs `onBrokenLinks: 'throw'`, and only `*.mdx` becomes a route
+# (src/discovery.mjs). A relative link from a generated ERRATA.mdx to
+# `claims.yml` or `CLAIMS_VERIFIED.md` therefore resolves to a URL no route
+# serves and fails `npm run build`. That shipped once (929dc55): the pointer
+# paragraph was unconditional, so the three books with `errata.yml` but no
+# `claims.yml` (GasunsDhatu_2014, KnauerFrazy_1908, TolchelnikovTalmud_2026)
+# linked to files that do not exist there. `npm run test:site` + `typecheck`
+# passed, and CI never builds the site for a docs-only change — so the breakage
+# was green in CI and red on every local build. These tests pin the two halves
+# of the fix: the paragraph is conditional, and its targets are absolute.
+
+_ROW = {"page": 0, "line": "1 св.", "read": "a", "instead": "b", "tier": "erratum",
+        "found_by": ["test"], "id": "t.0.1", "date_added": "2026-01-01",
+        "checksum": "000000000000"}
+
+
+def _render(book_dir):
+    md, *_ = be.render_book("T", [_ROW], {}, book_dir)
+    return md
+
+
+def test_claims_pointer_absent_when_book_has_no_claims_register():
+    """A book with errata but no claims.yml must not link to one."""
+    md = _render("GasunsDhatu_2014")
+    assert "Disputed assertions" not in md
+    assert "](claims.yml)" not in md
+    assert "](CLAIMS_VERIFIED.md)" not in md
+
+
+def test_claims_pointer_present_and_absolute_when_register_exists():
+    """A book that has both files links to them, and to GitHub — not in-site."""
+    md = _render("BuhlerLeitfaden_1923")
+    assert "Disputed assertions" in md
+    assert "](claims.yml)" not in md
+    assert "](CLAIMS_VERIFIED.md)" not in md
+    assert "(https://github.com/gasyoun/SanskritGrammar/blob/main/" in md
+
+
+def test_no_relative_link_to_a_claims_file():
+    """Guard the class, not just today's two offenders.
+
+    A relative link to `claims.yml` / `CLAIMS_VERIFIED.md` is always wrong:
+    neither is a route, and neither is served from the book dir. (`errata.yml`
+    is emitted for every book and is left alone; it is a separate question from
+    the bug this pins.) Every book with an errata.yml must either link to its
+    claims register via an absolute URL or not link to one at all.
+    """
+    import re
+    offenders = []
+    for book in sorted(p.parent.name for p in be.ROOT.glob("*/errata.yml")):
+        md = _render(book)
+        for target in re.findall(r"\]\(([^)\s]+)\)", md):
+            if target.startswith(("http://", "https://", "#")):
+                continue
+            if target.endswith(("claims.yml", "CLAIMS_VERIFIED.md")):
+                offenders.append(f"{book}: {target}")
+    assert not offenders, (
+        "relative link to a claims file would fail onBrokenLinks: 'throw': "
+        + ", ".join(offenders))

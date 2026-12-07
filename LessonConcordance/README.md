@@ -7,9 +7,15 @@ _Created: 01-10-2026 · Last updated: 06-12-2026_
 оцифрованных источников сайта. Зерно связи «урок+тема» (голос MG D2),
 лемма-слой для проверки полноты грамматик, per-topic вердикты по гипотезе
 об исключениях. План и решения D1–D16:
-[BUHLER_LESSON_CONCORDANCE_PLAN_2026.md](https://github.com/gasyoun/SanskritGrammar/blob/main/BUHLER_LESSON_CONCORDANCE_PLAN_2026.md);
+[docs/BUHLER_LESSON_CONCORDANCE_PLAN_2026/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/BUHLER_LESSON_CONCORDANCE_PLAN_2026);
 пилот — хендофф
 [H5595](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H5595-OxAlpha_SanskritGrammar_buhler-lesson-concordance-pilot_01.10.26.md).
+
+Как читать готовый урок (образец — XXX, все слои сразу):
+[docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md) —
+маршрут чтения, пять тем, реестр утверждений, опечатки, корпусные числа и команды
+перегенерации. Метод «урок-первым» (F1–F13) —
+[DECISIONS_BUHLER_LESSON_FIRST_2026-12-02/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/DECISIONS_BUHLER_LESSON_FIRST_2026-12-02).
 
 ## Слои
 
