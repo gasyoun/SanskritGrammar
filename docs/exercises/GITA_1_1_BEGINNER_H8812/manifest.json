@@ -1,0 +1,82 @@
+{
+  "package": "GITA_1_1_BEGINNER_H8812",
+  "schema_version": "1.0.0",
+  "exercise_revision": "h8812.1",
+  "rubric_version": "h8812.rubric.v1",
+  "created": "06-12-2026",
+  "intake": "January 2027 «Грамматика санскрита с нуля», start 16-01-2027 09:00 Europe/Moscow",
+  "status": "prepared-not-delivered-not-assessed",
+  "level": "beginner (A1 nominal cases, first lessons of Кочергина)",
+  "passage": {
+    "locus": "Bhagavadgītā 1.1",
+    "deva": "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः । मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥",
+    "iast": "dharmakṣetre kurukṣetre samavetā yuyutsavaḥ | māmakāḥ pāṇḍavāś caiva kim akurvata sañjaya ||",
+    "pack": "kosha reading/data/gita-1.js",
+    "pack_built": "2026-07-13",
+    "pack_tokens": 570,
+    "pack_linked": 568,
+    "data_version": "0.1.0-dev"
+  },
+  "pins": [
+    {
+      "id": "kosha-data-version",
+      "value": "0.1.0-dev",
+      "kind": "lexical-data-version",
+      "source": "https://kosha.193.232.229.92.sslip.io/ready -> data_version (verified 06-12-2026, H8811 receipt §3 probe 5)"
+    },
+    {
+      "id": "kosha-word-page-dharmaksetra",
+      "value": "https://gasyoun.github.io/kosha/w/_44armakzetra.html",
+      "kind": "durable-word-page",
+      "note": "200 on 06-12-2026, data-version 0.1.0-dev, 23 696 B (H8811 receipt §3 probe 12)"
+    },
+    {
+      "id": "kosha-word-page-kurukzetra",
+      "value": "https://gasyoun.github.io/kosha/w/kurukzetra.html",
+      "kind": "durable-word-page",
+      "note": "200 on 06-12-2026, data-version 0.1.0-dev, 33 049 B (H8811 receipt §3 probe 12)"
+    },
+    {
+      "id": "kochergina-glossary-ksetra",
+      "value": "KocherginaUchebnik_1998/Kochergina_unicode.mdx#L1130 (sha256 fb2d9ea759350992630f6c863f56582193b0cc191849be31d93eab7422cfc400)",
+      "kind": "textbook-locus",
+      "note": "glossary line `kṣetra *n* - поле`; gender n is the textbook authority for C2"
+    },
+    {
+      "id": "systema-homework-flow",
+      "value": "gasyoun/Systema-Sanscriticum@b80a918133c4ae11502cd3d78b4664cea1e26bd5",
+      "kind": "consumer-pin",
+      "files": {
+        "app/Http/Controllers/HomeworkController.php": "4d81d394cdcd99c3e8b8713890e4f1d37c294301d8b3e53ba9afa0e27de1af52",
+        "app/Models/Lesson.php": "e2c0638ace385f0a6d431a700fd8e08ed0893213953ce5e2dc6527ab57e45c4b",
+        "app/Models/HomeworkSubmission.php": "3f4c63fef3ed4d47c61cb9d26f1d4172d3c593b443fd24f87931627fa02e29e6"
+      }
+    }
+  ],
+  "gates": {
+    "assessed_release": {
+      "state": "held",
+      "teacher_approval": null,
+      "requires": [
+        "H8797 knauer cutover proof",
+        "H8797 rollback proof",
+        "H8797 consumer receipt",
+        "teacher approval of objective, accepted alternatives, common errors and citation"
+      ],
+      "evidence_refs": [
+        "https://github.com/gasyoun/SanskritGrammar/pull/1236",
+        "https://github.com/gasyoun/SanskritGrammar/blob/main/docs/architecture/rehearsal/KNAUER_B1_B4_STAGING_REHEARSAL_06-12-2026.md"
+      ],
+      "note": "H8797 rehearsal shipped 06-12-2026 with B1/B3/B4 PASS and B2 INCONCLUSIVE-pending; a shipped rehearsal is not a cutover/rollback/consumer receipt, so assessed use stays closed"
+    },
+    "unscored_fallback": {
+      "state": "ready",
+      "path": "unscored_fallback.md"
+    }
+  },
+  "delivery_scope": {
+    "delivered_to_learners": false,
+    "live_staging_execution": false,
+    "reason": "learner delivery and live staging writes are teacher/MG-owned; this package is the reviewable preparation artifact"
+  }
+}

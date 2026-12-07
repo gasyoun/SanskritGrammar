@@ -17,6 +17,18 @@ existing Systema homework flow, and the gate that keeps assessed release closed.
   learner-identifying leaves the machine.
 - **Intermediate Lab not touched** — separate programme.
 
+## Prior art and consolidation
+
+A richer machine-readable draft of the same exercise already existed on the
+remote branch `h8812-gita-beginner-feedback` (commit `c8e1e4e`, «Gita 1.1
+beginner homework package draft (prepared, assessed gate held)»), with
+`exercise.yml` / `manifest.json` / `rubric_v1.yml` / `worked_example.md` /
+`unscored_fallback.md` and verified pins. That draft is adopted here as the
+canonical package, file for file. A short Markdown rendering of the exercise
+written in parallel was removed rather than shipped as a second source of truth;
+this receipt and the README are the only new prose. The prior branch's unrelated
+stale-base diffs (hooks/workflows) were **not** carried over.
+
 ## Revision and source pins
 
 | Pin | Value |
@@ -87,10 +99,12 @@ file states the same gate in normative form.
 ## Independent check
 
 The delivery rehearsal is a different-family artefact from the exercise package:
-the package is Markdown content in SanskritGrammar, the check is an executable
-Laravel feature test in Systema. The test fails if the prompt loses the revision
-strings, if the ineligible account gains access, or if the closed-window guard
-regresses.
+the package is a YAML/JSON contract plus Markdown rendering in SanskritGrammar,
+the check is an executable Laravel feature test in Systema. The test fails if the
+prompt loses the revision strings, if the ineligible account gains access, or if
+the closed-window guard regresses. The two PRs are opened separately so each
+repo's owner reviews its own surface: Systema #4698 (delivery), SanskritGrammar
+#1245 (content).
 
 ## Risks and rollback
 
