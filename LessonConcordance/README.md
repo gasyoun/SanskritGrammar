@@ -11,6 +11,12 @@ _Created: 01-10-2026 · Last updated: 06-12-2026_
 пилот — хендофф
 [H5595](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H5595-OxAlpha_SanskritGrammar_buhler-lesson-concordance-pilot_01.10.26.md).
 
+Как читать готовый урок (образец — XXX, все слои сразу):
+[docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md) —
+маршрут чтения, пять тем, реестр утверждений, опечатки, корпусные числа и команды
+перегенерации. Метод «урок-первым» (F1–F13) —
+[DECISIONS_BUHLER_LESSON_FIRST_2026-12-02/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/DECISIONS_BUHLER_LESSON_FIRST_2026-12-02).
+
 ## Слои
 
 - [typed_link_buhler_lessons.tsv](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) —
