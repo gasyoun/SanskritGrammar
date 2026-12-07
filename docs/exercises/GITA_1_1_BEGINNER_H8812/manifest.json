@@ -64,7 +64,7 @@
         "teacher approval of objective, accepted alternatives, common errors and citation"
       ],
       "evidence_refs": [
-        "https://github.com/gasyoun/SanskritGrammar/pull/1236",
+        "https://github.com/gasyoun/SanskritGrammar/pull/1247",
         "https://github.com/gasyoun/SanskritGrammar/blob/main/docs/architecture/rehearsal/KNAUER_B1_B4_STAGING_REHEARSAL_06-12-2026.md"
       ],
       "note": "H8797 rehearsal shipped 06-12-2026 with B1/B3/B4 PASS and B2 INCONCLUSIVE-pending; a shipped rehearsal is not a cutover/rollback/consumer receipt, so assessed use stays closed"

@@ -66,7 +66,7 @@ Environment: PHP **8.6.0**, PHPUnit **11.5.56**. Result:
 ```
 ... 3 / 3 (100%)
 OK, but there were issues!
-Tests: 3, Assertions: 15 — 0 failures
+Tests: 3, Assertions: 19 — 0 failures
 ```
 
 What the three tests establish:
@@ -105,6 +105,16 @@ prompt loses the revision strings, if the ineligible account gains access, or if
 the closed-window guard regresses. The two PRs are opened separately so each
 repo's owner reviews its own surface: Systema #4698 (delivery) and this
 SanskritGrammar PR (content).
+
+A distinct-model verifier (GLM-5.3-Flash, not the DeepSeek executor) read the
+whole package and the test file read-only and returned **PASS** on five
+dimensions: Sanskrit correctness, rubric coherence, gate logic, test quality and
+cross-file consistency. Two of its non-blocking findings were fixed before close:
+the grammar_lab schema pointer now names `topic.schema.json` (where the `cluster`
+enum actually lives), and the Systema test now asserts the revision strings on
+the rendered lesson page, not only on the fixture (15 → 19 assertions). The
+remaining C2 pass/fail tightening is deferred to teacher approval and will bump
+the rubric version.
 
 ## Risks and rollback
 

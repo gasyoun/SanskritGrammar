@@ -41,7 +41,7 @@ submitted attempt is always tied to the exercise and rubric versions it saw.
 
 ## Why not the grammar_lab schema
 
-The `data/grammar_lab/schemas/exercise.schema.json` `cluster` vocabulary covers
+The `data/grammar_lab/schemas/topic.schema.json` `cluster` vocabulary covers
 verbal/morphophonological topics (alternation, root-type, grade, attestation,
 homonymy, tense-stem); nominal declension has no cluster there. The package
 therefore carries its own minimal contract (`exercise.yml` + `rubric_v1.yml`)

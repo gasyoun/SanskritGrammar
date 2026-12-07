@@ -44,7 +44,7 @@ source_ids:
   - kochergina-glossary:L1130
 teacher_approval: null
 notes: |
-  Почему не grammar_lab-схема (`data/grammar_lab/schemas/exercise.schema.json`): словарь `cluster`
+  Почему не grammar_lab-схема (`data/grammar_lab/schemas/topic.schema.json`): словарь `cluster`
   того каталога покрывает только глагольные/морфонологические темы (alternation, root-type, grade,
   attestation, homonymy, tense-stem) — именного склонения в нём нет. Пакет поэтому несет собственный
   минимальный контракт (этот файл + rubric_v1.yml), а не ломает существующий каталог.
