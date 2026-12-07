@@ -10,13 +10,15 @@ name: Claims + errata regen
 # Both generators stamp today's date (DD-MM-YYYY) into every file, so the compare
 # is scripts/check_generated_outputs.py (dates masked, counts kept), never a plain
 # `git diff --exit-code` — that would be red every day, or commit date churn.
-# main is rule-protected (required check: paper-priv-guard), so the bot cannot push
-# HEAD:main (GH013, H6673); it lands via a bot PR. A GITHUB_TOKEN push/PR does not
-# re-trigger workflows, so this cannot loop. Those bot PRs DO collect the normal
-# check set (measured 07-12-2026 on #1229–#1239, 11–12 checks each, including
-# `npm run build` in the quality job) — which is why the land step now waits for
-# them instead of merging on creation: a regenerated register is a docs change,
-# and 929dc55 is what a generated page that never got built costs.
+# main is rule-protected (required checks: paper-priv-guard + the CI quality job
+# that contains `npm run build`; bypass_actors is empty and current_user_can_bypass
+# is `never`, so --admin cannot jump a red or pending check), so the bot cannot
+# push HEAD:main (GH013, H6673); it lands via a bot PR. A GITHUB_TOKEN push/PR
+# does not re-trigger workflows, so this cannot loop. Those bot PRs DO collect the
+# normal check set (measured 07-12-2026 on #1229–#1239, 11–12 checks each,
+# including `npm run build` in the quality job) — which is why the land step now
+# waits for them instead of merging on creation: a regenerated register is a docs
+# change, and 929dc55 is what a generated page that never got built costs.
 
 on:
   pull_request:
