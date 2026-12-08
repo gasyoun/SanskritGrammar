@@ -40,6 +40,24 @@ CLAIMS_BLOB = GH + "/BuhlerLeitfaden_1923/claims.yml"
 WITNESS_DOC = GH + "/WHITNEY_CONCORDANCE_SANGRAM_KOCHERGINA_2026.md"
 CROSSWALK_CSV = GH + "/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv"
 
+# Реестры якорей для книг БЕЗ §-нумерации (F5, 02-12-2026). Нумерация наша, не
+# автора: в обеих книгах нет ни §-знаков, ни Word-нумерации, поэтому локус —
+# «id · строка · фраза-зацепка», а подсветка идёт текстовым фрагментом (:~:text=).
+# id в подписи помечается «нумерация наша», чтобы ссылку нельзя было принять за
+# авторский §.
+ANCHOR_REGISTRIES = {
+    "zalizniak-1975": {
+        "tsv": "ZalizniakMorphology_1975/ANCHORS.tsv",
+        "mdx": "ZalizniakMorphology_1975/A. Zalizniak Morphophonological Classification (English).mdx",
+        "page": "ZalizniakMorphology_1975/zalizniak-morphophonological-classification-en",
+    },
+    "zalizniak-2004": {
+        "tsv": "ZalizniakKonspekt_2004/ANCHORS.tsv",
+        "mdx": "ZalizniakKonspekt_2004/zalizniak-konspekt-2015-11-X_bd_t.mdx",
+        "page": "ZalizniakKonspekt_2004/zalizniak-konspekt-2015-11-X_bd_t",
+    },
+}
+
 # Страницы-источники, в конец которых попадает <LessonBacklinks page="…"/> (E3–E4).
 SOURCE_PAGES = {
     "kochergina": "KocherginaUchebnik_1998/Kochergina_unicode",
@@ -53,6 +71,13 @@ SOURCE_PAGES = {
     "sangram-imperfect": "sangram/articles/imperfect",
     "sangram-imperative-optative": "sangram/articles/imperative-optative",
     "buhler": "BuhlerLeitfaden_1923/Buhler_Unicode",
+    # F3 (02-12-2026): книги без §-нумерации и синтаксис Apte тоже получают
+    # обратную ссылку — иначе конкорданс читается только с урока Бюлера.
+    "zalizniak-1975": "ZalizniakMorphology_1975/A. Zalizniak Morphophonological Classification (English)",
+    "zalizniak-2004": "ZalizniakKonspekt_2004/zalizniak-konspekt-2015-11-X_bd_t",
+    "apte": "ApteSyntax_1885/Apte-unicode",
+    # Уитни — по главам: ключи whitney-<романская>, файлы WhitneyGrammar_1889/NN_Title.mdx
+    # (пишет build_whitney.py, компонент там же).
 }
 
 TARGET_LABELS = {
@@ -74,9 +99,11 @@ TARGET_LABELS = {
 SITE = "https://gasyoun.github.io/SanskritGrammar/grammars"
 GH = "https://github.com/gasyoun/SanskritGrammar/blob/main"
 
-# Whitney § → глава (диапазоны глав — спайн whitney_sections.json). На сайте
-# страницы глав Уитни НЕ сервятся (только 404), §-ссылки в mdx ведут на
-# Wikisource с якорями заголовков — глубокая ссылка = Wikisource Chapter#§.
+# Whitney § → глава (диапазоны глав — спайн whitney_sections.json). Страницы глав
+# Уитни на сайте ЕСТЬ (/grammars/WhitneyGrammar_1889/<Title>, проверено по sitemap
+# 02-12-2026), но §-ссылки ведут на Wikisource: там §-якоря авторские и текст
+# сверен с печатным изданием, а сайт — OCR-производный. Обратные ссылки со страниц
+# глав Уитни при этом работают (ключ whitney-<романская>).
 WHITNEY_CHAPTERS = [
     (1, 18, "I"), (19, 97, "II"), (98, 260, "III"), (261, 320, "IV"),
     (321, 474, "V"), (475, 489, "VI"), (490, 526, "VII"), (527, 598, "VIII"),
@@ -98,9 +125,69 @@ KNAUER_SPOTS = {
 }
 
 
+def sec_label(tail):
+    """§ 164 для одного параграфа, §§ 968–972 для диапазона — иначе «§§ 164»."""
+    return ("§ " if "-" not in tail else "§§ ") + tail.replace("-", "–")
+
+
 def frag(s):
     """Scroll-To-Text fragment — браузер сам подсвечивает фоном найденную фразу."""
     return "#:~:text=" + urllib.parse.quote(s, safe="")
+
+
+# Разметка mdx, которая мешает сверке фразы-зацепки со строкой источника.
+MD_STRIP = re.compile(r"</?u>|\*+|`|\\(?=[*_.\[\]])|~(\d)~|\[\^?\d+\]")
+
+_ANCHORS = None
+
+
+def load_anchors():
+    """ANCHORS.tsv → {prefix: {id: {line, first_words, title_ru, kind}}}. Дубль id — стоп."""
+    reg = {}
+    for prefix, cfg in ANCHOR_REGISTRIES.items():
+        path = os.path.join(ROOT, cfg["tsv"])
+        items = {}
+        with open(path, encoding="utf-8") as fh:
+            header = fh.readline().rstrip("\n").split("\t")
+            for ln, line in enumerate(fh, 2):
+                line = line.rstrip("\n")
+                if not line:
+                    continue
+                rec = dict(zip(header, line.split("\t")))
+                if rec["id"] in items:
+                    sys.exit(f"ANCHOR-FAIL: дубль id {rec['id']} в {cfg['tsv']} (строка {ln})")
+                items[rec["id"]] = rec
+        reg[prefix] = items
+    return reg
+
+
+def anchors():
+    global _ANCHORS
+    if _ANCHORS is None:
+        _ANCHORS = load_anchors()
+    return _ANCHORS
+
+
+def validate_anchors():
+    """E12-аналог: фраза-зацепка обязана стоять на объявленной строке. Дрейф
+    текста (пере-OCR, правка перевода) валит сборку, а не оставляет тихо
+    мёртвый якорь, ведущий в начало книги."""
+    reg = anchors()
+    total = 0
+    for prefix, items in reg.items():
+        cfg = ANCHOR_REGISTRIES[prefix]
+        lines = open(os.path.join(ROOT, cfg["mdx"]), encoding="utf-8").read().split("\n")
+        bad = []
+        for aid, rec in items.items():
+            n = int(rec["line"])
+            raw = lines[n - 1] if 0 < n <= len(lines) else ""
+            if rec["first_words"] not in MD_STRIP.sub("", raw):
+                bad.append(f"{cfg['tsv']}:{n} {aid} — «{rec['first_words']}»")
+        if bad:
+            sys.exit("ANCHOR-FAIL (фраза не на своей строке):\n  " + "\n  ".join(bad))
+        total += len(items)
+        print(f"anchors validated: {len(items)} in {cfg['tsv']}")
+    return total
 
 
 # Локальные файлы источников для build-валидации spot-фраз (E12): фраза должна
@@ -108,6 +195,7 @@ def frag(s):
 # тихо пропавшей подсветкой. Внешние (Wikisource, GitHub CSV) не валидируются.
 LOCAL_SOURCE_FILES = {
     "kochergina": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+    "apte": "ApteSyntax_1885/Apte-unicode.mdx",
     "knauer": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
     "ocherk": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
     "dhatu-glava7": "GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx",
@@ -140,16 +228,21 @@ def target_url(locus, spot=None):
         chapter = next((rn for a, b, rn in WHITNEY_CHAPTERS if a <= int(lo) <= b), None)
         if chapter:
             # <>-обёртка обязательна: в URL Wikisource есть скобки (Whitney)
-            return (f"<{WIKISOURCE}/Chapter_{chapter}#{lo}>",
-                    "§§ " + tail.replace("-", "–"))
-        return f"{GH}/WhitneyGrammar_1889/", "§§ " + tail.replace("-", "–")
+            return (f"<{WIKISOURCE}/Chapter_{chapter}#{lo}>", sec_label(tail))
+        return f"{GH}/WhitneyGrammar_1889/", sec_label(tail)
     if prefix == "zalizniak-1978-sec":
         first = tail.split("-")[0]
         phrase = spot or "§ " + first
         return (f"{SITE}/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned{frag(phrase)}",
-                "§§ " + tail.replace("-", "–"))
+                sec_label(tail))
     if prefix == "zalizniak-1975" or prefix == "zalizniak-2004":
-        return f"{GH}/{'ZalizniakMorphology_1975' if prefix == 'zalizniak-1975' else 'ZalizniakKonspekt_2004'}/", tail
+        cfg = ANCHOR_REGISTRIES[prefix]
+        rec = (anchors().get(prefix) or {}).get(tail)
+        if rec:
+            return (f"{SITE}/{cfg['page']}{frag(rec['first_words'])}",
+                    f"{rec['title_ru']} · нумерация наша")
+        # вне реестра — честный откат на книгу, без фальшивого §
+        return f"{GH}/{cfg['page'].split('/')[0]}/", tail
     if prefix == "kochergina-lesson":
         phrase = spot or KOCHERGINA_SPOTS.get(tail, "Занятие " + tail)
         return (f"{SITE}/KocherginaUchebnik_1998/Kochergina_unicode{frag(phrase)}",
@@ -160,8 +253,15 @@ def target_url(locus, spot=None):
                 tail)
     if prefix == "sangram-article":
         return (f"{SITE}/sangram/articles/{tail}{frag(spot) if spot else ''}", tail)
-    if prefix == "apte" or prefix == "speyer":
-        return f"{GH}/{'ApteSyntax_1885' if prefix == 'apte' else 'SpeyerSyntax_1886'}/", "§ " + tail
+    if prefix == "apte":
+        # Apte на сайте — одна длинная страница с §-якорями в тексте (не заголовки),
+        # поэтому диплинк = страница + текстовый фрагмент, как у остальных книг.
+        phrase = spot or "§ " + tail
+        return (f"{SITE}/ApteSyntax_1885/Apte-unicode{frag(phrase)}", "§ " + tail)
+    if prefix == "speyer":
+        # Текста в репо нет (harvest-only, H4483): ссылка ведёт на папку с claims,
+        # а не на несуществующий §.
+        return f"{GH}/SpeyerSyntax_1886/", "§ " + tail + " (текст не оцифрован)"
     if prefix == "dhatu":
         if tail.startswith("glava"):
             return (f"{SITE}/GasunsDhatu_2014/{tail.replace('-', '_', 1)}{frag(spot) if spot else ''}", tail)
@@ -211,6 +311,16 @@ def locus_page(prefix, tail):
         return "knauer"
     if prefix == "zalizniak-1978-sec":
         return "ocherk"
+    if prefix == "whitney-sec":
+        # Глава Уитни: ключ = whitney-<романская>, тот же, что стоит в
+        # <LessonBacklinks page="…"/> на странице главы (build_whitney.py).
+        lo = tail.split("-")[0]
+        chapter = next((rn for a, b, rn in WHITNEY_CHAPTERS if a <= int(lo) <= b), None)
+        return f"whitney-{chapter}" if chapter else None
+    if prefix in ("zalizniak-1975", "zalizniak-2004"):
+        return prefix
+    if prefix == "apte":
+        return "apte"
     if prefix == "dhatu" and tail.startswith("glava"):
         return "dhatu-glava7"
     if prefix == "sangram-article":
@@ -221,6 +331,8 @@ def locus_page(prefix, tail):
 def main():
     with open(TOPICS, encoding="utf-8") as fh:
         topics_doc = yaml.safe_load(fh)
+
+    validate_anchors()
 
     by_anchor = defaultdict(list)
     for row in load_rows():
@@ -233,7 +345,17 @@ def main():
         return f"[{hid}]({CLAIMS_BLOB}#L{line})" if line else hid
 
     # Карта обратных ссылок (E3–E4): страница источника → темы уроков.
+    # Дедуп по (подпись, фрагмент): у темы бывает несколько §-строк в одной главе,
+    # и без дедупа список на странице источника повторяет тему по числу строк.
     backlinks = {"pages": defaultdict(list)}
+    seen_backlinks = set()
+
+    def add_backlink(page, label, spot):
+        key = (page, label, spot)
+        if key in seen_backlinks:
+            return
+        seen_backlinks.add(key)
+        backlinks["pages"][page].append({"label": label, "spot": spot})
 
     out = []
     out.append("---")
@@ -260,10 +382,35 @@ def main():
         out.append("")
         out.append(f"*Локус текста:* {lesson['mdx']}")
         out.append("")
+        # Маршрут чтения (F4, 02-12-2026): порядок для ученика, а не сетка вердиктов.
+        # Локусы берутся из того же словаря, что и таблицы, поэтому маршрут не может
+        # разойтись с ними; неразрешимый локус валит сборку, а не даёт мёртвую ссылку.
+        route = lesson.get("route") or []
+        if route:
+            lesson_spots = {}
+            for t in lesson["topics"]:
+                lesson_spots.update(t.get("spots") or {})
+            out.append("### Маршрут чтения")
+            out.append("")
+            out.append("*Порядок — для ученика: от школьного изложения к механизму и синтаксису. "
+                       "Локусы те же, что в таблицах ниже.*")
+            out.append("")
+            for i, step in enumerate(route, 1):
+                locus = step["locus"]
+                prefix = locus.partition(":")[0]
+                url, display = target_url(locus, step.get("spot") or lesson_spots.get(locus))
+                if not url:
+                    sys.exit(f"ROUTE-FAIL: урок {rn}, шаг {i}: локус {locus} не разрешается в ссылку")
+                label = TARGET_LABELS.get(prefix, prefix)
+                out.append(f"{i}. **[{label} · {display}]({url})** — {step['take']}")
+            out.append("")
+        gaps = lesson.get("gaps") or []
+        if gaps:
+            out.append("*Чего здесь нет (честные лакуны):* " + "; ".join(gaps))
+            out.append("")
         # бэклинк со страницы самого Бюлера (E3); без точки — заголовок XLVII в mdx
         # без точки («# УРОК XLVII», mdx 7131), substring-спот бьёт оба варианта
-        backlinks["pages"]["buhler"].append(
-            {"label": f"урок {rn} — конкорданс", "spot": f"УРОК {rn}"})
+        add_backlink("buhler", f"урок {rn} — конкорданс", f"УРОК {rn}")
         topic_list = [t["key"] for t in lesson["topics"]]
         for ti, topic in enumerate(lesson["topics"]):
             anchor_id = f"buhler-topic:{rn}.{topic['key']}"
@@ -272,9 +419,7 @@ def main():
                 prefix, _, tail = row["target_locus"].partition(":")
                 page = locus_page(prefix, tail)
                 if page:
-                    backlinks["pages"][page].append(
-                        {"label": f"урок {rn} — {topic['key']}",
-                         "spot": topic["title"][:60]})
+                    add_backlink(page, f"урок {rn} — {topic['key']}", topic["title"][:60])
             out.append(f"### {topic['title']}")
             out.append("")
             out.append(f"*Бюлер:* {topic['buhler_locus']}")
@@ -347,11 +492,11 @@ def main():
     out.append("")
 
     page = "\n".join(out) + "\n"
-    with open(os.path.join(OUT_DIR, "catalog.mdx"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(OUT_DIR, "catalog.mdx"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(page)
 
     os.makedirs(os.path.dirname(BACKLINKS_JSON), exist_ok=True)
-    with open(BACKLINKS_JSON, "w", encoding="utf-8") as fh:
+    with open(BACKLINKS_JSON, "w", encoding="utf-8", newline="\n") as fh:
         json.dump({"pages": dict(backlinks["pages"])}, fh, ensure_ascii=False, indent=2)
 
     # E12: build-валидация spot-фраз против локальных текстов источников.
