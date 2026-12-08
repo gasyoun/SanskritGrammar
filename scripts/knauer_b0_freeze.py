@@ -60,8 +60,26 @@ def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def blob_bytes(rel: str) -> bytes:
+    """Committed bytes of ``rel`` at HEAD.
+
+    The record is a snapshot of a COMMIT (``frozen_at_commit``), so the bytes
+    must come from the object store, not the checkout: a Windows CRLF working
+    tree moved the raw ``bytes``/``sha256`` of the hand-edited YAML while the
+    LF-normalized hash stayed identical, and that made every re-freeze carry
+    box-specific churn. A missing path is a hard error, never a silent skip.
+    """
+    proc = subprocess.run(["git", "cat-file", "blob", f"HEAD:{rel}"], cwd=REPO,
+                          capture_output=True)
+    if proc.returncode != 0:
+        raise SystemExit(
+            "knauer_b0_freeze: cannot read HEAD:%s from git (%s)"
+            % (rel, proc.stderr.decode("utf-8", "replace").strip()))
+    return proc.stdout
+
+
 def file_record(rel: str) -> dict:
-    data = (REPO / rel).read_bytes()
+    data = blob_bytes(rel)
     name = rel.split("/")[-1]
     rec = {
         "path": rel,
