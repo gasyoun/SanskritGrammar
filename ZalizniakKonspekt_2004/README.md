@@ -15,6 +15,22 @@ _Created: 15-07-2026 · Last updated: 15-07-2026_
 журнал изменений — [CHANGELOG.md](https://github.com/gasyoun/SanskritGrammar/blob/main/ZalizniakKonspekt_2004/CHANGELOG.md).
 Написание фамилии в латинице — **Zalizniak** (i-написание; решение D2, 10-07-2026).
 
+## Реестр якорей — [ANCHORS.tsv](https://github.com/gasyoun/SanskritGrammar/blob/main/ZalizniakKonspekt_2004/ANCHORS.tsv)
+
+**Нумерация наша, не автора.** У конспекта нет §-аппарата (подтверждено и профилем
+квантификаторов: «§-ссылок нет вовсе»), поэтому адресуемый локус вводится реестром:
+`id · строка · фраза-зацепка · название · тип` (43 якоря — разделы и отдельные правила:
+`infinitiv`, `gerundivy`, `sandhi-vnutrennie`, `h-spryazhenie`…). Ссылка собирается как
+`.../zalizniak-konspekt-2015-11-X_bd_t#:~:text=<фраза>` — браузер сам подсвечивает место;
+текст книги при этом не правится. Решения F5–F6:
+[DECISIONS_BUHLER_LESSON_FIRST_2026-12-02/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/DECISIONS_BUHLER_LESSON_FIRST_2026-12-02).
+Реестр потребляет `scripts/build_lesson_concordance.py` (локус `zalizniak-2004:<id>`) и
+валидирует его на сборке: фраза обязана стоять на объявленной строке, иначе сборка падает.
+
+В конце страницы книги — блок обратных ссылок на поурочный конкорданс Бюлера
+(`<LessonBacklinks page="zalizniak-2004" />`, F3 02-12-2026): ученик, пришедший сюда из
+грамматики, видит, какие уроки Бюлера опираются на этот текст.
+
 ## Что уже исследовано (существующие слои)
 
 ### Слой 1 — профиль квантификаторов метаязыка (H800)

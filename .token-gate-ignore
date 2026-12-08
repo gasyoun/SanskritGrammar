@@ -20,3 +20,8 @@ rugram/**
 # per-book claims.json — written by scripts/build_claims.py out of claims.yml, the same
 # generator as CLAIMS_VERIFIED.md (whose "auto-generated" stamp the gate already reads)
 */claims.json
+
+# src/lesson-backlinks.json — written by scripts/build_lesson_concordance.py out of
+# topics.yml + the typed-link TSV. Pure derived data: one entry per (page, lesson, spot),
+# ~38k tokens. It cannot be split by hand — the next generator run rewrites it whole.
+src/lesson-backlinks.json
