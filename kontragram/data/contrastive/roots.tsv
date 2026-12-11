@@ -1,47 +1,53 @@
 root_id	whitney	zalizniak	panini_root	class_whitney	class_zalizniak	class_panini	derived_luT	q	note
-R0001	yaj	yaj	yaj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)	ṣṭ		
-R0002	vraj	vraj	—	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)		(?)	Pāṇini 8.2.36 has vraśc, not vraj; Whitney and Zalizniak have vraj
-R0003	rāj	rāj	rāj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)			
-R0004	bhrāj	bhrāj	bhrāj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)			
-R0005	mṛj	maj (§34); mṛj₂ (§36); marj (§67, §127)	mṛj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)		(?)	three spellings in one book; §34 maj is not an OCR error (text proofread); see hypothesis in the answer: probable misprint of marj
-R0006	sṛj	sarj (§34)	sṛj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)	ṣṭ		
-R0007	bhrajj	bharjj, bhrajj (§34); bhṛjj₂ (§36)	bhrasj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)	ṣṭ		Pāṇini bhrasj; Whitney bhrajj; Zalizniak writes the ṛ-root in ar-notation
-R0008	bhaj	(default j₁)	bhaj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0009	saj	(default j₁)	saj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0010	tyaj	(default j₁)	tyaj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
-R0011	raj	(default j₁)	raj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0012	svaj	(default j₁)	svaj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0013	majj	majj₁	majj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
-R0014	nij	(default j₁)	nij	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0015	tij	(default j₁)	tij	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0016	vij	vij₁	vij	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0017	bhuj	(default j₁)	bhuj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
-R0018	yuj	yuj₁, yoj₁	yuj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
-R0019	ruj	(default j₁)	ruj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
-R0020	vṛj	(default j₁)	vṛj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0021	añj	(default j₁)	añj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
-R0022	bhañj	(default j₁)	bhañj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
-R0023	śiñj	(default j₁)	śiñj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0024	ūrj	(default j₁)	ūrj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
-R0025	dah	dah₁	dah	h1 (duh-class, §223 a)	h1 (default)	gha (8.2.32)	gdh		
-R0026	dih	(default h₁)	dih	h1 (duh-class, §223 a)	h1 (default)	gha (8.2.32)	gdh		
-R0027	duh	duh₁, doh₁	duh	h1 (duh-class, §223 a)	h1 (default)	gha (8.2.32)	gdh		
-R0028	druh	(default h₁)	druh	h1 (duh-class, §223 a)	h1 (default)	optional gha (8.2.33)	gdh		
-R0029	snuh	(default h₁)	snuh	h1 (duh-class, §223 a)	h1 (default)	optional gha (8.2.33)	gdh		
-R0030	snih	(default h₁)	snih	h1 (duh-class, §223 a)	h1 (default)	optional gha (8.2.33)	gdh		
-R0031	vah	vah₂	vah	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)	ḍh		
-R0032	sah	sah₂	sah	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)			
-R0033	mih	mih	mih	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)	ḍh		
-R0034	rih / lih	lih₂, leh₂ (§36)	lih	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)	ḍh		
-R0035	guh	guh₂ (gūh)	guh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)			
-R0036	ruh	ruh	ruh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)	ḍh		
-R0037	dṛṅh	darh (dṛṁh)	dṛh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	spelling match by meaning (укреплять); Pāṇini 8.2.32 would give gh for d-initial roots, usage is ḍh
-R0038	tṛṅh	tarh	tṛh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	spelling match by meaning (давить)
-R0039	bṛh	varh (barh)	bṛh / barh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	Zalizniak gloss рвать differs from Whitney bṛh; match uncertain
-R0040	baṅh	baṁh	baṃh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	spelling match by meaning (усиливать)
-R0041	spṛh (?)	—	spṛh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	Whitney himself marks it with a question mark
-R0042	— (weak stem of vah)	uh₂ (§36)	—		h2 (stem of vah)	ḍha (8.2.31)			uh is the weak stem of vah (ūḍha), not a separate root: no gap in the §34 list
-R0043	muh	muh (h₁ or h₂)	muh	both (§223 c)	both (§34)	optional gha (8.2.33)	gdh		mūḍha and mugdha
-R0044	nah	nah as nadh (note to §§34, 36)	nah	from dh (§223 g)	nadh	dha (8.2.34)	ddh		Whitney and Zalizniak agree
-R0045	—	(default h₁)	gluh	—	h1 (by default)	ḍha (8.2.31)	ḍh	(?)	not in Whitney or Zalizniak lists; derived forms of the Dhātupāṭha (vidyut) give ḍh-type: contradicts the Zalizniak default; attestation not checked
-R0046	—	(default h₁)	stṛh	—	h1 (by default)	ḍha (8.2.31)	ḍh	(?)	not in Whitney or Zalizniak lists; derived forms of the Dhātupāṭha (vidyut) give ḍh-type: contradicts the Zalizniak default; attestation not checked
+root:yaj	yaj	yaj	yaj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)	ṣṭ		
+root:vraj	vraj	vraj	—	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)		(?)	Pāṇini 8.2.36 has vraśc, not vraj; Whitney and Zalizniak have vraj
+root:rāj	rāj	rāj	rāj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)			
+root:bhrāj	bhrāj	bhrāj	bhrāj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)			
+root:mṛj	mṛj	maj (§34); mṛj₂ (§36); marj (§67, §127)	mṛj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)		(?)	three spellings in one book; §34 maj is not an OCR error (text proofread); see hypothesis in the answer: probable misprint of marj
+root:sṛj	sṛj	sarj (§34)	sṛj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)	ṣṭ		
+root:bhrajj	bhrajj	bharjj, bhrajj (§34); bhṛjj₂ (§36)	bhrasj	j2 (mṛj-class, §219 b)	j2 (§34 list)	ṣa (8.2.36)	ṣṭ		Pāṇini bhrasj; Whitney bhrajj; Zalizniak writes the ṛ-root in ar-notation
+root:bhaj	bhaj	(default j₁)	bhaj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:saj	saj	(default j₁)	saj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:tyaj	tyaj	(default j₁)	tyaj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
+root:raj	raj	(default j₁)	raj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:svaj	svaj	(default j₁)	svaj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:majj	majj	majj₁	majj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
+root:nij	nij	(default j₁)	nij	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:tij	tij	(default j₁)	tij	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:vij	vij	vij₁	vij	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:bhuj	bhuj	(default j₁)	bhuj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
+root:yuj	yuj	yuj₁, yoj₁	yuj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
+root:ruj	ruj	(default j₁)	ruj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
+root:vṛj	vṛj	(default j₁)	vṛj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:añj	añj	(default j₁)	añj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
+root:bhañj	bhañj	(default j₁)	bhañj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)	kt		
+root:śiñj	śiñj	(default j₁)	śiñj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:ūrj	ūrj	(default j₁)	ūrj	j1 (yuj-class, §219 a)	j1 (default)	kuḥ (8.2.30)			
+root:dah	dah	dah₁	dah	h1 (duh-class, §223 a)	h1 (default)	gha (8.2.32)	gdh		
+root:dih	dih	(default h₁)	dih	h1 (duh-class, §223 a)	h1 (default)	gha (8.2.32)	gdh		
+root:duh	duh	duh₁, doh₁	duh	h1 (duh-class, §223 a)	h1 (default)	gha (8.2.32)	gdh		
+root:druh	druh	(default h₁)	druh	h1 (duh-class, §223 a)	h1 (default)	optional gha (8.2.33)	gdh		
+root:snuh	snuh	(default h₁)	ṣṇuh	h1 (duh-class, §223 a)	h1 (default)	optional gha (8.2.33)	gdh		Pāṇini 8.2.33 names it ṣṇuh (Dhātupāṭha spelling, set 05-12-2026)
+root:snih	snih	(default h₁)	ṣṇih	h1 (duh-class, §223 a)	h1 (default)	optional gha (8.2.33)	gdh		Pāṇini 8.2.33 names it ṣṇih (Dhātupāṭha spelling, set 05-12-2026)
+root:vah	vah	vah₂	vah	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)	ḍh		
+root:sah	sah	sah₂	sah	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)			
+root:mih	mih	mih	mih	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)	ḍh		
+root:rih	rih			h2 (ruh-class, §223 b)				(?)	split from the former rih / lih row on 05-12-2026 (Whitney no. 650); only class_whitney was carried over; the Zalizniak and Pāṇini cells of that row belong to lih and were not filled for rih
+root:lih	lih	lih₂, leh₂ (§36)	lih	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)	ḍh		Whitney no. 684; rih (no. 650) is a separate row
+root:guh	guh	guh₂ (gūh)	guh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)			
+root:ruh	ruh	ruh	ruh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)	ḍh		
+root:dṛṅh	dṛṅh	darh (dṛṁh)	dṛh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	spelling match by meaning (укреплять); Pāṇini 8.2.32 would give gh for d-initial roots, usage is ḍh
+root:tṛṅh	tṛṅh	tarh	tṛh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	spelling match by meaning (давить)
+root:bṛh	bṛh	varh (barh)	bṛh / barh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	Zalizniak gloss рвать differs from Whitney bṛh; match uncertain
+root:baṅh	baṅh	baṁh	baṃh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	spelling match by meaning (усиливать)
+root:spṛh	spṛh	—	spṛh	h2 (ruh-class, §223 b)	h2 (§34 list)	ḍha (8.2.31)		(?)	Whitney himself marks it with a question mark
+root:muh	muh	muh (h₁ or h₂)	muh	both (§223 c)	both (§34)	optional gha (8.2.33)	gdh		mūḍha and mugdha
+root:nah	nah	nah as nadh (note to §§34, 36)	nah	from dh (§223 g)	nadh	dha (8.2.34)	ddh		Whitney and Zalizniak agree
+root:vraśc	vraśc		vraśc	special (§221 b)		ṣa (8.2.36)		(?)	Whitney no. 760 in the morphoclass crosswalk; Pāṇini 8.2.36 names it first; Whitney lists it as a special case, not in the j2 list, per the root-list rows; added 05-12-2026 (author-approved) from the root-list rows; only the cells those rows support are filled; Zalizniak cell not filled
+root:budh	budh			aspirate-transfer list (§155 b)		aspirate transfer (8.2.37), Kāśikā example		(?)	Whitney no. 497 in the morphoclass crosswalk; added 05-12-2026 (author-approved) from the root-list rows; only the cells those rows support are filled; Zalizniak cell not filled
+root:dagh	dagh			aspirate-transfer list (§155 b)				(?)	Whitney no. 338 in the morphoclass crosswalk; added 05-12-2026 (author-approved) from the root-list rows; only the cells those rows support are filled; Zalizniak cell not filled
+root:bandh	bandh			aspirate-transfer list (§155 b)				(?)	Whitney no. 494 in the morphoclass crosswalk; added 05-12-2026 (author-approved) from the root-list rows; only the cells those rows support are filled; Zalizniak cell not filled
+root:bādh	bādh			aspirate-transfer list (§155 b)				(?)	Whitney no. 496 in the morphoclass crosswalk; added 05-12-2026 (author-approved) from the root-list rows; only the cells those rows support are filled; Zalizniak cell not filled
+root:dabh	dabh			aspirate-transfer list (§155 b)				(?)	not in the morphoclass crosswalk; Whitney spelling taken from his §155 b row in root_lists; added 05-12-2026 (author-approved) from the root-list rows; only the cells those rows support are filled; Zalizniak cell not filled
+root:grah	grah			aspirate-transfer list (§155 b)				(?)	not in the morphoclass crosswalk; Whitney spelling taken from his §155 b row in root_lists; also in a Kāśikā vārttika on 8.2.35; added 05-12-2026 (author-approved) from the root-list rows; only the cells those rows support are filled; Zalizniak cell not filled
+root:gṛdh	gṛdh					aspirate transfer (8.2.37), Kāśikā example		(?)	Whitney no. 193 in the morphoclass crosswalk; not in Whitney's §155 b list; appears only as a Kāśikā example; added 05-12-2026 (author-approved) from the root-list rows; only the cells those rows support are filled; Zalizniak cell not filled

@@ -75,8 +75,10 @@ for block, n_files, seed in specs:
     for k in sorted(cnt):
         tot = sum(cnt[k].values())
         if block == 'vowel' and tot < 15: continue
-        rows.append([f'E{len(rows)+1:04d}', f'SANDHI.{block}', 'DCS', (f'sample: token Unsandhied ends -{k[0]}, next = {k[1]}; surface ending of FORM' if block != 'vowel' else f'sample: adjacent words, first ends -{k[0]}, second starts {k[1]}; merged into one token or kept separate'), tot, 'probe_only', '', today, 'probe',
+        rows.append(['', f'SANDHI.{block}', 'DCS', (f'sample: token Unsandhied ends -{k[0]}, next = {k[1]}; surface ending of FORM' if block != 'vowel' else f'sample: adjacent words, first ends -{k[0]}, second starts {k[1]}; merged into one token or kept separate'), tot, 'probe_only', '', today, 'probe',
                      ', '.join(f'{e}:{c}' for e, c in cnt[k].most_common(8)) + f'; sample {n_files} files seed {seed}, {ntok} tokens, Unsandhied reconstructed share {share:.2f}'])
+import ids
+for _r in rows: _r[0] = ids.evidence_id({'cat_id': _r[1], 'corpus': _r[2], 'query': _r[3], 'date': _r[7]})  # semantic ID from the probe stratum
 with open(out, 'w', encoding='utf-8', newline='') as f:
     w = csv.writer(f, delimiter='\t', lineterminator='\n')
     w.writerow(['evidence_id', 'cat_id', 'corpus', 'query', 'n_hits', 'verdict', 'verifier', 'date', 'status', 'note']); w.writerows(rows)

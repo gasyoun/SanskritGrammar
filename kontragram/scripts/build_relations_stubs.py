@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Write relation stubs (status=stub, relation=tbd, q=(?)) for every leaf category in categories.yml. Hypotheses are placeholders until АГ-80 is available.
+"""RETIRED (relations.tsv schema v1 generator). Write relation stubs (status=stub, relation=tbd, q=(?)) for every leaf category in categories.yml. Hypotheses are placeholders until АГ-80 is available.
 Usage: python scripts/build_relations_stubs.py data/contrastive"""
 import csv, re, sys
+sys.exit("build_relations_stubs.py is retired: relations.tsv is schema v2 (leaf category x source pair) and is edited directly. "
+         "The v1 judgments below are preserved in data/contrastive/relations_legacy.tsv; see scripts/migrate_relations_v2.py.")
 d = sys.argv[1]
 V, N, S, W = 'SANDHI.visarga.', 'SANDHI.nasal.', 'SANDHI.stop.', 'SANDHI.vowel.'
 hyp = {
