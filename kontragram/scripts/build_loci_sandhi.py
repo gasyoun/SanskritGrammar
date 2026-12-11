@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate data/contrastive/loci.tsv for the sandhi pilot blocks (visarga, nasals, final stops, vowels) from the specs below.
+"""Generate data/contrastive/loci.tsv (bindings) and places.tsv for the sandhi pilot blocks (visarga, nasals, final stops, vowels) from the specs below.
 Usage: python scripts/build_loci_sandhi.py ROOT SUTRANI_TSV SUTRAANI_DIR ASHTADHYAYI_DIR OUT
   ROOT = SanskritGrammar checkout; SUTRANI_TSV = sanskrit/ashtadhyayi/data/sutrANi.tsv;
   SUTRAANI_DIR = ashtadhyayi-com/data/sutraani; ASHTADHYAYI_DIR = sanskrit/ashtadhyayi checkout; OUT = loci.tsv
@@ -88,20 +88,23 @@ stop = [
  sW('palatal_reversion', 142), sZ('palatal_reversion', 34, 'А', '(?)', 'ç, ṣ, ch, j2, h2 → ṭ at word end; c, j1 → k'),
  sP('palatal_reversion', '8.2.30'), sP('palatal_reversion', '8.2.36', '(?)', 'ṣ-roots (vraśc, bhrasj, sṛj …)'), sP('palatal_reversion', '8.2.31', '(?)', 'ho ḍhaḥ: h → ḍh, roots in h'),
  # only one final consonant
- sW('cluster_reduction', 150, 'a–c'), sP('cluster_reduction', '8.2.23'), sP('cluster_reduction', '8.2.29', '(?)', 'skoḥ saṃyogādyor ante ca: s/k dropped at the start of a cluster'),
+ sW('cluster_reduction', 150, 'a', '', 'examples of the reduction of a final cluster to a single consonant (tudants → tudant → tudan)'), sW('cluster_reduction', 150, 'b', '', 'a radical non-nasal mute is retained after r (ū́rk, várk); not a common case'), sW('cluster_reduction', 150, 'c', '', 'refers to relics of former double finals preserved under the disguise of apparent euphonic combinations (§207 ff)'), sP('cluster_reduction', '8.2.23'), sP('cluster_reduction', '8.2.29', '(?)', 'skoḥ saṃyogādyor ante ca: s/k dropped at the start of a cluster'),
  sW('anomalous_finals', 151, 'a–c', '(?)', 'irregular class changes of final stops; no sutra paired'),
  # aspirates
  sW('aspirate_loss', 153, 'a–b'), sW('aspirate_loss', 154, 'a'), sP('aspirate_loss', '8.4.53', '(?)', 'jhalāṃ jaś jhaśi: jaś before voiced; deaspiration of root-final aspirates partly via 8.2.37'),
  sW('initial_aspirate_restoration', 141, 'a'), sW('initial_aspirate_restoration', 155, 'a–d'), sP('initial_aspirate_restoration', '8.2.37'), sP('initial_aspirate_restoration', '8.2.32'), sP('initial_aspirate_restoration', '8.2.33', '(?)', 'optional forms of druh, muh, snuh, snih'),
- sW('progressive_aspirate_transfer', 160, 'a–c'), sP('progressive_aspirate_transfer', '8.2.40'), sP('progressive_aspirate_transfer', '8.2.38', '(?)', 'dadh-roots ↔ Whitney 160c'),
- sW('internal_vs_external', 156, '', '(?)', 'introductory §, states no rule'), sW('internal_vs_external', 157, 'a–b'),
+ sW('progressive_aspirate_transfer', 160, 'a', '', 'h as original gh is treated in the same manner (dugdhá, dógdhum); compare rūḍhá, līḍhá from ruh, lih (§222 b)'), sW('progressive_aspirate_transfer', 160, 'b', '', 'the aspiration is transferred, not lost, so the restoration of the initial aspiration (§155) does not take place'), sW('progressive_aspirate_transfer', 160, 'c', '', 'dadh from √dhā takes the more normal course (dhatthas, dhattas); RV. dhaktam for dagdham, TA. inttām for inddhām'), sP('progressive_aspirate_transfer', '8.2.40'), sP('progressive_aspirate_transfer', '8.2.38', '(?)', 'dadh-roots ↔ Whitney 160c'),
+ sW('internal_vs_external', 156, '', '(?)', 'introductory §, states no rule'), sW('internal_vs_external', 157, 'a', '', 'in internal combination an initial vowel, semivowel or nasal of an ending does not alter a final consonant'), sW('internal_vs_external', 157, 'b', '', 'some exceptions: derivatives of §111 d, final d before the participial suffix na (§957 d), and forms noted below'),
  # voicing and devoicing
- sW('voicing_before_sonant', 157, 'c–d'), sW('voicing_before_sonant', 159, '', '(?)', 'one § covers voicing and devoicing, internal and external'),
+ sW('voicing_before_sonant', 157, 'c', '', 'in external combination an initial sonant of whatever class, even a vowel, semivowel or nasal, requires a final surd to become sonant'), sW('voicing_before_sonant', 157, 'd', '', 'in external combination only the admitted finals, with s and r, need be considered, all other finals being reduced to these first (§152)'), sW('voicing_before_sonant', 159, '', '(?)', 'one § covers voicing and devoicing, internal and external'),
  sZ('voicing_before_sonant', 43, 1), sK('voicing_before_sonant', K5 + ': озвончение перед всяким звуком, кроме глухих'),
  sP('voicing_before_sonant', '8.2.39'), sP('voicing_before_sonant', '8.4.53'),
  sW('devoicing_before_surd', 159, '', '(?)', 'same § as voicing_before_sonant'), sP('devoicing_before_surd', '8.4.55'),
+  sZ('devoicing_before_surd', 34, 'А', '(?)', 'direct but narrow: voiced obstruents become voiceless at word end and before s (g, gh → k; d, dh → t; b, bh → p)'),
+  sZ('devoicing_before_surd', 36, 1, '(?)', 'internal: voiced obstruent + t, th gives a voiceless cluster (g+t → kt, d+t → tt, b+t → pt); the dh column of the same table shows the opposite (g+dh → gdh)'),
+  sZ('devoicing_before_surd', 43, 1, '(?)', 'indirect: voiceless k, ṭ, t, p are voiced before every sound except voiceless consonants, i.e. there is no voicing before a surd; the devoicing itself is stated in §34 А and §36'),
  # stop + nasal, l
- sW('nasal_before_nasal', 161, 'a–b'), sZ('nasal_before_nasal', 43, '1 а)'), sK('nasal_before_nasal', K5 + ': t перед носовой → n'), sP('nasal_before_nasal', '8.4.45'),
+ sW('nasal_before_nasal', 161, 'a', '', 'in practice the nasal conversion is almost invariable in the manuscripts and required by the Prātiçākhyas'), sW('nasal_before_nasal', 161, 'b', '', 'the same assimilation in some internal derivatives (§111 d), na-participles (§957 d) and sporadic verb forms, doubtless false readings'), sZ('nasal_before_nasal', 43, '1 а)'), sK('nasal_before_nasal', K5 + ': t перед носовой → n'), sP('nasal_before_nasal', '8.4.45'),
  sW('t_to_l', 162), sZ('t_to_l', 43, 1), sK('t_to_l', K5 + ': t + l → ll'), sP('t_to_l', '8.4.60'),
  # t assimilation to palatals and linguals
  sZ('t_assimilation', 43, 1), sK('t_assimilation', K5 + ': t уподобляется l, c, ch, j, jh, ṭ, ṭh, ḍ, ḍh'),
@@ -170,58 +173,7 @@ vowel = [
  aW('hiatus_general', 129, 'e', '(?)', 'Vedic resolution of y, v into i, u', layer='vedic'),
 ]
 
-RS_TABLE = [  # (category suffix, ref, locator) -> rule_status; unlisted rows are not assessed
- ('root_final_classes.h2_vowel_change', 'panini:6.3.112', '', 'special_rule'), ('root_final_classes.h2_vowel_change', 'panini:6.3.111', '', 'scope_definition'),
- ('root_final_classes.h2_vowel_change', 'whitney-sec:224', 'a–b', 'irregularity'), ('root_final_classes.h2_vowel_change', 'zalizniak-1978-sec:36', 'п.2', 'class_property'),
- ('root_final_classes.h2_vowel_change', 'whitney-sec:222', 'b', 'class_property'),
- ('root_final_classes.j1_yuj_class', 'panini:8.2.30', '', 'default'), ('root_final_classes.j1_yuj_class', 'whitney-sec:219', 'a', 'class_property'), ('root_final_classes.j1_yuj_class', 'zalizniak-1978-sec:34', 'А', 'default'),
- ('root_final_classes.j2_mrj_class', 'panini:8.2.36', '', 'special_rule'), ('root_final_classes.j2_mrj_class', 'whitney-sec:219', 'b', 'class_property'), ('root_final_classes.j2_mrj_class', 'zalizniak-1978-sec:34', 'А', 'class_property'),
- ('root_final_classes.h1_duh_class', 'panini:8.2.32', '', 'exception_rule'), ('root_final_classes.h1_duh_class', 'panini:8.2.33', '', 'optional'),
- ('root_final_classes.h1_duh_class', 'whitney-sec:222', 'a', 'class_property'), ('root_final_classes.h1_duh_class', 'whitney-sec:223', 'a', 'class_property'), ('root_final_classes.h1_duh_class', 'zalizniak-1978-sec:34', 'А', 'default'),
- ('root_final_classes.h2_ruh_class', 'panini:8.2.31', '', 'default'), ('root_final_classes.h2_ruh_class', 'whitney-sec:222', 'b', 'class_property'), ('root_final_classes.h2_ruh_class', 'whitney-sec:223', 'b', 'class_property'),
- ('root_final_classes.h2_ruh_class', 'zalizniak-1978-sec:34', 'А', 'class_property'), ('root_final_classes.h2_ruh_class', 'zalizniak-1978-sec:36', 'п.2', 'class_property'),
- ('root_final_classes.special_roots', 'whitney-sec:223', 'c', 'optional'), ('root_final_classes.special_roots', 'whitney-sec:223', 'g', 'special_rule'),
- ('root_final_classes.special_roots', 'panini:8.2.34', '', 'special_rule'), ('root_final_classes.special_roots', 'panini:8.2.35', '', 'special_rule'),
- ('initial_aspirate_restoration', 'panini:8.2.37', '', 'rule'), ('initial_aspirate_restoration', 'zalizniak-1978-sec:34', 'Б', 'rule'), ('initial_aspirate_restoration', 'whitney-sec:155', 'a–d', 'class_property'),
- ('savarna_dirgha', 'panini:6.1.101', '', 'rule'), ('savarna_dirgha', 'whitney-sec:126', '', 'rule'), ('savarna_dirgha', 'zalizniak-1978-sec:41', 'п.1', 'rule'),
- ('a_plus_i_u_guna', 'panini:6.1.87', '', 'rule'), ('a_plus_i_u_guna', 'whitney-sec:127', '', 'rule'), ('a_plus_i_u_guna', 'zalizniak-1978-sec:41', 'п.2', 'rule'),
- ('a_plus_r', 'whitney-sec:127', 'a', 'vedic_variant'), ('a_plus_r', 'panini:1.1.51', '', 'rule'),
- ('a_plus_diphthong_vrddhi', 'panini:6.1.88', '', 'rule'), ('a_plus_diphthong_vrddhi', 'whitney-sec:127', '', 'rule'),
- ('semivowel_substitution', 'panini:6.1.77', '', 'rule'), ('semivowel_substitution', 'whitney-sec:129', '', 'rule'), ('semivowel_substitution', 'whitney-sec:129', 'a', 'irregularity'), ('semivowel_substitution', 'whitney-sec:129', 'c', 'irregularity'),
- ('diphthong_ay_av', 'panini:6.1.78', '', 'rule'), ('diphthong_ay_av', 'whitney-sec:131', '', 'rule'),
- ('y_v_loss_external', 'panini:8.3.19', '', 'optional'), ('y_v_loss_external', 'panini:8.3.18', '', 'optional'), ('y_v_loss_external', 'whitney-sec:133', 'a', 'optional'), ('y_v_loss_external', 'whitney-sec:133', 'b', 'rule'),
- ('o_au_treatment', 'whitney-sec:134', 'c', 'vedic_variant'), ('avagraha_elision', 'whitney-sec:135', 'c', 'vedic_variant'), ('avagraha_elision', 'panini:6.1.109', '', 'rule'),
- ('upasarga_a_plus_r', 'panini:6.1.91', '', 'special_rule'), ('upasarga_a_plus_r', 'whitney-sec:137', 'a', 'special_rule'),
- ('upasarga_a_plus_e_o', 'panini:6.1.94', '', 'special_rule'), ('upasarga_a_plus_e_o', 'panini:6.1.95', '', 'special_rule'), ('upasarga_a_plus_e_o', 'whitney-sec:137', 'b', 'irregularity'),
- ('vrddhi_before_ut_eti_edh', 'panini:6.1.89', '', 'special_rule'), ('vrddhi_before_ut_eti_edh', 'whitney-sec:137', 'c', 'special_rule'),
- ('pragrhya', 'panini:1.1.11', '', 'special_rule'), ('pragrhya', 'panini:1.1.12', '', 'special_rule'), ('pragrhya', 'panini:1.1.15', '', 'special_rule'),
- ('pragrhya', 'whitney-sec:138', 'a', 'class_property'), ('pragrhya', 'whitney-sec:138', 'b', 'class_property'), ('pragrhya', 'whitney-sec:138', 'c', 'class_property'), ('pragrhya', 'whitney-sec:138', 'e', 'class_property'), ('pragrhya', 'whitney-sec:138', 'f', 'class_property'),
- ('pragrhya', 'whitney-sec:138', 'd', 'vedic_variant'), ('pragrhya', 'whitney-sec:138', 'g', 'vedic_variant'),
- ('hiatus_general', 'whitney-sec:113', 'a', 'rule'), ('hiatus_general', 'whitney-sec:113', 'b', 'vedic_variant'), ('hiatus_general', 'whitney-sec:125', 'c', 'vedic_variant'), ('hiatus_general', 'whitney-sec:129', 'e', 'vedic_variant'),
- ('sonorant_devoicing_ru', 'ag80-1980-v1:28', '«Сонорные оглушаются в конце слова»', 'rule'),
- ('voicing_before_sonant', 'ag80-1980-v1:29', '«согласными, кроме [в], [в’]»', 'exception_rule'), ('voicing_before_sonant', 'ag80-1980-v1:29', '«глухие [ц], [ч] и [х] озвончаются»', 'special_rule'),
- ('voicing_before_sonant', 'ag80-1980-v1:33', '«любой глухой согласный в позиции перед любым звонким»', 'rule'), ('voicing_before_sonant', 'ag80-1980-v1:59', '«Сочетания любого глухого с любым звонким согласным»', 'rule'),
- ('voicing_before_sonant', 'ag80-1980-v1:122', '«на стыке слов, второе из которых начинается со звонкой согласной»', 'rule'), ('voicing_before_sonant', 'ag80-1980-v1:137', '«ударной словоформы с соседней безударной словоформой»', 'rule'),
- ('permitted_finals', 'ag80-1980-v1:28', '«В конце слова звонкие шумные оглушаются»', 'rule'), ('permitted_finals', 'ag80-1980-v1:121', '«в позиции конца слова — только глухие»', 'rule'), ('permitted_finals', 'ag80-1980-v1:127', '«Глухость как дифференц. признак фонемы устраняется»', 'rule'),
- ('t_assimilation', 'ag80-1980-v1:32', '«уподобляются им по месту образования шума»', 'rule'),
- ('palatalization_assimilation_ru', 'ag80-1980-v1:30', '«согласные [с], [з] смягчаются»', 'rule'), ('palatalization_assimilation_ru', 'ag80-1980-v1:31', '«зубные [т], [д], [с], [з] произносятся мягко»', 'optional'),
- ('origin_pause', 'ag80-1980-v1:28', '«В конце слова звонкие шумные оглушаются»', 'rule'), ('before_voiceless', 'ag80-1980-v1:29', '«В положении перед глухими шумными согласными звонкие шумные»', 'rule'),
- ('devoicing_before_surd', 'ag80-1980-v1:29', '«В положении перед глухими шумными согласными звонкие шумные»', 'rule'),
-]
-RS_TABLE += [
- ('positional_reduction_ru', 'ag80-1980-v1:24', '«существует шесть позиций, в которых ударные гласные предстают в разных своих видах»', 'rule'),
- ('positional_reduction_ru', 'ag80-1980-v1:25', '«Позиционные изменения безударных гласных имеют место»', 'rule'),
- ('positional_reduction_ru', 'ag80-1980-v1:26', '«Видоизменение гласных во втором и третьем предударных слогах»', 'rule'),
- ('positional_reduction_ru', 'ag80-1980-v1:27', '«Позиционные изменения гласных в заударных слогах»', 'rule'),
- ('positional_reduction_ru', 'ag80-1980-v1:38', '«допускает употребление гласных [ъ] и [ь] во всех слогах, кроме первого предударного»', 'rule'),
- ('hiatus_general', 'ag80-1980-v1:37', '«представлено только на стыке ударного преф. вы с безударными корнями»', 'rule'),
- ('hiatus_general', 'ag80-1980-v1:38', '«В русском языке невозможны сочетания гласных»', 'rule'),
- ('n_to_palatal_nasal', 'ag80-1980-v1:59', '«Сочетания твердого сонорного [н] с мягким переднеязычным смычным»', 'rule'),
-]
-RSM = {}
-for _c, _r, _l, _v in RS_TABLE:
-    for _P in (Vp, Np, St, Vw):
-        RSM[(_P + _c, _r, _l)] = _v
+# rule_status and arguments are not kept here any more: they live in data/contrastive/ratings.tsv (see apply_ratings)
 
 def rA(cat, sec, phrase, q='', note=''):
     return (cat, 'ag80_1980_v1', f'ag80-1980-v1:{sec}', '«' + phrase + '»', 'modern_ru', 'primary', q, note)
@@ -264,9 +216,10 @@ russian += [
  rA('SANDHI.vowel.positional_reduction_ru', 24, 'существует шесть позиций, в которых ударные гласные предстают в разных своих видах'),
  rA('SANDHI.vowel.positional_reduction_ru', 25, 'Позиционные изменения безударных гласных имеют место'),
  rA('SANDHI.vowel.positional_reduction_ru', 26, 'Видоизменение гласных во втором и третьем предударных слогах'),
- rA('SANDHI.vowel.positional_reduction_ru', 27, 'Позиционные изменения гласных в заударных слогах'),
+ rA('SANDHI.vowel.positional_reduction_ru', 27, 'Позиционные изменения гласных в заударных слогах представлены в следующих положениях'),
  rA('SANDHI.vowel.positional_reduction_ru', 38, 'допускает употребление гласных [ъ] и [ь] во всех слогах, кроме первого предударного'),
- rA('SANDHI.vowel.hiatus_general', 37, 'представлено только на стыке ударного преф. вы с безударными корнями', '(?)', 'AG-80 §§ 36–40 show that most Russian vowel sequences stand at a morpheme junction (prefix + root)'),
+ rA('SANDHI.vowel.hiatus_general', 37, 'Сочетание [ыи] представлено только на стыке ударного преф. вы с безударными корнями', '(?)', 'AG-80 §§ 36–40 show that most Russian vowel sequences stand at a morpheme junction (prefix + root)'),
+ rA('SANDHI.vowel.hiatus_general', 37, 'Сочетание [ыу] представлено только на стыке ударного преф. вы с безударными корнями', '(?)', 'AG-80 §§ 36–40 show that most Russian vowel sequences stand at a morpheme junction (prefix + root)'),
  rA('SANDHI.vowel.hiatus_general', 38, 'В русском языке невозможны сочетания гласных', '(?)', 'sequences with [ъ] and [ь] are impossible; [ъ], [ь] are barred from the first pre-stressed syllable'),
 ]
 nasal += [
@@ -291,7 +244,7 @@ def add(c, b, r, loc, layer, role, q, note, rs=''):
     global n; n += 1; rows.append([f'PL{n:04d}', c, b, r, loc, layer, role, rs, q, 'draft', note]); return f'PL{n:04d}'
 for spec in (visarga, nasal, stop, vowel, russian):
     for c, b, r, loc, layer, role, q, note in spec:
-        rid = add(c, b, r, loc, layer, role, q, note, RSM.get((c, r, loc), ''))
+        rid = add(c, b, r, loc, layer, role, q, note, '')
         if b == 'panini':
             s = r.split(':')[1]
             if s not in sut: raise SystemExit(f'sutra {s} missing in sutrANi.tsv')
@@ -299,7 +252,9 @@ for spec in (visarga, nasal, stop, vowel, russian):
                 if str(v.get(key(s), '')).strip():
                     add(c, k, r, '', 'classical', ('translation_of:' if k.startswith('vasu') or k == 'sutrartha_english' else 'commentary_on:') + rid, '', '')
             if has_sb(s): add(c, 'satishabodha', r, '', 'classical', 'commentary_on:' + rid, '', '')
-with open(out, 'w', encoding='utf-8', newline='') as f:
-    w = csv.writer(f, delimiter='\t', lineterminator='\n')
-    w.writerow(['locus_id', 'cat_id', 'book', 'ref', 'locator', 'layer', 'role', 'rule_status', 'q', 'status', 'note']); w.writerows(rows)
-print(len(rows), 'rows;', sum(1 for r in rows if r[8] == '(?)'), 'marked (?)')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import loci_v2, validate_contrastive as vc
+places, bindings, _ = loci_v2.convert([dict(zip(loci_v2.V1_COLS, r)) for r in rows], vc.ag80_sections(root), '')
+loci_v2.apply_ratings(bindings, loci_v2.read_ratings(os.path.join(os.path.dirname(os.path.abspath(out)), 'ratings.tsv')))
+loci_v2.write(out, places, bindings)  # loci.tsv (bindings) + places.tsv beside it; id_crosswalk.tsv is append-only history, not rebuilt
+print(len(bindings), 'bindings;', len(places), 'places;', sum(1 for r in rows if r[8] == '(?)'), 'marked (?)')

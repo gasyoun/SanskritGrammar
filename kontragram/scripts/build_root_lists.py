@@ -2,12 +2,13 @@
 """Write data/contrastive/root_lists.tsv: which roots each author or commentator assigns to a class, and how.
 Rows were compiled by hand from sutraani/*.txt (ashtadhyayi-com/data), Whitney §155, 219-224, Zalizniak 1978 §34-36
 and the vidyut-derived forms; the 'derived' rows are computed from vidyut forms and cover only roots whose class is visible
-in the luṭ form (aniṭ roots). Usage: python scripts/build_root_lists.py data/contrastive"""
+in the luṭ form (aniṭ roots). The root_id column is derived from roots.tsv and roots_outside_whitney.tsv in the same directory. Usage: python scripts/build_root_lists.py data/contrastive"""
 import csv, sys
+import ids  # scripts/ is on sys.path when run as python scripts/build_root_lists.py
 out = sys.argv[1] + '/root_lists.tsv'
 rows = []
 def add(cls, source, kind, root, role, loc='', note=''):
-    rows.append([f'RL{len(rows)+1:04d}', cls, source, kind, root, role, loc, note])
+    rows.append(['', cls, source, kind, root, role, loc, note])
 def many(cls, source, kind, roots, role, loc='', note=''):
     for r in roots: add(cls, source, kind, r, role, loc, note)
 
@@ -61,7 +62,7 @@ add(NH, 'balamanorama', 'commentary', 'nah', 'example_form', '8.2.34', 'upānat;
 add(NH, 'whitney', 'grammar', 'nah', 'special', '§223 g', 'from dh')
 add(NH, 'zalizniak_1978', 'grammar', 'nah', 'special', 'notes to §§34, 36', 'as nadh')
 add(NH, 'vidyut_derived', 'derived', 'nah', 'derived_output', 'luṭ', 'ddh-type')
-add('h_tha_ah', 'panini', 'rule', 'āh', 'named_in_rule', '8.2.35', 'āho ’thaḥ (reading of the rule not checked against the text)')
+add('h_tha_ah', 'panini', 'rule', 'āh', 'named_in_rule', '8.2.35', 'āhaḥ thaḥ: the h of āh becomes th before jhal (sūtra read on the sanskritdocuments.org mirror, 05-12-2026)')
 many('h_tha_ah', 'kashika', 'commentary', ['hṛ', 'grah'], 'vartika_addition', '8.2.35', 'Vedic vārttika: h → bh (gardabhena sambharati, grabhītā, jabhrire)')
 
 HD = 'h_ddha_default'
@@ -90,7 +91,10 @@ many(VO, 'bhashya', 'commentary', ['sah', 'vah'], 'restriction', '6.3.112', 'dis
 many(VO, 'sutrartha', 'modern_commentary', ['sah', 'vah'], 'example_form', '6.3.112', 'sah: soḍhum etc.')
 many(VO, 'whitney', 'grammar', ['vah', 'sah'], 'class_member', '§224 b', 'called irregular')
 add(VO, 'zalizniak_1978', 'grammar', 'class h2', 'default', '§36 п.2', 'i, u, a → ī, ū, o as a property of the class')
+for _r in rows: _r[0] = ids.list_id({'class': _r[1], 'source': _r[2], 'root': _r[4], 'role': _r[5], 'locator': _r[6]})  # semantic ID
+_idx, _outside = ids.load_root_index(sys.argv[1])  # roots.tsv and roots_outside_whitney.tsv must sit in the same directory
+for _r in rows: _r.insert(5, ids.key_roots(_r[4], _idx, _outside))  # root_id: identity key of the cited root
 with open(out, 'w', encoding='utf-8', newline='') as f:
     w = csv.writer(f, delimiter='\t', lineterminator='\n')
-    w.writerow(['list_id', 'class', 'source', 'source_kind', 'root', 'role', 'locator', 'note']); w.writerows(rows)
+    w.writerow(['list_id', 'class', 'source', 'source_kind', 'root', 'root_id', 'role', 'locator', 'note']); w.writerows(rows)
 print(len(rows), 'root-list rows')
