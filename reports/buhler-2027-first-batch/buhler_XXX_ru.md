@@ -128,9 +128,9 @@
 [kochergina:e24400](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L24400) तप् /tap/ (U. pr. /tapati/ /tapte/ — I, /tapya-ti/ /tapyate/ — IV- fut. /tapsyati/ /tapsya [назад](#word-tap)
 - kochergina · записей 1
 - kossovich · записей 0
-[200](https://akshara.ru/kosha?q=tap&dict=mw_ru&script=slp1) — метаданные; перевод недоступен
-[200](https://akshara.ru/kosha?q=tap&dict=apte_ru&script=slp1) — метаданные; перевод недоступен
-[200](https://akshara.ru/kosha?q=tap&dict=pwg_ru&script=slp1) — метаданные; перевод недоступен
+- [mw_ru](https://akshara.ru/kosha/w/tap) → tap ([↩](#word-tap))
+- [apte_ru](https://akshara.ru/kosha/w/tap) → tap ([↩](#word-tap))
+- [pwg_ru](https://akshara.ru/kosha/w/tap) → tap ([↩](#word-tap))
 <a id="word-dfS"></a>
 [draṣṭum](#dict-dfS)
 [источник](https://github.com/gasyoun/SanskritGrammar/blob/0121a731d52ab8f68a065e550a1a8239e21275b3/BuhlerLeitfaden_1923/Buhler_Unicode.mdx#L4327) (инфинитив цели)
@@ -144,9 +144,9 @@
 [kochergina:e6793](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L6793) दृश् II /dṛś/ 1. смотрящий 2. f. 1) глядение, видение 2) узнавание, познание 3) глаз 4) вз [назад](#word-dfS)
 - kochergina · записей 2
 - kossovich · записей 0
-[200](https://akshara.ru/kosha?q=dfS&dict=mw_ru&script=slp1) — метаданные; перевод недоступен
-[200](https://akshara.ru/kosha?q=dfS&dict=apte_ru&script=slp1) — метаданные; перевод недоступен
-[200](https://akshara.ru/kosha?q=dfS&dict=pwg_ru&script=slp1) — метаданные; перевод недоступен
+- [mw_ru](https://akshara.ru/kosha/w/dfS) → dfS ([↩](#word-dfS))
+- [apte_ru](https://akshara.ru/kosha/w/dfS) → dfS ([↩](#word-dfS))
+- [pwg_ru](https://akshara.ru/kosha/w/dfS) → dfS (именная статья, не подтверждает инфинитив) ([↩](#word-dfS))
 ## Ссылки на конкорданс
 
 - [occurrence_roundtrip.mdx](../../LessonConcordance/occurrence_roundtrip.mdx)

@@ -94,9 +94,9 @@
 [kochergina:e10500](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L10500) कृ II /kṛ/ см. कर् III [назад](#word-kf)
 - kochergina · записей 3
 - kossovich · записей 0
-[200](https://akshara.ru/kosha?q=kf&dict=mw_ru&script=slp1) — метаданные; перевод недоступен
-[200](https://akshara.ru/kosha?q=kf&dict=apte_ru&script=slp1) — метаданные; перевод недоступен
-[200](https://akshara.ru/kosha?q=kf&dict=pwg_ru&script=slp1) — метаданные; перевод недоступен
+- [mw_ru](https://akshara.ru/kosha/w/kf) → kf ([↩](#word-kf))
+- [apte_ru](https://akshara.ru/kosha/w/kf) → kf ([↩](#word-kf))
+- [pwg_ru](https://akshara.ru/kosha/w/kar) → kṛ → kar (перекрёстная ссылка) ([↩](#word-kf))
 <a id="word-Sru"></a>
 [śrāvayati](#dict-Sru)
 [источник](https://github.com/gasyoun/SanskritGrammar/blob/0121a731d52ab8f68a065e550a1a8239e21275b3/BuhlerLeitfaden_1923/Buhler_Unicode.mdx#L2322) (каузатив)
@@ -109,9 +109,9 @@
 [kochergina:e22927](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L22927) श्रु /śru/ (U. pr. /śṛṇoti/ śṛṇute/ — V- fut. /śṛoṣyati/ /śroṣyate/- pf. /śuśrāva/ /śuśruv [назад](#word-Sru)
 - kochergina · записей 1
 - kossovich · записей 0
-[200](https://akshara.ru/kosha?q=Sru&dict=mw_ru&script=slp1) — метаданные; перевод недоступен
-[200](https://akshara.ru/kosha?q=Sru&dict=apte_ru&script=slp1) — метаданные; перевод недоступен
-[200](https://akshara.ru/kosha?q=Sru&dict=pwg_ru&script=slp1) — метаданные; перевод недоступен
+- [mw_ru](https://akshara.ru/kosha/w/Sru) → Sru ([↩](#word-Sru))
+- [apte_ru](https://akshara.ru/kosha/w/Sru) → Sru ([↩](#word-Sru))
+- [pwg_ru](https://akshara.ru/kosha/w/Sru) → Sru ([↩](#word-Sru))
 ## Ссылки на конкорданс
 
 - [occurrence_roundtrip.mdx](../../LessonConcordance/occurrence_roundtrip.mdx)

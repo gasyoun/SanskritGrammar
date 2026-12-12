@@ -139,21 +139,13 @@ def render_words(words, L):
                         seen.add(i)
                         n += 1
             L.append(f'- {name} · записей {n}')
-        for tup in akshara(key):
-            i, url, http = tup
-            L.append(f'[{http}]({url}) — метаданные; перевод недоступен')
-
-def akshara(key):
-    rows=load_jsonl(Path('../kosha/data/akshara_full/crawl_manifest_ru.jsonl'))
-    out=[]
-    for j,row in enumerate(rows):
-        if not isinstance(row,dict): continue
-        slp=row.get('slp1')
-        if slp and str(slp).split('|')[0]==key:
-            url=row.get('url') or row.get('URL') or ''
-            http=row.get('http_status') or row.get('http') or ''
-            out.append((j,url,http))
-    return out
+        metadata = json.loads(Path("reports/buhler-2027-first-batch/akshara_verified.json").read_text(encoding="utf8"))
+        for d in ("mw", "apte", "pwg"):
+            row = metadata[key + "|" + d + "_ru"]
+            target = "kṛ → kar (перекрёстная ссылка)" if row["relation"] == "cross_reference" else row["head"]
+            if (key, d) == ("dfS", "pwg"):
+                target += " (именная статья, не подтверждает инфинитив)"
+            L.append(f"- [{d}_ru]({row['url']}) → {target} ([↩](#word-{key}))")
 
 def catalog(lesson):
     p=Path('Concordance/catalog.mdx')

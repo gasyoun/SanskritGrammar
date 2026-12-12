@@ -1,178 +1,95 @@
+#!/usr/bin/env python3
+"""Offline extraction script for Buhler-Akshara canonical translations."""
+import hashlib
+import json
 import re
 import sys
-import time
 from pathlib import Path
-from datetime import datetime, timezone
 
-KOSHA = Path(__file__).resolve().parents[2] / "kosha"
-sys.path.insert(0, str(KOSHA / "scripts"))
+from bs4 import BeautifulSoup
 
-from akshara_full_crawl import raw_filename
-from akshara_pilot_parse import extract_articles
-from akshara_pilot_crawl import UA, ALLOWED_URL
+CACHE = Path.home() / ".cache" / "buhler-akshara" / "canonical"
+ROOTS = ("kf", "Sru", "tap", "dfS")
+DICTS = ("mw", "apte", "pwg")
 
-
-FLOOR = datetime(2026, 12, 19, 8, 0, 0, tzinfo=timezone.utc)
-CACHE = Path.home() / ".cache" / "buhler-akshara"
-KOSHA_RAW = KOSHA / "data" / "raw_akshara_full"
-
-ROOTS = ('kf', 'Sru', 'tap', 'dfS')
-DICTS = ('mw_ru', 'apte_ru', 'pwg_ru')
-
-_STRIP_RE = re.compile(r"<[^>]*>")
-_CYR_RE = re.compile(r"[\u0400-\u04FF]")
-_MARK_RE = re.compile(r'data-q-slp1="([^"]*)"')
+CYR = re.compile(r"[\u0400-\u04FF]")
+CROSS_REF = {("kf", "pwg"): "kar"}  # root|dict -> actual page head
 
 
-def _cache_path(root, d):
-    return CACHE / raw_filename(root + '|' + d)
+def _page_head(root, d):
+    return CROSS_REF.get((root, d), root)
 
 
-def _raw_path(root, d):
-    return KOSHA_RAW / raw_filename(root + '|' + d)
+def extract(html, head, d):
+    soup = BeautifulSoup(html, "html.parser")
+    slp1 = {el.get("data-q-slp1") for el in soup.find_all(attrs={"data-q-slp1": True})}
+    if slp1 != {head}:
+        raise ValueError(f"{head}/{d}: data-q-slp1 set mismatch: {slp1!r}")
+    articles = soup.select(f'article.dict-entry[data-dict="{d}"]')
+    if len(articles) != 1:
+        raise ValueError(f"{head}/{d}: expected 1 article, got {len(articles)}")
+    panes = articles[0].select('.dict-translation-pane[data-loaded="1"]')
+    if not panes:
+        raise ValueError(f"{head}/{d}: no loaded translation pane")
+    text = panes[0].get_text(" ", strip=True)
+    if len(CYR.findall(text)) < 30:
+        raise ValueError(f"{head}/{d}: too few Cyrillic letters")
+    return text
 
 
-def _read_text(p):
-    try:
-        return p.read_bytes().decode('utf-8', errors='replace')
-    except OSError:
-        return None
+def _sha256(s):
+    return hashlib.sha256(s.encode("utf-8")).hexdigest()
 
 
-def valid(body, root, d):
-    if not isinstance(body, str):
-        return False
-    markers = set(_MARK_RE.findall(body))
-    if markers != {root}:
-        return False
-    arts = extract_articles(body) or {}
-    text = arts.get(d, '') or ''
-    text = _STRIP_RE.sub('', text)
-    if not _CYR_RE.search(text):
-        return False
-    return True
-
-
-def _missing_offline(root, d):
-    for p in (_raw_path(root, d), _cache_path(root, d)):
-        txt = _read_text(p)
-        if txt is not None and valid(txt, root, d):
-            return False
-    return True
-
-
-def _list_missing():
-    missing = []
+def run():
+    translations = {}
+    metadata = {}
     for root in ROOTS:
         for d in DICTS:
-            if _missing_offline(root, d):
-                missing.append((root, d))
-    return missing
+            head = _page_head(root, d)
+            page_path = CACHE / f"{head}.html"
+            if not page_path.is_file():
+                raise FileNotFoundError(page_path)
+            raw = page_path.read_bytes().decode('utf-8')
+            text = extract(raw, head, d)
+            if (root, d) == ('kf', 'pwg'):
+                if 'kṛ' not in text[:70]:
+                    raise ValueError("Expected 'kṛ' in first 70 chars of kf/pwg text")
+                if 'совершать' not in text:
+                    raise ValueError("Expected 'совершать' in kf/pwg text")
+                soup = BeautifulSoup((CACHE / 'kf.html').read_bytes().decode('utf-8'), 'html.parser')
+                if soup.select_one('article.dict-entry[data-dict="pwg"] .dict-translation-pane') is not None:
+                    raise ValueError("Unexpected dict-translation-pane in kf.html")
+            key = f"{root}|{d}_ru"
+            translations[key] = text
+            relation = "cross_reference" if (root, d) in CROSS_REF else "exact"
+            metadata[key] = {
+                "root": root,
+                "dict": d,
+                "head": head,
+                "url": f"https://akshara.ru/kosha/w/{head}",
+                "relation": relation,
+                "chars": len(text),
+                "sha256": _sha256(text),
+                "page_sha256": _sha256(raw),
+            }
+
+    out = CACHE.parent / "verified_ru.json"
+    out.write_text(json.dumps(translations, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    report_dir = Path(__file__).resolve().parents[1] / "reports" / "buhler-2027-first-batch"
+    report_dir.mkdir(parents=True, exist_ok=True)
+    (report_dir / "akshara_verified.json").write_text(
+        json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+
+    for k, v in translations.items():
+        print(k, len(v))
 
 
-def _acquire_lock():
-    CACHE.mkdir(parents=True, exist_ok=True)
-    lock = CACHE / 'busy'
+if __name__ == "__main__":
     try:
-        fd = open(lock, 'x')
-        return (fd, lock)
-    except FileExistsError:
-        return (None, lock)
-
-
-def _fetch_one(root, d):
-    import requests
-    url = 'https://akshara.ru/kosha?q={root}&dict={d}&script=slp1'.format(root=root, d=d)
-    if not ALLOWED_URL.fullmatch(url):
-        return False
-    try:
-        resp = requests.get(url, headers={'User-Agent': UA}, timeout=30, allow_redirects=False)
-    except Exception:
-        return False
-    time.sleep(3)
-    if resp.status_code != 200:
-        return False
-    try:
-        text = resp.content.decode('utf-8')
-    except Exception:
-        return False
-    if not valid(text, root, d):
-        return False
-    import tempfile
-    tmp = tempfile.NamedTemporaryFile(dir=str(CACHE), delete=False)
-    try:
-        tmp.write(resp.content)
-        tmp.flush()
-        tmp.close()
-    except Exception:
-        try:
-            tmp.close()
-        except Exception:
-            pass
-        try:
-            Path(tmp.name).unlink()
-        except OSError:
-            pass
-        return False
-    dest = _cache_path(root, d)
-    try:
-        Path(tmp.name).replace(dest)
-    except OSError:
-        try:
-            Path(tmp.name).unlink()
-        except OSError:
-            pass
-        return False
-    return True
-
-
-
-def _elapsed_ok():
-    try:
-        mtime = (CACHE / 'attempt').stat().st_mtime
-    except FileNotFoundError:
-        return True
-    except OSError:
-        return False
-    return time.time() - mtime >= 604800
-
-
-def _do_fetch(missing):
-    if datetime.now(timezone.utc) < FLOOR:
-        print('cooldown', file=sys.stderr)
-        return False
-    fd, lock = _acquire_lock()
-    if fd is None:
-        return False
-    try:
-        if not _elapsed_ok():
-            return False
-        try:
-            (CACHE / 'attempt').touch()
-        except OSError:
-            return False
-        return all(_fetch_one(r, d) for r, d in missing)
-    finally:
-        fd.close()
-        lock.unlink()
-
-
-def run(fetch=False):
-    missing = _list_missing()
-    if missing and fetch:
-        _do_fetch(missing)
-    missing = _list_missing()
-    print(' '.join(f'{r}|{d}' for r, d in missing))
-    return int(bool(missing))
-
-
-def main():
-    import argparse
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--fetch', action='store_true')
-    args = ap.parse_args()
-    sys.exit(run(fetch=args.fetch))
-
-
-if __name__ == '__main__':
-    main()
+        run()
+    except Exception as e:
+        print(f"ERROR: {e}", file=sys.stderr)
+        sys.exit(1)
