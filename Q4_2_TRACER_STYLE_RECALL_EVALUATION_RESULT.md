@@ -10,7 +10,7 @@ Neither tool (both JVM/Spark, unverified as installable in this repo's CI per [d
 
 ## Pool
 
-3-book pool (buhler, knauer, kochergina) — the same scope the 124-cluster catalog was built from; Q4.3's Apte/Whitney extension left `matches.json`/`catalog.mdx` at this 3-book state on purpose, so this stays comparable. 3213 sentence candidates, 32216 pairs survive 4-gram shingle seeding (>= 1 shared shingles) — the blocking step that keeps this tractable in place of a full cross-product.
+3-book pool (buhler, knauer, kochergina) — the same scope the 124-cluster catalog was built from; Q4.3's Apte/Whitney extension left `matches.json`/`catalog.mdx` at this 3-book state on purpose, so this stays comparable. 3202 sentence candidates, 48558 pairs survive 4-gram shingle seeding (>= 1 shared shingles) — the blocking step that keeps this tractable in place of a full cross-product.
 
 ## Claim 1 — recall on the existing 128-pair gold (regression floor)
 
@@ -24,10 +24,10 @@ Pairs with whole-sentence ratio < 0.82 (never surfaced by the shipped detector) 
 
 | chunk size W | new candidates found |
 |---|---|
-| 8 | 168 |
-| 12 | 35 |
-| 16 | 6 |
-| 20 | 7 |
+| 8 | 223 |
+| 12 | 47 |
+| 16 | 15 |
+| 20 | 6 |
 | whole | 0 |
 
 The trend holds at the ends (small W finds far more than whole-string, which finds none by definition) but is not perfectly monotonic in between (16 < 20) — at these small counts a handful of borderline pairs crossing the 0.90 cutoff in either direction is expected noise, not a claim that every smaller W strictly dominates.
