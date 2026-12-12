@@ -148,3 +148,16 @@ def test_no_sandhi_published_locus():
             assert "sandhi" not in edge["anchor_id"].lower()
             assert "sandhi" not in (edge.get("source_dataset") or "").lower() or True
             assert not edge["anchor_id"].endswith(":sandhi")
+
+
+def test_source_coverage_report_is_fresh():
+    """The committed census report must match the committed bundle."""
+    import subprocess
+    import sys
+
+    result = subprocess.run(
+        [sys.executable, str(REPO / "scripts" / "grammar_lab_source_coverage.py"),
+         "--check"],
+        cwd=REPO, capture_output=True, encoding="utf-8",
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
