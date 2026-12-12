@@ -2,14 +2,14 @@
   "$schema": "./atlas.schema.json",
   "contract_version": "1.1.1",
   "provenance": {
-    "generated": "2026-08-29",
+    "generated": "2026-12-12",
     "generator": "scripts/atlas_build_bundle.py",
-    "generated_by": "H3683 wave-2 unmatched-join drain (OxAlpha, opencode/z-ai/glm-5.3-flash)",
+    "generated_by": "SubQ Savant 1.4 Free (subq-savant-1.4-free)",
     "series_slot": "B1 (H623)",
     "sources": [
       {
         "name": "MEGABOOK.md (Uprava, приватный hub)",
-        "commit": "091df8354",
+        "commit": "a9b6c52435",
         "sections": [
           "§1.2",
           "§1.4",
@@ -24,7 +24,7 @@
       },
       {
         "name": "interlinks_edges.tsv (Uprava, приватный hub)",
-        "commit": "302021269",
+        "commit": "1149c463fd",
         "visibility": "internal"
       },
       {
@@ -34,8 +34,8 @@
     ],
     "sanitisation": {
       "denylist_version": "2026-07-11",
-      "dropped_nodes": 11,
-      "dropped_edges": 55
+      "dropped_nodes": 37,
+      "dropped_edges": 99
     }
   },
   "nodes": [
@@ -643,6 +643,12 @@
       "license": "LGPLLR"
     },
     {
+      "id": "ext:koshashri",
+      "kind": "external-stack",
+      "label_ru": "KoshaSHRI",
+      "temperature": "structural"
+    },
+    {
       "id": "ext:nagari",
       "kind": "external-stack",
       "label_ru": "Nagari (JS-транскодер)",
@@ -697,6 +703,16 @@
       "consume_rule_ru": "Вендорить как движок флексии/лемматизации.",
       "prohibition_ru": "Не писать собственную флексию.",
       "temperature": "structural"
+    },
+    {
+      "id": "ext:wisdomlib-sanskrit-layers",
+      "kind": "external-stack",
+      "label_ru": "Wisdomlib Sanskrit layers",
+      "url": "https://www.wisdomlib.org/",
+      "consume_rule_ru": "Потреблять как внешние слои определений; атрибуция и share-alike на производных обязательны.",
+      "prohibition_ru": "Не редистрибутировать закрытые части сайта; не дублировать слои в репозиториях.",
+      "temperature": "structural",
+      "license": "CC BY 4.0 / BY-SA 4.0"
     },
     {
       "id": "ext:yui",
@@ -1738,7 +1754,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1761,7 +1777,7 @@
       "verdict": "amplify",
       "gates": [],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1783,7 +1799,7 @@
       "verdict": "amplify",
       "gates": [],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1809,7 +1825,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1836,7 +1852,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1863,7 +1879,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1890,7 +1906,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1920,7 +1936,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1943,7 +1959,7 @@
       "verdict": "amplify",
       "gates": [],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1969,7 +1985,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -1996,7 +2012,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2023,7 +2039,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2053,7 +2069,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2080,7 +2096,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2107,7 +2123,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2134,7 +2150,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2164,7 +2180,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2187,7 +2203,7 @@
       "verdict": "amplify",
       "gates": [],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2209,7 +2225,7 @@
       "verdict": "amplify",
       "gates": [],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2235,7 +2251,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -2262,7 +2278,7 @@
         }
       ],
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "MEGABOOK §6 — оценка автора (внутренний Uprava)",
         "visibility": "internal"
@@ -3860,7 +3876,7 @@
       "asset_ru": "canonical CDSL source texts (v02/<dict>/<dict>.txt)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: org CLAUDE.md CDSL spine (внутренний Uprava)",
         "visibility": "internal"
@@ -3874,7 +3890,7 @@
       "asset_ru": "generate_dict.sh + updateByLine.py build/XML-validation pipeline",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: org CLAUDE.md correction workflow (внутренний Uprava)",
         "visibility": "internal"
@@ -3888,7 +3904,7 @@
       "asset_ru": "maintainer corrections (Jim Funderburk pattern)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS spine section (внутренний Uprava)",
         "visibility": "internal"
@@ -3902,7 +3918,7 @@
       "asset_ru": "audit-trail change files for applied corrections",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS spine section (внутренний Uprava)",
         "visibility": "internal"
@@ -3914,11 +3930,25 @@
       "target": "repo:csl-atlas",
       "kind": "feeds",
       "asset_ru": "data/derived/correction_loci.tsv (39,540 locus-resolved records)",
-      "status": "queued",
+      "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: csl-corrections PR #291; consumer build queued (H294) (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: H4178 flip 1 (06-09-2026): consumer live in csl-atlas — scripts/build-correction-feed.mjs reads the sibling TSV read-only, sha-pinned (correction_loci.source.json feedCommit); packet rebuilt green against current feed 61,430 records/16 dicts (human 31,377/bulk 30,053, pc-resolved 39,531), commit 42928c6; consumer shipped #294, rebuilt #331 (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-orig-feeds-sanskritlexicography",
+      "source": "repo:csl-orig",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "inm/pui onomasticon validation of Cyrillic proper-noun keys (446 of 534 keys validated against inm/pui <k1> headwords)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H3985 cyrillic_proper_noun_slp1 table + h3985_cyr_slp1_table.py; validation report RussianTranslation/reports/H3985_cyr_slp1_validation.json (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -3930,7 +3960,7 @@
       "asset_ru": "per-dict XML/SQLite for the PHP web frontend",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SHARED_CODE §5 (внутренний Uprava)",
         "visibility": "internal"
@@ -3944,7 +3974,7 @@
       "asset_ru": "dict data for the search API",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SHARED_CODE §5 (внутренний Uprava)",
         "visibility": "internal"
@@ -3958,7 +3988,7 @@
       "asset_ru": "CDSL dictionaries packaged as offline Flutter app",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-app/README.md (внутренний Uprava)",
         "visibility": "internal"
@@ -3972,7 +4002,7 @@
       "asset_ru": "SLP1 source text for Devanagari round-trip",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-devanagari/readme.md steps 2-7 (внутренний Uprava)",
         "visibility": "internal"
@@ -3986,7 +4016,7 @@
       "asset_ru": "Devanagari-tag round-trip diffs back to source",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-devanagari/readme.md (to_devanagari.py / to_slp1.py / diff) (внутренний Uprava)",
         "visibility": "internal"
@@ -4000,7 +4030,7 @@
       "asset_ru": "MW-derived CDSL headwords keying paradigm tables",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-inflect/README.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4014,7 +4044,7 @@
       "asset_ru": "huet_mw_map_data.py root crosswalk (678 entries)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-inflect/README.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4028,7 +4058,7 @@
       "asset_ru": "all dict source texts for the cross-dict headword atlas",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS hubs section (внутренний Uprava)",
         "visibility": "internal"
@@ -4042,7 +4072,7 @@
       "asset_ru": "dict body texts for body-grounded triage",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS hubs section (внутренний Uprava)",
         "visibility": "internal"
@@ -4056,7 +4086,7 @@
       "asset_ru": "MW1899 nominal/verb entries",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MWinflect/README.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4068,11 +4098,11 @@
       "target": "repo:kosha",
       "kind": "feeds",
       "asset_ru": "full MW inflection tables for form→lemma lookup",
-      "status": "proposed",
+      "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: MWinflect/README.md claim; kosha currently uses vidyut instead (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: kosha/scripts/build_inflections.py ingests sibling MWinflect nominals+verbs pysanskritv2/tables/calc_tables.txt (K1 + K2a H181); probe 15-09-2026: kosha.db inflections 6,916,522 cologne_mwinflect rows incl 67,140 verb rows (pre/ipf/ipv/opt x a/m/p); verbs leg unblocked upstream by sanskrit-lexicon/MWinflect#50 merged 08-07-2026 (opened 05-07, py3 lambda-tuple fix); vidyut is the E1 hybrid overlay (14,199 natva-fix + 17 gap-fill), not the base; memo reports/DECISION_MEMO_A18_MWINFLECT_KOSHA_EDGE_15-09-2026.md (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -4084,7 +4114,7 @@
       "asset_ru": "mw_etymology.tsv → crosswalk/mw_derivations.json (620 roots)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: WhitneyRoots PR #22 (внутренний Uprava)",
         "visibility": "internal"
@@ -4098,7 +4128,7 @@
       "asset_ru": "etymology_stats → src/data/etymology-oracle.json",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-atlas PR #178 (внутренний Uprava)",
         "visibility": "internal"
@@ -4112,7 +4142,7 @@
       "asset_ru": "TEI/OntoLex-Lemon/FrAC export modelling ownership",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-atlas docs/TEI_ONTOLEX_MIGRATION.md pointer (H271) (внутренний Uprava)",
         "visibility": "internal"
@@ -4126,7 +4156,7 @@
       "asset_ru": "hand-synced forked basicadjust.php/basicdisplay.php",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: /cologne-fork-sync-check skill (внутренний Uprava)",
         "visibility": "internal"
@@ -4140,7 +4170,7 @@
       "asset_ru": "src/data/atlas-extract.json (OBS-R/OBS-C figures)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H278; csl-atlas data/obs/* (внутренний Uprava)",
         "visibility": "internal"
@@ -4154,7 +4184,7 @@
       "asset_ru": "citation graph + L2 cladogram → citation-sources.json/cladogram.json",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H279; csl-guides PR #94 (внутренний Uprava)",
         "visibility": "internal"
@@ -4168,7 +4198,7 @@
       "asset_ru": "top-2,000 lemma_frequency excerpt → src/data/corpus-frequency.json",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H282; csl-guides scripts/build-corpus-frequency.mjs; EDGE CONTRACT SHARED_CODE s24 (sha pin + --check), PR https://github.com/sanskrit-lexicon/csl-guides/pull/199 (внутренний Uprava)",
         "visibility": "internal"
@@ -4182,7 +4212,7 @@
       "asset_ru": "mw_heritage_crosswalk aggregates → src/data/heritage-coverage.json",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H282; csl-guides scripts/build-heritage-coverage.mjs (внутренний Uprava)",
         "visibility": "internal"
@@ -4196,7 +4226,7 @@
       "asset_ru": "each newsletter edition doubles as a blog post",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-newsletter/CLAUDE.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4210,7 +4240,7 @@
       "asset_ru": "30-day org commits/issues harvested via gh",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-newsletter scripts/draft-newsletter.py (внутренний Uprava)",
         "visibility": "internal"
@@ -4224,7 +4254,7 @@
       "asset_ru": "committed rendered HTML reports from source repos",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: sanskrit-lexicon.github.io/README.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4238,7 +4268,7 @@
       "asset_ru": "front-matter scans OCR'd into GRA/prefaces/",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: /cologne-preface-ocr; GRA prefaces (внутренний Uprava)",
         "visibility": "internal"
@@ -4252,7 +4282,7 @@
       "asset_ru": "front-matter scans OCR'd into MD/prefaces/",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: /cologne-preface-ocr; MD prefaces (внутренний Uprava)",
         "visibility": "internal"
@@ -4266,7 +4296,7 @@
       "asset_ru": "*pref_all.* consolidated preface editions in ocr-prefaces.mdx",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS untapped-feeds (wired 26-06) (внутренний Uprava)",
         "visibility": "internal"
@@ -4280,7 +4310,7 @@
       "asset_ru": "*pref_all.* consolidated preface editions in ocr-prefaces.mdx",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS untapped-feeds (wired 26-06) (внутренний Uprava)",
         "visibility": "internal"
@@ -4294,7 +4324,7 @@
       "asset_ru": "canonical CONTRIBUTING standard bootstrapped org-wide",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: /cologne-contributing-all skill (внутренний Uprava)",
         "visibility": "internal"
@@ -4308,7 +4338,7 @@
       "asset_ru": "published Cologne workflow skills (Codex counterpart of ~/.claude/commands)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: cologne-skills/README.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4320,11 +4350,11 @@
       "target": "repo:kosha",
       "kind": "feeds",
       "asset_ru": "tamil SQLite corpus (mwd+cap+otl, 321,620 entries) fold",
-      "status": "queued",
+      "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: csl-santam docs/ROADMAP_2026_2027.md Wave 4 (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: H4178 flip 2 (06-09-2026): kosha fold landed — scripts/ingest_tamil_fold.py folds the sibling sqlite/tamil.sqlite (325,838 rows; mwd 166,434/cap 37,413/otl 117,773 = 321,620 EXACT edge match, +4,218 cpd Pahlavi), lexicon-tagged fold with fold_meta provenance (source commit e94ca05 + sha256), committed stats data/tamil/fold_stats.json, manifest row tamil-fold (CC BY-NC-SA 3.0) + data statement; kosha PR #532 merged; cp1252→UTF-8 normalization done at fold time (H1513 normalized only the text export) (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -4336,7 +4366,7 @@
       "asset_ru": "org-wide repo metrics (manifest.json)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-observatory dashboard (внутренний Uprava)",
         "visibility": "internal"
@@ -4350,7 +4380,7 @@
       "asset_ru": "correction_events_release.csv (50,953 events)",
       "status": "queued",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: pending Zenodo DOI re-mint (внутренний Uprava)",
         "visibility": "internal"
@@ -4364,7 +4394,7 @@
       "asset_ru": "upstream DCS corpus data (CoNLL-U)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS corpus feeds (внутренний Uprava)",
         "visibility": "internal"
@@ -4378,9 +4408,23 @@
       "asset_ru": "data/frequency/lemma_frequency.tsv (83,277 rows, M9 join)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha build_frequency_layer.py (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-visualdcs-feeds-kosha-2",
+      "source": "repo:visualdcs",
+      "target": "repo:kosha",
+      "kind": "feeds",
+      "asset_ru": "Cl_Frq/1..10.csv per-class root counts — class-freq leg of the unified upasarga atlas (H4729: data/upasarga/upasarga_atlas.tsv, 13,436 (root, preverb) keys joining kosha dcs-upasarga-prefixus x sanskrit-upasarga-semantics x this feed; 34 shared keys = H4477 anchor; first consumer of dcs-upasarga-prefixus)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: kosha scripts/build_upasarga_atlas.py; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old path was the kosha-side atlas; VisualDCS feeding asset = Cl_Frq 1..10.csv (all 10 on disk)), live-probed (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -4392,9 +4436,23 @@
       "asset_ru": "frequency-first pwg_ru worklist ordering",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: RussianTranslation/src/build_pwg_freq_order.py (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-visualdcs-feeds-sanskritlexicography-2",
+      "source": "repo:visualdcs",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "stem co-occurrence 1-222342.csv (kosha dcs-stem-cooccurrence-full) → pwg-sense-attestation-window cooc expansion (H4713: 53,003 senses, cooc_*/expanded_* fields)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: RussianTranslation/tools/h4713_cooc_window_expand.py; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old path was the SL-side output jsonl (SanskritLexicography/RussianTranslation/src/); VisualDCS feeding asset = the stem co-occurrence CSV named in the asset text), live-probed (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -4406,7 +4464,7 @@
       "asset_ru": "dcs_ppp_verified.tsv (5,181 corpus-attested PPP forms)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: WhitneyRoots scripts/build_decisions_doc.py (внутренний Uprava)",
         "visibility": "internal"
@@ -4420,7 +4478,7 @@
       "asset_ru": "citation registers",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS corpus feeds (внутренний Uprava)",
         "visibility": "internal"
@@ -4434,7 +4492,7 @@
       "asset_ru": "DCS-2026 lemmas.csv → wf.txt refresh + dcs_cdsl_xref.tsv",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-apidev simple-search/wf1 + dcs_xref (внутренний Uprava)",
         "visibility": "internal"
@@ -4448,7 +4506,7 @@
       "asset_ru": "DCS morphology feed for atlas mining",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS corpus feeds (внутренний Uprava)",
         "visibility": "internal"
@@ -4462,7 +4520,7 @@
       "asset_ru": "GPU morphology/lemma runs",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-atlas #89/#92 (внутренний Uprava)",
         "visibility": "internal"
@@ -4476,7 +4534,7 @@
       "asset_ru": "akshara/varna/conjunct frequency CSVs (Fonetika regen-2026)",
       "status": "unverified",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS Fonetika row (downstream named, wiring unconfirmed) (внутренний Uprava)",
         "visibility": "internal"
@@ -4490,7 +4548,7 @@
       "asset_ru": "varga-series-diachrony aggregates → GasunsDhatu 2026 §2.6",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: VisualDCS derived-data/Fonetika/varga-series-diachrony (внутренний Uprava)",
         "visibility": "internal"
@@ -4504,7 +4562,7 @@
       "asset_ru": "archive.sqlite parallels → data/crosstext/archive_parallels.json",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: CommentaryStrategies crosstext_archive_parallels.py (внутренний Uprava)",
         "visibility": "internal"
@@ -4518,21 +4576,21 @@
       "asset_ru": "subhashita verse feed (10 curated anuṣṭubhs)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SanskritKaraoke tools/import_subhashita.py (внутренний Uprava)",
         "visibility": "internal"
       }
     },
     {
-      "id": "e:dep-visualdcs-feeds-sanskritlexicography-2",
+      "id": "e:dep-visualdcs-feeds-sanskritlexicography-3",
       "source": "repo:visualdcs",
       "target": "repo:sanskritlexicography",
       "kind": "feeds",
       "asset_ru": "indische_sprueche.jsonl (7,537 sayings mirror)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: VisualDCS export_subhashita_jsonl.py (внутренний Uprava)",
         "visibility": "internal"
@@ -4546,7 +4604,7 @@
       "asset_ru": "4-layer accented Rigveda export → non-derived/vedaweb/",
       "status": "queued",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H096; host down per SERVER_OUTAGES.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4560,7 +4618,7 @@
       "asset_ru": "gate dicts + verse-aligned corpus_builder JSONL → L0/TMX + name glossaries",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: RussianTranslation/src/build_src.py + build_l0.py (внутренний Uprava)",
         "visibility": "internal"
@@ -4574,7 +4632,7 @@
       "asset_ru": "samskrtam.ru /z/ verb-root deep links (static root→id table)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: buhler-sanskrit-book PR #12 (внутренний Uprava)",
         "visibility": "internal"
@@ -4588,9 +4646,9 @@
       "asset_ru": "corpus_lexicon.jsonl → 3-layer Sa→Ru glossary",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: SanskritRussian README + RussianTranslation/src pipeline (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: SanskritRussian README + RussianTranslation/src pipeline · CONSUMER RECEIPT (H8041, 11-11-2026): src=SanskritLexicography@b0ca6226 — build_tmx.py sha256 9d1fe416…eaf3, build_corpus_lexicon.py ee72fb50…142f, REUSE_MAP.md B8FB29F7…5c1, corpus_gate.py 6F95739A…bfc4; consumer=RussianTranslation/src/build_tmx.py; command=python build_tmx.py build --in <приватный PWG-RU корпус>/corpus/corpus_lexicon.jsonl --out <tmp>/h8041_tmx_sample.tmx --sample 50 && python build_tmx.py validate <tmp>/h8041_tmx_sample.tmx; expected=50 <tu> well-formed TMX 1.4b; observed=exit 0 + validate OK -- 50 <tu>, langs=ru+sa-slp1; input=corpus_lexicon.jsonl 290,543,363 B sha256 9f3d852f…4072 == shadow_assets.jsonl registry; state=REGISTERED + AVAILABLE-ON-HOST + EXERCISED (sample-level; full 1.09M-row build NOT run); limitations=consume-only NOT rebuildable, registry path_by_host.windows (<local path>\\user\\…) absent on this host — worktree path differs, specialist JSONLs (grin12 grin3 koch kna fri smirnov kow) absent at src/ so corpus_gate lookup rAma exits 0 with explicit evidence_status=evidence_unavailable; full receipt reports/H8041_REUSE_CONSUMER_RECEIPTS_11-11-2026.md (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -4602,7 +4660,7 @@
       "asset_ru": "form→lemma maps for glossary rollup",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: RussianTranslation/src/build_dcs_maps (внутренний Uprava)",
         "visibility": "internal"
@@ -4616,7 +4674,7 @@
       "asset_ru": "kosha fallback lemmatization",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: vendored vidyut fallback artifact vidyut_form2lemma.tsv (28-08-2026 re-verify; build-script pointer stale) (внутренний Uprava)",
         "visibility": "internal"
@@ -4630,7 +4688,7 @@
       "asset_ru": "inflection/lemmatization engine (dual-engine E1)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha E1 report v0.10.0 (внутренний Uprava)",
         "visibility": "internal"
@@ -4644,7 +4702,7 @@
       "asset_ru": "corpus-aligned RU glosses baked into verses/data/*.json",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SanskritKaraoke tools/build_glosses.py (внутренний Uprava)",
         "visibility": "internal"
@@ -4658,7 +4716,7 @@
       "asset_ru": "root-layer RU glosses ↔ Whitney/mw_roots crosswalk",
       "status": "proposed",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS SanskritRussian row (potential downstream) (внутренний Uprava)",
         "visibility": "internal"
@@ -4672,7 +4730,7 @@
       "asset_ru": "darkone23 mirror → mw_heritage_crosswalk.tsv (185,803 MW entries)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: HeadwordLists/HERITAGE_MIRROR_INVENTORY.md (H099) (внутренний Uprava)",
         "visibility": "internal"
@@ -4686,7 +4744,7 @@
       "asset_ru": "union_headwords + mw_roots + mw_etymology in data-v0.1.0 release",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json (внутренний Uprava)",
         "visibility": "internal"
@@ -4700,7 +4758,7 @@
       "asset_ru": "HeadwordLists/union/union_headwords.tsv attestation gate",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SanskritSpellCheck PR #13 (union_attestation.py) (внутренний Uprava)",
         "visibility": "internal"
@@ -4714,7 +4772,7 @@
       "asset_ru": "nochange/do_not_file_suppress.txt (2,297 deliberate non-standard spellings)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: csl-atlas PR #188 (внутренний Uprava)",
         "visibility": "internal"
@@ -4728,7 +4786,7 @@
       "asset_ru": "ortho_drift/*_reform_map.tsv (de 15,685 / ru 7,709) for gloss query normalization (1901-th/-iren + 1918-* subset)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3340; SHARED_CODE §24 contract (check:ortho-edge); csl-guides PR #200 merged 23-08-2026 (внутренний Uprava)",
         "visibility": "internal"
@@ -4742,7 +4800,7 @@
       "asset_ru": "ortho-drift census → /tools/ortho-drift page (PH5 ORTHO-CLOCK)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H1577 + H3340 verification; csl-atlas PR #308 merged (внутренний Uprava)",
         "visibility": "internal"
@@ -4756,7 +4814,7 @@
       "asset_ru": "corpustei plaintext (6 sections) for meter QA + typo checking",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SanskritSpellCheck PR #24 (local-only, CC BY-NC-SA) (внутренний Uprava)",
         "visibility": "internal"
@@ -4770,7 +4828,7 @@
       "asset_ru": "in-corpus e-text typo reports upstream",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: GRETIL_TEXT_TYPOS.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4784,7 +4842,7 @@
       "asset_ru": "DCS×Heritage alignment (130,270 sentences)",
       "status": "queued",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: approved pilot (GTD Agent-Ready); no LICENSE upstream (внутренний Uprava)",
         "visibility": "internal"
@@ -4796,11 +4854,11 @@
       "target": "repo:commentarystrategies",
       "kind": "feeds",
       "asset_ru": "Sundarakāṇḍa gold kāraka treebank",
-      "status": "queued",
+      "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: approved pilot (GTD Agent-Ready) (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: A5 pilot 1 (H4738): parity PASS 1,742 anvaya sentences / 38,131 rows — relabeled 16-09-2026 per MG ruling «а» (prior «92» was a sentno chapter-bucket artifact, verifier DISAGREE); VALIDATION-ONLY (no LICENSE upstream); CS PR #246 + relabel PR #249 (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -4812,7 +4870,7 @@
       "asset_ru": "canonical IAST⇄SLP1⇄Devanagari transcoders (Py+JS)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SHARED_CODE §1 (внутренний Uprava)",
         "visibility": "internal"
@@ -4826,7 +4884,7 @@
       "asset_ru": "original transcoder donor code",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SHARED_CODE §1 (внутренний Uprava)",
         "visibility": "internal"
@@ -4840,7 +4898,7 @@
       "asset_ru": "vendored JS transcoder v0.4.0",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SHARED_CODE §1 (H280) (внутренний Uprava)",
         "visibility": "internal"
@@ -4854,7 +4912,7 @@
       "asset_ru": "static-site generator engine (extracted from ors_faq/publish.py)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: ZettelkastenWiki/CLAUDE.md (Wave 2 parity gate) (внутренний Uprava)",
         "visibility": "internal"
@@ -4868,7 +4926,7 @@
       "asset_ru": "published static FAQ site + bot",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: ORS-FAQ/CLAUDE.md (внутренний Uprava)",
         "visibility": "internal"
@@ -4882,7 +4940,7 @@
       "asset_ru": "source-archive upstream + docx→mdx/rstTable book pipeline",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS SanskritGrammar row; SHARED_CODE §15 (внутренний Uprava)",
         "visibility": "internal"
@@ -4894,11 +4952,11 @@
       "target": "repo:buhler-sanskrit-book",
       "kind": "feeds",
       "asset_ru": "per-lemma static dictionary cards",
-      "status": "queued",
+      "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: TODO(kosha) marker in Dictionary.tsx (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: kosha PR #557 merged 14-09-2026 (H4833): 10,725 /w/ pages live, Buhler coverage 75%; consumer wiring = H4843 (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -4910,7 +4968,7 @@
       "asset_ru": "data-v* releases: canonical derived-dataset serving tier",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json (D-HUB-1..8) (внутренний Uprava)",
         "visibility": "internal"
@@ -4924,7 +4982,7 @@
       "asset_ru": "voice-conversion audio tooling for karaoke recordings",
       "status": "unverified",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: ROADMAP_ALL_REPOS_2026H2 P1 grouping; no artifact edge yet (внутренний Uprava)",
         "visibility": "internal"
@@ -4938,7 +4996,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category + org CLAUDE.md spine (внутренний Uprava)",
         "visibility": "internal"
@@ -4952,7 +5010,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine (Amarakośa in CDSL format)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -4966,7 +5024,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category + org CLAUDE.md spine (внутренний Uprava)",
         "visibility": "internal"
@@ -4980,7 +5038,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine (csl-orig/v02/ap90/ap90.txt)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: org CLAUDE.md organisation table (внутренний Uprava)",
         "visibility": "internal"
@@ -4994,7 +5052,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5008,7 +5066,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5022,7 +5080,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5036,7 +5094,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5050,7 +5108,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5064,7 +5122,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5078,7 +5136,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5092,7 +5150,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine (Frish reader, Cologne 2015)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: org CLAUDE.md organisation table (внутренний Uprava)",
         "visibility": "internal"
@@ -5106,7 +5164,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine (../graxml/gra.xml)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: org CLAUDE.md organisation table (внутренний Uprava)",
         "visibility": "internal"
@@ -5120,7 +5178,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5134,7 +5192,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine; pwg_ru gate-evidence dict",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category; ROADMAP_ALL_REPOS P2 (внутренний Uprava)",
         "visibility": "internal"
@@ -5148,7 +5206,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine; pwg_ru gate-evidence dict",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category; ROADMAP_ALL_REPOS P2 (внутренний Uprava)",
         "visibility": "internal"
@@ -5162,7 +5220,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5176,7 +5234,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5190,7 +5248,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5204,7 +5262,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5218,7 +5276,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5232,7 +5290,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine (../mwsxml/mws.xml)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: org CLAUDE.md organisation table (внутренний Uprava)",
         "visibility": "internal"
@@ -5246,7 +5304,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5260,7 +5318,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine (../pwgxml/pwg.xml); source of the RU/EN kit",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: org CLAUDE.md organisation table (внутренний Uprava)",
         "visibility": "internal"
@@ -5274,7 +5332,7 @@
       "asset_ru": "source dictionary text for the pwg_ru / pwg_en translation kit",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: RussianTranslation kit (5-layer merged source) (внутренний Uprava)",
         "visibility": "internal"
@@ -5288,7 +5346,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine (../pwkxml/pwk.xml)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: org CLAUDE.md organisation table (внутренний Uprava)",
         "visibility": "internal"
@@ -5302,7 +5360,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5316,7 +5374,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5330,7 +5388,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5344,7 +5402,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5358,7 +5416,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5372,7 +5430,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5386,7 +5444,7 @@
       "asset_ru": "per-dictionary working repo over the CDSL spine (Wilson/Yates pair)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: MASTER_INDEX CDSL category (внутренний Uprava)",
         "visibility": "internal"
@@ -5400,7 +5458,7 @@
       "asset_ru": "corpus_sandhi.tsv — corpus-attested sandhi teaching layer over DCS (manifest corpus-sandhi/gita-sandhi/sandhi-curriculum)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md kosha-sandhi-programme (H882->H902); kosha/SANDHI_PROGRAMME.md (внутренний Uprava)",
         "visibility": "internal"
@@ -5414,7 +5472,7 @@
       "asset_ru": "declension_cell_coverage (lemma_cell_coverage.csv, 57144 lemmas) derived from pinned dcs_full.sqlite",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md SanskritGrammar-Sangram-G2 (H1048) (внутренний Uprava)",
         "visibility": "internal"
@@ -5428,7 +5486,7 @@
       "asset_ru": "DCS text->period diachronic map (PERIOD_MAP over pinned dcs_full.sqlite)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md SanskritGrammar-text-period-map (H1000) (внутренний Uprava)",
         "visibility": "internal"
@@ -5442,7 +5500,7 @@
       "asset_ru": "Klammerdiagramm SVG generator + samasa right-to-left reading method/rulings",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md SamasaChakram (H1010) (внутренний Uprava)",
         "visibility": "internal"
@@ -5456,7 +5514,7 @@
       "asset_ru": "INDOLOGY-L mailing-list archive atlas (62115 msgs 1990-2026; split from IndologyScholars Indology/ subtree)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md IndologyScholars-split (H460) (внутренний Uprava)",
         "visibility": "internal"
@@ -5470,7 +5528,7 @@
       "asset_ru": "VedaWeb 2.0 Rig-Veda accented-text feed (non-derived/vedaweb/, 10551 stanzas joined 0-miss)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md VedaWeb-feed (H096) (внутренний Uprava)",
         "visibility": "internal"
@@ -5484,7 +5542,7 @@
       "asset_ru": "RussianTranslation translation memory / TM-TMX lanes (build_l0.py; RU+oral registers)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md RU-translation-memory (H215) (внутренний Uprava)",
         "visibility": "internal"
@@ -5498,7 +5556,7 @@
       "asset_ru": "pwg-scan-index-campaign — 37 PWG/PWK page-scan link-target repos (~11.2 GB), each serving app1/app2 at sanskrit-lexicon-scans.github.io/<dir>/",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md pwg-scan-index-campaign (H1706) (внутренний Uprava)",
         "visibility": "internal"
@@ -5512,7 +5570,7 @@
       "asset_ru": "pwg-scan-index-campaign — PWG scan-index campaign registry + e-text candidate queue + scan-target audit (data/pwg_scan_index_tracker/)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md pwg-scan-index-campaign (H1706) (внутренний Uprava)",
         "visibility": "internal"
@@ -5526,7 +5584,7 @@
       "asset_ru": "ramayana-edition-alignment (scan-backed edition alignment feed)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md ramayana-edition-alignment (внутренний Uprava)",
         "visibility": "internal"
@@ -5540,7 +5598,7 @@
       "asset_ru": "paradigm_nominal (visual/paradigm_nominal.json + sanskrit_nominal_dashboard.html, H1472)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md paradigm_nominal (H1472) (внутренний Uprava)",
         "visibility": "internal"
@@ -5554,7 +5612,7 @@
       "asset_ru": "dcs_published_figures",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H2298; VisualDCS/dcs_published_figures.json; SanskritGrammar/data/dcs_published_figures.json + check_claims_consistency.py check 3 (внутренний Uprava)",
         "visibility": "internal"
@@ -5568,7 +5626,7 @@
       "asset_ru": "cohort_start_chteniya",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H2109→H2110; kosha data/cohort_start_chteniya; Systema resources/data/cohort_start_chteniya via scripts/vendor_cohort_start_chteniya_packs.py (внутренний Uprava)",
         "visibility": "internal"
@@ -5582,7 +5640,7 @@
       "asset_ru": "rv_hymn_pages_ru_geldner_griffith",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: Uprava (приватный hub)/blob/main/PROJECT_INTERLINKS.md (внутренний Uprava)",
         "visibility": "internal"
@@ -5596,7 +5654,7 @@
       "asset_ru": "dcs_conllu_gold_corpus",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: Uprava (приватный hub)/blob/main/PROJECT_INTERLINKS.md (внутренний Uprava)",
         "visibility": "internal"
@@ -5610,7 +5668,7 @@
       "asset_ru": "pwg-sense-attestation-window (PWG per-sense attestation window, Ceiling C2 phase 1)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3168; PROJECT_INTERLINKS.md line ~495; RussianTranslation/src/pwg_sense_attestation_window.jsonl (внутренний Uprava)",
         "visibility": "internal"
@@ -5624,7 +5682,7 @@
       "asset_ru": "heritage phase-6 witness cross-validation: heritage_phase6_crossval.md + h3171_results.jsonl + classified disagreement TSV (Heritage sktreader vs pinned local DharmaMitra ByT5, over the H1349 adjudicated glossary sample)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3171; RussianTranslation/gold/heritage_phase6_crossval.md (внутренний Uprava)",
         "visibility": "internal"
@@ -5638,7 +5696,7 @@
       "asset_ru": "per-entry exploded dict-text snapshot (v02/*; ieg/bor/ae/mwe family holds ~10.1k files byte-identical with csl-lnum's csl-orig explosion where both upstreams agree)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 reports/S1_coownership.tsv + probe 26-08-2026; repo README (explodes csl-devanagari); snapshot predates upstream tip by design (внутренний Uprava)",
         "visibility": "internal"
@@ -5652,7 +5710,7 @@
       "asset_ru": "per-entry exploded dict-text snapshot (v02/*)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 reports/S1_coownership.tsv + probe 26-08-2026; repo README (explodes csl-orig); snapshot drift vs current csl-orig blobs is expected for a dated explosion (внутренний Uprava)",
         "visibility": "internal"
@@ -5666,7 +5724,7 @@
       "asset_ru": "disp/yui_2.6.0 vendored Yahoo UI library (315 assets, ~10MB)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026: byte-identical YUI tree also held by csl-whitroot disp/yui_2.6.0 (внутренний Uprava)",
         "visibility": "internal"
@@ -5680,7 +5738,7 @@
       "asset_ru": "disp/yui_2.6.0 vendored Yahoo UI library (315 assets, ~10MB)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026: byte-identical YUI tree also held by csl-westergaard disp/yui_2.6.0 (внутренний Uprava)",
         "visibility": "internal"
@@ -5694,7 +5752,7 @@
       "asset_ru": "skills/seo* + agents/seo* vendored from the claude-seo Claude Code plugin (200 files)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026; claude-seo origin = https://github.com/AgriciDaniel/claude-seo (external upstream) (внутренний Uprava)",
         "visibility": "internal"
@@ -5708,7 +5766,7 @@
       "asset_ru": "harness skill twins: deeppapernote, scroll-world, obsidian-markdown, i-have-adhd, improve-animations +4 (51 files byte-identical)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026; playbook-canonical-source regime (Claude .md canonical, twins generated/copied) (внутренний Uprava)",
         "visibility": "internal"
@@ -5722,7 +5780,7 @@
       "asset_ru": "obsidian-plugin release copy (src/test/main.js built from RuWritingStyles obsidian-plugin/)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026; RuWritingStyles obsidian-plugin/release-repo pointer dir (внутренний Uprava)",
         "visibility": "internal"
@@ -5736,7 +5794,7 @@
       "asset_ru": "abcode/web display frontend copied from GRA vn/gra-dev (~93 shared blobs: webtc1/webtc2 assets, fonts, help images)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026; GRA vn/gra-dev dates to 2023-06, mw-dev abcode imported later (внутренний Uprava)",
         "visibility": "internal"
@@ -5750,7 +5808,7 @@
       "asset_ru": "static display assets of the v00/grav00 template instance shared with GRA vn/gra-dev (Old Standard fonts, help images, keyboard.js/css); PHP endpoints stay under SHARED_CODE s5 template rule",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026 (внутренний Uprava)",
         "visibility": "internal"
@@ -5764,7 +5822,7 @@
       "asset_ru": "pysanskrit v1/v2 inflection engine copies (nominals|verbs/pysanskrit*, web/utilities, sqlite/lg* - 85 files byte-identical)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026; both sanskrit-lexicon org repos, engine family shared unregistered until now (внутренний Uprava)",
         "visibility": "internal"
@@ -5778,7 +5836,7 @@
       "asset_ru": "build/_images scan copies of MWS prefaces/scans jpgs/pngs + mwauthorities scans (~22.4MB, 46 blobs)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026; doc-build inputs copied from MWS scan assets (внутренний Uprava)",
         "visibility": "internal"
@@ -5792,7 +5850,7 @@
       "asset_ru": "published mirror of CORRECTIONS ngram/output/html comparison pages (54 html, ~11.4MB)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 coownership census H3373 probe 26-08-2026; publication copy of correction artifacts (внутренний Uprava)",
         "visibility": "internal"
@@ -5806,7 +5864,7 @@
       "asset_ru": "csl_pyutil/review_sheet.py — render_review_sheet(), the canonical HTML review/voting-sheet emitter (v0.22.0)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3575 verification 26-08-2026: real `from csl_pyutil import render_review_sheet` in Uprava tools/build_glossary_sense_sheet.py + tools/build_h2582_rec_approval_sheet.py, SanskritLexicography article-comparison/_build_gloss_review_sheets.py, csl-atlas scripts/build-review-sheets.py, SamudraManthanam scripts/build_nkrya_adjudication_sheet.py, CommentaryStrategies scripts/build_licence_register_review_sheet.py, WhitneyRoots scripts/dcs/build_review_sheets.py; /review-sheet skill mandates it (\"always\"); supersedes the ledger note \"no local renderer found\" (внутренний Uprava)",
         "visibility": "internal"
@@ -5820,7 +5878,7 @@
       "asset_ru": "curation/meso_discipline_crosswalk.csv meso-code to discipline crosswalk (50 confidence-scored mappings) + curation/disciplines.csv spine",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3567 ruling F5; read by IndologyScholars pipeline/disciplines.py into person_discipline; csl-atlas + kosha named as intended consumers, neither reads a discipline mapping as of 26-08-2026 (внутренний Uprava)",
         "visibility": "internal"
@@ -5834,7 +5892,7 @@
       "asset_ru": "Type-D link-ID grammar (SHARED_CODE s16: typed_link_lint / concordance_core)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS line ~288 (внутренний Uprava)",
         "visibility": "internal"
@@ -5848,7 +5906,7 @@
       "asset_ru": "DCS-2026 lemma export -> simple-search",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS line ~463 (feed live) (внутренний Uprava)",
         "visibility": "internal"
@@ -5862,7 +5920,7 @@
       "asset_ru": "GRA-VedaWeb crosswalk (gra_vedaweb_crosswalk.tsv)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS line ~445 (внутренний Uprava)",
         "visibility": "internal"
@@ -5876,7 +5934,7 @@
       "asset_ru": "TEI/OntoLex-Lemon/FrAC/RDF export modelling standard (C-SALT/Kosh API)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS line ~57 (внутренний Uprava)",
         "visibility": "internal"
@@ -5890,7 +5948,7 @@
       "asset_ru": "same export-modelling standard, MW-side leg",
       "status": "proposed",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); same line, MD-specific evidence thin (внутренний Uprava)",
         "visibility": "internal"
@@ -5904,7 +5962,7 @@
       "asset_ru": "derived Sa-Ru glossary search site",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS line ~646 (внутренний Uprava)",
         "visibility": "internal"
@@ -5918,7 +5976,7 @@
       "asset_ru": "DCS CoNLL-U corpus (57,144 lemmas, cells_bits24)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS line ~310 (внутренний Uprava)",
         "visibility": "internal"
@@ -5932,7 +5990,7 @@
       "asset_ru": "PWG scan-index campaign registry (H1706, PR #107)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS line ~PWG observatory (внутренний Uprava)",
         "visibility": "internal"
@@ -5944,11 +6002,11 @@
       "target": "repo:kosha",
       "kind": "consumes",
       "asset_ru": "heritage_anchor witness anchors",
-      "status": "proposed",
+      "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); Heritage-witness line (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); live H4720 consumer — csl-atlas PR #458 (16-09-2026); Heritage-witness line (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -5960,7 +6018,7 @@
       "asset_ru": "PD-DCS corpus-coverage crosswalk (H1336)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS H1336 row (внутренний Uprava)",
         "visibility": "internal"
@@ -5974,7 +6032,7 @@
       "asset_ru": "PD-DCS corpus-coverage crosswalk, DCS leg (H1336)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS H1336 row (внутренний Uprava)",
         "visibility": "internal"
@@ -5988,7 +6046,7 @@
       "asset_ru": "MW-Whitney-DCS root triangulation join (SHARED_CODE s17)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); WhitneyRoots PR #33 (внутренний Uprava)",
         "visibility": "internal"
@@ -6002,7 +6060,7 @@
       "asset_ru": "OCR'd front-matter prefaces (ocr-prefaces.mdx)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS prefaces row (внутренний Uprava)",
         "visibility": "internal"
@@ -6016,7 +6074,7 @@
       "asset_ru": "OCR'd front-matter prefaces (ocr-prefaces.mdx)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS prefaces row (внутренний Uprava)",
         "visibility": "internal"
@@ -6030,7 +6088,7 @@
       "asset_ru": "68-sarga Kostina ballot portal",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS apparatus row (внутренний Uprava)",
         "visibility": "internal"
@@ -6044,7 +6102,7 @@
       "asset_ru": "2,110 static per-adhyaya pages",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); PROJECT_INTERLINKS line ~SanskritLexicography (внутренний Uprava)",
         "visibility": "internal"
@@ -6058,7 +6116,7 @@
       "asset_ru": "External Reach dashboard",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); reach dashboard row (внутренний Uprava)",
         "visibility": "internal"
@@ -6072,7 +6130,7 @@
       "asset_ru": "review reports <-> reviewed files mapping",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); review-reports row (внутренний Uprava)",
         "visibility": "internal"
@@ -6086,7 +6144,7 @@
       "asset_ru": "kosha directory pages (H236)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: S1 R5 applied (MG chat vote 27-08-2026); kosha directory row (внутренний Uprava)",
         "visibility": "internal"
@@ -6098,11 +6156,11 @@
       "target": "repo:message-intent-classifier",
       "kind": "feeds",
       "asset_ru": "frozen MASKED eval dialogue snapshot corpora/eval/2026-07-05-masked.jsonl (export 05-07-2026, 2621 dialogues)",
-      "status": "queued",
+      "status": "unverified",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: H3563 producer-side registration (F4, settled by F3); census of record message-intent-classifier corpora/README.md; PII policy Systema docs/ARCHITECTURE_MESSAGE_INTENT_CLASSIFIER_2026.md - MASKED SNAPSHOT ONLY, raw dialog_*.txt never committed anywhere, no sample quoted; probed 28-08-2026: corpora/ upstream still holds README only (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: H3563 producer-side registration (F4, settled by F3); census of record message-intent-classifier corpora/README.md; PII policy Systema docs/ARCHITECTURE_MESSAGE_INTENT_CLASSIFIER_2026.md - MASKED SNAPSHOT ONLY, raw dialog_*.txt never committed anywhere, no sample quoted; probed 28-08-2026: corpora/ upstream still holds README only; H8160 25-11-2026: path ORS-FAQ/ors_faq/dialogs verified on box — reclassified available-unwired per H5293 triage (no consuming integration proven) (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -6112,11 +6170,11 @@
       "target": "repo:message-intent-classifier",
       "kind": "feeds",
       "asset_ru": "MASKED train dialogue snapshot corpora/train/2026-08-22-masked.jsonl (snapshot 22-08-2026, 2776 dialogues)",
-      "status": "queued",
+      "status": "unverified",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: H3563 producer-side registration (F4, settled by F3); 2776 = distinct dialogue ids in the producer store, probed 28-08-2026 (2763 dialog_*.txt, files are a strict subset); freeze protocol H3527 corpora/README.md - MASKED SNAPSHOT ONLY, no sample quoted; not yet committed upstream (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: H3563 producer-side registration (F4, settled by F3); 2776 = distinct dialogue ids in the producer store, probed 28-08-2026 (2763 dialog_*.txt, files are a strict subset); freeze protocol H3527 corpora/README.md - MASKED SNAPSHOT ONLY, no sample quoted; not yet committed upstream; H8160 25-11-2026: path ORS-FAQ/ors_faq/dialogs verified on box — reclassified available-unwired per H5293 triage (no consuming integration proven) (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -6128,7 +6186,7 @@
       "asset_ru": "pinned vendored classifier engine + rules/v1 + taxonomy/v1 + golden vectors (PINNED_SHA e3320e671e03)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3562 consumer-side registration (F3); vendored by H3529 25-08-2026 into Systema tools/message-intent-classifier; runtime sync app/Console/Commands/SupportRulesSync.php reads generated rules/v1/*.json (symfony/yaml is dev-only in the app) and leaves legacy pattern_hash IS NULL rows alive - live rule set is package UNION legacy tail; drift gate .github/workflows/ci.yml job mic-vendor-drift verifies JSON freshness only until MIC_UPSTREAM_TOKEN is set (Systema FINDINGS.md S2) (внутренний Uprava)",
         "visibility": "internal"
@@ -6142,7 +6200,7 @@
       "asset_ru": "CONSUMER side of the frozen MASKED eval dialogue snapshot corpora/eval/2026-07-05-masked.jsonl (export 05-07-2026, 2621 dialogues)",
       "status": "queued",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3562 consumer-side counterpart of the H3563 producer row ORS-FAQ->message-intent-classifier; MASKED SNAPSHOT ONLY - Systema holds NO copy, its vendored tree has no corpora/ dir, no sample/name/payment figure quoted anywhere; not read by anything yet (upstream corpora/ still README-only, probed 28-08-2026); RETIREMENT: drop this row if the freeze has not landed by the next interlinks coverage census (внутренний Uprava)",
         "visibility": "internal"
@@ -6156,7 +6214,7 @@
       "asset_ru": "CONSUMER side of the MASKED train dialogue snapshot corpora/train/2026-08-22-masked.jsonl (snapshot 22-08-2026, 2776 dialogues)",
       "status": "queued",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3562 consumer-side counterpart of the H3563 producer row ORS-FAQ->message-intent-classifier; MASKED SNAPSHOT ONLY - Systema holds NO copy, no sample/name/payment figure quoted anywhere; not read by anything yet (upstream corpora/ still README-only, probed 28-08-2026); RETIREMENT: drop this row if the freeze has not landed by the next interlinks coverage census (внутренний Uprava)",
         "visibility": "internal"
@@ -6170,7 +6228,7 @@
       "asset_ru": "KEWA etymology lane — kewa_pwg_crosswalk.tsv (11,418 rows; OCRed KEWA heading index + form→lemma witnesses joined to PWG key1, ceiling C4 modern-IE lane)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3169; PROJECT_INTERLINKS KEWA lane; RussianTranslation/docs/KEWA_INDEX_NORMALIZATION_AND_PWG_JOIN_25-08-2026.md (внутренний Uprava)",
         "visibility": "internal"
@@ -6184,21 +6242,21 @@
       "asset_ru": "KEWA etymology lane — kewa_pwg_crosswalk.tsv (11,418 rows; OCRed KEWA heading index + form→lemma witnesses joined to PWG key1, ceiling C4 modern-IE lane)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3169; PROJECT_INTERLINKS KEWA lane; RussianTranslation/docs/KEWA_INDEX_NORMALIZATION_AND_PWG_JOIN_25-08-2026.md (внутренний Uprava)",
         "visibility": "internal"
       }
     },
     {
-      "id": "e:dep-csl-orig-feeds-sanskritlexicography",
+      "id": "e:dep-csl-orig-feeds-sanskritlexicography-2",
       "source": "repo:csl-orig",
       "target": "repo:sanskritlexicography",
       "kind": "feeds",
       "asset_ru": "KEWA etymology lane — kewa_pwg_crosswalk.tsv (11,418 rows; OCRed KEWA heading index + form→lemma witnesses joined to PWG key1, ceiling C4 modern-IE lane)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3169; PROJECT_INTERLINKS KEWA lane; RussianTranslation/docs/KEWA_INDEX_NORMALIZATION_AND_PWG_JOIN_25-08-2026.md (внутренний Uprava)",
         "visibility": "internal"
@@ -6212,7 +6270,7 @@
       "asset_ru": "KEWA/EWA etymology evidence advisory to pwg_ru translation reviews (KOCHERGINA_CORRECTIONS §56 precedent; card renderer shipped 28-08-2026 — G5 builder display-only block, vote digests proven unaffected)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3169; MG ruling 28-08-2026 (advises kind minted, audit Q3); MG ruling 28-08-2026 «строить подачу»; SanskritLexicography f5d8dcc90; KOCHERGINA_CORRECTIONS.md §56 (внутренний Uprava)",
         "visibility": "internal"
@@ -6226,7 +6284,7 @@
       "asset_ru": "KEWA/EWA etymology evidence advisory to pwg_ru translation reviews (KOCHERGINA_CORRECTIONS §56 precedent; card renderer shipped 28-08-2026 — G5 builder display-only block, vote digests proven unaffected)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3169; MG ruling 28-08-2026 (advises kind minted, audit Q3); MG ruling 28-08-2026 «строить подачу»; SanskritLexicography f5d8dcc90; KOCHERGINA_CORRECTIONS.md §56 (внутренний Uprava)",
         "visibility": "internal"
@@ -6240,7 +6298,7 @@
       "asset_ru": "KEWA/EWA etymology evidence advisory to pwg_ru translation reviews (KOCHERGINA_CORRECTIONS §56 precedent; card renderer shipped 28-08-2026 — G5 builder display-only block, vote digests proven unaffected)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3169; MG ruling 28-08-2026 (advises kind minted, audit Q3); MG ruling 28-08-2026 «строить подачу»; SanskritLexicography f5d8dcc90; KOCHERGINA_CORRECTIONS.md §56 (внутренний Uprava)",
         "visibility": "internal"
@@ -6254,7 +6312,7 @@
       "asset_ru": "wsd_frame_c1 gold frames (wsd_frame_c1_200.tsv — 200 DCS token occurrences × 48 polysemous PWG lemmas with RU sense menus; DCS token+sentence+chapter via dcs_full.sqlite)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3172; RussianTranslation/src/eval/wsd_frame_c1_200.tsv; WSD_GOLD_SET_ANNOTATION_PROTOCOL_2026.md (внутренний Uprava)",
         "visibility": "internal"
@@ -6268,7 +6326,7 @@
       "asset_ru": "blocked-host egress via socks5://vps-exit:1080 tailnet runner (microsocks; rebind script tools/bind_tailnet_socks_vps_exit.sh)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: ASSUMPTIONS §1 egress premise measured 25-08-2026; PROJECT_INTERLINKS egress row (внутренний Uprava)",
         "visibility": "internal"
@@ -6282,7 +6340,7 @@
       "asset_ru": "blocked-host egress via socks5://vps-exit:1080 tailnet runner (microsocks; rebind script tools/bind_tailnet_socks_vps_exit.sh)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: ASSUMPTIONS §1 egress premise measured 25-08-2026; PROJECT_INTERLINKS egress row (внутренний Uprava)",
         "visibility": "internal"
@@ -6296,7 +6354,7 @@
       "asset_ru": "blocked-host egress via socks5://vps-exit:1080 tailnet runner (microsocks; rebind script tools/bind_tailnet_socks_vps_exit.sh)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: ASSUMPTIONS §1 egress premise measured 25-08-2026; PROJECT_INTERLINKS egress row (внутренний Uprava)",
         "visibility": "internal"
@@ -6310,7 +6368,7 @@
       "asset_ru": "KEWA heading index digitization — samskrtam.ru/sanskrit-lexicon/KEWA/ static index (9,591 anchors; OCR 2005-2013) upstream of Index/lib/x86_64-win64/Data/KEWA.txt; provenance post samskrtam.ru/kewa-ewa/",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: provenance pages fetched 27-08-2026; H3169 source index (внутренний Uprava)",
         "visibility": "internal"
@@ -6324,7 +6382,7 @@
       "asset_ru": "render_review_sheet() HTML voting-sheet emitter imports (csl_pyutil/review_sheet.py v0.22.0)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3575 verification 26-08-2026 — real `from csl_pyutil import render_review_sheet` in committed code of all six; /review-sheet mandate (внутренний Uprava)",
         "visibility": "internal"
@@ -6338,7 +6396,7 @@
       "asset_ru": "render_review_sheet() HTML voting-sheet emitter imports (csl_pyutil/review_sheet.py v0.22.0)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3575 verification 26-08-2026 — real `from csl_pyutil import render_review_sheet` in committed code of all six; /review-sheet mandate (внутренний Uprava)",
         "visibility": "internal"
@@ -6352,7 +6410,7 @@
       "asset_ru": "render_review_sheet() HTML voting-sheet emitter imports (csl_pyutil/review_sheet.py v0.22.0)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3575 verification 26-08-2026 — real `from csl_pyutil import render_review_sheet` in committed code of all six; /review-sheet mandate (внутренний Uprava)",
         "visibility": "internal"
@@ -6366,7 +6424,7 @@
       "asset_ru": "render_review_sheet() HTML voting-sheet emitter imports (csl_pyutil/review_sheet.py v0.22.0)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3575 verification 26-08-2026 — real `from csl_pyutil import render_review_sheet` in committed code of all six; /review-sheet mandate (внутренний Uprava)",
         "visibility": "internal"
@@ -6380,7 +6438,7 @@
       "asset_ru": "render_review_sheet() HTML voting-sheet emitter imports (csl_pyutil/review_sheet.py v0.22.0)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3575 verification 26-08-2026 — real `from csl_pyutil import render_review_sheet` in committed code of all six; /review-sheet mandate (внутренний Uprava)",
         "visibility": "internal"
@@ -6394,7 +6452,7 @@
       "asset_ru": "Litpam print-readiness lane: deterministic InDesign/ExtendScript index-building toolkit (Litpam-Indexator/tools/print_ready.py + tools/indesign/) with its gate config and versioned artefact store (gate-report.json, coverage, defect ledger, IDML/PDF proofs) for the two-volume Литературные памятники Ramayana edition",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: H3568 ruling F5, amended by ruling F5b (MG, 29-08-2026): CONSUMER NAMED — the printed two-volume Literaturnye Pamyatniki Ramayana edition itself (Grintser / Nauka), the book this lane exists to make printable. That consumer is OFF-GIT and outside the repo graph, so Gate 2's third test (the consumer contains something that reads it) is repo-shaped and does not apply; the row is ruled real, not measured real, and its retirement condition is DISCHARGED — the ledger verdict edges-registered stands and does not revert at the next census. The 28-08-2026 measurement is not retracted and must not be re-opened as a defect: measured 28-08-2026 across every sibling clone (kosha, SanskritLexicography, CommentaryStrategies, BookIndex, SamudraManthanam, github-spine, csl-atlas, IndologyScholars, SanskritKaraoke, AfanasiyNikitin, Systema-Sanscriticum, ORS-FAQ), zero repo reads any Litpam artefact — the only sibling hits are the unrelated English phrase print-readiness in the dictionary sense and a litpamyatniki.ru URL. Producer side is real and active: H2590 (Book II, merged https://github.com/gasyoun/RussianRamayana/pull/98) plus H2589 (Book I) ship gate-report.json / coverage / defect-ledger artefacts under artifacts/print-readiness/. Book II stands at AUTOMATED_PASS / HUMAN_REVIEW_WAITING, so delivery to the consumer is in flight, not hypothetical. Gate 2's speculative budget is NOT hereby freed: ruling F5a kept the IndologyScholars crosswalk producer-side only because this row held the single slot, and F5b does not re-open F5a — whether the slot is now unspent is a separate human call, and until it is made the answer is no second speculative row anywhere. (внутренний Uprava)",
         "visibility": "internal"
@@ -6408,7 +6466,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6422,7 +6480,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6436,7 +6494,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6450,7 +6508,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6464,7 +6522,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6478,7 +6536,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6492,7 +6550,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6506,7 +6564,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6520,7 +6578,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6534,7 +6592,7 @@
       "asset_ru": "kosha datasets.json manifest consumers (per-dataset grain lives in the manifest): mw-roots + mw-etymology + roots-frequency-curriculum (WhitneyRoots), dcs-cdsl-xref + dcs-full-sqlite + paradigm grids (VisualDCS), union-headwords union=N tags (SanskritSpellCheck), corpus-lexicon + sa-ru-glossary + samudra-corpus-db mw_ru validation (SanskritRussian), varga-series-diachrony GasunsDhatu s2.6 (SanskritGrammar), grammar-lab-g1 + kosha-srs-deck-b1-demo + cohort-start-chteniya-pack-freeze (Systema-Sanscriticum), which-dictionary-routing-benchmark + samasa-trainer quiz (csl-guides), pwg-scan-index-campaign + pwg-ls-counts reports/dashboard (csl-observatory), pwg-tm-canonical-v1 + pwg-de-edition-v1 LLOD (csl-standards), reading-pack-metre trainer UI (SanskritKaraoke)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: kosha data/manifest/datasets.json consumers census 28-08-2026 (Q3 probe pass); pairs already registered separately: Uprava (row 148), SanskritLexicography (row 87), csl-atlas (row 187) (внутренний Uprava)",
         "visibility": "internal"
@@ -6548,9 +6606,23 @@
       "asset_ru": "German metalanguage detector classify_german_metalanguage + exported inventories (sanskrit-util v0.6.0, H2876) via the vendored shim RussianTranslation/src/sanskrit_util.py + _sanskrit_util_vendored.py (re-synced by /cologne-sanskrit-util-sync)",
       "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
         "label_ru": "interlinks_edges.tsv: SHARED_CODE s23; consumers RussianTranslation/src/store_flags.py (row_metalanguage_ok) + pwg_tm_fragmentize.py (imports GERMAN_* via the shim, no private copy); pinned by tests/test_metalanguage_flags.py; dual-run 28-08-2026: this s23 leg landed in the salvage pass after the first landing registered only s21+kosha rows (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritlexicography-produces-sanskritlexicography",
+      "source": "repo:sanskritlexicography",
+      "target": "repo:sanskritlexicography",
+      "kind": "produces",
+      "asset_ru": "pwg-work-dating-table — corrected literary-work date table for 7 map-dates falling outside Böhtlingk/ŚKDR sourced range (AMAR, GĪT.GOV, KATHĀS, RĀJAN, SĀH.D, VOP, Spr); gates re-windowing of phase-1 ls_source_map.json",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: FINDINGS §622; FEATURES_INDEX E53; vote https://gasyoun.github.io/vote/sheets/pwg_c2p2_work_dating_11.html; H4728 DISCHARGED (15-09-2026): re-windowed map ls_source_map_rewindowed.json + research/C2P1_REWINDOW_DELTA.md recount 43,990 windows (earliest 39,027 / latest 39,823 = H3790 measured figures; vanished 2,873 only-invalid), phase-1 store untouched, C2P2-D1..D11 open; https://github.com/gasyoun/SanskritLexicography/pull/2218 (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -6559,12 +6631,12 @@
       "source": "repo:csl-atlas",
       "target": "repo:indologyscholars",
       "kind": "consumes",
-      "asset_ru": "curation/meso_discipline_crosswalk.csv meso-code to discipline crosswalk (50 confidence-scored mappings) + curation/disciplines.csv spine - CONSUMER side, named by ruling F5, not yet reading",
-      "status": "proposed",
+      "asset_ru": "curation/meso_discipline_crosswalk.csv meso-code to discipline crosswalk (50 confidence-scored mappings) + curation/disciplines.csv spine - CONSUMER side, read by the csl-atlas discipline-coverage build since 06-09-2026",
+      "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: H3567 ruling F5 consumer half, withheld by F5a and RELEASED by ruling F5c (MG, 29-08-2026, «gains, free the slot») once F5b freed Gate 2's speculative slot. SPECULATIVE, RE-MEASURED 29-08-2026 not inherited: `git grep -il meso_discipline_crosswalk|person_disciplines|disciplines.csv` over this repo returns NOTHING - it still does not read any discipline mapping, three days after F5 named it. Registered anyway because MG ruled the named-consumer intent load-bearing: consume this crosswalk rather than re-deriving a Russian-Indology discipline taxonomy, and never fall back to keyword_filtering.py (>=7.1% error floor). BUDGET: F5c treats the csl-atlas + kosha pair as ONE speculative registration - one ruling, one asset - occupying the single freed slot, so Gate 2's budget is SPENT AGAIN and no third speculative row is authorised anywhere. RETIREMENT CONDITION: if this repo still reads nothing by the next interlinks coverage census, this row is removed and the slot returns to F5b's freed state. (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: H3567 ruling F5 consumer half, withheld by F5a, RELEASED by F5c (MG, 29-08-2026) — slot DISCHARGED by H4178 flip 3 (06-09-2026): csl-atlas scripts/build-discipline-coverage.mjs joins its 43-dict inventory through a reviewed dict→meso assignment layer to the ratified taxonomy (disciplines.csv, D1 10-07-2026), sha-pinned source.json, 38 dicts assigned/5 honest nulls, 8 NOT-MAPPED sentinels surfaced; validator CI-safe + page /tools/discipline-coverage; git grep meso_discipline_crosswalk now returns the consuming call (commit 483329f). Never re-derives the taxonomy; never keyword_filtering.py. Retirement condition: DISCHARGED — the repo reads the crosswalk. (внутренний Uprava)",
         "visibility": "internal"
       }
     },
@@ -6573,12 +6645,936 @@
       "source": "repo:kosha",
       "target": "repo:indologyscholars",
       "kind": "consumes",
-      "asset_ru": "curation/meso_discipline_crosswalk.csv meso-code to discipline crosswalk (50 confidence-scored mappings) + curation/disciplines.csv spine - CONSUMER side, named by ruling F5, not yet reading",
-      "status": "proposed",
+      "asset_ru": "curation/meso_discipline_crosswalk.csv meso-code to discipline crosswalk (50 confidence-scored mappings) + curation/disciplines.csv spine - CONSUMER side, read by the kosha dataset-disciplines build since 15-09-2026",
+      "status": "live",
       "temperature": "assessed",
-      "as_of": "2026-08-29",
+      "as_of": "2026-12-12",
       "evidence": {
-        "label_ru": "interlinks_edges.tsv: H3567 ruling F5 consumer half, withheld by F5a and RELEASED by ruling F5c (MG, 29-08-2026, «gains, free the slot») once F5b freed Gate 2's speculative slot. SPECULATIVE, RE-MEASURED 29-08-2026 not inherited: `git grep -il meso_discipline_crosswalk|person_disciplines|disciplines.csv` over this repo returns NOTHING - it still does not read any discipline mapping, three days after F5 named it. Registered anyway because MG ruled the named-consumer intent load-bearing: consume this crosswalk rather than re-deriving a Russian-Indology discipline taxonomy, and never fall back to keyword_filtering.py (>=7.1% error floor). BUDGET: F5c treats the csl-atlas + kosha pair as ONE speculative registration - one ruling, one asset - occupying the single freed slot, so Gate 2's budget is SPENT AGAIN and no third speculative row is authorised anywhere. RETIREMENT CONDITION: if this repo still reads nothing by the next interlinks coverage census, this row is removed and the slot returns to F5b's freed state. (внутренний Uprava)",
+        "label_ru": "interlinks_edges.tsv: H3567 ruling F5 consumer half, withheld by F5a, RELEASED by F5c (MG, 29-08-2026) — slot DISCHARGED by H4737 (15-09-2026): kosha scripts/build_dataset_disciplines.py joins all 132 registered datasets through a reviewed dataset->meso assignment layer (data/manifest/dataset_meso_assignments.json, csl-atlas H4178 precedent mirrored: general lexicography -> sanskrit_grammar_panini <=0.6 nearest facet, text subjects take the text facet, phenomena the grammar facet, 6 honest nulls, 8 NOT-MAPPED sentinels surfaced) to the ratified taxonomy (disciplines.csv, D1 10-07-2026), sibling feedCommit pinned in data/disciplines/dataset_disciplines.source.json, coverage 132/126/6/4 (sanskritology 115 / literature 20 / linguistics 2 / dravidology 1); payload re-derives byte-identically via --check (offline, sibling-absent CI degradation); data/disciplines/DATASET_DISCIPLINES_REPORT.md + manifest row dataset-disciplines; kosha PR #571 merged (all checks green). The crosswalk is never re-derived kosha-side and keyword_filtering.py is never used. Retirement condition resolved: the repo reads the crosswalk. (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-samudramanthanam-feeds-commentarystrategies",
+      "source": "repo:samudramanthanam",
+      "target": "repo:commentarystrategies",
+      "kind": "feeds",
+      "asset_ru": "canonical JSONL corpus (web/corpus_builder/jsonl/*.jsonl) → vendored census data/analysis/corpus_truth_reconciliation.json (per-work sha256 pins)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: SHARED_CODE s24 vendored-asset drift contract (H4075 fix6, 04-09-2026): scripts/corpus_truth_census.py --check fails loud on count AND sha drift (upstream moved — rebuild and re-commit); tamper proof scripts/corpus_truth_census_tamper_selftest.py (1-byte flip → exit 1, hardlink-safe); blocking wiring .github/workflows/ci.yml:137; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old paths were CommentaryStrategies-side census tooling; SamudraManthanam feeding asset = the canonical JSONL corpus (274 files live)), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-visualdcs-consumes-sanskritgrammar",
+      "source": "repo:visualdcs",
+      "target": "repo:sanskritgrammar",
+      "kind": "consumes",
+      "asset_ru": "dcs-verb-roots-by-class — DCS verb roots grouped by present class, attested forms (463 rows; kosha manifest id)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4178 wiring 4 (06-09-2026): SanskritGrammar scripts/dcs_verb_roots_by_class_probe.py reads the ten per-class CSVs (derived-data/Glagolnye-formy/Klassy/Spiski-glagolnyh-kornej-po-klassam-2214/Imeyushchie-formy/1..10.csv) read-only; 463-row manifest parity, 443 distinct roots, 19 cross-class, 281,491 corpus occurrences; committed report reports/DCS_VERB_ROOTS_BY_CLASS_PROBE_06.09.2026.md (SanskritGrammar commit 571d9eb) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritlexicography-consumes-sanskritkaraoke",
+      "source": "repo:sanskritlexicography",
+      "target": "repo:sanskritkaraoke",
+      "kind": "consumes",
+      "asset_ru": "indische-sprueche.jsonl — all 7,537 Böhtlingk subhāṣitas, public domain (kosha manifest id indische-sprueche)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4178 wiring 5 (06-09-2026): SanskritKaraoke tools/import_subhashita_jsonl.py reads the tracked JSONL sibling read-only (the curated 10-verse drop was hand-embedded and never consumed the dataset); first batch drop 25 auto-screened anuṣṭubh verses (2 lines x 16 akṣaras machine screen; 4,422/7,537 pass), no fabricated RU translation (language_tags de), library all-38-valid + index regen + meter-detector green (SanskritKaraoke commit 56544a8) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-kosha-consumes-systema-sanscriticum",
+      "source": "repo:kosha",
+      "target": "repo:systema-sanscriticum",
+      "kind": "consumes",
+      "asset_ru": "gita-inflection-qa (data/gita/gita_inflection_divergences.tsv, 661 rows) -> E1 hybrid-forms correction candidates for human @DO review (census A12)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4717 (PR https://github.com/gasyoun/Systema-Sanscriticum/pull/2567): read-only builder triages all 661 ledger rows, parity 5/5 PASS; consumer_candidates row of kosha manifest realised; corrections stay human-gated, nothing written to kosha (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-visualdcs-feeds-sanskritlexicography-4",
+      "source": "repo:visualdcs",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "DCS_Sintagmatic.csv (Приложение 7) per-lemma collocate profiles — pwg_collocate_layer.tsv sidecar, 37,183/94,074 k1 covered (top-12 iast:freq)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4708 — RussianTranslation/src/pwg_collocate_layer.py --selftest 10/10 + --spot-check 10 (10/10) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-kosha-feeds-systema-sanscriticum-2",
+      "source": "repo:kosha",
+      "target": "repo:systema-sanscriticum",
+      "kind": "feeds",
+      "asset_ru": "corpus-sandhi (data/sandhi/corpus_sandhi.tsv, 13,012 rules / 707,936 events / 41 DCS texts) -> /reading/sandhi page: top 147 rules = 90% coverage, 50/80/90% bands (census A13)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4718 (PR https://github.com/gasyoun/Systema-Sanscriticum/pull/2569; kosha manifest consumers https://github.com/gasyoun/kosha/pull/559): scripts/vendor_corpus_sandhi.py bakes a commit+blob-pinned slice, --check for drift; CorpusSandhiPageTest 4/4 incl. 10-rule sample vs kosha; behind features.kosha_reader (default OFF); SanskritGrammar leg of A13 still open (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-visualdcs-consumes-sanskritlexicography",
+      "source": "repo:visualdcs",
+      "target": "repo:sanskritlexicography",
+      "kind": "consumes",
+      "asset_ru": "dcs-verb-roots-by-class + dcs-verb-class-prefix-frequency — DCS verb roots by present class + prefixed-form frequency (kosha manifest ids; 463 + 8454 rows)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4711 census A5 (15-09-2026): SanskritLexicography papers/sanskrit_in_numbers/module10b_dcs_verb_class_attestation.py reads both ten-per-class CSV trees read-only from the sibling VisualDCS checkout (H4178 pattern, pin d515475); manifest parity 463/463 + 8454/8454, drift exits 1; module 10b corpus leg (class 10 zero bare roots, 7890/8454 prefixed-only entries, dā 99.9% prefixed mass; R2606-01 no I/VI verdict); committed report papers/sanskrit_in_numbers/H4711_MODULE10B_DCS_VERB_CLASS_ATTESTATION_15-09-2026.md (PR SanskritLexicography#2212) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-whitneyroots-consumes-sanskritlexicography",
+      "source": "repo:whitneyroots",
+      "target": "repo:sanskritlexicography",
+      "kind": "consumes",
+      "asset_ru": "crosswalk/mw_roots.json (750 MW verbal-root records, 704 distinct form_keys) -> h4723 five-way root-identity crosswalk (form_key, 3,369 rows; 531 forms carry all four root legs)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4723 (PR https://github.com/gasyoun/SanskritLexicography/pull/2216): RussianTranslation/tools/h4723_five_way_root_reconcile.py reads the sibling clone read-only; recount 750/750 MATCH vs MWS ROOT_CROSSWALK_SUMMARY; --check idempotence PASS; H4700 census \"620 roots\" resolved as conflation with mw_derivations.json by_whitney_no=620 (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-mws-consumes-sanskritlexicography",
+      "source": "repo:mws",
+      "target": "repo:sanskritlexicography",
+      "kind": "consumes",
+      "asset_ru": "root_crosswalk/root_crosswalk.csv (935 Whitney-hub rows, 809 in-MW) -> h4723 five-way root-identity crosswalk (in_MW/dcs_status columns joined on homonym-stripped form_key)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4723 (PR https://github.com/gasyoun/SanskritLexicography/pull/2216): recount 935/935 rows + 809/809 in_MW MATCH vs ROOT_CROSSWALK_SUMMARY.md; join read-only over the sibling clone (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-orig-consumes-sanskritlexicography",
+      "source": "repo:csl-orig",
+      "target": "repo:sanskritlexicography",
+      "kind": "consumes",
+      "asset_ru": "v02/etymology_stats/root_oracle.tsv (62,557 derived-word->root pairs, 2,662 canonical roots via root_norm.tsv) + canonical anchor v02/mw/mw_roots.tsv (2,113 = 750 genuineroot + 1,363 root; never re-scan mw.txt) -> h4723 five-way root-identity crosswalk",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4723 (PR https://github.com/gasyoun/SanskritLexicography/pull/2216): recount oracle 62,557 pairs / 3,036 raw -> 2,662 canonical keys; census drift trio 750/809/1,163 resolved (1,163 = historical third re-scan per kosha mw-roots note); canonical tsv recounted 2,113 = 750+1,363 exact (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-samudramanthanam-feeds-sanskritlexicography-3",
+      "source": "repo:samudramanthanam",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "corpus.db verse-parallel MBh RU translations → MBh cited-verse RU layer for pwg_ru <ls n=\"MBH.\"> citations (5,742 citations / 5,200 joined / 4,386 with RU; join via bori_locus — Samudra files measured to follow BORI critical numbering)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4727; RussianTranslation/tools/h4727_mbh_samudra_ru_join.py; layer RussianTranslation/data/mbh_cited_verse_ru/h4727_mbh_cited_verse_ru.jsonl; report RussianTranslation/reports/H4727_mbh_cited_verse_ru_join_report.md (SLX PR #2220) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-kosha-feeds-org-wide",
+      "source": "repo:kosha",
+      "target": "surface:org-wide",
+      "kind": "feeds",
+      "asset_ru": "sense_portraits.tsv — diachronic sense portraits (per-sense DCS frequency x first-attestation era buckets, H4735 join of kosha-sense-frequency x sense-dating via the H3744 pilot MW-inventory bridge; 7,349 dated senses, 500 lemmas; bridge_status provenance per row; joined 273 / bridge_no_freq 223 / bridge_unaligned 6,853)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4735; kosha data/dating/sense_portraits.tsv + SENSE_PORTRAITS_REPORT.md; PROJECT_INTERLINKS.md H4735 entry; named consumer sense-resolved LSC (A57 next); build_sense_portraits.py --check era-bucket recount PASS; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (repo-root-relative fix (kosha/ prefix stripped)), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-wisdomlib-sanskrit-layers-feeds-sanskritlexicography",
+      "source": "ext:wisdomlib-sanskrit-layers",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "Wisdomlib L8 EN definitions × CDSL headwords crosswalk — wisdomlib_l8_cdsl_xwalk.tsv.gz (41,697 pairs / 41,649 of 255,348 L8 rows = 16.3%; tiered join via dcs-cdsl-xref slp1 keys: tier1 exact 40,096 / tier4 folded recall 1,523; in_cdsl=0-only excluded; EN sense-alignment witness keyed, unrun downstream)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4733 (PR https://github.com/gasyoun/SanskritLexicography/pull/2221): report data/wisdomlib_l8_cdsl_xwalk/H4733_XWALK_REPORT.md (input sha256 + license note BY 4.0 x BY-SA 4.0 => BY-SA); sample50 50/50 revalidated; builder selftest PASS (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-dcs-cdsl-crosswalk-feeds-sanskritlexicography",
+      "source": "asset:dcs-cdsl-crosswalk",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "Wisdomlib L8 EN definitions × CDSL headwords crosswalk — wisdomlib_l8_cdsl_xwalk.tsv.gz (41,697 pairs / 41,649 of 255,348 L8 rows = 16.3%; tiered join via dcs-cdsl-xref slp1 keys: tier1 exact 40,096 / tier4 folded recall 1,523; in_cdsl=0-only excluded; EN sense-alignment witness keyed, unrun downstream)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4733 (PR https://github.com/gasyoun/SanskritLexicography/pull/2221): report data/wisdomlib_l8_cdsl_xwalk/H4733_XWALK_REPORT.md (input sha256 + license note BY 4.0 x BY-SA 4.0 => BY-SA); sample50 50/50 revalidated; builder selftest PASS (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-samsaadhanii-feeds-sanskritlexicography",
+      "source": "ext:samsaadhanii",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "morph.cgi live analyses → RussianTranslation glossary-layer witness (form→[{stem,tags}] records; H4740 40-form DCS stratified coverage sample: top-20 frequency + 20 random rank 500-50000; VALIDATION-ONLY — no LICENSE upstream, never overwrites human-reviewed data; cached+throttled+UA-identified)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4740; RussianTranslation/reports/H4740_scl_morph_coverage.json + H4740_scl_morph_sample.jsonl; builder RussianTranslation/src/scl_morph_glossary.py (selftest PASS) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-samsaadhanii-feeds-whitneyroots",
+      "source": "ext:samsaadhanii",
+      "target": "repo:whitneyroots",
+      "kind": "feeds",
+      "asset_ru": "Dhātupāṭha verb-generator chart (1,591 roots) → crosswalk/mw_roots.json root-parity join — 562/750 = 74.9 % exact SLP1 (38 fold-witnessed only)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4741 parity report SanskritLexicography data/samsaadhanii_dhatupatha_mwroots_xwalk/ (PRs #2223+##2224); DeepSeek paired-family verifier loop; VALIDATION-ONLY — dhaatupaatha CC BY-SA 3.0 upstream, no row-level redistribution (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-orig-feeds-sanskritlexicography-3",
+      "source": "repo:csl-orig",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "BHS-unique-key2-18188 + MW/PWG-unique-key2 exports → bhs_dcs_mw_key2_crosswalk.tsv (H4744: first BHS dictionary crosswalk, 18,188 rows; MW gap 74.8% / PWG gap 73.2%)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4744 report of record HeadwordLists/bhs_dcs_mw_key2_crosswalk_report_15-09-2026.md; SL PR #2225; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old path was the SL-side crosswalk output; csl-orig feeding asset = the BHS source v02/bhs/bhs.txt), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-visualdcs-feeds-sanskritlexicography-5",
+      "source": "repo:visualdcs",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "DCS-data-2026/dcs_full.sqlite Buddhist loci (20 texts, 285,109 tokens) → bhs_dcs_mw_key2_crosswalk.tsv dcs_lemma_id/tokens/loci columns (H4744; 3,171 BHS headwords DCS-attested; register classes pm-excluded/bhs-hybrid/buddhist-classical per-row)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4744 report of record HeadwordLists/bhs_dcs_mw_key2_crosswalk_report_15-09-2026.md; SL PR #2225; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old path was the SL-side crosswalk output; VisualDCS feeding asset = the pinned DCS sqlite (920,883,200 bytes on disk, > the 500 MB decoy guard)), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-amar-feeds-sanskritlexicography",
+      "source": "repo:amar",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "AMAR/amar.txt lemma source (24 vargas, 5,590 synsets) -> data/ak_lemma_cdsl_crosswalk.tsv (H4746: first lemma-level AK x CDSL crosswalk; AK absent from CDSL per H3862, sibling B10)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: SanskritLexicography PR #2226; data/AK_LEMMA_CDSL_CROSSWALK_2026.md (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritlexicography-produces-org-wide-2",
+      "source": "repo:sanskritlexicography",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "ak_lemma_cdsl_crosswalk.tsv — Amarakosha lemma x 15-dict CDSL union key crosswalk, 14,036 (varga,eid,lemma) instances, 96.60%% exact SLP1 coverage (H4746); companion of A58 domain-level semdom-AK",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: SanskritLexicography PR #2226; data/ak_lemma_cdsl_crosswalk.py --selftest (30-lemma sample PASS) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritlexicography-consumes-visualdcs",
+      "source": "repo:sanskritlexicography",
+      "target": "repo:visualdcs",
+      "kind": "consumes",
+      "asset_ru": "IndischeSprueche DCS locus attestation layer (H4747: 1,573/7,537 sayings bound to sentence.id loci, per-pada continuous-stream match)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4747 attestation build + 30-saying sample + 3 live-DB spot-checks (PR sanskrit-lexicon/SanskritLexicography#2227); keying on synthetic sentence.id PK per FINDINGS 9 (sent_id non-unique); R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old path was the SL-side derived layer (IndischeSprueche/attestation/); the consumed VisualDCS asset per h4747_build_dcs_loci.py default --dcs-db), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-samudramanthanam-feeds-kosha",
+      "source": "repo:samudramanthanam",
+      "target": "repo:kosha",
+      "kind": "feeds",
+      "asset_ru": "corpus_builder JSONL kochergina headwords → kochergina_corpus_concordance (read-only join into the dict_corpus_concordance family: 20,651 asserted links (exact 19,560 + floor 1,091) over 28,584 SLP1 keys, 53.4% attested; relaxed 3,256 quarantined per the B1 golden-sample ruling; RU gloss text NOT shipped — N10 rights fence)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4748; kosha data/concordance/KOCHERGINA_JOIN_BUILD_REPORT.md; 25-entry stratified sample 25/25 mechanical PASS (seed 20260915) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-visualdcs-feeds-russianramayana",
+      "source": "repo:visualdcs",
+      "target": "repo:russianramayana",
+      "kind": "feeds",
+      "asset_ru": "dcs-parallel-passages-full (kosha manifest id; PARA/Polnorazmernye export → translator-env parallel-passage context layer, 167 rows GOOD 64/PARTLY 103; H4706)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4706 report translator-env/DCS_PARALLELS_JOIN_REPORT_15-09-2026.md (RussianRamayana PR #113 merged); 20/20 export-parity hand sample (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-commentarystrategies-consumes-visualdcs",
+      "source": "repo:commentarystrategies",
+      "target": "repo:visualdcs",
+      "kind": "consumes",
+      "asset_ru": "DCS_Sintagmatic.csv (kosha dcs-sintagmatic-appendix7, Приложение 7) per-lemma collocate profiles as QA context for Sundara lexical-note sense review — 685 notes joined, 449 covered 65.5% (tier-labelled exact 410/folded 28/annotation 10/hyphen-join 1/miss 236; H4709, Census A3 leg 2)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4709 — scripts/appendix7_sense_qa.py regen exit 0 (coverage_pct 65.5, all 68 chapters); 10-note stratified hand sample 10/10 corroborated (reports/APPENDIX7_SUNDARA_SENSE_QA_2026-09-15.md; CommentaryStrategies PR #243) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritgrammar-consumes-visualdcs",
+      "source": "repo:sanskritgrammar",
+      "target": "repo:visualdcs",
+      "kind": "consumes",
+      "asset_ru": "PWG compound-split layer (17112 splits) x DCS attested compounds cross-check (H4712; census A6; 577 attested / 3353 prefix-evidence / 13182 absent; arity agree 576/577)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: PROJECT_INTERLINKS.md SanskritGrammar row + SanskritGrammar reports/PWG_SPLITS_VS_DCS_NAMES_XCHECK_15.09.2026.md (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-commentarystrategies-consumes-visualdcs-2",
+      "source": "repo:commentarystrategies",
+      "target": "repo:visualdcs",
+      "kind": "consumes",
+      "asset_ru": "dcs-sintagmatic-appendix7 collocate profiles (DCS_Sintagmatic.csv, 82,799 lemmas) → Sundara sense-note QA context, 685 lexical notes joined by lemma (H4709; census A3 leg 2; 449/685 = 65.5% covered, tier-labelled exact/folded/annotation/hyphen-join/miss; 10/10 hand-verified sample)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: PR #243 open (product-repo PR-only, merge pending — flip to live at merge) + reports/APPENDIX7_SUNDARA_SENSE_QA_2026-09-15.md; deterministic join scripts/appendix7_sense_qa.py; DeepSeek paired-family verifier fixes landed; H8160 25-11-2026: path verified on box; CommentaryStrategies PR #243 MERGED 22-09-2026 (live gh probe) — flip to live (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritlexicography-feeds-sanskritlexicography",
+      "source": "repo:sanskritlexicography",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "sanskrityatina-reverse-index + sanskrityatina-sch-cases (kosha) → ReverseDictionary master-list complement join (16,304 SCH cases: 6,713 in master 41.17%, 9,591 complement; grade collection 69.8% absent)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4714: join+complement TSVs, 20/20 hand sample, provenance sha256 committed repo-side; strict raw-IAST cross-check 0/9,591 complement matches (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritgrammar-vendors-kosha",
+      "source": "repo:sanskritgrammar",
+      "target": "repo:kosha",
+      "kind": "vendors",
+      "asset_ru": "shiva-sutras-machine pratyāhāra reference table (14 Māheśvara sūtras + 42 named pratyāhāra spans + 57-token master sequence) vendored for sangram morphology programme + sandhi/derivation lookup notes",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4716: byte-identical snapshot (cmp vs kosha 11a243eb) data/shiva_sutras/ + scripts/verify_shiva_pratyahara.py PASS (14-sūtra master round-trip 43+14=57 tokens; 42/42 pratyāhāra expansion round-trip; all 14 it-markers consumed; classic aC/haL canaries); PR #936 open (product-repo PR-only, merge pending — flip to live at merge); H8160 25-11-2026: path verified on box; recovered via SanskritGrammar PR #944 MERGED 22-09-2026 (#936 closed-unmerged), data/shiva_sutras present in SG main — flip to live (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-kosha-consumes-samudramanthanam",
+      "source": "repo:kosha",
+      "target": "repo:samudramanthanam",
+      "kind": "consumes",
+      "asset_ru": "cyrillic-proper-noun-slp1 (Cyrillic proper-noun -> SLP1 validated lookup, 534 rows/518 forms, rule_derived_keys: 0) joined into the five name glossaries: 965 joined rows / 918 distinct headword hits over 5,114 entries (grintser-ramayana12 450, ramayana3 201, grintser-kadambari 138, potapova 129; smirnov unkeyed by design — no IAST-witness seeds), 506/518 table forms with a glossary home; builder scripts/build_name_glossary_slp1_join.py --check byte-parity gate, slp1 re-derived per row via sanscript, 15-name sample 15/15 PASS; RU gloss text NOT redistributed (in-copyright editions)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4715; SamudraManthanam PR #358; reports/name_glossary_slp1_join_report.json; kosha data/manifest/datasets.json; H5124 18-09: PR #358 merged (gh probe), consumer live (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-kosha-feeds-sanskritkaraoke",
+      "source": "repo:kosha",
+      "target": "repo:sanskritkaraoke",
+      "kind": "feeds",
+      "asset_ru": "kosha-mastery-schedule combined FSRS mastery schedule (five drill families, 35517 rows, ease 0..1) rendered as the karaoke reader-surface mastery layer (mastery.html)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4719: tools/build_mastery_layer.py digest -> verses/mastery/schedule_summary.json (source sha256 232de6d3cb0d pinned) + mastery.html render + headless UI smoke + PR SanskritKaraoke#131; dataset tier public CC BY-SA 4.0 in kosha data/manifest/datasets.json (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-visualdcs-feeds-kosha-3",
+      "source": "repo:visualdcs",
+      "target": "repo:kosha",
+      "kind": "feeds",
+      "asset_ru": "dcs-nominal-class-split(-adj) -ant/-at pooled-class verdict banks (279 NOUN + 1880 ADJ per-lemma verdicts, H3984/H4011) consumed at build time as the oddball/exception bank for the new zaliznyak-oddbank-drills dataset (1722 items: 1464 classify-verdict + 258 odd-one-out; 695 unresolved excluded), every item carrying verdict_refs -> {source_dataset, lemma_id, lemma, verdict} re-resolved by --check",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4730: scripts/build_zaliznyak_oddbank_drills.py; CHECK PASS 1722 items; consumers flipped in kosha data/manifest/datasets.json on both producer rows; data statement docs/data-statements/zaliznyak-oddbank-drills.meta.md; PR kosha#584 MERGED; report docs/H4730_ODDBANK_DRILLS_REPORT_15.09.26.md; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old path was the kosha-side H4730 drills dataset; VisualDCS feeding assets named verbatim by kosha scripts/build_zaliznyak_oddbank_drills.py (both on disk)), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-kosha-feeds-sanskritkaraoke-2",
+      "source": "repo:kosha",
+      "target": "repo:sanskritkaraoke",
+      "kind": "feeds",
+      "asset_ru": "gita-gold-master word-by-word gloss+morphology master (data/gita/gita_gold_master.tsv; 9,092 rows) baked into Gita verse glosses by tools/build_glosses.py (H4734)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4734 PR gasyoun/SanskritKaraoke#133; provenance gita-gold-hand-curated in bhg_2_4*.json (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-samudramanthanam-consumes-dcs-conllu",
+      "source": "repo:samudramanthanam",
+      "target": "repo:dcs-conllu",
+      "kind": "consumes",
+      "asset_ru": "av_ru_x_dcshaunaka verse alignment — scripts/xwalk_s7_align_av_ru_dcs.py reads dcs-conllu Atharvaveda (Śaunaka) CoNLL-U to content-align Samudra AV Russian: 4,031/4,516 verse rows, Paippalāda control 0.028 vs Śaunaka 0.688 (H4743)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4743; SamudraManthanam PR #360; reports/xwalk-s7-av-ru-dcs-alignment.tsv (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-samudramanthanam-feeds-kosha-2",
+      "source": "repo:samudramanthanam",
+      "target": "repo:kosha",
+      "kind": "feeds",
+      "asset_ru": "Elizarenkova RU Ṛgveda verse blocks (Index/Updater/Data/01/02_rigveda.no_tags, H2863; mandalas I-II) — joined into kosha dataset bloomfield-rv-x-elizarenkova-ru (pointer layer: block-id refs only, no RU text bulk-copied; in-copyright translation stays at restricted-tier discipline)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4731 (15-09-2026, OxAlpha glm-5.3-flash): 36,680 Bloomfield 1906 RV citation rows joined, 8,988 joined / 27,674 out-of-Samudra-coverage (M3-10) / 18 named residue; hymns 1.65-1.84 verse-pair blocks resolved via range titles (id=65.1 carries 1-2); canary vs rvlinks digitization mean RU similarity 0.973 on 2,415 verse keys; kosha PR https://github.com/gasyoun/kosha/pull/566; report data/concordance/BLOOMFIELD_RV_X_ELIZARENKOVA_RU_REPORT.md; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old paths were the kosha-side H4731 join dataset + builder; SamudraManthanam feeding assets = the Elizarenkova verse blocks named in the asset text (both on disk)), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-rvlinks-feeds-kosha",
+      "source": "repo:rvlinks",
+      "target": "repo:kosha",
+      "kind": "feeds",
+      "asset_ru": "per-verse anchors rvMM.SSS.VV (rvhymns/, 1,028 hymns / 10,552 verses, Elizarenkova RU beside Geldner/Griffith) — addressable verse URLs carried by the kosha bloomfield-rv-x-elizarenkova-ru join",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4731 (15-09-2026, OxAlpha glm-5.3-flash): anchor existence verified for every cited (mandala,sukta,verse) — URL shape rvhymns/rvMM.SSS.html#rvMM.SSS.VV; anchors are upstream (sanskrit-lexicon org), stability is theirs; kosha PR https://github.com/gasyoun/kosha/pull/566; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old path was the kosha-side join dataset; rvlinks feeding asset = the per-verse anchor HTML dir (rvMM.SSS.VV files live)), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritlexicography-feeds-sanskritlexicography-2",
+      "source": "repo:sanskritlexicography",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "H4800 dual-run: sanskrityatina reverse stock (reverse-index-full.doc, 266,703 coded headwords) + xlsm hyphenation master list (252,134 tagged words) -> 16-dict union headwords form_key joins (91.56% / 81.37% coverage; 22,508 + 46,985 residue; rework 17-10-2026, sanskrit-util 0.12.0 pinned)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4800: both TSV joins + builders + provenance committed repo-side, SL PR #2277; primary kosha row sanskrityatina-reverse-vs-union16 (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-amar-feeds-kosha",
+      "source": "repo:amar",
+      "target": "repo:kosha",
+      "kind": "feeds",
+      "asset_ru": "AMAR/amar.txt varga/synset layer (24 vargas, 5,590 synsets; via SanskritLexicography ak_lemma_cdsl_crosswalk.tsv, H4746) -> data/xwalk/ak_synset_mw_pwg_senses.tsv (H4806: first thesaurus-x-dictionary split envelope, exact SLP1 key, no gloss-Jaccard per sense-alignment-pilot trap)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: kosha PR #596; docs/AK_SYNSET_MW_PWG_SENSES_H4806_19.09.26.md; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (old path was the SL-side crosswalk (SanskritLexicography/data/); AMAR feeding asset = amar.txt at the AMAR repo root), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-kosha-produces-org-wide-3",
+      "source": "repo:kosha",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "amarakosa-mw-pwg-sense-crosswalk - Amarakosha varga/synsets x MW/PWG sense-unit split envelope: 5,590 synsets, 98.60% MW / 93.97% PWG unit coverage, only 1.02% = exactly 1 modern sense unit, 60.37% split 11+; keys+counts only (H4806, shortlist cand.6)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: kosha PR #596; scripts/ak_synset_dict_senses.py --selftest (30-synset seed-42 PASS + canaries deva 23/3, svarga 6/1, nara 17/2) (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-orig-feeds-kosha",
+      "source": "repo:csl-orig",
+      "target": "repo:kosha",
+      "kind": "feeds",
+      "asset_ru": "pw sense structure (Böhtlingk–Roth 7-vol) → pw-pwg-kurzfassung-cut sense-block diff + pwg_ru cut queue",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4805: kosha scripts/build_pw_kurzfassung_cut.py ingests v02/pw/pw.txt (158,370 entries, 12,186 {{Lbody}} stubs excluded, 131,443 <div> boundaries → 289,813 sense blocks) + v02/pwg/pwg.txt (223,437 blocks); greedy PW→PWG best-match per headword (folded <ls> witnesses, frozen τ=0.30 H3744, + de↔de gloss Jaccard ≥ 0.50); CUT = 200,234 PW blocks (69.1%) over 151,461-key grid (45,382 pw-only heads); pw_pwg_headword_grid.tsv + pw_pwg_cut_diff.tsv + report committed; datasets.json row pw-pwg-kurzfassung-cut; kosha PR #597; R4 path audit 02-10-2026: asset_path repointed to the owner-side feeding asset (v02/ prefix fix (both files verified in csl-orig git index)), live-probed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-wisdomlib-sanskrit-layers-feeds-sanskritlexicography-2",
+      "source": "ext:wisdomlib-sanskrit-layers",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "Wisdomlib dictionary glosses x csl-orig MW/AP90 provenance measurement — h4807_provenance_table.tsv (708,875 Sanskrit-dictionary gloss blocks / 255,348 definition pages = L8 index exactly; 90.0% Cologne-declared attribution: MW 25.0% / Apte-1890-as-DDSA 10.0% / other Cologne 55.0% / own-other 10.0%; text-verified borrowing >=32.8% of MW/AP-attributed rows: MW 42.0% / AP90 10.0%; D1 123,362 headword-misses + D2 43,347 no-text-match = defect rows for reader-pack gating)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4807 (PR https://github.com/gasyoun/SanskritLexicography/pull/2278): report data/h4807_gloss_provenance/H4807_GLOSS_PROVENANCE_REPORT.md; sample50 50/50 revalidated; builder selftest PASS; csl-orig read-only; BY 4.0 x BY-SA 4.0 => BY-SA derivatives (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-orig-feeds-sanskritlexicography-4",
+      "source": "repo:csl-orig",
+      "target": "repo:sanskritlexicography",
+      "kind": "feeds",
+      "asset_ru": "Wisdomlib dictionary glosses x csl-orig MW/AP90 provenance measurement — h4807_provenance_table.tsv (708,875 Sanskrit-dictionary gloss blocks / 255,348 definition pages = L8 index exactly; 90.0% Cologne-declared attribution: MW 25.0% / Apte-1890-as-DDSA 10.0% / other Cologne 55.0% / own-other 10.0%; text-verified borrowing >=32.8% of MW/AP-attributed rows: MW 42.0% / AP90 10.0%; D1 123,362 headword-misses + D2 43,347 no-text-match = defect rows for reader-pack gating)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H4807 (PR https://github.com/gasyoun/SanskritLexicography/pull/2278): report data/h4807_gloss_provenance/H4807_GLOSS_PROVENANCE_REPORT.md; sample50 50/50 revalidated; builder selftest PASS; csl-orig read-only; BY 4.0 x BY-SA 4.0 => BY-SA derivatives (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritgrammar-consumes-visualdcs-2",
+      "source": "repo:sanskritgrammar",
+      "target": "repo:visualdcs",
+      "kind": "consumes",
+      "asset_ru": "Whitney-no × DCS lemma × vidyut dhātu crosswalk - consumes VisualDCS dcs_lemma_summary.json (876 Whitney roots x DCS corpus attestation + freq band, IAST->SLP1 join), read-only, never re-derived (Q4.4 boundary)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: roadmap Q4.4 landed 25-09-2026 (Uprava PR #3821 wrote the prose marker without the canonical rows - appended by H5626); SanskritGrammar main probe 02-10-2026: builder scripts/build_whitney_dcs_vidyut_crosswalk.py + tests 5/5 green; summary data/whitney_dcs_vidyut_crosswalk_summary.json: 876 rows / 720 DCS-attested (82.19%) / 541 vidyut-matched (61.76%) / 70 ambiguous (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-sanskritgrammar-consumes-kosha-2",
+      "source": "repo:sanskritgrammar",
+      "target": "repo:kosha",
+      "kind": "consumes",
+      "asset_ru": "Whitney-no × DCS lemma × vidyut dhātu crosswalk - consumes kosha data/e1/dhatu_crosswalk.json (H855; Cologne bare root -> vidyut-prakriya aupadeshika dhatu + dhatupatha code, vidyut 0.4.0), read-only, never re-derived (Q4.4 boundary)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: roadmap Q4.4 landed 25-09-2026 (Uprava PR #3821 wrote the prose marker without the canonical rows - appended by H5626); SanskritGrammar main probe 02-10-2026: builder scripts/build_whitney_dcs_vidyut_crosswalk.py + tests 5/5 green; kosha crosswalk consumed read-only via the same IAST->SLP1 root transliteration join (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/compound_share_by_letter.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/compound_share.py; H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/compound_share_by_letter.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: MW/GRA dash-truth compound share per letter; builder scripts/compound_share.py; H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-2",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/density_fingerprint.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/density_fingerprint.py; H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide-2",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/density_fingerprint.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: chars/spans/tags per-entry density fingerprint; page /tools/dictionary-density; builder scripts/density_fingerprint.py; H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-3",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/dcs_text_inventory.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/build_dcs_inventory.py; H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide-3",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/dcs_text_inventory.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: DCS 276-text inventory behind the PD x DCS crosswalk; builder scripts/build_dcs_inventory.py; H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-4",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/entry_size_by_position.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/letter_anatomy.py; H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide-4",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/entry_size_by_position.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: entry-body size by position-in-letter; page /tools/letter-anatomy; builder scripts/letter_anatomy.py; H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-5",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/entry_size_by_year.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/entry_size_chronology.py; H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide-5",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/entry_size_by_year.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: PWG entry size on real publication year (123,366 entries); page /tools/letter-anatomy; builder scripts/entry_size_chronology.py; H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-6",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/letter_anatomy_stats.json",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/letter_anatomy.py; H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide-6",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/letter_anatomy_stats.json",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: per-letter anatomy stats sidecar incl. SKD/VCP decay-refutation verdicts; page /tools/letter-anatomy; builder scripts/letter_anatomy.py; H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-7",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/pd_siglum_raw.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/pd_extract_sigla.py; H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide-7",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/pd_siglum_raw.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: raw PD siglum harvest feeding pd_dcs_crosswalk.py; builder scripts/pd_extract_sigla.py; H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-8",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/upasarga_counts.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/letter_anatomy.py; H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide-8",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/upasarga_counts.tsv",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: upasarga profile per letter; page /tools/letter-anatomy; builder scripts/letter_anatomy.py; H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-9",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/README.md",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: data/pd/README.md itself (family register H6719); H6719 per-file family register (one-liners near H1336/H1416 rows in PROJECT_INTERLINKS.md); never re-derive (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-produces-org-wide-9",
+      "source": "repo:csl-atlas",
+      "target": "surface:org-wide",
+      "kind": "produces",
+      "asset_ru": "data/pd/README.md",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: reusable output: data/pd family README: provenance + builder map for the 15 machine-readable files (hand-maintained, no builder); builder none (documentation); H6719 family register (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-ors-faq-feeds-systema-sanscriticum",
+      "source": "repo:ors-faq",
+      "target": "repo:systema-sanscriticum",
+      "kind": "feeds",
+      "asset_ru": "FAQ gold-question eval seed (ors_faq/eval/gold_faq.json + escalation_set.json) — kept alive as the Wave B gold-question source when H3767 parked bot.py/answerer.py; Systema tests/fixtures/faq_rag_eval.json (H3766: eval set 20->100 labeled questions) is its grown descendant feeding the live student FAQ-RAG lane",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H7162 retrieval-surfaces census (reports/RETRIEVAL_SURFACES_CENSUS_20-10-2026.md): lineage H3767 (PR ORS-FAQ#295 — eval set kept as Wave B gold-question source) -> H3766 (PR Systema#2235 — eval grown to 100, cabinet bot_faq_retrieval stage 1 ON); channel ceiling FINDINGS 635 (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-koshashri-feeds-csl-atlas",
+      "source": "ext:koshashri",
+      "target": "repo:csl-atlas",
+      "kind": "feeds",
+      "asset_ru": "restricted single agni vocable response for H7316 fixture",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H7316 PR #653 + reports/PD_KOSHASHRI_FIXTURE_EXPORT_2026.md; public single-entry GET staged locally, all rights reserved, full JSON uncommitted, no bulk feed (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-consumes-csl-atlas-10",
+      "source": "repo:csl-atlas",
+      "target": "repo:csl-atlas",
+      "kind": "consumes",
+      "asset_ru": "data/pd/pd_work_edition_map.tsv for H7316 fixture work resolution",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: consumer: scripts/pd_koshashri_fixture_export.py; H7296 registry read-only; only exact ṚV. resolves to PDW-ecd09ac913; PR #653 (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-apidev-vendors-csl-websanlexicon-2",
+      "source": "repo:csl-apidev",
+      "target": "repo:csl-websanlexicon",
+      "kind": "vendors",
+      "asset_ru": "byte-identical twin og_meta.php (H7901; twin-drift.yml fifth pair; vendored copies also in csl-westergaard/csl-whitroot/csl-kale/csl-inflect)",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: H7901 / csl-apidev twin-drift.yml /cologne-fork-sync-check (внутренний Uprava)",
+        "visibility": "internal"
+      }
+    },
+    {
+      "id": "e:dep-csl-atlas-vendors-sanskrit-util",
+      "source": "repo:csl-atlas",
+      "target": "repo:sanskrit-util",
+      "kind": "vendors",
+      "asset_ru": "vendored JS transcoder (src/lib/sanskrit-util.js) + normalizeLookupQuery consumer receipt",
+      "status": "live",
+      "temperature": "assessed",
+      "as_of": "2026-12-12",
+      "evidence": {
+        "label_ru": "interlinks_edges.tsv: CONSUMER RECEIPT (H8041, 11-11-2026): src=sanskrit-util@50a825cd77a4a3e4ab8443a58bfeff28fb63d0bb (0.13.0) js/index.mjs sha256 B6875AD6…216F == vendored csl-atlas/src/lib/sanskrit-util.js; consumer=csl-atlas@2eb92466e94c27a83777f645928304edb3a36e94 (0.21.0) normalizeLookupQuery via src/lib/lookup-normalize.js sha256 7B267815…5EF5; command=node --input-type=module -e 'import {normalizeLookupQuery} from \"file:///…/csl-atlas/src/lib/lookup-normalize.js\"; import {norm,to_slp1} from \"file:///…/sanskrit-util/js/index.mjs\"; …' (verbatim: reports/H8041_REUSE_CONSUMER_RECEIPTS_11-11-2026.md); expected+observed (11-11-2026, exit 0): rāma→rAma, śiva→Siva, siva→siva, guṇa→guRa, rAma→rAma — exact/folded distinction survives; state=REGISTERED + AVAILABLE-ON-HOST + EXERCISED (function-level PASS); limitations=byte-match proves current sync only — canonical origin/main 669ebc4 (11-11-2026) carries a comment-only js/index.mjs delta the vendored copy lacks (propagation unproven; re-vendor via /cologne-sanskrit-util-sync); folded norm() collapses śiva/siva — choose exact to_slp1 when the distinction matters (H8042) (внутренний Uprava)",
         "visibility": "internal"
       }
     }
