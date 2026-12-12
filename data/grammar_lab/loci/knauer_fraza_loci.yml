@@ -1,0 +1,31 @@
+# Deterministic Knauer phrase-set locus registry (Grammar Lab anchor-loci wave 1).
+# Tails are the work's own `Nr. n` headings, copied with their dot.
+schema_version: "1.0.0"
+family: knauer-fraza
+works:
+  knauer-1908:
+    work_id: knauer-1908
+    title: "Фразы (для упражнения въ грамматическихъ формахъ)"
+    year: 1908
+    source_path: KnauerFrazy_1908/
+    native_paragraphs: false
+    note: "Tails are the work's own Nr. n headings, copied with the dot."
+    loci:
+      - id: "knauer-fraza:Nr.1"
+        title: "Nr. 1 (§§ 45–47)"
+        order: 1
+      - id: "knauer-fraza:Nr.2"
+        title: "Nr. 2 (§§ 48–51)"
+        order: 2
+      - id: "knauer-fraza:Nr.6"
+        title: "Nr. 6 (§§ 69–73)"
+        order: 6
+      - id: "knauer-fraza:Nr.15"
+        title: "Nr. 15 (§§ 165–178)"
+        order: 15
+      - id: "knauer-fraza:Nr.16"
+        title: "Nr. 16 (§§ 179–182)"
+        order: 16
+      - id: "knauer-fraza:Nr.19"
+        title: "Nr. 19 (§§ 203–205)"
+        order: 19

@@ -1,0 +1,46 @@
+# Deterministic Kochergina lesson-locus registry (Grammar Lab anchor-loci wave 1).
+# Tails are the printed lesson numbers (Занятие XIII … XXXVIII); titles are the lesson headings.
+schema_version: "1.0.0"
+family: kochergina-lesson
+works:
+  kochergina-1998:
+    work_id: kochergina-1998
+    title: "Учебник санскрита"
+    year: 1998
+    source_path: KocherginaUchebnik_1998/
+    native_paragraphs: false
+    note: "Tails are the printed lesson numbers, not native paragraph ids."
+    loci:
+      - id: "kochergina-lesson:XIII"
+        title: "Чередование гласных"
+        order: 13
+      - id: "kochergina-lesson:XV"
+        title: "Образование основ настоящего времени. Первое главное спряжение"
+        order: 15
+      - id: "kochergina-lesson:XVI"
+        title: "Образование основ настоящего времени. Второе главное спряжение"
+        order: 16
+      - id: "kochergina-lesson:XVIII"
+        title: "Основа будущего времени"
+        order: 18
+      - id: "kochergina-lesson:XXI"
+        title: "Правила удвоения"
+        order: 21
+      - id: "kochergina-lesson:XXIII"
+        title: "Корни seṭ и aniṭ"
+        order: 23
+      - id: "kochergina-lesson:XXIV"
+        title: "Пассив"
+        order: 24
+      - id: "kochergina-lesson:XXV"
+        title: "Чередование гласных (продолжение). Samprasāraṇa"
+        order: 25
+      - id: "kochergina-lesson:XXXV"
+        title: "Каузативные глаголы"
+        order: 35
+      - id: "kochergina-lesson:XXXVII"
+        title: "Аорист: корневой, тематический простой и тематический удвоительный"
+        order: 37
+      - id: "kochergina-lesson:XXXVIII"
+        title: "Сигматический аорист"
+        order: 38

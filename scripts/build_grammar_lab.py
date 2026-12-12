@@ -30,7 +30,17 @@ SCHEMAS = LAB / "schemas"
 TOPICS_DIR = LAB / "topics"
 EX_DIR = LAB / "exercises"
 EXPORT = LAB / "export"
-LOCI = LAB / "loci" / "zalizniak_section_loci.yml"
+LOCI_DIR = LAB / "loci"
+REGISTRY_FILES = [
+    "zalizniak_section_loci.yml",
+    "kochergina_lesson_loci.yml",
+    "buhler_topic_loci.yml",
+    "dhatu_section_loci.yml",
+    "talmud_asset_loci.yml",
+    "knauer_fraza_loci.yml",
+    "apte_section_loci.yml",
+]
+ZALIZNIAK_FAMILIES = ("zalizniak-1975", "zalizniak-1978-sec", "zalizniak-2004")
 PIN = LAB / "pins" / "whitneyroots_roots_slice.csv"
 QUERIES = LAB / "queries" / "frozen_queries.json"
 REPORT = LAB / "export" / "evidence_contract_report.json"
@@ -97,23 +107,68 @@ def _lite_required(instance: dict, schema: dict) -> list[str]:
     return errs
 
 
-def load_loci() -> dict:
-    return yaml.safe_load(LOCI.read_text(encoding="utf-8"))
+def _register_locus(entry: dict, seen: dict[str, str], family: str, aid: str) -> None:
+    if aid in seen:
+        raise SystemExit(f"duplicate locus id {aid} in {family} and {seen[aid]}")
+    if not aid.startswith(f"{family}:"):
+        raise SystemExit(f"{family}: locus id {aid!r} does not carry the family prefix")
+    seen[aid] = family
+    entry["ids"].add(aid)
+
+
+def load_loci() -> dict[str, dict]:
+    """Load every registry into {family: {"works": {...}, "ids": set()}}.
+
+    The Zalizniak registry keeps its existing shape and is folded in under the
+    three zalizniak-* families; every other registry declares its own `family`.
+    """
+    merged: dict[str, dict] = {}
+    seen: dict[str, str] = {}
+    for name in REGISTRY_FILES:
+        path = LOCI_DIR / name
+        if not path.is_file():
+            raise SystemExit(f"missing registry {name}")
+        try:
+            data = load_yaml(path)
+        except yaml.YAMLError as exc:
+            raise SystemExit(f"{name}: malformed registry YAML: {exc}") from exc
+        if name == "zalizniak_section_loci.yml":
+            works = data["works"]
+            for work_id in ("zalizniak-1975", "zalizniak-2004"):
+                entry = merged.setdefault(work_id, {"works": {}, "ids": set()})
+                entry["works"][work_id] = works[work_id]
+                for row in works[work_id]["loci"]:
+                    _register_locus(entry, seen, work_id, row["id"])
+            entry = merged.setdefault("zalizniak-1978-sec", {"works": {}, "ids": set()})
+            entry["works"]["zalizniak-1978"] = works["zalizniak-1978"]
+            for n in works["zalizniak-1978"]["used_sections"]:
+                _register_locus(entry, seen, "zalizniak-1978-sec", f"zalizniak-1978-sec:{n}")
+            # Native 1978 §§ exist even if unused; accept 1–242.
+            for n in range(1, 243):
+                entry["ids"].add(f"zalizniak-1978-sec:{n}")
+            continue
+        family = data.get("family")
+        if not family:
+            raise SystemExit(f"{name}: missing family")
+        for work_id, work in data["works"].items():
+            entry = merged.setdefault(family, {"works": {}, "ids": set()})
+            entry["works"][work_id] = work
+            for row in work["loci"]:
+                _register_locus(entry, seen, family, row["id"])
+    return merged
+
+
+# Built once: lint_edge() dispatches on this table, not on an if-chain.
+FAMILY_REGISTRIES: dict[str, set[str]] = {
+    family: entry["ids"] for family, entry in load_loci().items()
+}
 
 
 def known_zalizniak(loci: dict) -> set[str]:
+    """Thin view over the merged loader result; existing call sites unchanged."""
     known: set[str] = set()
-    z1975 = loci["works"]["zalizniak-1975"]
-    for row in z1975["loci"]:
-        known.add(row["id"])
-    z2004 = loci["works"]["zalizniak-2004"]
-    for row in z2004["loci"]:
-        known.add(row["id"])
-    for n in loci["works"]["zalizniak-1978"]["used_sections"]:
-        known.add(f"zalizniak-1978-sec:{n}")
-    # Native 1978 §§ exist even if unused; accept 1–242.
-    for n in range(1, 243):
-        known.add(f"zalizniak-1978-sec:{n}")
+    for family in ZALIZNIAK_FAMILIES:
+        known |= loci[family]["ids"]
     return known
 
 
@@ -172,6 +227,9 @@ def lint_edge(edge: dict, topic_id: str, known_z: set[str]) -> list[str]:
             errs.append(f"{topic_id}: unknown 2004 locus {aid}")
         if aid.endswith(":sandhi"):
             errs.append(f"{topic_id}: Sandhi locus is fenced")
+    elif at in FAMILY_REGISTRIES:
+        if aid not in FAMILY_REGISTRIES[at]:
+            errs.append(f"{topic_id}: unknown {at} locus {aid}")
     return errs
 
 
