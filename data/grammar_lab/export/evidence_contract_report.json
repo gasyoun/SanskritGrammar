@@ -1,13 +1,24 @@
 {
   "schema_version": "1.0.0",
-  "published": 32,
+  "published": 33,
   "needs_review": 1,
   "invalid_published": 0,
-  "typed_links": 182,
-  "frozen_queries": 192,
+  "typed_links": 193,
+  "frozen_queries": 198,
   "rows": [
     {
       "topic_id": "subject:grammar-lab:ablaut-grades",
+      "has_whitney": true,
+      "has_zalizniak": true,
+      "has_dictionary": true,
+      "has_corpus": true,
+      "has_exercise": true,
+      "has_four_script_aliases": true,
+      "publishable": true,
+      "omissions": []
+    },
+    {
+      "topic_id": "subject:grammar-lab:absolutive",
       "has_whitney": true,
       "has_zalizniak": true,
       "has_dictionary": true,

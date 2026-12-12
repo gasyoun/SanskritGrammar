@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0.0",
-  "bundle_version": "1.0.0",
-  "generated_at": "2026-10-12T18:35:59Z",
+  "bundle_version": "1.1.0",
+  "generated_at": "2026-12-12T06:41:34Z",
   "generator": "scripts/build_grammar_lab.py",
-  "published_topic_count": 32,
+  "published_topic_count": 33,
   "needs_review_count": 1,
   "feeds": [
     {
       "id": "grammar_lab_bundle",
       "path": "data/grammar_lab/export/grammar_lab.json",
-      "sha256": "7d94675dbe5d2da8f690e5df773dbec8c0be39ee0e936ff1b43c8a15522d693d",
+      "sha256": "7953ee79e24369001e132623bb83cd087c7223976696bb92c766e4ecfe23bcf4",
       "rights": "aggregate-public-safe"
     },
     {
       "id": "typed_links",
       "path": "data/grammar_lab/export/typed_links.tsv",
-      "sha256": "8a56828e7b071e0e688bdb942d4f6870298ef4fe80ea8eb02959c38e5fd4026b",
+      "sha256": "194a793f3ec9d01d2224c05fdf75625e61f970e7523ca851866a981837034cc5",
       "rights": "aggregate-public-safe"
     },
     {
       "id": "topic_vectors",
       "path": "data/grammar_lab/export/topic_vectors.json",
-      "sha256": "e210de535fc0c8d3b3d49b467750080c8e4fa772e409cc8ff2810f9f7a31b54b",
+      "sha256": "e3d7c40c918654ef0d452076ae75fc2664f0da87a91bcabc1c4c3a8a1a35ccf4",
       "rights": "aggregate-public-safe"
     },
     {
       "id": "frozen_queries",
       "path": "data/grammar_lab/queries/frozen_queries.json",
-      "sha256": "9a19e9d121811f7bb204afd04f7210ad38a751b0272100bed4653507bea2c4b2",
+      "sha256": "6adb5c59230f38214af9782385dcce4af378dd8e6a577a09977b9069eb01df83",
       "rights": "aggregate-public-safe"
     },
     {
       "id": "evidence_contract",
       "path": "data/grammar_lab/export/evidence_contract_report.json",
-      "sha256": "7da4190c9b4263fcbb713397d8b5dd59a1bdb5344925125a8ef68039ec98332a",
+      "sha256": "98e873fb7dc2fc866f3cdc1ec7ce24f2973a8f84d843f2df82762ec343b86e29",
       "rights": "aggregate-public-safe"
     },
     {
@@ -55,7 +55,7 @@
     "dimensionality": 384,
     "backend": "charngram-hash-v1",
     "semantic_ready": false,
-    "source_text_sha256": "722fb6ab0fb8eb543d3cd05c304489edf8518379815b1c3c22c9c990d52e7e7d"
+    "source_text_sha256": "83fb2c2e59f7a9528b13addcdac39992d5e5c31b2e9757cb2d746b4e00d5dcff"
   },
   "omissions": [
     "subject:grammar-lab:type-equals-present-class"
