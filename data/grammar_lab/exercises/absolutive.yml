@@ -1,0 +1,22 @@
+id: ex:grammar-lab:absolutive
+schema_version: 1.0.0
+topic_id: subject:grammar-lab:absolutive
+risk_class: deterministic
+status: published
+prompt_ru: 'Деепричастие (абсолютив) от √dṛś «видеть» без преверба:'
+choices:
+- dṛṣṭvā
+- dṛśitvā
+- darśitvā
+- dṛṣṭya
+answer: dṛṣṭvā
+answer_normalized: dṛṣṭvā
+distractors:
+- dṛśitvā
+- darśitvā
+- dṛṣṭya
+approval_record: null
+source_ids:
+- whitney-sec:989-995
+- zalizniak-1978-sec:165
+- buhler-topic:XXIX.absolutivum-tvaa
