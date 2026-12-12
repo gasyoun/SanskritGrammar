@@ -185,12 +185,15 @@ whitney-sec	whitney-sec:759-767		subject:grammar-lab:present-ya-class	thematic	S
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-ya-class	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:118		subject:grammar-lab:present-ya-class	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-ya-class	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+dhatu	dhatu:gasuns-dhatu-phd-text2		subject:grammar-lab:quasi-roots	thematic	SanskritGrammar/GasunsDhatu_2014	curated	0.9		12-12-2026
 whitney-root	whitney-root:349	dA	subject:grammar-lab:quasi-roots	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:102		subject:grammar-lab:quasi-roots	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:66		subject:grammar-lab:quasi-roots	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:quasi-roots		subject:grammar-lab:quasi-roots	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:131		subject:grammar-lab:quasi-roots	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:morphonology		subject:grammar-lab:quasi-roots	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+dhatu	dhatu:glava4-kross-uok-omonimiya		subject:grammar-lab:root-designation	thematic	SanskritGrammar/GasunsDhatu_2014	curated	0.9		12-12-2026
+dhatu	dhatu:glava7-ukazatel-zaliznyaka		subject:grammar-lab:root-designation	thematic	SanskritGrammar/GasunsDhatu_2014	curated	0.9		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:root-designation	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:98-100		subject:grammar-lab:root-designation	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:root-designation		subject:grammar-lab:root-designation	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
@@ -225,6 +228,8 @@ whitney-sec	whitney-sec:235-243		subject:grammar-lab:root-type-iv	thematic	Sansk
 zalizniak-1975	zalizniak-1975:type-iv		subject:grammar-lab:root-type-iv	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:60		subject:grammar-lab:root-type-iv	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:partial-alternators		subject:grammar-lab:root-type-iv	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+dhatu	dhatu:gasuns-dhatu-phd-text2		subject:grammar-lab:root-variants	thematic	SanskritGrammar/GasunsDhatu_2014	curated	0.9		12-12-2026
+dhatu	dhatu:glava4-kross-uok-omonimiya		subject:grammar-lab:root-variants	thematic	SanskritGrammar/GasunsDhatu_2014	curated	0.9		12-12-2026
 whitney-root	whitney-root:874	sTA	subject:grammar-lab:root-variants	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:251		subject:grammar-lab:root-variants	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:root-variants		subject:grammar-lab:root-variants	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
