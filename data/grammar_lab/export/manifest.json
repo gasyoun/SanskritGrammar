@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "bundle_version": "1.1.0",
-  "generated_at": "2026-12-12T11:11:53Z",
+  "generated_at": "2026-12-12T11:53:49Z",
   "generator": "scripts/build_grammar_lab.py",
   "published_topic_count": 33,
   "needs_review_count": 1,
@@ -9,13 +9,13 @@
     {
       "id": "grammar_lab_bundle",
       "path": "data/grammar_lab/export/grammar_lab.json",
-      "sha256": "bfbf542b34538ce3c3e6f50037a4492795402d64b3b2bd7515b294b31f2b9e96",
+      "sha256": "e2e0913d05d163ba9b6c439692272bd680e80283410ff5ab46bbd0a4425e7e5b",
       "rights": "aggregate-public-safe"
     },
     {
       "id": "typed_links",
       "path": "data/grammar_lab/export/typed_links.tsv",
-      "sha256": "ded0c9b1a634ac8a7d3ddd1a483cba37892c86ab2724e006bcb8e9a40e06f831",
+      "sha256": "e0d7bc1e9baa23a6bb0b1e27ff831a305abe30669e8fe515165c763ee33dead8",
       "rights": "aggregate-public-safe"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "evidence_contract",
       "path": "data/grammar_lab/export/evidence_contract_report.json",
-      "sha256": "dc57223c4bf3f0a45f81bedc0e71e48b5dce8585d797cdeb5fe4d25c7b62cb7c",
+      "sha256": "9322578bbf6b641d291c491e7283f282c4ad2f1d310ff5a676979b393062e847",
       "rights": "aggregate-public-safe"
     },
     {

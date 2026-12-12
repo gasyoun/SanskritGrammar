@@ -4980,6 +4980,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:gasuns-dhatu-phd-text2",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:samprasarana",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
