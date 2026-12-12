@@ -2,6 +2,98 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.III.36",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "III",
+      "script": "deva",
+      "text": "हस्तयोः फले तिष्ठतः"
+    },
+    "b": {
+      "id": "knauer-1908.1.11",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "1",
+      "script": "iast",
+      "text": "hastayoḥ phale tiṣṭhataḥ"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.III.38",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "III",
+      "script": "deva",
+      "text": "नरौ कटे सीदतः"
+    },
+    "b": {
+      "id": "knauer-1908.1.9",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "1",
+      "script": "iast",
+      "text": "narau kaṭe sīdataḥ"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.IV.46",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "IV",
+      "script": "deva",
+      "text": "सदा देवा जनान्मुञ्चन्ति पापात्"
+    },
+    "b": {
+      "id": "knauer-1908.10.220",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "sadā devā janān muñcanti pāpāt"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.IV.49",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "IV",
+      "script": "deva",
+      "text": "नृपो ऽसिना ऽरेः पाणी कृन्तति"
+    },
+    "b": {
+      "id": "knauer-1908.2.32",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "2",
+      "script": "iast",
+      "text": "nṛpo 'sinā 'reḥ pāṇī kṛntati"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.IV.51",
@@ -66,6 +158,52 @@
       "lesson": "2",
       "script": "deva",
       "text": "विष्णुमृषिर्यजति नृपाय"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.VI.108",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "VI",
+      "script": "deva",
+      "text": "ऋक्षा मधु लुभ्यन्ति"
+    },
+    "b": {
+      "id": "knauer-1908.2.45",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "2",
+      "script": "iast",
+      "text": "ṛkṣā madhu lubhyanti"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.VI.109",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "VI",
+      "script": "deva",
+      "text": "ऋषिरधुना पाणिना जलमाचामति"
+    },
+    "b": {
+      "id": "knauer-1908.10.222",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "ṛṣir adhunā pāṇinā jalam ācāmati"
     }
   },
   {
@@ -209,6 +347,29 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.X.253",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "X",
+      "script": "deva",
+      "text": "प्रभूता भिक्षा गृहस्थस्य भार्यया भिक्षुभ्यो दीयते"
+    },
+    "b": {
+      "id": "knauer-1908.16.360",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "16",
+      "script": "iast",
+      "text": "prabhūtā bhikṣā gṛhasthasya bhāryayā bhikṣubhyo dīyate"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.X.256",
@@ -278,6 +439,52 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XI.268",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XI",
+      "script": "deva",
+      "text": "साधोः पत्न्या भिक्षवे रूपकाणि दीयन्ते"
+    },
+    "b": {
+      "id": "knauer-1908.3.67",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "3",
+      "script": "iast",
+      "text": "sādhoḥ patnyā bhikṣave rūpakāṇi dīyante"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XI.272",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XI",
+      "script": "deva",
+      "text": "पृथिव्या विहगा उड्ड यन्ते"
+    },
+    "b": {
+      "id": "knauer-1908.3.68",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "3",
+      "script": "iast",
+      "text": "pṛthivyā vihagā uḍḍayante"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.XII.287",
@@ -296,6 +503,29 @@
       "lesson": "2",
       "script": "deva",
       "text": "शान्त्यर्षय इह शोभन्ते"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XII.297",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XII",
+      "script": "deva",
+      "text": "धर्मो भूत्यै कल्पते"
+    },
+    "b": {
+      "id": "knauer-1908.2.42",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "2",
+      "script": "iast",
+      "text": "dharmo bhūtyai kalpate"
     }
   },
   {
@@ -434,6 +664,75 @@
       "lesson": "3",
       "script": "deva",
       "text": "जुह्वां घृतं तिष्ठति"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XIV.338",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XIV",
+      "script": "deva",
+      "text": "भ्रुवोरधस्तान्नेत्रे वर्तेते"
+    },
+    "b": {
+      "id": "knauer-1908.3.76",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "3",
+      "script": "iast",
+      "text": "bhruvor adhastān netre vartete"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XV.345",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XV",
+      "script": "deva",
+      "text": "स्वसुर्गृहे कन्ये न्यवसताम्"
+    },
+    "b": {
+      "id": "knauer-1908.4.92",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "4",
+      "script": "iast",
+      "text": "svasur gṛhe kanye nyavasatām"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XV.346",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XV",
+      "script": "deva",
+      "text": "नृपे रक्षितरि सुखेन प्रजा वसन्ति"
+    },
+    "b": {
+      "id": "knauer-1908.4.90",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "4",
+      "script": "iast",
+      "text": "nṛpe rakṣitari sukhena prajā vasanti"
     }
   },
   {
@@ -600,6 +899,29 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XVII.393",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVII",
+      "script": "deva",
+      "text": "ब्राह्मणैर्नावोदधिर्न तीर्येत"
+    },
+    "b": {
+      "id": "knauer-1908.4.88",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "4",
+      "script": "iast",
+      "text": "brāhmaṇair nāvo 'dadhir na tīryeta"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.XVII.396",
@@ -618,6 +940,29 @@
       "lesson": "4",
       "script": "deva",
       "text": "नौषु नृणां युद्धमभवत्"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XVIII.409",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVIII",
+      "script": "deva",
+      "text": "उपनयने बालान्नवीनानि वस्त्राणि परिधापयेयुः"
+    },
+    "b": {
+      "id": "knauer-1908.17.375",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "17",
+      "script": "iast",
+      "text": "upanayane bālān navīnāni vastrāṇi paridhāpayeyuḥ"
     }
   },
   {
@@ -968,6 +1313,29 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXIV.531",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXIV",
+      "script": "deva",
+      "text": "ग्रामे परिव्राण्न तिष्ठेद्वने परिभ्रमन्ब्रह्म ध्यायेत्"
+    },
+    "b": {
+      "id": "knauer-1908.6.134",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "6",
+      "script": "iast",
+      "text": "grāme parivrāṇ na tiṣṭhed vane paribhraman brahma dhyāyet"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.XXIV.533",
@@ -1060,6 +1428,29 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXVI.567",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXVI",
+      "script": "deva",
+      "text": "द्यौः पिता पृथिवी च माता वो रक्षताम्"
+    },
+    "b": {
+      "id": "knauer-1908.4.89",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "4",
+      "script": "iast",
+      "text": "dyauḥ pitā pṛthivī ca mātā vo rakṣatām"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.XXVII.603",
@@ -1124,6 +1515,29 @@
       "lesson": "9",
       "script": "deva",
       "text": "आभिरद्भिः पाणी प्रक्षालय"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXVIII.616",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXVIII",
+      "script": "deva",
+      "text": "कुतो भवानागत इति द्वारि स्थितः परिव्राड्गृहस्य पत्या पृष्टः"
+    },
+    "b": {
+      "id": "knauer-1908.18.396",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "18",
+      "script": "iast",
+      "text": "kuto bhavān āgata iti dvāri sthitaḥ parivrāḍ gṛhasya patyā pṛṣṭaḥ"
     }
   },
   {
@@ -1313,6 +1727,29 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXXVII.855",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXXVII",
+      "script": "deva",
+      "text": "लुब्धमर्थेन गृह्णीयात्क्रुद्धमञ्जलिकर्मणा"
+    },
+    "b": {
+      "id": "knauer-1908.12.293",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "12",
+      "script": "iast",
+      "text": "lubdham arthena gṛhṇīyāt kru-ddham añjalikarmaṇā"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.XXXVIII.875",
@@ -1400,6 +1837,29 @@
       "lesson": "XIII",
       "script": "deva",
       "text": "जलं गिरेः पतति"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "iast",
+    "a": {
+      "id": "buhler-1923.IV.92",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "IV",
+      "script": "iast",
+      "text": "agnī rocate"
+    },
+    "b": {
+      "id": "kochergina-1998.VI.51",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "VI",
+      "script": "iast",
+      "text": "agnī rocate"
     }
   },
   {
@@ -1566,6 +2026,29 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XII.285",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XII",
+      "script": "deva",
+      "text": "मक्षिका व्रणमिच्छन्ति धनमिच्छन्ति पार्थिवाः"
+    },
+    "b": {
+      "id": "kochergina-1998.XXXX.1054",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXXX",
+      "script": "iast",
+      "text": "makṣikā vraṇamicchanti dhanamicchanti pārthivāḥ"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.XII.286",
@@ -1584,6 +2067,29 @@
       "lesson": "VI",
       "script": "deva",
       "text": "नीचाः कलहमिच्छन्ति शान्तिमिच्छन्ति साधवः"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XII.286",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XII",
+      "script": "deva",
+      "text": "नीचाः कलहमिच्छन्ति शान्तिमिच्छन्ति साधवः"
+    },
+    "b": {
+      "id": "kochergina-1998.XXXX.1055",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXXX",
+      "script": "iast",
+      "text": "nīcāḥ kalahamicchanti śāntimicchanti sādhavaḥ"
     }
   },
   {
@@ -1727,6 +2233,29 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "iast",
+    "a": {
+      "id": "buhler-1923.XV.352",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XV",
+      "script": "iast",
+      "text": "Imperativus Ātmanepada"
+    },
+    "b": {
+      "id": "kochergina-1998.XVI.380",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XVI",
+      "script": "iast",
+      "text": "imperativus Ātmanepada"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.XVI.360",
@@ -1791,6 +2320,29 @@
       "lesson": "XVII",
       "script": "deva",
       "text": "यदि शास्त्रमभ्यस्येयं तदा गुरवस्तुष्येयुः"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XVI.368",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVI",
+      "script": "deva",
+      "text": "यदि शास्त्रमभ्यस्येयं तदा गुरवस्तुष्येयुः"
+    },
+    "b": {
+      "id": "kochergina-1998.XI.1092",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XI",
+      "script": "iast",
+      "text": "yadi śāstramabhyasyeyaṃ tadā guravastuṣyeyuḥ"
     }
   },
   {
@@ -2003,6 +2555,29 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "iast",
+    "a": {
+      "id": "buhler-1923.XXVII.612",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXVII",
+      "script": "iast",
+      "text": "sa gataḥ"
+    },
+    "b": {
+      "id": "kochergina-1998.XXV.625",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXV",
+      "script": "iast",
+      "text": "sa gataḥ"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "buhler-1923.XXX.647",
@@ -2021,6 +2596,29 @@
       "lesson": "XXIII",
       "script": "deva",
       "text": "सर्वे पौराः कालिदासेन रचितं नाटकं द्रष्टुमागच्छन्"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "iast",
+    "a": {
+      "id": "buhler-1923.XXX.658",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXX",
+      "script": "iast",
+      "text": "bhū -- bhavitum"
+    },
+    "b": {
+      "id": "kochergina-1998.XXIII.572",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXIII",
+      "script": "iast",
+      "text": "bhū - bhavitum"
     }
   },
   {
@@ -2090,98 +2688,6 @@
       "lesson": "XXXI",
       "script": "deva",
       "text": "तद्यथा ऋग्वेदस्य पञ्च शाखा यजुर्वेदस्य षडशीतिः सामवेदस्य सप्ताथर्ववेदस्य नवेति सर्वाः संकलय्य सप्तोत्तरं शतं शाखानां श्रूयते"
-    }
-  },
-  {
-    "score": 1.0,
-    "exact": true,
-    "script": "iast",
-    "a": {
-      "id": "buhler-1923.IV.92",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "IV",
-      "script": "iast",
-      "text": "agnī rocate"
-    },
-    "b": {
-      "id": "kochergina-1998.VI.51",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "VI",
-      "script": "iast",
-      "text": "agnī rocate"
-    }
-  },
-  {
-    "score": 1.0,
-    "exact": true,
-    "script": "iast",
-    "a": {
-      "id": "buhler-1923.XV.352",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XV",
-      "script": "iast",
-      "text": "Imperativus Ātmanepada"
-    },
-    "b": {
-      "id": "kochergina-1998.XVI.380",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "XVI",
-      "script": "iast",
-      "text": "imperativus Ātmanepada"
-    }
-  },
-  {
-    "score": 1.0,
-    "exact": true,
-    "script": "iast",
-    "a": {
-      "id": "buhler-1923.XXVII.612",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XXVII",
-      "script": "iast",
-      "text": "sa gataḥ"
-    },
-    "b": {
-      "id": "kochergina-1998.XXV.625",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "XXV",
-      "script": "iast",
-      "text": "sa gataḥ"
-    }
-  },
-  {
-    "score": 1.0,
-    "exact": true,
-    "script": "iast",
-    "a": {
-      "id": "buhler-1923.XXX.658",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XXX",
-      "script": "iast",
-      "text": "bhū -- bhavitum"
-    },
-    "b": {
-      "id": "kochergina-1998.XXIII.572",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "XXIII",
-      "script": "iast",
-      "text": "bhū - bhavitum"
     }
   },
   {
@@ -2304,6 +2810,75 @@
     "exact": true,
     "script": "deva",
     "a": {
+      "id": "buhler-1923.XVIII.405",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVIII",
+      "script": "deva",
+      "text": "आशयच्चामृतं देवान्वेदमध्यापयद्विधिम्"
+    },
+    "b": {
+      "id": "apte-1885.30.3010",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "30",
+      "script": "deva",
+      "text": "आशयच्चामृतं देवान्वेदमध्यापयद्विधिम्"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XVIII.407",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVIII",
+      "script": "deva",
+      "text": "यथाज्ञापयति देवः"
+    },
+    "b": {
+      "id": "apte-1885.27.2350",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "27",
+      "script": "deva",
+      "text": "यथाज्ञापयति देवः"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XIX.422",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XIX",
+      "script": "deva",
+      "text": "आसयत्सलिले पृथ्वीं यः स मे श्रीहरिर्गतिः"
+    },
+    "b": {
+      "id": "apte-1885.30.3011",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "30",
+      "script": "deva",
+      "text": "आसयत्सलिले पृथ्वीं यः स मे श्रीहरिर्गतिः"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "deva",
+    "a": {
       "id": "knauer-1908.1.1",
       "book": "knauer",
       "book_label": "Knauer 1908",
@@ -2394,6 +2969,75 @@
   {
     "score": 1.0,
     "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.10.222",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "ṛṣir adhunā pāṇinā jalam ācāmati"
+    },
+    "b": {
+      "id": "kochergina-1998.XIII.267",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XIII",
+      "script": "deva",
+      "text": "ऋषिरधुना पाणिना जलमाचामति"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.12.288",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "12",
+      "script": "iast",
+      "text": "tathā kuru"
+    },
+    "b": {
+      "id": "kochergina-1998.III.5",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "III",
+      "script": "deva",
+      "text": "तथा कुरु"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.12.288",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "12",
+      "script": "iast",
+      "text": "tathā kuru"
+    },
+    "b": {
+      "id": "kochergina-1998.XVI.348",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XVI",
+      "script": "deva",
+      "text": "तथा कुरु"
+    }
+  },
+  {
+    "score": 1.0,
+    "exact": true,
     "script": "deva",
     "a": {
       "id": "knauer-1908.13.304",
@@ -2461,53 +3105,30 @@
     }
   },
   {
-    "score": 0.99,
-    "exact": false,
-    "script": "deva",
+    "score": 1.0,
+    "exact": true,
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.XXXI.693",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XXXI",
-      "script": "deva",
-      "text": "अधुना त्वष्टादश शतानि चत्वारि च शकानां राज्ञो वर्षाणि गतानि"
-    },
-    "b": {
-      "id": "knauer-1908.8.161",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "8",
-      "script": "deva",
-      "text": "अधुना त्वष्टादश शतानि चत्वारि च शकानां रज्ञो वर्षाणि गतानि"
-    }
-  },
-  {
-    "score": 0.987,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "buhler-1923.XVI.364",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XVI",
-      "script": "deva",
-      "text": "ग्राममद्य गच्छेतमिति मातरौ पुत्रावभाषेताम्"
-    },
-    "b": {
-      "id": "kochergina-1998.XIX.456",
+      "id": "kochergina-1998.VI.44",
       "book": "kochergina",
       "book_label": "Kochergina 1998",
       "year": 1998,
-      "lesson": "XIX",
+      "lesson": "VI",
+      "script": "iast",
+      "text": "punaḥ punaḥ"
+    },
+    "b": {
+      "id": "apte-1885.26.2295",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "26",
       "script": "deva",
-      "text": "ग्राममद्य गच्छतमिति मातरौ पुत्रावभाषेताम्"
+      "text": "पुनः पुनः"
     }
   },
   {
-    "score": 0.986,
+    "score": 0.993,
     "exact": false,
     "script": "deva",
     "a": {
@@ -2530,30 +3151,7 @@
     }
   },
   {
-    "score": 0.979,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "buhler-1923.XLII.987",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XLII",
-      "script": "deva",
-      "text": "यथा वातो बलेन वृक्षान्भनक्त्येवं त्वं मे द्विषो भङ्ग्धि"
-    },
-    "b": {
-      "id": "knauer-1908.12.280",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "12",
-      "script": "deva",
-      "text": "यथा वातो बलेन वृक्षान्भनत्त्येवं त्वं मे द्विषो भङ्ग्धि"
-    }
-  },
-  {
-    "score": 0.977,
+    "score": 0.99,
     "exact": false,
     "script": "deva",
     "a": {
@@ -2576,7 +3174,7 @@
     }
   },
   {
-    "score": 0.977,
+    "score": 0.99,
     "exact": false,
     "script": "deva",
     "a": {
@@ -2599,30 +3197,30 @@
     }
   },
   {
-    "score": 0.974,
+    "score": 0.989,
     "exact": false,
-    "script": "deva",
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.XIV.333",
+      "id": "buhler-1923.XVI.364",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "XIV",
+      "lesson": "XVI",
       "script": "deva",
-      "text": "वध्वाः स्निह्यत्यृषिः"
+      "text": "ग्राममद्य गच्छेतमिति मातरौ पुत्रावभाषेताम्"
     },
     "b": {
-      "id": "knauer-1908.3.58",
+      "id": "knauer-1908.10.234",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
-      "lesson": "3",
-      "script": "deva",
-      "text": "वध्वा स्निह्यत्यृषिः"
+      "lesson": "10",
+      "script": "iast",
+      "text": "grāmam adya gachetam iti mātarau putrāv abhāṣetām"
     }
   },
   {
-    "score": 0.968,
+    "score": 0.986,
     "exact": false,
     "script": "deva",
     "a": {
@@ -2645,30 +3243,283 @@
     }
   },
   {
-    "score": 0.962,
+    "score": 0.984,
     "exact": false,
-    "script": "deva",
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.XII.300",
+      "id": "buhler-1923.XXIII.515",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "XII",
+      "lesson": "XXIII",
       "script": "deva",
-      "text": "अश्वा अश्राम्यन्भूमावपतंश्च"
+      "text": "पित्रोर्जीवतोर्भ्रातरः स्वसारश्च तयोर्धनस्य स्वामिनो न भवेयुः"
     },
     "b": {
-      "id": "kochergina-1998.X.155",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "X",
-      "script": "deva",
-      "text": "अश्वा अश्राम्यन्भूमावपतँश्च"
+      "id": "knauer-1908.7.150",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "7",
+      "script": "iast",
+      "text": "pitror jīvator bhrātaraḥ svasāraç ca tayor dhanasya svāmino na bhaveyuḥ"
     }
   },
   {
-    "score": 0.958,
+    "score": 0.982,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XXXI.693",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXXI",
+      "script": "deva",
+      "text": "अधुना त्वष्टादश शतानि चत्वारि च शकानां राज्ञो वर्षाणि गतानि"
+    },
+    "b": {
+      "id": "knauer-1908.8.161",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "8",
+      "script": "deva",
+      "text": "अधुना त्वष्टादश शतानि चत्वारि च शकानां रज्ञो वर्षाणि गतानि"
+    }
+  },
+  {
+    "score": 0.981,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XLII.987",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XLII",
+      "script": "deva",
+      "text": "यथा वातो बलेन वृक्षान्भनक्त्येवं त्वं मे द्विषो भङ्ग्धि"
+    },
+    "b": {
+      "id": "knauer-1908.12.280",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "12",
+      "script": "deva",
+      "text": "यथा वातो बलेन वृक्षान्भनत्त्येवं त्वं मे द्विषो भङ्ग्धि"
+    }
+  },
+  {
+    "score": 0.979,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.IV.72",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "IV",
+      "script": "deva",
+      "text": "बालो गुरवे पत्त्रं लिखति"
+    },
+    "b": {
+      "id": "kochergina-1998.XIII.264",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XIII",
+      "script": "deva",
+      "text": "बालो गुरवे पत्रं लिखति"
+    }
+  },
+  {
+    "score": 0.977,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XVI.364",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVI",
+      "script": "deva",
+      "text": "ग्राममद्य गच्छेतमिति मातरौ पुत्रावभाषेताम्"
+    },
+    "b": {
+      "id": "kochergina-1998.XIX.456",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XIX",
+      "script": "deva",
+      "text": "ग्राममद्य गच्छतमिति मातरौ पुत्रावभाषेताम्"
+    }
+  },
+  {
+    "score": 0.976,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXV.548",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXV",
+      "script": "deva",
+      "text": "विद्वांसो विद्वद्भिः सह समागमाय स्पृहयन्ति"
+    },
+    "b": {
+      "id": "knauer-1908.7.157",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "7",
+      "script": "iast",
+      "text": "vidvāṅso vidvadbhiḥ saha samāgamāya spṛhayanti"
+    }
+  },
+  {
+    "score": 0.976,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XVIII.404",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVIII",
+      "script": "deva",
+      "text": "शत्रूनगमयत्स्वर्गं वेदार्थं स्वानवेदयत्"
+    },
+    "b": {
+      "id": "apte-1885.30.3009",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "30",
+      "script": "deva",
+      "text": "शत्रूनगमयत्स्वर्गं वेदार्थं स्वामवेदयत्"
+    }
+  },
+  {
+    "score": 0.976,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.7.157",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "7",
+      "script": "iast",
+      "text": "vidvāṅso vidvadbhiḥ saha samāgamāya spṛhayanti"
+    },
+    "b": {
+      "id": "kochergina-1998.XXVIII.694",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXVIII",
+      "script": "deva",
+      "text": "विद्वांसो विद्वद्भिः सह समागमाय स्पृहयन्ति"
+    }
+  },
+  {
+    "score": 0.974,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.7.155",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "7",
+      "script": "iast",
+      "text": "vidvadbhir eva viduṣā"
+    },
+    "b": {
+      "id": "kochergina-1998.XXVIII.695",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXVIII",
+      "script": "deva",
+      "text": "विद्वद्भिरेव विदुषां"
+    }
+  },
+  {
+    "score": 0.973,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.VI.116",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "VI",
+      "script": "deva",
+      "text": "नरौ मृत्युमृच्छतः"
+    },
+    "b": {
+      "id": "knauer-1908.10.223",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "narau mṛtyum ṛchataḥ"
+    }
+  },
+  {
+    "score": 0.973,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XIV.333",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XIV",
+      "script": "deva",
+      "text": "वध्वाः स्निह्यत्यृषिः"
+    },
+    "b": {
+      "id": "knauer-1908.3.58",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "3",
+      "script": "deva",
+      "text": "वध्वा स्निह्यत्यृषिः"
+    }
+  },
+  {
+    "score": 0.971,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.X.245",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "X",
+      "script": "deva",
+      "text": "रामेण पुत्रावद्योपनीयेते इति श्रूयते"
+    },
+    "b": {
+      "id": "knauer-1908.16.357",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "16",
+      "script": "iast",
+      "text": "rāmeṇa putrāv adyo 'panīyete iti çrūyate"
+    }
+  },
+  {
+    "score": 0.969,
     "exact": false,
     "script": "deva",
     "a": {
@@ -2691,26 +3542,279 @@
     }
   },
   {
-    "score": 0.958,
+    "score": 0.968,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XIV.328",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XIV",
+      "script": "deva",
+      "text": "गुरव आसने निषीदन्तु भुवि शिष्याः"
+    },
+    "b": {
+      "id": "knauer-1908.3.75",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "3",
+      "script": "iast",
+      "text": "gurava āsane niṣīdantu bhuvi çiṣyāḥ"
+    }
+  },
+  {
+    "score": 0.967,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.VI.117",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "VI",
+      "script": "deva",
+      "text": "बालस्य नेत्राभ्यामश्रूणि पतन्ति"
+    },
+    "b": {
+      "id": "knauer-1908.2.48",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "2",
+      "script": "iast",
+      "text": "bālasya netrābhyām açrūṇi patanti"
+    }
+  },
+  {
+    "score": 0.966,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XIV.334",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XIV",
+      "script": "deva",
+      "text": "पाठस्याभ्यासाय शिष्यावागच्छतामिति गुरोराज्ञा"
+    },
+    "b": {
+      "id": "knauer-1908.10.230",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "pāṭhasyā 'bhyāsāya çiṣyāv āgachatām iti guror ājñā"
+    }
+  },
+  {
+    "score": 0.966,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXV.544",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXV",
+      "script": "deva",
+      "text": "शुना दष्टो द्विजातिः स्नानमाचरेत्"
+    },
+    "b": {
+      "id": "knauer-1908.6.138",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "6",
+      "script": "iast",
+      "text": "çunā daṣṭo dvijātiḥ snānam ācaret"
+    }
+  },
+  {
+    "score": 0.966,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXXVIII.876",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXXVIII",
+      "script": "deva",
+      "text": "न्यायादीनि षड् दर्शनानि श्रीनीलकण्ठपण्डितस्य गृहे ऽहमध्यैयि"
+    },
+    "b": {
+      "id": "knauer-1908.11.254",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "11",
+      "script": "iast",
+      "text": "nyāyādīni ṣaḍ darçanāni çrīnīlakaṇṭhapaṇḍitasya gṛhe 'ham adhyaiyi"
+    }
+  },
+  {
+    "score": 0.966,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.10.234",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "grāmam adya gachetam iti mātarau putrāv abhāṣetām"
+    },
+    "b": {
+      "id": "kochergina-1998.XIX.456",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XIX",
+      "script": "deva",
+      "text": "ग्राममद्य गच्छतमिति मातरौ पुत्रावभाषेताम्"
+    }
+  },
+  {
+    "score": 0.964,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XV.350",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XV",
+      "script": "deva",
+      "text": "शास्त्रस्य कर्त्रे पाणिनये नमः"
+    },
+    "b": {
+      "id": "knauer-1908.4.91",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "4",
+      "script": "iast",
+      "text": "çāstrasya kartre pāṇinaye namaḥ"
+    }
+  },
+  {
+    "score": 0.964,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.4.91",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "4",
+      "script": "iast",
+      "text": "çāstrasya kartre pāṇinaye namaḥ"
+    },
+    "b": {
+      "id": "kochergina-1998.XIX.461",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XIX",
+      "script": "deva",
+      "text": "शास्त्रस्य कर्त्रे पाणिनये नमः"
+    }
+  },
+  {
+    "score": 0.963,
     "exact": false,
     "script": "deva",
     "a": {
-      "id": "buhler-1923.XXI.465",
+      "id": "buhler-1923.XII.300",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XII",
+      "script": "deva",
+      "text": "अश्वा अश्राम्यन्भूमावपतंश्च"
+    },
+    "b": {
+      "id": "kochergina-1998.X.155",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "X",
+      "script": "deva",
+      "text": "अश्वा अश्राम्यन्भूमावपतँश्च"
+    }
+  },
+  {
+    "score": 0.961,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XXV.550",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXV",
+      "script": "deva",
+      "text": "प्राचां देशे पाटलिपुत्रं नाम महन्नगरं विद्यत उदीचां तक्षशिला प्रतीचां भृगुकच्छम्"
+    },
+    "b": {
+      "id": "knauer-1908.5.103",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "5",
+      "script": "deva",
+      "text": "प्राचां देशे पाटलिपुत्रं नाम नगरं विद्यत उदीचां तक्षशिला प्रतीचां भृगुकछम्"
+    }
+  },
+  {
+    "score": 0.96,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXI.472",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
       "lesson": "XXI",
       "script": "deva",
-      "text": "व्याधितस्यौषधं पथ्यं नीरुजस्तु किमौषधैः"
+      "text": "सर्वासु दिक्षु द्विषो ऽदृश्यन्त"
     },
     "b": {
-      "id": "kochergina-1998.XIV.300",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "XIV",
+      "id": "knauer-1908.5.104",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "5",
+      "script": "iast",
+      "text": "sarvāsu dikṣu dviṣo 'dṛçyanta"
+    }
+  },
+  {
+    "score": 0.958,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXIII.511",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXIII",
       "script": "deva",
-      "text": "व्याधितस्यौषधं पथ्यं नीरुजस्य किमौषधैः"
+      "text": "भ्रात्रो रामो यशसा गरीयान्"
+    },
+    "b": {
+      "id": "knauer-1908.7.154",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "7",
+      "script": "iast",
+      "text": "bhrātro rāmo yaçasā garīyān"
     }
   },
   {
@@ -2737,30 +3841,99 @@
     }
   },
   {
-    "score": 0.956,
+    "score": 0.957,
     "exact": false,
     "script": "deva",
     "a": {
-      "id": "buhler-1923.XXV.550",
+      "id": "buhler-1923.XXI.465",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "XXV",
+      "lesson": "XXI",
       "script": "deva",
-      "text": "प्राचां देशे पाटलिपुत्रं नाम महन्नगरं विद्यत उदीचां तक्षशिला प्रतीचां भृगुकच्छम्"
+      "text": "व्याधितस्यौषधं पथ्यं नीरुजस्तु किमौषधैः"
     },
     "b": {
-      "id": "knauer-1908.5.103",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "5",
+      "id": "kochergina-1998.XIV.300",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XIV",
       "script": "deva",
-      "text": "प्राचां देशे पाटलिपुत्रं नाम नगरं विद्यत उदीचां तक्षशिला प्रतीचां भृगुकछम्"
+      "text": "व्याधितस्यौषधं पथ्यं नीरुजस्य किमौषधैः"
     }
   },
   {
-    "score": 0.956,
+    "score": 0.955,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.IV.62",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "IV",
+      "script": "deva",
+      "text": "गुरू शिष्ययोः क्रुध्यतः"
+    },
+    "b": {
+      "id": "knauer-1908.2.38",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "2",
+      "script": "iast",
+      "text": "gurū çiṣyayoḥ krudhyataḥ"
+    }
+  },
+  {
+    "score": 0.955,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "kochergina-1998.IX.112",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "IX",
+      "script": "deva",
+      "text": "यथा वृक्षस्तथा फलम्"
+    },
+    "b": {
+      "id": "apte-1885.27.2358",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "27",
+      "script": "deva",
+      "text": "यथा वृक्षस्तथा फलं"
+    }
+  },
+  {
+    "score": 0.953,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXX.651",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXX",
+      "script": "deva",
+      "text": "अश्वमारोढुमधुना मे पथि श्रान्तस्य मतिर्जाता"
+    },
+    "b": {
+      "id": "knauer-1908.19.425",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "19",
+      "script": "iast",
+      "text": "açvam āroḍhum adhunā me pathi çrāntasya matir jātā"
+    }
+  },
+  {
+    "score": 0.951,
     "exact": false,
     "script": "deva",
     "a": {
@@ -2783,26 +3956,72 @@
     }
   },
   {
-    "score": 0.95,
+    "score": 0.949,
     "exact": false,
-    "script": "deva",
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.IV.72",
+      "id": "buhler-1923.IV.55",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
       "lesson": "IV",
       "script": "deva",
-      "text": "बालो गुरवे पत्त्रं लिखति"
+      "text": "ऋषेः पुत्रौ तत्र मार्गे तिष्ठतः"
     },
     "b": {
-      "id": "kochergina-1998.XIII.264",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "XIII",
+      "id": "knauer-1908.2.34",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "2",
+      "script": "iast",
+      "text": "ṛṣyoḥ putrau tatra mārge tiṣṭhataḥ"
+    }
+  },
+  {
+    "score": 0.947,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.IV.53",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "IV",
       "script": "deva",
-      "text": "बालो गुरवे पत्रं लिखति"
+      "text": "शरान्विषेण लिम्पथ"
+    },
+    "b": {
+      "id": "knauer-1908.10.221",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "çarān viṣeṇa limpatha"
+    }
+  },
+  {
+    "score": 0.947,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XL.927",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XL",
+      "script": "deva",
+      "text": "मित्रध्नुक्षु पापेषु न विश्वसिति बुद्धिमान्"
+    },
+    "b": {
+      "id": "knauer-1908.11.260",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "11",
+      "script": "iast",
+      "text": "mitradhrukṣu pāpeṣu na viçvasiti buddhimān"
     }
   },
   {
@@ -2829,7 +4048,168 @@
     }
   },
   {
+    "score": 0.947,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "knauer-1908.1.4",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "1",
+      "script": "deva",
+      "text": "मस्य रथ्यासु गजा भ्राम्यन्ति"
+    },
+    "b": {
+      "id": "kochergina-1998.X.154",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "X",
+      "script": "deva",
+      "text": "ग्रामस्य रथ्यासु गजा भ्राम्यन्ति"
+    }
+  },
+  {
     "score": 0.944,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XXVIII.615",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXVIII",
+      "script": "deva",
+      "text": "श्रीमतो राज्ञः संमतैरेभिः कविभिरिष्टानि वसूनि लब्धानि"
+    },
+    "b": {
+      "id": "knauer-1908.18.388",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "18",
+      "script": "deva",
+      "text": "श्रीमतो राक्षः संमतैरेभिः कविभिरिष्टानि वसूनि लब्धा"
+    }
+  },
+  {
+    "score": 0.94,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XV.347",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XV",
+      "script": "deva",
+      "text": "धर्माय देवान्यजावहा अर्थाय कीर्तये च सभासु पण्डितैः सह विवदावहा इति ब्राह्मणस्य पुत्रयोर्निश्चयः"
+    },
+    "b": {
+      "id": "knauer-1908.10.216",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "deva",
+      "text": "धर्माय देवान्यजावहा अर्थाय कीर्तये च सभासु पण्डितैः सह विवदावहा इति ब्राह्मणस्य पुत्र"
+    }
+  },
+  {
+    "score": 0.938,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.VII.145",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "VII",
+      "script": "deva",
+      "text": "सूतो ऽश्वान्पीडयति"
+    },
+    "b": {
+      "id": "knauer-1908.17.372",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "17",
+      "script": "iast",
+      "text": "sūto 'çvān pīḍayati"
+    }
+  },
+  {
+    "score": 0.938,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXII.491",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXII",
+      "script": "deva",
+      "text": "सूर्यश्च चन्द्रमाश्च जगतो ज्योतिषी"
+    },
+    "b": {
+      "id": "knauer-1908.6.129",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "6",
+      "script": "iast",
+      "text": "sūryaç ca candramāç ca jagato jyotiṣī"
+    }
+  },
+  {
+    "score": 0.937,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXVIII.622",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXVIII",
+      "script": "deva",
+      "text": "उदीच्या दिशो यवनेष्वागच्छत्सु पृथ्वीराज इन्द्रप्रस्थात्सैन्येन सह निष्क्रान्तः"
+    },
+    "b": {
+      "id": "knauer-1908.18.399",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "18",
+      "script": "iast",
+      "text": "udīcyā diço yavaneṣv āgateṣu pṛthvīrāja indraprasthāt sainyena saha niṣkrāntaḥ"
+    }
+  },
+  {
+    "score": 0.937,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XVII.389",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVII",
+      "script": "deva",
+      "text": "वैश्याः कृष्या वाणिज्येन पाशुपाल्येन वा वर्तेरन्"
+    },
+    "b": {
+      "id": "kochergina-1998.XII.236",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XII",
+      "script": "deva",
+      "text": "वैश्याः वाणिज्येन पाशुपाल्येन वा वर्तेरन्"
+    }
+  },
+  {
+    "score": 0.936,
     "exact": false,
     "script": "deva",
     "a": {
@@ -2852,7 +4232,30 @@
     }
   },
   {
-    "score": 0.941,
+    "score": 0.933,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.X.248",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "X",
+      "script": "deva",
+      "text": "विहगाः॒ पाशैर्बध्यन्ते"
+    },
+    "b": {
+      "id": "knauer-1908.16.358",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "16",
+      "script": "iast",
+      "text": "vihagāḥ pāçair badhyante"
+    }
+  },
+  {
+    "score": 0.933,
     "exact": false,
     "script": "deva",
     "a": {
@@ -2872,29 +4275,6 @@
       "lesson": "12",
       "script": "deva",
       "text": "अस्मद्यशांसि दिक्षु प्रतनुयुरिति मत्वा भूयसीं श्रियं राजानः कविभ्यो विभजन्ति"
-    }
-  },
-  {
-    "score": 0.936,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "buhler-1923.XXVIII.615",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XXVIII",
-      "script": "deva",
-      "text": "श्रीमतो राज्ञः संमतैरेभिः कविभिरिष्टानि वसूनि लब्धानि"
-    },
-    "b": {
-      "id": "knauer-1908.18.388",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "18",
-      "script": "deva",
-      "text": "श्रीमतो राक्षः संमतैरेभिः कविभिरिष्टानि वसूनि लब्धा"
     }
   },
   {
@@ -3036,49 +4416,26 @@
     }
   },
   {
-    "score": 0.931,
+    "score": 0.933,
     "exact": false,
-    "script": "deva",
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.XV.347",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XV",
-      "script": "deva",
-      "text": "धर्माय देवान्यजावहा अर्थाय कीर्तये च सभासु पण्डितैः सह विवदावहा इति ब्राह्मणस्य पुत्रयोर्निश्चयः"
-    },
-    "b": {
-      "id": "knauer-1908.10.216",
+      "id": "knauer-1908.16.359",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
-      "lesson": "10",
-      "script": "deva",
-      "text": "धर्माय देवान्यजावहा अर्थाय कीर्तये च सभासु पण्डितैः सह विवदावहा इति ब्राह्मणस्य पुत्र"
-    }
-  },
-  {
-    "score": 0.931,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "buhler-1923.XXX.654",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XXX",
-      "script": "deva",
-      "text": "सर्वासु दिक्षु स्वैरं चरितुं यज्ञियो ऽश्वो भवद्भिर्माेक्तव्य इति राज्ञादिश्यत"
+      "lesson": "16",
+      "script": "iast",
+      "text": "tayā kriyate dhenvā yā na sūte na ca dugdhadā"
     },
     "b": {
-      "id": "knauer-1908.18.393",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "18",
+      "id": "apte-1885.6.487",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "6",
       "script": "deva",
-      "text": "सर्वासु दिक्षु स्वैरं चरितुं यज्ञियो ऽश्वो भवद्भिर्मोक्तव्य इति राज्ञा"
+      "text": "किं तया क्रियते धेन्वा या न सूते न दुग्धदा"
     }
   },
   {
@@ -3105,7 +4462,99 @@
     }
   },
   {
-    "score": 0.928,
+    "score": 0.929,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XVII.389",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XVII",
+      "script": "deva",
+      "text": "वैश्याः कृष्या वाणिज्येन पाशुपाल्येन वा वर्तेरन्"
+    },
+    "b": {
+      "id": "knauer-1908.10.235",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "vaiçyāḥ kṛṣyā vāṇijyena paçupālyena vā varteran"
+    }
+  },
+  {
+    "score": 0.929,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "knauer-1908.11.247",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "11",
+      "script": "deva",
+      "text": "गां दुग्धि पयः"
+    },
+    "b": {
+      "id": "apte-1885.4.254",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "4",
+      "script": "deva",
+      "text": "गां दोग्धि पयः"
+    }
+  },
+  {
+    "score": 0.927,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XXXVIII.891",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXXVIII",
+      "script": "deva",
+      "text": "प्रद्विषतीं भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः"
+    },
+    "b": {
+      "id": "knauer-1908.11.241",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "11",
+      "script": "deva",
+      "text": "षतीं भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः"
+    }
+  },
+  {
+    "score": 0.926,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXII.492",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXII",
+      "script": "deva",
+      "text": "धनी वणिग्द्वारि स्थितेभ्यस्तपस्विभ्यो वसु दापयेत्"
+    },
+    "b": {
+      "id": "knauer-1908.6.133",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "6",
+      "script": "iast",
+      "text": "dhanī vaṇig dvāri sthitebhyas tapasvibhyo vasu dadāti"
+    }
+  },
+  {
+    "score": 0.925,
     "exact": false,
     "script": "deva",
     "a": {
@@ -3128,49 +4577,49 @@
     }
   },
   {
-    "score": 0.926,
+    "score": 0.924,
     "exact": false,
     "script": "deva",
     "a": {
-      "id": "knauer-1908.1.4",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "1",
-      "script": "deva",
-      "text": "मस्य रथ्यासु गजा भ्राम्यन्ति"
-    },
-    "b": {
-      "id": "kochergina-1998.X.154",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "X",
-      "script": "deva",
-      "text": "ग्रामस्य रथ्यासु गजा भ्राम्यन्ति"
-    }
-  },
-  {
-    "score": 0.925,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "buhler-1923.XVII.389",
+      "id": "buhler-1923.XXX.654",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "XVII",
+      "lesson": "XXX",
       "script": "deva",
-      "text": "वैश्याः कृष्या वाणिज्येन पाशुपाल्येन वा वर्तेरन्"
+      "text": "सर्वासु दिक्षु स्वैरं चरितुं यज्ञियो ऽश्वो भवद्भिर्माेक्तव्य इति राज्ञादिश्यत"
     },
     "b": {
-      "id": "kochergina-1998.XII.236",
+      "id": "knauer-1908.18.393",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "18",
+      "script": "deva",
+      "text": "सर्वासु दिक्षु स्वैरं चरितुं यज्ञियो ऽश्वो भवद्भिर्मोक्तव्य इति राज्ञा"
+    }
+  },
+  {
+    "score": 0.923,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.II.25",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "II",
+      "script": "deva",
+      "text": "पुत्रा ग्रामं गच्छन्ति"
+    },
+    "b": {
+      "id": "kochergina-1998.XXXV.886",
       "book": "kochergina",
       "book_label": "Kochergina 1998",
       "year": 1998,
-      "lesson": "XII",
-      "script": "deva",
-      "text": "वैश्याः वाणिज्येन पाशुपाल्येन वा वर्तेरन्"
+      "lesson": "XXXV",
+      "script": "iast",
+      "text": "putro grāmaṃ gacchati"
     }
   },
   {
@@ -3381,49 +4830,26 @@
     }
   },
   {
-    "score": 0.918,
+    "score": 0.922,
     "exact": false,
     "script": "deva",
     "a": {
-      "id": "buhler-1923.XXXVIII.891",
+      "id": "buhler-1923.XXXVIII.877",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
       "lesson": "XXXVIII",
       "script": "deva",
-      "text": "प्रद्विषतीं भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः"
+      "text": "अग्नीषोमावष्टाभिरृग्भिरृषिरस्तौदिन्द्रावरुणौ च तिसृभिः"
     },
     "b": {
-      "id": "knauer-1908.11.241",
+      "id": "knauer-1908.11.239",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
       "lesson": "11",
       "script": "deva",
-      "text": "षतीं भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः"
-    }
-  },
-  {
-    "score": 0.918,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "buhler-1923.XL.931",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XL",
-      "script": "deva",
-      "text": "सुन्दरि समाश्वसिहि समाश्वसिहीति भयनिमीलिताक्षीमुर्वशीं पुरूरवा अब्रवीत्"
-    },
-    "b": {
-      "id": "knauer-1908.11.245",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "11",
-      "script": "deva",
-      "text": "सुन्दरि समाश्वसिहि समाश्वसिहीति भीतामुर्वशीं पुरूरवा अब्रवीत्"
+      "text": "षोमावष्टाभिर्ऋग्भिर्ऋषिरस्तौदिन्द्रावरुणौ च तिसृ"
     }
   },
   {
@@ -3450,7 +4876,53 @@
     }
   },
   {
-    "score": 0.912,
+    "score": 0.917,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.7.156",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "7",
+      "script": "iast",
+      "text": "çramo jñāyate"
+    },
+    "b": {
+      "id": "kochergina-1998.XXVIII.696",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXVIII",
+      "script": "deva",
+      "text": "श्रमो ज्ञायते"
+    }
+  },
+  {
+    "score": 0.917,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "kochergina-1998.XXXIII.826",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXXIII",
+      "script": "iast",
+      "text": "mandaṃ mandam"
+    },
+    "b": {
+      "id": "apte-1885.30.2957",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "30",
+      "script": "deva",
+      "text": "मन्दं मन्दं"
+    }
+  },
+  {
+    "score": 0.915,
     "exact": false,
     "script": "deva",
     "a": {
@@ -3473,7 +4945,76 @@
     }
   },
   {
-    "score": 0.889,
+    "score": 0.915,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XL.931",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XL",
+      "script": "deva",
+      "text": "सुन्दरि समाश्वसिहि समाश्वसिहीति भयनिमीलिताक्षीमुर्वशीं पुरूरवा अब्रवीत्"
+    },
+    "b": {
+      "id": "knauer-1908.11.245",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "11",
+      "script": "deva",
+      "text": "सुन्दरि समाश्वसिहि समाश्वसिहीति भीतामुर्वशीं पुरूरवा अब्रवीत्"
+    }
+  },
+  {
+    "score": 0.907,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXXI.688",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXXI",
+      "script": "deva",
+      "text": "चत्वारो वेदा विद्यन्ते ऽष्टादश पुराणानि षट्त्रिंशत्स्मृतयः षड् दर्शनानीति विदुषां मतम्"
+    },
+    "b": {
+      "id": "knauer-1908.8.175",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "8",
+      "script": "iast",
+      "text": "catvāro vedā vidyante 'ṣṭādaça purāṇāni ṣaṭtriṅçat smṛtayaḥ ṣaḍ darçanānī 'ti viduṣā"
+    }
+  },
+  {
+    "score": 0.907,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.8.175",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "8",
+      "script": "iast",
+      "text": "catvāro vedā vidyante 'ṣṭādaça purāṇāni ṣaṭtriṅçat smṛtayaḥ ṣaḍ darçanānī 'ti viduṣā"
+    },
+    "b": {
+      "id": "kochergina-1998.XXXI.762",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXXI",
+      "script": "deva",
+      "text": "चत्वारो वेदा विद्यन्ते ऽष्टादश पुराणानि षट्त्रिंशत्स्मृतयः षड् दर्शनानीति विदुषां मतम्"
+    }
+  },
+  {
+    "score": 0.899,
     "exact": false,
     "script": "deva",
     "a": {
@@ -3493,6 +5034,98 @@
       "lesson": "4",
       "script": "deva",
       "text": "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव निषेवेत"
+    }
+  },
+  {
+    "score": 0.899,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "knauer-1908.4.82",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "4",
+      "script": "deva",
+      "text": "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव निषेवेत"
+    },
+    "b": {
+      "id": "kochergina-1998.XIX.459",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XIX",
+      "script": "deva",
+      "text": "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव पूजयेत्"
+    }
+  },
+  {
+    "score": 0.898,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXI.478",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXI",
+      "script": "deva",
+      "text": "मधुलिड्भिरेष बालो ऽदश्यत"
+    },
+    "b": {
+      "id": "knauer-1908.5.108",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "5",
+      "script": "iast",
+      "text": "madhuliḍbhir bālo 'daçyata"
+    }
+  },
+  {
+    "score": 0.897,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXXII.734",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXXII",
+      "script": "deva",
+      "text": "स्तेनेभ्यः सुरापाः पापीयांसः स्मर्यन्ते"
+    },
+    "b": {
+      "id": "knauer-1908.8.166",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "8",
+      "script": "iast",
+      "text": "stenebhyaḥ surāpāḥ pāpīyāṅsaḥ smaryante pāpānā"
+    }
+  },
+  {
+    "score": 0.889,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.II.27",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "II",
+      "script": "deva",
+      "text": "सर्वत्र दानानि वर्षन्ति नृपाः"
+    },
+    "b": {
+      "id": "knauer-1908.1.15",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "1",
+      "script": "iast",
+      "text": "sarvatra dānāni varṣanti devāḥ"
     }
   },
   {
@@ -3542,53 +5175,7 @@
     }
   },
   {
-    "score": 0.889,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "knauer-1908.4.82",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "4",
-      "script": "deva",
-      "text": "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव निषेवेत"
-    },
-    "b": {
-      "id": "kochergina-1998.XIX.459",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "XIX",
-      "script": "deva",
-      "text": "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव पूजयेत्"
-    }
-  },
-  {
-    "score": 0.88,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "buhler-1923.XLVIII.1106",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XLVIII",
-      "script": "deva",
-      "text": "ष षट्त्रिंशत्"
-    },
-    "b": {
-      "id": "kochergina-1998.XXXIV.1152",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "XXXIV",
-      "script": "deva",
-      "text": "ध् षट्त्रिंशत्"
-    }
-  },
-  {
-    "score": 0.879,
+    "score": 0.885,
     "exact": false,
     "script": "deva",
     "a": {
@@ -3608,6 +5195,98 @@
       "lesson": "8",
       "script": "deva",
       "text": "त्रीणि लक्षाणि गवां षोडश ग्रामाश्चर्षभदत्तेन ब्राह्म"
+    }
+  },
+  {
+    "score": 0.88,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.2.19",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "2",
+      "script": "deva",
+      "text": "त्त्रं लिखति"
+    },
+    "b": {
+      "id": "kochergina-1998.VII.73",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "VII",
+      "script": "iast",
+      "text": "patraṃ likhati"
+    }
+  },
+  {
+    "score": 0.878,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XL.928",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XL",
+      "script": "deva",
+      "text": "महोदधिमध्ये शेषनागमधिशयानो विष्णुः सुखं स्वपिति"
+    },
+    "b": {
+      "id": "knauer-1908.11.244",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "11",
+      "script": "deva",
+      "text": "उदधौ शेषनागमधिशयानो विष्णुः सुखं स्वपिति"
+    }
+  },
+  {
+    "score": 0.877,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XI.274",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XI",
+      "script": "deva",
+      "text": "पत्नीभिर्नरा नगर आगच्छन्"
+    },
+    "b": {
+      "id": "knauer-1908.3.69",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "3",
+      "script": "iast",
+      "text": "patnībhiḥ saha narā nagara āgachan"
+    }
+  },
+  {
+    "score": 0.876,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.VIII.179",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "VIII",
+      "script": "deva",
+      "text": "शास्त्रे अधुना शिक्षामह इति पत्त्रे हरिर्लिखति"
+    },
+    "b": {
+      "id": "knauer-1908.10.212",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "deva",
+      "text": "शास्त्रे अधुना शिक्षामह इति पत्त्रे बालः पित्रे लिखति"
     }
   },
   {
@@ -3772,7 +5451,7 @@
     }
   },
   {
-    "score": 0.868,
+    "score": 0.873,
     "exact": false,
     "script": "deva",
     "a": {
@@ -3795,7 +5474,122 @@
     }
   },
   {
-    "score": 0.867,
+    "score": 0.872,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXVII.602",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXVII",
+      "script": "deva",
+      "text": "एभ्यः क्षुधा सीदद्भ्यो भिक्षुभ्यो ऽन्नं प्रयच्छ"
+    },
+    "b": {
+      "id": "knauer-1908.9.199",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "9",
+      "script": "iast",
+      "text": "ebhyaḥ kṣudhā sīdadbhyo bhikṣubhyo 'nna"
+    }
+  },
+  {
+    "score": 0.871,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "knauer-1908.15.334",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "15",
+      "script": "deva",
+      "text": "नानुज्ञातो जगाम स्वनगरं तत्र च रेमे सह पत्न्या"
+    },
+    "b": {
+      "id": "kochergina-1998.XXII.532",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXII",
+      "script": "deva",
+      "text": "स जगाम स्वनगरं तत्र च रेमे सह पत्न्या"
+    }
+  },
+  {
+    "score": 0.868,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "knauer-1908.14.320",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "14",
+      "script": "deva",
+      "text": "तपस्विनामुपरोधो मा भूत्"
+    },
+    "b": {
+      "id": "apte-1885.19.1688",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "19",
+      "script": "deva",
+      "text": "तपोवनवासिनामुपरोधो मा भूत्"
+    }
+  },
+  {
+    "score": 0.865,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "kochergina-1998.XXXV.886",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXXV",
+      "script": "iast",
+      "text": "putro grāmaṃ gacchati"
+    },
+    "b": {
+      "id": "apte-1885.5.345",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "5",
+      "script": "deva",
+      "text": "रामो ग्रामं गच्छति"
+    }
+  },
+  {
+    "score": 0.863,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "buhler-1923.XXXII.735",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXXII",
+      "script": "deva",
+      "text": "पापानां पापिष्ठास्तु ब्रह्महणः"
+    },
+    "b": {
+      "id": "knauer-1908.8.167",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "8",
+      "script": "iast",
+      "text": "pāpiṣṭhās tu brahmahaṇaḥ"
+    }
+  },
+  {
+    "score": 0.862,
     "exact": false,
     "script": "deva",
     "a": {
@@ -3820,24 +5614,47 @@
   {
     "score": 0.861,
     "exact": false,
-    "script": "deva",
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.XL.928",
+      "id": "buhler-1923.XLI.954",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "XL",
+      "lesson": "XLI",
       "script": "deva",
-      "text": "महोदधिमध्ये शेषनागमधिशयानो विष्णुः सुखं स्वपिति"
+      "text": "ये द्वे कालं विधत्तस्ते महती ज्योतिषी स्तवीमि"
     },
     "b": {
-      "id": "knauer-1908.11.244",
+      "id": "knauer-1908.11.267",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
       "lesson": "11",
+      "script": "iast",
+      "text": "vidhattas te mahatī jyotiṣī stavīmi"
+    }
+  },
+  {
+    "score": 0.861,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "knauer-1908.10.235",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "10",
+      "script": "iast",
+      "text": "vaiçyāḥ kṛṣyā vāṇijyena paçupālyena vā varteran"
+    },
+    "b": {
+      "id": "kochergina-1998.XII.236",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XII",
       "script": "deva",
-      "text": "उदधौ शेषनागमधिशयानो विष्णुः सुखं स्वपिति"
+      "text": "वैश्याः वाणिज्येन पाशुपाल्येन वा वर्तेरन्"
     }
   },
   {
@@ -3845,22 +5662,22 @@
     "exact": false,
     "script": "deva",
     "a": {
-      "id": "buhler-1923.XXXVIII.877",
+      "id": "buhler-1923.XXVI.565",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "XXXVIII",
+      "lesson": "XXVI",
       "script": "deva",
-      "text": "अग्नीषोमावष्टाभिरृग्भिरृषिरस्तौदिन्द्रावरुणौ च तिसृभिः"
+      "text": "स्त्री पत्ये रूपकाण्यर्पयति"
     },
     "b": {
-      "id": "knauer-1908.11.239",
+      "id": "knauer-1908.3.64",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
-      "lesson": "11",
+      "lesson": "3",
       "script": "deva",
-      "text": "षोमावष्टाभिर्ऋग्भिर्ऋषिरस्तौदिन्द्रावरुणौ च तिसृ"
+      "text": "स्त्री पत्ये रूपकाणि यछति"
     }
   },
   {
@@ -4140,72 +5957,95 @@
     }
   },
   {
-    "score": 0.851,
+    "score": 0.853,
     "exact": false,
-    "script": "deva",
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.VIII.179",
+      "id": "buhler-1923.XXVIII.618",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "VIII",
+      "lesson": "XXVIII",
       "script": "deva",
-      "text": "शास्त्रे अधुना शिक्षामह इति पत्त्रे हरिर्लिखति"
+      "text": "मूढः खरः क्रोष्टोः स्निग्धाभिर्वाग्भिः प्रतारितः सिंहस्य गुहायामागतस्तेन हतः"
     },
     "b": {
-      "id": "knauer-1908.10.212",
+      "id": "knauer-1908.18.397",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
-      "lesson": "10",
-      "script": "deva",
-      "text": "शास्त्रे अधुना शिक्षामह इति पत्त्रे बालः पित्रे लिखति"
+      "lesson": "18",
+      "script": "iast",
+      "text": "mūḍhaḥ kharaḥ kroṣṭoḥ snigdhābhir vāgbhiḥ pratāritaḥ siṅhena hataḥ"
     }
   },
   {
-    "score": 0.851,
+    "score": 0.852,
     "exact": false,
-    "script": "deva",
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.XXVI.565",
+      "id": "buhler-1923.III.35",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "XXVI",
+      "lesson": "III",
       "script": "deva",
-      "text": "स्त्री पत्ये रूपकाण्यर्पयति"
+      "text": "धनेन सुखमिच्छन्ति नराः"
     },
     "b": {
-      "id": "knauer-1908.3.64",
+      "id": "knauer-1908.1.10",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
-      "lesson": "3",
+      "lesson": "1",
+      "script": "iast",
+      "text": "dhanena sukham ichanti manuṣyāḥ"
+    }
+  },
+  {
+    "score": 0.85,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "kochergina-1998.IX.122",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "IX",
+      "script": "iast",
+      "text": "krodhaḥ prabhavati"
+    },
+    "b": {
+      "id": "apte-1885.8.677",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "8",
       "script": "deva",
-      "text": "स्त्री पत्ये रूपकाणि यछति"
+      "text": "लोभात् क्रोधः प्रभवति"
     }
   },
   {
     "score": 0.842,
     "exact": false,
-    "script": "deva",
+    "script": "cross",
     "a": {
-      "id": "buhler-1923.XII.293",
+      "id": "buhler-1923.IV.67",
       "book": "buhler",
       "book_label": "Bühler 1923",
       "year": 1878,
-      "lesson": "XII",
+      "lesson": "IV",
       "script": "deva",
-      "text": "हन्वामश्वाल्लँँघ्वा यष्ट्याताडयम्"
+      "text": "विष्णुमृषिर्यजति नृपाय"
     },
     "b": {
-      "id": "knauer-1908.2.24",
+      "id": "knauer-1908.2.49",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
       "lesson": "2",
-      "script": "deva",
-      "text": "श्वाँल्लघ्वा यष्ट्याताडयम्"
+      "script": "iast",
+      "text": "viṣṇum ṛṣir yajati"
     }
   },
   {
@@ -4232,26 +6072,26 @@
     }
   },
   {
-    "score": 0.841,
+    "score": 0.842,
     "exact": false,
     "script": "deva",
     "a": {
-      "id": "knauer-1908.15.334",
-      "book": "knauer",
-      "book_label": "Knauer 1908",
-      "year": 1908,
-      "lesson": "15",
+      "id": "buhler-1923.II.25",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "II",
       "script": "deva",
-      "text": "नानुज्ञातो जगाम स्वनगरं तत्र च रेमे सह पत्न्या"
+      "text": "पुत्रा ग्रामं गच्छन्ति"
     },
     "b": {
-      "id": "kochergina-1998.XXII.532",
-      "book": "kochergina",
-      "book_label": "Kochergina 1998",
-      "year": 1998,
-      "lesson": "XXII",
+      "id": "apte-1885.5.345",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "5",
       "script": "deva",
-      "text": "स जगाम स्वनगरं तत्र च रेमे सह पत्न्या"
+      "text": "रामो ग्रामं गच्छति"
     }
   },
   {
@@ -4278,49 +6118,26 @@
     }
   },
   {
-    "score": 0.833,
+    "score": 0.837,
     "exact": false,
     "script": "deva",
     "a": {
-      "id": "buhler-1923.XXVI.558",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XXVI",
-      "script": "deva",
-      "text": "हृद्येष पुमान्परं ब्रह्म ध्यायति"
-    },
-    "b": {
-      "id": "knauer-1908.5.99",
+      "id": "knauer-1908.15.333",
       "book": "knauer",
       "book_label": "Knauer 1908",
       "year": 1908,
-      "lesson": "5",
+      "lesson": "15",
       "script": "deva",
-      "text": "हृदि साधुः पुमान्परं ब्रह्म ध्यायति"
-    }
-  },
-  {
-    "score": 0.833,
-    "exact": false,
-    "script": "deva",
-    "a": {
-      "id": "buhler-1923.XLVIII.1091",
-      "book": "buhler",
-      "book_label": "Bühler 1923",
-      "year": 1878,
-      "lesson": "XLVIII",
-      "script": "deva",
-      "text": "ई ईक्ष्"
+      "text": "गतेषु पार्थिवेषु भीमो विवाहं कारयामास दमयन्त्या नलस्य च"
     },
     "b": {
-      "id": "kochergina-1998.XXXIV.1149",
+      "id": "kochergina-1998.XXII.531",
       "book": "kochergina",
       "book_label": "Kochergina 1998",
       "year": 1998,
-      "lesson": "XXXIV",
+      "lesson": "XXII",
       "script": "deva",
-      "text": "ी ईक्ष्"
+      "text": "भीमो विवाहं कारयामास दमयन्त्या नलस्य च"
     }
   },
   {
@@ -4574,6 +6391,29 @@
       "lesson": "XXXIV",
       "script": "iast",
       "text": "īkṣāṃ cakre"
+    }
+  },
+  {
+    "score": 0.833,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XLVIII.1106",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XLVIII",
+      "script": "deva",
+      "text": "ष षट्त्रिंशत्"
+    },
+    "b": {
+      "id": "kochergina-1998.XXXIV.1152",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXXIV",
+      "script": "deva",
+      "text": "ध् षट्त्रिंशत्"
     }
   },
   {
@@ -5402,6 +7242,98 @@
       "lesson": "XXXIV",
       "script": "iast",
       "text": "vand Ā I"
+    }
+  },
+  {
+    "score": 0.831,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XXVI.558",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XXVI",
+      "script": "deva",
+      "text": "हृद्येष पुमान्परं ब्रह्म ध्यायति"
+    },
+    "b": {
+      "id": "knauer-1908.5.99",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "5",
+      "script": "deva",
+      "text": "हृदि साधुः पुमान्परं ब्रह्म ध्यायति"
+    }
+  },
+  {
+    "score": 0.824,
+    "exact": false,
+    "script": "cross",
+    "a": {
+      "id": "kochergina-1998.VI.45",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "VI",
+      "script": "iast",
+      "text": "punar punaḥ"
+    },
+    "b": {
+      "id": "apte-1885.28.2435",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "28",
+      "script": "deva",
+      "text": "न पुनः"
+    }
+  },
+  {
+    "score": 0.824,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "kochergina-1998.XXXII.794",
+      "book": "kochergina",
+      "book_label": "Kochergina 1998",
+      "year": 1998,
+      "lesson": "XXXII",
+      "script": "deva",
+      "text": "हिमालयः अस्त्युत्तरस्यां दिशि देवतात्मा हिमालयो नाम नगाधिराजः"
+    },
+    "b": {
+      "id": "apte-1885.17.1503",
+      "book": "apte",
+      "book_label": "Apte 1885",
+      "year": 1885,
+      "lesson": "17",
+      "script": "deva",
+      "text": "अस्त्युत्तरस्यां दिशि हिमालयो नाम नगाधिराजः"
+    }
+  },
+  {
+    "score": 0.821,
+    "exact": false,
+    "script": "deva",
+    "a": {
+      "id": "buhler-1923.XII.293",
+      "book": "buhler",
+      "book_label": "Bühler 1923",
+      "year": 1878,
+      "lesson": "XII",
+      "script": "deva",
+      "text": "हन्वामश्वाल्लँँघ्वा यष्ट्याताडयम्"
+    },
+    "b": {
+      "id": "knauer-1908.2.24",
+      "book": "knauer",
+      "book_label": "Knauer 1908",
+      "year": 1908,
+      "lesson": "2",
+      "script": "deva",
+      "text": "श्वाँल्लघ्वा यष्ट्याताडयम्"
     }
   }
 ]

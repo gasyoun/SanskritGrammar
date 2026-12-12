@@ -40,10 +40,14 @@ ID_RANGE = range(647, 658)
 
 # § 6.1 declares the three Knauer pairs the catalog misses (Latin-script pool).
 LATIN_PAIRS = [
-    ("30-5", "19.4", "açvam āroḍhum adhunā me pathi çrāntasya matir jātā"),
+    # 30-5/19.4 left this list on 12-12-2026: cross-script IAST matching
+    # catalogued it (C0008), so it is no longer a pair "outside the catalog".
     ("30-9", "19.5(Lat.)", "bhavatāṁ bhāṣā nā 'vagantuṁ çakyate"),
     ("30-6", "18.10(Lat.)", "pitṛbhyo dātavyam ṛṇam apākartuṁ"),
 ]
+# 30-5/19.4 was catalogued by cross-script IAST matching (12-12-2026, C0008):
+# it is a Knauer parallel the Devanagari-side heuristic cannot see.
+CROSS_CATALOGUED = ["30-5"]
 # CTRL-3: the refuted Kochergina claim for 30-8.
 REFUTED_TOKENS = ["दिक्षु", "यज्ञिय", "मोक्तव्य"]
 # § 6.1 print defects in the exercise line (30-6, 30-8, 30-10).
@@ -328,7 +332,7 @@ def check_metrics(doc: str, buhler: str, knauer: str, sentences: list[dict]) -> 
         "Лучший containment по одиннадцати": f"{top:.3f}".replace(".", ",") + f" ({top_label})",
         "Каталожных пар урока XXX": f"{len(catalog_ids)}: {', '.join(catalog_ids)}",
         "Пар Кнауэра вне каталога": f"{len(latin_present)}: {', '.join(latin_present)}",
-        "переписанных Кнауэром": f"{len(deva_pairs) + len(latin_present)} из {len(ids)}",
+        "переписанных Кнауэром": f"{len(deva_pairs) + len(CROSS_CATALOGUED) + len(latin_present)} из {len(ids)}",
         "Проверенных пар Kochergina": "1 заявленная → 0 подтверждённых",
         "Орфографических вариантов": f"{variants} (`च्छ`/`छ`, 30-1)",
         "Дефектов печати": f"{len(defects)} ({', '.join(defects)})",
