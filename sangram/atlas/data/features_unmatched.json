@@ -1,6 +1,6 @@
 {
   "contract_version": "1.1.1",
-  "generated": "2026-08-29",
+  "generated": "2026-12-12",
   "note_ru": "Строки FEATURES_INDEX (I–IV), не присоединённые к публичным семействам активов; каждая несёт причину. Присоединённые строки — поле feature_ids узлов asset.",
   "unmatched": [
     {
@@ -14,6 +14,12 @@
       "section": "I. Data assets — query it, someone already spent the compute",
       "title": "rv_renou_evp_witness.jsonl",
       "reason": "Renou EVP witness file beside the RV translation spine; no witness/translation-column family exists."
+    },
+    {
+      "id": "A7",
+      "section": "I. Data assets — query it, someone already spent the compute",
+      "title": "cyrillic_proper_noun_slp1.tsv",
+      "reason": "Cyrillic proper-noun → SLP1 backfill table (H4750) beside the Sa→Ru pipeline; a normalization-key fragment, not the public sanskrit-util transliteration family — no Cyrillic-key family exists."
     },
     {
       "id": "B6",
@@ -32,6 +38,12 @@
       "section": "I. Data assets — query it, someone already spent the compute",
       "title": "etymology-oracle.json",
       "reason": "csl-atlas verbatim aggregator over etymology_stats; no etymology family."
+    },
+    {
+      "id": "B13",
+      "section": "I. Data assets — query it, someone already spent the compute",
+      "title": "kewa_ewa_pwg_crosswalk_extended.tsv",
+      "reason": "KEWA→EWA→PWG etymology crosswalk extension (ewa_extend.py); no etymology family among the 18 (same class as B6–B8)."
     },
     {
       "id": "C19",
@@ -124,6 +136,12 @@
       "reason": "Attested declension cells per lemma; corpus statistics study, not the ingest grain."
     },
     {
+      "id": "E53",
+      "section": "I. Data assets — query it, someone already spent the compute",
+      "title": "curated dating table for PWG's cited works (C2 phase 2)",
+      "reason": "PWG cited-work dating table (C2 phase 2) supporting the RU translation lane; asset:translation-kit owns the kit itself, not its per-work dating data (same class as L5)."
+    },
+    {
       "id": "F33",
       "section": "I. Data assets — query it, someone already spent the compute",
       "title": "Indische Sprüche",
@@ -194,6 +212,24 @@
       "section": "I. Data assets — query it, someone already spent the compute",
       "title": "ЛЭС-1990 static dump (les-1990)",
       "reason": "Static mirror of an external linguistics encyclopedia; no family owns external references."
+    },
+    {
+      "id": "F50",
+      "section": "I. Data assets — query it, someone already spent the compute",
+      "title": "SanskritScienceBench (SSB) pilot task pack",
+      "reason": "SanskritScienceBench pilot task pack; no evaluation-benchmark family among the 18 (same class as F48)."
+    },
+    {
+      "id": "F51",
+      "section": "I. Data assets — query it, someone already spent the compute",
+      "title": "birthday-collision baseline (MW Herfindahl) + gate",
+      "reason": "Birthday-collision baseline + gate over MW headword distribution; statistical analysis product, not the MW root inventory."
+    },
+    {
+      "id": "F52",
+      "section": "I. Data assets — query it, someone already spent the compute",
+      "title": "sandhi-bench v2 — public junction-recovery benchmark",
+      "reason": "Public sandhi junction-recovery benchmark; no sandhi/morphology family among the 18 (same class as the E43 sandhi programme)."
     },
     {
       "id": "MW",
@@ -538,6 +574,18 @@
       "reason": "Roster keyed by dictionary code (MW, AP90, …), outside the feature_ids id pattern; the source texts themselves are csl-orig (asset:cdsl-source-texts)."
     },
     {
+      "id": "I15",
+      "section": "III. Interfaces — sites, search UIs, dashboards, reader apps, APIs",
+      "title": "Кампус наглядности",
+      "reason": "Roster keyed by dictionary code (MW, AP90, …), outside the feature_ids id pattern; the source texts themselves are csl-orig (asset:cdsl-source-texts)."
+    },
+    {
+      "id": "I16",
+      "section": "III. Interfaces — sites, search UIs, dashboards, reader apps, APIs",
+      "title": "Карта мастерства",
+      "reason": "Roster keyed by dictionary code (MW, AP90, …), outside the feature_ids id pattern; the source texts themselves are csl-orig (asset:cdsl-source-texts)."
+    },
+    {
       "id": "I13",
       "section": "III. Interfaces — sites, search UIs, dashboards, reader apps, APIs",
       "title": "vk-ors wall retrospective",
@@ -580,6 +628,12 @@
       "reason": "Roster keyed by dictionary code (MW, AP90, …), outside the feature_ids id pattern; the source texts themselves are csl-orig (asset:cdsl-source-texts)."
     },
     {
+      "id": "J22",
+      "section": "III. Interfaces — sites, search UIs, dashboards, reader apps, APIs",
+      "title": "ELI5 explainer hub",
+      "reason": "Roster keyed by dictionary code (MW, AP90, …), outside the feature_ids id pattern; the source texts themselves are csl-orig (asset:cdsl-source-texts)."
+    },
+    {
       "id": "K18",
       "section": "III. Interfaces — sites, search UIs, dashboards, reader apps, APIs",
       "title": "CSL App (Flutter)",
@@ -602,6 +656,72 @@
       "section": "IV. Tools — import the toolkit, call the external stacks",
       "title": "ls_resolver.py + nws_ls_markup.py (H1809, H1909)",
       "reason": "Translation-lane <ls> citation→scan resolver (RussianTranslation/src); asset:entry-render renders csl-orig entries — no owning family for the translation lane."
+    },
+    {
+      "id": "L12",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "pwg_ru TM integrity kit (H3500)",
+      "reason": "pwg_ru translation-memory integrity kit; translation-lane tooling, not the parameterisable translation kit itself (same class as L5)."
+    },
+    {
+      "id": "L13",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "Gate-evidence contract (H3748, W1)",
+      "reason": "Gate-evidence contract for the translation pilot; translation-lane tooling, not the kit (same class as L5)."
+    },
+    {
+      "id": "L14",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "PWG printed-locus resolver (H3751)",
+      "reason": "PWG printed-locus resolver; asset:concordance-core owns dictionary↔corpus locus IDs, not print-page resolution."
+    },
+    {
+      "id": "L15",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "pwg_ru provenance census (H3750)",
+      "reason": "pwg_ru provenance census; analysis product over the translation lane, no owning family."
+    },
+    {
+      "id": "L16",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "PWG <ab> abbreviation bucketer (H3959)",
+      "reason": "PWG <ab> abbreviation bucketer; markup-analysis product, no owning family."
+    },
+    {
+      "id": "L17",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "PWG four-tier enumeration reader + store-impact meter (H3948)",
+      "reason": "PWG four-tier enumeration reader + store-impact meter; markup-analysis product, no owning family."
+    },
+    {
+      "id": "L18",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "DHĀTUP.→Palsule coordinate concordance + sibling-source screens (H1333/H4339/H4349)",
+      "reason": "DHĀTUP.→Palsule coordinate concordance; asset:concordance-core is dictionary↔corpus, not root-list↔root-list."
+    },
+    {
+      "id": "L19",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "!Gasuns Concordance Palsule-hubbed six-source dhātupāṭha crosswalk (H4478)",
+      "reason": "Palsule-hubbed six-source dhātupāṭha crosswalk; root-list crosswalk, no owning family."
+    },
+    {
+      "id": "L20",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "dhātu-pāṭha XML corpus layer — Westergaard + Scharf Mādhavīya (H4538)",
+      "reason": "dhātu-pāṭha XML corpus layer (Westergaard + Scharf Mādhavīya); no root-list corpus family among the 18."
+    },
+    {
+      "id": "L21",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "VLM OCR for scanned books — RU body + Sanskrit in Latin (tools/ocr_vlm, Uprava, 24-09-2026)",
+      "reason": "VLM OCR for scanned books; asset:docx-mdx-pipeline converts born-digital Word/PDF, not scans — no OCR family."
+    },
+    {
+      "id": "L22",
+      "section": "IV. Tools — import the toolkit, call the external stacks",
+      "title": "Offline-first Sanskrit e-text scanner (H8429)",
+      "reason": "Offline-first Sanskrit e-text scanner; no OCR family among the 18."
     },
     {
       "id": "M10",

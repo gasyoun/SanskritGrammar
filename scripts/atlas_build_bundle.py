@@ -16,6 +16,7 @@ Usage:
   python scripts/atlas_build_bundle.py \
       [--uprava ../Uprava] [--out sangram/atlas/data/atlas.bundle.json] \
       [--generated-by "Fable 5 (claude-fable-5)"] [--date YYYY-MM-DD]
+  python scripts/atlas_build_bundle.py --check   # freshness gate, writes nothing
 
 The private sources are named (label only) in bundle provenance; no private
 URL, path, or registry content ever enters the bundle. Validate the output
@@ -118,10 +119,28 @@ def internal_evidence(label_ru):
 
 
 def sanitize_evidence(text):
-    """Strip private-hub URL stems from TSV evidence before it reaches the
-    public bundle (LEAKAGE_PATTERNS scans the serialized output)."""
-    for pat, sub in (("https://github.com/gasyoun/Uprava", "Uprava (приватный hub)"),
-                     ("https://github.com/gasyoun/github-spine", "github-spine")):
+    """Strip private-hub names/URL stems from TSV evidence before it reaches the
+    public bundle (LEAKAGE_PATTERNS scans the serialized output).
+
+    One ordered substitution table: URL forms first, then bare private repo
+    names, then ops-only tokens that must never surface publicly.
+    """
+    for pat, sub in (
+        ("https://github.com/gasyoun/Uprava", "Uprava (приватный hub)"),
+        ("https://github.com/gasyoun/github-spine", "github-spine"),
+        ("https://github.com/gasyoun/pwg-ru-data", "приватный PWG-RU корпус"),
+        ("pwg-ru-data", "приватный PWG-RU корпус"),
+        ("RuWritingStyles-corpus", "приватный корпус RuWritingStyles"),
+        ("telegram-sanskrit-corpus", "telegram-корпус"),
+        ("GTD_NEXT_ACTIONS", "GTD"),
+        ("BOTTLENECKS.md", "bottlenecks doc"),
+        ("NEXT_TASK_QUEUE", "очередь задач"),
+        ("@DECIDE", "DECIDE"),
+        ("@WAITING", "WAITING"),
+        ("C:/Users", "<local path>"),
+        ("C:\\Users", "<local path>"),
+        ("\U0001f512", "[private]"),
+    ):
         text = text.replace(pat, sub)
     return text
 
@@ -317,6 +336,10 @@ EXTERNAL_STACKS = [
      "https://github.com/AgriciDaniel/claude-seo", None,
      "Апстрим Claude-плагина; skills/agents вендорены в claude-config (H3373).",
      "Не редактировать вендоренные копии."),
+    ("ext:wisdomlib-sanskrit-layers", "Wisdomlib Sanskrit layers",
+     "https://www.wisdomlib.org/", "CC BY 4.0 / BY-SA 4.0",
+     "Потреблять как внешние слои определений; атрибуция и share-alike на производных обязательны.",
+     "Не редистрибутировать закрытые части сайта; не дублировать слои в репозиториях."),
 ]
 
 # tsv `ext:` name → node id above.
@@ -326,12 +349,20 @@ EXT_NAME_MAP = {
     "VedaWeb": "ext:vedaweb",
     "GRETIL": "ext:gretil",
     "vidyut": "ext:vidyut",
+    "wisdomlib-sanskrit-layers": "ext:wisdomlib-sanskrit-layers",
     "Samsaadhanii": "ext:samsaadhanii",
     "Nagari": "ext:nagari",
     "yui": "ext:yui",
     "AgriciDaniel-claude-seo": "ext:agricidaniel-claude-seo",
     "samskrtam.ru": "ext:samskrtam-ru",
     "sanskrit-lexicon-scans": "ext:sanskrit-lexicon-scans",
+}
+
+# The edge store occasionally writes `ext:` for a node we already own.
+# Resolve those to the owned node instead of minting a duplicate external stack.
+ENDPOINT_ALIASES = {
+    "csl-orig": "repo:csl-orig",
+    "dcs-cdsl-xref": "asset:dcs-cdsl-crosswalk",
 }
 
 # ---------------------------------------------------------------------------
@@ -539,7 +570,8 @@ DEPENDENCIES_MDX = (
 )
 
 
-def upsert_dependencies_mdx(mdx_path, mermaid_text, mode_note_ru):
+def render_dependencies_mdx(text, mermaid_text, mode_note_ru):
+    """Return dependencies.mdx text with the generated mermaid block upserted."""
     block = "\n".join([
         MERMAID_OPEN,
         "```mermaid",
@@ -547,22 +579,28 @@ def upsert_dependencies_mdx(mdx_path, mermaid_text, mode_note_ru):
         "```",
         MERMAID_CLOSE,
     ])
-    text = mdx_path.read_text(encoding="utf-8")
     start = text.find(MERMAID_OPEN)
     if start >= 0:
         end = text.find(MERMAID_CLOSE, start)
         if end < 0:
             raise SystemExit("dependencies.mdx: open marker without close marker")
         end += len(MERMAID_CLOSE)
-        text = text[:start] + block + text[end:]
-    else:
-        section = f"\n## Граф зависимостей\n\n{mode_note_ru}\n\n{block}\n"
-        anchor = "<AtlasDependencies"
-        idx = text.find(anchor)
-        if idx < 0:
-            raise SystemExit("dependencies.mdx: <AtlasDependencies> anchor not found")
-        text = text[:idx] + section + "\n" + text[idx:]
-    mdx_path.write_text(text, encoding="utf-8", newline="\n")
+        return text[:start] + block + text[end:]
+    section = f"\n## Граф зависимостей\n\n{mode_note_ru}\n\n{block}\n"
+    anchor = "<AtlasDependencies"
+    idx = text.find(anchor)
+    if idx < 0:
+        raise SystemExit("dependencies.mdx: <AtlasDependencies> anchor not found")
+    return text[:idx] + section + "\n" + text[idx:]
+
+
+def upsert_dependencies_mdx(mdx_path, mermaid_text, mode_note_ru):
+    text = mdx_path.read_text(encoding="utf-8")
+    mdx_path.write_text(
+        render_dependencies_mdx(text, mermaid_text, mode_note_ru),
+        encoding="utf-8", newline="\n",
+    )
+
 
 
 UNMATCHED_NOTE_BY_SHAPE = {
@@ -602,6 +640,10 @@ FEATURE_ROW_NOTES = {
     ),
     "B7": "Cross-dict etymology aggregates; no etymology family among the 18.",
     "B8": "csl-atlas verbatim aggregator over etymology_stats; no etymology family.",
+    "B13": (
+        "KEWA→EWA→PWG etymology crosswalk extension (ewa_extend.py); no "
+        "etymology family among the 18 (same class as B6–B8)."
+    ),
     "C19": (
         "SIL semdom ↔ Amarakosha semantic-domain map; the named crosswalk "
         "families are DCS↔CDSL and MW↔Heritage only — no semdom family."
@@ -663,6 +705,11 @@ FEATURE_ROW_NOTES = {
         "Attested declension cells per lemma; corpus statistics study, not "
         "the ingest grain."
     ),
+    "E53": (
+        "PWG cited-work dating table (C2 phase 2) supporting the RU "
+        "translation lane; asset:translation-kit owns the kit itself, not its "
+        "per-work dating data (same class as L5)."
+    ),
     "F33": (
         "Standalone public-domain subhāṣita JSONL; no standalone-corpus "
         "family."
@@ -712,6 +759,18 @@ FEATURE_ROW_NOTES = {
         "Static mirror of an external linguistics encyclopedia; no family "
         "owns external references."
     ),
+    "F50": (
+        "SanskritScienceBench pilot task pack; no evaluation-benchmark "
+        "family among the 18 (same class as F48)."
+    ),
+    "F51": (
+        "Birthday-collision baseline + gate over MW headword distribution; "
+        "statistical analysis product, not the MW root inventory."
+    ),
+    "F52": (
+        "Public sandhi junction-recovery benchmark; no sandhi/morphology "
+        "family among the 18 (same class as the E43 sandhi programme)."
+    ),
     # III. Interfaces
     "G2": (
         "C-SALT/Kosh REST+GraphQL serving layer; families own data artifacts "
@@ -727,6 +786,49 @@ FEATURE_ROW_NOTES = {
         "asset:entry-render renders csl-orig entries — no owning family for "
         "the translation lane."
     ),
+    "L12": (
+        "pwg_ru translation-memory integrity kit; translation-lane tooling, "
+        "not the parameterisable translation kit itself (same class as L5)."
+    ),
+    "L13": (
+        "Gate-evidence contract for the translation pilot; translation-lane "
+        "tooling, not the kit (same class as L5)."
+    ),
+    "L14": (
+        "PWG printed-locus resolver; asset:concordance-core owns "
+        "dictionary↔corpus locus IDs, not print-page resolution."
+    ),
+    "L15": (
+        "pwg_ru provenance census; analysis product over the translation "
+        "lane, no owning family."
+    ),
+    "L16": (
+        "PWG <ab> abbreviation bucketer; markup-analysis product, no owning "
+        "family."
+    ),
+    "L17": (
+        "PWG four-tier enumeration reader + store-impact meter; "
+        "markup-analysis product, no owning family."
+    ),
+    "L18": (
+        "DHĀTUP.→Palsule coordinate concordance; asset:concordance-core is "
+        "dictionary↔corpus, not root-list↔root-list."
+    ),
+    "L19": (
+        "Palsule-hubbed six-source dhātupāṭha crosswalk; root-list crosswalk, "
+        "no owning family."
+    ),
+    "L20": (
+        "dhātu-pāṭha XML corpus layer (Westergaard + Scharf Mādhavīya); no "
+        "root-list corpus family among the 18."
+    ),
+    "L21": (
+        "VLM OCR for scanned books; asset:docx-mdx-pipeline converts "
+        "born-digital Word/PDF, not scans — no OCR family."
+    ),
+    "L22": (
+        "Offline-first Sanskrit e-text scanner; no OCR family among the 18."
+    ),
     # IV. External stacks, explicit (title-verified wave-2 pass)
     "M10": UNMATCHED_NOTE_BY_SHAPE["ext-stack"],
     "M11": UNMATCHED_NOTE_BY_SHAPE["ext-stack"],
@@ -736,9 +838,81 @@ FEATURE_ROW_NOTES = {
 }
 MERMAID_MAX_NODES = 45  # above this, emit the cluster-of-clusters fallback
 
+
+def _strip_key(obj, key):
+    """Recursively drop every mapping entry named `key` (lists preserved)."""
+    if isinstance(obj, dict):
+        return {k: _strip_key(v, key) for k, v in obj.items() if k != key}
+    if isinstance(obj, list):
+        return [_strip_key(v, key) for v in obj]
+    return obj
+
+
+def comparable_bundle(bundle):
+    """Bundle content with the volatile provenance normalised out.
+
+    --check reuses the committed bundle's own date/generator, so only
+    independently-drifting provenance (private-hub commit shas, per-edge
+    as_of stamps) needs stripping; everything else is a real drift signal.
+    """
+    b = _strip_key(bundle, "as_of")
+    prov = b.get("provenance") or {}
+    prov.pop("generated", None)
+    prov.pop("generated_by", None)
+    for src in prov.get("sources") or []:
+        src.pop("commit", None)
+    return b
+
+
+def comparable_unmatched(doc):
+    return _strip_key(doc, "generated")
+
+
+def _diff_ids(old_items, new_items):
+    old = {i["id"]: i for i in old_items}
+    new = {i["id"]: i for i in new_items}
+    added = sorted(set(new) - set(old))
+    removed = sorted(set(old) - set(new))
+    changed = sorted(k for k in set(old) & set(new) if old[k] != new[k])
+    return added, removed, changed
+
+
+def diff_bundle(old, new):
+    """Concise human-readable drift lines between committed and fresh bundle."""
+    lines = []
+    for label, o, n in (
+        ("node", old.get("nodes", []), new.get("nodes", [])),
+        ("edge", old.get("edges", []), new.get("edges", [])),
+        ("view", old.get("views", []), new.get("views", [])),
+    ):
+        added, removed, changed = _diff_ids(o, n)
+        if not (added or removed or changed):
+            continue
+        lines.append(f"{label}s: +{len(added)} -{len(removed)} ~{len(changed)}")
+        for tag, ids in (("+", added), ("-", removed), ("~", changed)):
+            for i in ids[:10]:
+                lines.append(f"  {tag} {i}")
+            if len(ids) > 10:
+                lines.append(f"  {tag} … {len(ids) - 10} more")
+    old_san = (old.get("provenance") or {}).get("sanitisation", {})
+    new_san = (new.get("provenance") or {}).get("sanitisation", {})
+    if old_san != new_san:
+        lines.append(f"sanitisation: {old_san} -> {new_san}")
+    if not lines:
+        lines.append("payload differs outside nodes/edges/views (check provenance)")
+    return lines
+
+
 VERDICT_MAP = {"усилить": "amplify", "поддерживать": "sustain"}
 IMPORTANCE_MAP = {"\U0001f534": "key", "\U0001f7e0": "mid", "\U0001f7e1": "aux"}
 STATE_MAP = {"\U0001f534": "blocked", "\U0001f7e1": "partial", "\U0001f535": "stable"}
+
+# The public edge contract is live|queued|proposed|unverified. The private
+# store also uses 'available-unwired' (delivered data, no consumer wired yet);
+# collapse it lossily onto 'unverified' rather than leak a private vocabulary
+# value. Adding a fifth public status is a contract decision (MG), not a
+# builder one.
+STATUS_MAP = {"available-unwired": "unverified"}
 
 
 def build_views(as_of):
@@ -948,6 +1122,10 @@ def main():
     ap.add_argument("--out", default="sangram/atlas/data/atlas.bundle.json")
     ap.add_argument("--generated-by", default="manual run")
     ap.add_argument("--date", default=datetime.date.today().isoformat())
+    ap.add_argument("--check", action="store_true",
+                    help="verify the committed --out bundle, features_unmatched.json "
+                         "and dependencies.mdx are in sync with the live registries; "
+                         "writes nothing and exits 1 on drift")
     args = ap.parse_args()
 
     uprava = Path(args.uprava)
@@ -958,7 +1136,20 @@ def main():
         else uprava.parent / "SanskritLexicography" / "features_index.json"
     )
     lines = megabook.read_text(encoding="utf-8").splitlines()
-    as_of = args.date
+    out = Path(args.out)
+    check = args.check
+    if check:
+        if not out.exists():
+            raise SystemExit(f"--check: committed bundle not found: {out}")
+        committed = json.loads(out.read_text(encoding="utf-8"))
+        committed_prov = committed.get("provenance") or {}
+        # Reuse the committed snapshot's own date/generator so the check
+        # compares content, not the day it happens to run.
+        as_of = committed_prov.get("generated") or args.date
+        generated_by = committed_prov.get("generated_by", args.generated_by)
+    else:
+        as_of = args.date
+        generated_by = args.generated_by
 
     nodes = {}
     edges = []
@@ -1082,7 +1273,19 @@ def main():
             if name == "*":
                 return "surface:org-wide"
             if name.startswith("ext:"):
-                ext_id = EXT_NAME_MAP.get(name[4:], f"ext:{slug(name[4:])}")
+                raw = name[4:]
+                alias = ENDPOINT_ALIASES.get(raw)
+                if alias:
+                    if alias.startswith("repo:"):
+                        return ensure_repo(alias.split(":", 1)[1])
+                    return alias
+                ext_id = EXT_NAME_MAP.get(raw, f"ext:{slug(raw)}")
+                if ext_id not in nodes:
+                    # Register-on-demand: an ext endpoint named by the canonical
+                    # edge store becomes a minimal node instead of crashing the
+                    # mermaid build. Curated EXTERNAL_STACKS entries stay richer.
+                    add_node({"id": ext_id, "kind": "external-stack",
+                              "label_ru": raw, "temperature": "structural"})
                 return ext_id
             return ensure_repo(name)
 
@@ -1105,7 +1308,8 @@ def main():
                 seen_dep[base] = n + 1
                 eid = base if n == 0 else f"{base}-{n + 1}"
                 edges.append({"id": eid, "source": sid, "target": tid, "kind": row["kind"],
-                              "asset_ru": row["asset"], "status": row["status"],
+                              "asset_ru": row["asset"],
+                              "status": STATUS_MAP.get(row["status"], row["status"]),
                               "temperature": "assessed", "as_of": as_of,
                               "evidence": internal_evidence(sanitize_evidence(f"interlinks_edges.tsv: {row['evidence']} (внутренний Uprava)"))})
 
@@ -1142,7 +1346,12 @@ def main():
         if pattern in unmatched_serialized:
             raise SystemExit(f"LEAKAGE: banned pattern in features_unmatched: {pattern!r}")
     unmatched_out = Path(args.out).parent / "features_unmatched.json"
-    unmatched_out.write_text(unmatched_serialized + "\n", encoding="utf-8")
+    if check:
+        if not unmatched_out.exists():
+            raise SystemExit(f"--check: committed {unmatched_out.name} not found")
+        committed_unmatched = json.loads(unmatched_out.read_text(encoding="utf-8"))
+    else:
+        unmatched_out.write_text(unmatched_serialized + "\n", encoding="utf-8")
 
     # Contract 1.1.1: clustered mermaid on the Dependencies page.
     mermaid, is_full = build_dependencies_mermaid(nodes.values(), edges)
@@ -1158,7 +1367,11 @@ def main():
             f"срез на {as_of}."
         )
     )
-    upsert_dependencies_mdx(DEPENDENCIES_MDX, mermaid, mode_note_ru)
+    if check:
+        committed_mdx = DEPENDENCIES_MDX.read_text(encoding="utf-8")
+        fresh_mdx = render_dependencies_mdx(committed_mdx, mermaid, mode_note_ru)
+    else:
+        upsert_dependencies_mdx(DEPENDENCIES_MDX, mermaid, mode_note_ru)
 
     bundle = {
         "$schema": "./atlas.schema.json",
@@ -1166,7 +1379,7 @@ def main():
         "provenance": {
             "generated": as_of,
             "generator": "scripts/atlas_build_bundle.py",
-            "generated_by": args.generated_by,
+            "generated_by": generated_by,
             "series_slot": "B1 (H623)",
             "sources": [
                 {"name": "MEGABOOK.md (Uprava, приватный hub)",
@@ -1198,7 +1411,25 @@ def main():
         if pattern in serialized:
             raise SystemExit(f"LEAKAGE: banned pattern in bundle: {pattern!r}")
 
-    out = Path(args.out)
+    if check:
+        drift = []
+        if comparable_bundle(committed) != comparable_bundle(bundle):
+            drift.extend(diff_bundle(comparable_bundle(committed),
+                                     comparable_bundle(bundle)))
+        if comparable_unmatched(committed_unmatched) != comparable_unmatched(unmatched_doc):
+            drift.append("features_unmatched.json differs")
+        if fresh_mdx != committed_mdx:
+            drift.append("sangram/atlas/dependencies.mdx generated block is stale")
+        if drift:
+            raise SystemExit(
+                "atlas --check: STALE\n  " + "\n  ".join(drift) +
+                "\nregenerate: python scripts/atlas_build_bundle.py --uprava ../Uprava "
+                "--generated-by \"<tier (exact model)>\""
+            )
+        print(f"atlas --check: fresh ({len(bundle['nodes'])} nodes, "
+              f"{len(bundle['edges'])} edges, {len(bundle['views'])} views)")
+        return
+
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(serialized + "\n", encoding="utf-8")
     n_families = sum(1 for n in nodes.values() if n.get("feature_ids"))
