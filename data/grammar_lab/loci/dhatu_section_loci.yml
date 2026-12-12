@@ -1,0 +1,25 @@
+# Deterministic dhātu section-locus registry (Grammar Lab anchor-loci wave 1).
+# Tails are Docusaurus doc ids (numeric prefix stripped, `_` → `-`).
+schema_version: "1.0.0"
+family: dhatu
+works:
+  gasuns-2014:
+    work_id: gasuns-2014
+    title: "Морфонологическая запись глагольных корней санскрита"
+    year: 2014
+    source_path: GasunsDhatu_2014/
+    native_paragraphs: false
+    note: "Tails are Docusaurus doc ids (numeric prefix stripped, _ -> -), fixed by dhatu:glava7-ukazatel-zaliznyaka."
+    loci:
+      - id: "dhatu:gasuns-dhatu-phd-text2"
+        title: "Морфонологическая запись глагольных корней санскрита (диссертация, 2014)"
+        order: 2
+      - id: "dhatu:glava4-kross-uok-omonimiya"
+        title: "Глава 4. Кросс-уок и омонимия корней"
+        order: 4
+      - id: "dhatu:glava5-dhatupatha-panini"
+        title: "Глава 5. Дхатупатха и паниниевская традиция как данные"
+        order: 5
+      - id: "dhatu:glava7-ukazatel-zaliznyaka"
+        title: "Глава 7. Грамматический указатель корней по модели Зализняка"
+        order: 7

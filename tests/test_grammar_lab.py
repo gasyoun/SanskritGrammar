@@ -161,3 +161,69 @@ def test_source_coverage_report_is_fresh():
         cwd=REPO, capture_output=True, encoding="utf-8",
     )
     assert result.returncode == 0, result.stdout + result.stderr
+
+
+# ---- anchor-loci registries (Grammar Lab anchor-registry wave 1) -------------
+
+FAMILIES = (
+    "kochergina-lesson",
+    "buhler-topic",
+    "dhatu",
+    "talmud",
+    "knauer-fraza",
+    "apte",
+)
+
+
+def _probe_edge(family: str, aid: str) -> dict:
+    return {
+        "anchor_type": family,
+        "anchor_id": aid,
+        "target_locus": "subject:grammar-lab:probe",
+        "link_type": "thematic",
+        "source_dataset": "SanskritGrammar/tests",
+        "match_method": "curated",
+        "confidence": 0.5,
+        "date": "12-12-2026",
+    }
+
+
+@pytest.mark.parametrize("family", FAMILIES)
+def test_family_registries_resolve(family):
+    bundle = json.loads((EXPORT / "grammar_lab.json").read_text(encoding="utf-8"))
+    ids = {
+        edge["anchor_id"]
+        for topic in bundle["topics"]
+        for edge in topic["sources"]
+        if edge["anchor_type"] == family
+    }
+    assert ids
+    assert ids <= bgl.FAMILY_REGISTRIES[family]
+
+
+@pytest.mark.parametrize("family", FAMILIES)
+def test_family_registry_rejects_unknown(family):
+    aid = f"{family}:not-a-real-locus"
+    errs = bgl.lint_edge(
+        _probe_edge(family, aid),
+        "subject:grammar-lab:probe",
+        bgl.known_zalizniak(bgl.load_loci()),
+    )
+    assert errs == [f"subject:grammar-lab:probe: unknown {family} locus {aid}"]
+
+
+def test_registry_ids_unique():
+    seen: dict[str, str] = {}
+    for family, entry in bgl.load_loci().items():
+        for aid in entry["ids"]:
+            assert aid not in seen, f"{aid} in {seen.get(aid)} and {family}"
+            seen[aid] = family
+
+
+def test_registry_family_matches_prefix():
+    loci = bgl.load_loci()
+    assert loci
+    for family, entry in loci.items():
+        assert entry["ids"], family
+        for aid in entry["ids"]:
+            assert aid.startswith(f"{family}:"), (family, aid)
