@@ -32,3 +32,5 @@ Codex prepares four short evidence packets, one per root. Use lesson excerpts, s
 Reserve two fresh Flash calls for disputed items with proposed answers hidden. Limit each of the six calls to 2,000 input and 500 output tokens. Count retries within the 15,000-token ceiling. Log actual usage, cache hits and provider charges where available. Stop at the ceiling.
 
 Codex checks decisions against saved originals. Count direct matches, cross-references, relevant verbal evidence and resolved contextual senses separately. Require a disposition for each row, including negative evidence. Leave unresolved cases visible. No additional lessons, publication or paid escalation.
+
+[Execution specification](execution-spec.md) · [Reviewed Russian readings and coverage](akshara-review-ru.md)
