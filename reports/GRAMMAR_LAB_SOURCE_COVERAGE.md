@@ -7,7 +7,7 @@ _Created: 12-12-2026 · Last updated: 12-12-2026_
 ## Сводка
 
 - Опубликованных тем: **33**; книг: **10**.
-- Распределение по числу книг с якорем: 4 кн. × 32 · 9 кн. × 1.
+- Распределение по числу книг с якорем: 4 кн. × 14 · 5 кн. × 18 · 9 кн. × 1.
 - Тем без единого якоря из десяти: нет.
 - Книги без единой темы: Gasūns 2014.
 
@@ -15,29 +15,29 @@ _Created: 12-12-2026 · Last updated: 12-12-2026_
 
 | Тема | Apte | Whitney | Knauer | Bühler | Z-1975 | Z-1978 | Kochergina | Z-2004 | Gasūns | Talmud | Книг |
 |---|---|---|---|---|---|---|---|---|---|---|---:|
-| `ablaut-grades` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
+| `ablaut-grades` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
 | `absolutive` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | · | ✓ | 9 |
 | `alternation-series` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `aorist-systems` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
+| `aorist-systems` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
 | `attested-vs-predicted` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `causative-grade` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `future-sya` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `infinitive-tum` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
+| `causative-grade` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `future-sya` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `infinitive-tum` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
 | `morphological-positions` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
 | `nasal-alternation` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
 | `open-vs-closed-roots` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `passive-ya` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `perfect-strong-weak` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
+| `passive-ya` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `perfect-strong-weak` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
 | `ppp-ta-na` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-aya-class` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-na-class` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-nasal-infix` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-nu-class` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-reduplicating` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-root-class` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-thematic-a` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-thematic-vs-athematic` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `present-ya-class` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
+| `present-aya-class` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `present-na-class` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `present-nasal-infix` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `present-nu-class` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `present-reduplicating` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `present-root-class` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `present-thematic-a` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `present-thematic-vs-athematic` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `present-ya-class` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
 | `quasi-roots` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
 | `root-designation` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
 | `root-homonymy` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
@@ -46,8 +46,8 @@ _Created: 12-12-2026 · Last updated: 12-12-2026_
 | `root-type-iii` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
 | `root-type-iv` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
 | `root-variants` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `samprasarana` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
-| `set-anit-vet` | · | ✓ | · | · | ✓ | ✓ | · | ✓ | · | · | 4 |
+| `samprasarana` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
+| `set-anit-vet` | · | ✓ | · | · | ✓ | ✓ | ✓ | ✓ | · | · | 5 |
 
 ## Покрытие по книгам
 
@@ -59,7 +59,7 @@ _Created: 12-12-2026 · Last updated: 12-12-2026_
 | Bühler 1923 | 1 | 1/33 |
 | Zalizniak 1975 | 33 | 33/33 |
 | Zalizniak 1978 | 33 | 33/33 |
-| Kochergina 1998 | 1 | 1/33 |
+| Kochergina 1998 | 19 | 19/33 |
 | Zalizniak 2004 | 33 | 33/33 |
 | Gasūns 2014 | 0 | 0/33 |
 | Talmud 2026 | 1 | 1/33 |

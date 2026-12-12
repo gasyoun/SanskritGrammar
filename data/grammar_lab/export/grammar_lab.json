@@ -105,6 +105,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ablaut-grades",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -600,6 +612,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXXVII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXXVIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -849,6 +885,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXXV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:causative-grade",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -976,6 +1024,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:future-sya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1101,6 +1161,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:infinitive-tum",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1665,6 +1737,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXIV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:passive-ya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1803,6 +1887,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:perfect-strong-weak",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2078,6 +2174,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-aya-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2202,6 +2310,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-na-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2327,6 +2447,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-nasal-infix",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2455,6 +2587,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-nu-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2592,6 +2736,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-reduplicating",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2717,6 +2873,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-root-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2845,6 +3013,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-a",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2969,6 +3149,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-vs-athematic",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-vs-athematic",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -3093,6 +3297,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-ya-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -4272,6 +4488,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:samprasarana",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -4439,6 +4667,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:set-anit-vet",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [

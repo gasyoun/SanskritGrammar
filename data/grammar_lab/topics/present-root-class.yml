@@ -73,6 +73,16 @@ sources:
   confidence: 0.97
   evidence_count: null
   date: 13-08-2026
+- anchor_type: kochergina-lesson
+  anchor_id: kochergina-lesson:XVI
+  anchor_key_slp1: ''
+  target_locus: subject:grammar-lab:present-root-class
+  link_type: thematic
+  source_dataset: SanskritGrammar/KocherginaUchebnik_1998
+  match_method: curated
+  confidence: 0.97
+  evidence_count: null
+  date: 12-12-2026
 dictionary_evidence:
 - kind: dictionary
   dict: mw

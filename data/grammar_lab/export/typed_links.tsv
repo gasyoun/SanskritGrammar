@@ -1,4 +1,5 @@
 anchor_type	anchor_id	anchor_key_slp1	target_locus	link_type	source_dataset	match_method	confidence	evidence_count	date
+kochergina-lesson	kochergina-lesson:XIII		subject:grammar-lab:ablaut-grades	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:ablaut-grades	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:235-243		subject:grammar-lab:ablaut-grades	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:table-1		subject:grammar-lab:ablaut-grades	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
@@ -22,6 +23,8 @@ zalizniak-1975	zalizniak-1975:table-1		subject:grammar-lab:alternation-series	th
 zalizniak-1975	zalizniak-1975:table-2		subject:grammar-lab:alternation-series	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:60		subject:grammar-lab:alternation-series	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:three-grade		subject:grammar-lab:alternation-series	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XXXVII		subject:grammar-lab:aorist-systems	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
+kochergina-lesson	kochergina-lesson:XXXVIII		subject:grammar-lab:aorist-systems	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:aorist-systems	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:824-827		subject:grammar-lab:aorist-systems	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:878-897		subject:grammar-lab:aorist-systems	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
@@ -34,16 +37,19 @@ whitney-sec	whitney-sec:98-100		subject:grammar-lab:attested-vs-predicted	themat
 zalizniak-1975	zalizniak-1975:inventory-scope		subject:grammar-lab:attested-vs-predicted	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:109		subject:grammar-lab:attested-vs-predicted	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:morphonology		subject:grammar-lab:attested-vs-predicted	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XXXV		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:causative-grade	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:1041-1052		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:167		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XVIII		subject:grammar-lab:future-sya	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:528	BU	subject:grammar-lab:future-sya	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:931-940		subject:grammar-lab:future-sya	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:future-sya	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:157		subject:grammar-lab:future-sya	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:set-anit		subject:grammar-lab:future-sya	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XXIII		subject:grammar-lab:infinitive-tum	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:infinitive-tum	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:968		subject:grammar-lab:infinitive-tum	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:infinitive-tum	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
@@ -69,11 +75,13 @@ whitney-sec	whitney-sec:235-243		subject:grammar-lab:open-vs-closed-roots	themat
 zalizniak-1975	zalizniak-1975:series-a2		subject:grammar-lab:open-vs-closed-roots	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:61		subject:grammar-lab:open-vs-closed-roots	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:open-closed		subject:grammar-lab:open-vs-closed-roots	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XXIV		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:passive-ya	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:768-774		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:160		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XXI		subject:grammar-lab:perfect-strong-weak	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:perfect-strong-weak	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:781-823		subject:grammar-lab:perfect-strong-weak	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:perfect-strong-weak	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
@@ -85,6 +93,7 @@ whitney-sec	whitney-sec:952-956		subject:grammar-lab:ppp-ta-na	thematic	Sanskrit
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:ppp-ta-na	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:162		subject:grammar-lab:ppp-ta-na	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:set-anit		subject:grammar-lab:ppp-ta-na	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XV		subject:grammar-lab:present-aya-class	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:present-aya-class	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:1041-1052		subject:grammar-lab:present-aya-class	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:775		subject:grammar-lab:present-aya-class	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
@@ -92,42 +101,51 @@ zalizniak-1975	zalizniak-1975:quasi-roots		subject:grammar-lab:present-aya-class
 zalizniak-1978-sec	zalizniak-1978-sec:119		subject:grammar-lab:present-aya-class	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:167		subject:grammar-lab:present-aya-class	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-aya-class	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XVI		subject:grammar-lab:present-na-class	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:120	krI	subject:grammar-lab:present-na-class	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:717-732		subject:grammar-lab:present-na-class	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-na-class	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:136		subject:grammar-lab:present-na-class	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-na-class	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XVI		subject:grammar-lab:present-nasal-infix	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:242	Cid	subject:grammar-lab:present-nasal-infix	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:683-696		subject:grammar-lab:present-nasal-infix	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-nasal-infix	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:134		subject:grammar-lab:present-nasal-infix	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-nasal-infix	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XVI		subject:grammar-lab:present-nu-class	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:815	Sru	subject:grammar-lab:present-nu-class	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:697-716		subject:grammar-lab:present-nu-class	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-nu-class	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:135		subject:grammar-lab:present-nu-class	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-nu-class	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XVI		subject:grammar-lab:present-reduplicating	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:919	hu	subject:grammar-lab:present-reduplicating	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:642-682		subject:grammar-lab:present-reduplicating	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-reduplicating	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:113		subject:grammar-lab:present-reduplicating	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:130		subject:grammar-lab:present-reduplicating	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-reduplicating	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XVI		subject:grammar-lab:present-root-class	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:22	as	subject:grammar-lab:present-root-class	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:611-641		subject:grammar-lab:present-root-class	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-root-class	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:127		subject:grammar-lab:present-root-class	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-root-class	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XV		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:528	BU	subject:grammar-lab:present-thematic-a	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:733-758		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:117		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XV		subject:grammar-lab:present-thematic-vs-athematic	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
+kochergina-lesson	kochergina-lesson:XVI		subject:grammar-lab:present-thematic-vs-athematic	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:528	BU	subject:grammar-lab:present-thematic-vs-athematic	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:599-606		subject:grammar-lab:present-thematic-vs-athematic	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-thematic-vs-athematic	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:114		subject:grammar-lab:present-thematic-vs-athematic	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-thematic-vs-athematic	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XV		subject:grammar-lab:present-ya-class	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:546	man	subject:grammar-lab:present-ya-class	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:759-767		subject:grammar-lab:present-ya-class	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:present-ya-class	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
@@ -178,12 +196,14 @@ whitney-sec	whitney-sec:251		subject:grammar-lab:root-variants	thematic	Sanskrit
 zalizniak-1975	zalizniak-1975:root-variants		subject:grammar-lab:root-variants	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:111		subject:grammar-lab:root-variants	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:morphonology		subject:grammar-lab:root-variants	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XXV		subject:grammar-lab:samprasarana	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:699	vac	subject:grammar-lab:samprasarana	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:252		subject:grammar-lab:samprasarana	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:samprasarana		subject:grammar-lab:samprasarana	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:50		subject:grammar-lab:samprasarana	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-1978-sec	zalizniak-1978-sec:52		subject:grammar-lab:samprasarana	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:three-grade		subject:grammar-lab:samprasarana	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
+kochergina-lesson	kochergina-lesson:XXIII		subject:grammar-lab:set-anit-vet	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:528	BU	subject:grammar-lab:set-anit-vet	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:254		subject:grammar-lab:set-anit-vet	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:934-935		subject:grammar-lab:set-anit-vet	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
