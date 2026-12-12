@@ -1,0 +1,4 @@
+- **Grammar Lab: дренаж Кнауэра по аудированным разборам `PARSE_AUDIT` (12-12-2026, SubQ Savant 1.4 Free `subq-savant-1.4-free`).**
+  5 якорей `knauer-fraza:` в существующие темы, каждый обоснован уже проверенной строкой аудита разборов, а не догадкой: Nr.1 (KN-7 rakṣanti, тематический I класс → present-thematic-a), Nr.2 (KN-33 atāḍayam, каузатив → causative-grade), Nr.6 (KN-85/91/94/98, причастия на -ta → ppp-ta-na), Nr.15 (KN-190/192, перфект reme/upacakrame → perfect-strong-weak), Nr.16 (KN-6, блок пассивных форм badhyante/stūyante/dīyate/pīyate/kriyante → passive-ya).
+  **Результат:** покрытие Кнауэра 1/33 → 6/33 (включая ранее заякоренный абсолютив Nr.19); распределение тем: 4 кн. × 13 · 5 кн. × 1 · 6 кн. × 11 · 7 кн. × 6 · 8 кн. × 1 · 9 кн. × 1; bundle 33 published / 240 типизированных рёбер.
+  `build_grammar_lab.py --check` — `check ok`; `grammar_lab_source_coverage.py --check` — fresh; `pytest tests/test_grammar_lab.py` 13/13.
