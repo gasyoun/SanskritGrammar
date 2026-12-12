@@ -41,6 +41,22 @@ _Created: 01-10-2026 · Last updated: 06-12-2026_
   (положительный, отрицательный, опровергающий); отделяет измеренные величины от
   неизмеренной точности переводов. Проверка — [check_comparison_method.py](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/check_comparison_method.py).
 
+
+## Русско-первый слой (H8816)
+
+- [`reports/RU_CONCORDANCE_XVIII.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XVIII.md) +
+  [`..._XVIII_EVIDENCE.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XVIII_EVIDENCE.md) и
+  [`reports/RU_CONCORDANCE_XXX.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XXX.md) +
+  [`..._XXX_EVIDENCE.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XXX_EVIDENCE.md) —
+  тот же курированный материал в читательском порядке: читательская часть (русские свидетели первыми,
+  честные пробелы) и доказательная (нерусский аппарат: Уитни, Apte, Speyer, Sangram, Pāṇini, DCS;
+  оба направления упражнений; покрытие, цена, остатки).
+- [`RU_CONCORDANCE_METHODOLOGY_2026.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/RU_CONCORDANCE_METHODOLOGY_2026.md) —
+  оценка метода: чем русско-первый порядок НЕ является (не иерархия доказательности, не датасет,
+  не публикация), где упирается (конвенции локуса, не курирование) и три варианта следующей партии с ценой.
+- Генератор: [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py)
+  (`--check` — побайтовая сверка отчётов и машинной сводки `reports/ru_concordance_coverage.json` с данными; данные свидетелей и рендер — `scripts/ru_concordance_data.py`, `scripts/ru_concordance_render.py`).
+
 ## Указатели на существующие регистры (D3 — индекс, не дубль)
 
 Посев и обратные ссылки: [claims.yml](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/claims.yml)
