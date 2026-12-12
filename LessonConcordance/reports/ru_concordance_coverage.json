@@ -27,9 +27,9 @@
       "wired": 12
     },
     "XXX": {
-      "broken": 0,
+      "broken": 3,
       "corpus_layer_rows": 0,
-      "ext_loci": 10,
+      "ext_loci": 13,
       "external": 11,
       "lemmas": 10,
       "matches": {
@@ -42,7 +42,7 @@
           "fuzzy": 1
         }
       },
-      "ru_loci": 13,
+      "ru_loci": 19,
       "sentences": 38,
       "topics": 5,
       "wired": 12
@@ -53,7 +53,7 @@
     "XVIII",
     "XXX"
   ],
-  "tsv_rows_total": 895,
+  "tsv_rows_total": 904,
   "unwired_ru": [
     "frish",
     "lihushina",

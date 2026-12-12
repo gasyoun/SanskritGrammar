@@ -1,0 +1,10 @@
+{
+  "prompt_tokens": 304,
+  "completion_tokens": 495,
+  "total_tokens": 799,
+  "prompt_tokens_details": {
+    "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 304
+}

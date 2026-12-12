@@ -8,6 +8,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Свидетель | Локусы урока |
 |---|---|
+| Apte 1885 (синтаксис) | `apte:155`, `apte:172`, `apte:180` |
 | Sangram | `sangram-article:gerundive`, `sangram-article:infinitive` |
 | Уитни 1889 | `whitney-sec:1213`, `whitney-sec:227`, `whitney-sec:627`, `whitney-sec:961-966`, `whitney-sec:963`, `whitney-sec:964-965`, `whitney-sec:968`, `whitney-sec:972` |
 
@@ -44,9 +45,13 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `knauer-fraza:Nr.19` | XXIX, XXX | ✅ |
 | `kochergina-lesson:XXIII` | XXIX, XXX | ✅ |
 | `kochergina-lesson:XXV` | XIX, XX, XXVII, XXVIII, XXX | ✅ |
+| `zalizniak-1975:pos-2` | XXX | ✅ |
+| `zalizniak-1975:set-anit` | XXX | ✅ |
 | `zalizniak-1978-sec:129` | XL, XXX, XXXVIII | ✅ |
 | `zalizniak-1978-sec:164` | XXX | ✅ |
 | `zalizniak-1978-sec:173` | XXX | ✅ |
+| `zalizniak-2004:gerundivy` | XXX | ✅ |
+| `zalizniak-2004:infinitiv` | XXX | ✅ |
 | `knauer-fraza:Nr.11` | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | — |
 | `kochergina-lesson:X` | II, III, VI, IX, XI, XIII … (+1) | — |
 | `kochergina-lesson:XIII` | II, IV, V, VI, IX, XII … (+1) | — |
@@ -69,11 +74,11 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Величина | Значение |
 |---|---|
-| Строк-локусов урока | 23 |
+| Строк-локусов урока | 32 |
 | Из них `WIRED` (якорь резолвится в файле репо) | 12 |
 | Из них `EXTERNAL` (страница вне репо) | 11 |
-| Из них `BROKEN` (якорь не резолвится) | 0 |
-| Русских локусов | 13 |
+| Из них `BROKEN` (якорь не резолвится) | 3 |
+| Русских локусов | 19 |
 | Тем | 5 |
 | Лемм в лемма-слое | 10 |
 | Деванагарских строк урока | 38 |
@@ -92,7 +97,9 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 ## 6. Остатки урока
 
-- — разрывов якорей не найдено.
+- `apte:172` — якорь не найден в ApteSyntax_1885/Apte-unicode.mdx
+- `apte:155` — якорь не найден в ApteSyntax_1885/Apte-unicode.mdx
+- `apte:180` — якорь не найден в ApteSyntax_1885/Apte-unicode.mdx
 
 ---
 
