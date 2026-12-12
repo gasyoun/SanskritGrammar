@@ -2,6 +2,9 @@
 # Code, docs and reports stay under the 5000-token limit.
 data/**
 sangram/data/**
+# Sangram atlas public bundle + features_unmatched.json — written whole by
+# scripts/atlas_build_bundle.py; derived data, never hand-edited.
+sangram/atlas/data/**
 review/*.html
 GasunsDhatu_2014/**/*.jsonl
 corpus/**/*.jsonl

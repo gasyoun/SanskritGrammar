@@ -74,6 +74,46 @@ sources:
   confidence: 0.97
   evidence_count: null
   date: 13-08-2026
+- anchor_type: kochergina-lesson
+  anchor_id: kochergina-lesson:XXXV
+  anchor_key_slp1: ''
+  target_locus: subject:grammar-lab:causative-grade
+  link_type: thematic
+  source_dataset: SanskritGrammar/KocherginaUchebnik_1998
+  match_method: curated
+  confidence: 0.97
+  evidence_count: null
+  date: 12-12-2026
+- anchor_type: apte
+  anchor_id: apte:42-44
+  anchor_key_slp1: ''
+  target_locus: subject:grammar-lab:causative-grade
+  link_type: thematic
+  source_dataset: SanskritGrammar/ApteSyntax_1885
+  match_method: curated
+  confidence: 0.97
+  evidence_count: null
+  date: 12-12-2026
+- anchor_type: buhler-topic
+  anchor_id: buhler-topic:XVIII.causative
+  anchor_key_slp1: ''
+  target_locus: subject:grammar-lab:causative-grade
+  link_type: thematic
+  source_dataset: SanskritGrammar/BuhlerLeitfaden_1923
+  match_method: curated
+  confidence: 0.97
+  evidence_count: null
+  date: 12-12-2026
+- anchor_type: knauer-fraza
+  anchor_id: knauer-fraza:Nr.2
+  anchor_key_slp1: ''
+  target_locus: subject:grammar-lab:causative-grade
+  link_type: thematic
+  source_dataset: SanskritGrammar/KnauerFrazy_1908
+  match_method: curated
+  confidence: 0.97
+  evidence_count: null
+  date: 12-12-2026
 dictionary_evidence:
 - kind: dictionary
   dict: mw

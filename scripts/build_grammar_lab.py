@@ -40,7 +40,7 @@ LINKS_NAME = "typed_links.tsv"
 MANIFEST_NAME = "manifest.json"
 VECTORS_NAME = "topic_vectors.json"
 SCHEMA_VERSION = "1.0.0"
-BUNDLE_VERSION = "1.0.0"
+BUNDLE_VERSION = "1.1.0"
 GENERATOR = "scripts/build_grammar_lab.py"
 DATE = "13-08-2026"
 

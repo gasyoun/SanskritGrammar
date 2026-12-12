@@ -234,3 +234,51 @@ def test_uncategorised_row_message_carries_h6164_marker():
 
     with pytest.raises(SystemExit, match=abb.UNCATEGORISED_ROW_MARKER):
         abb.join_features([{"id": "E99", "section": "s", "title": "some future row"}])
+
+
+# ---------------------------------------------------------------------------
+# --check freshness gate: volatile provenance is normalised out, real payload
+# drift is reported by id.
+
+
+def _bundle(**over):
+    b = {
+        "provenance": {"generated": "2026-08-29", "generated_by": "x",
+                       "sources": [{"name": "s", "commit": "abc"}]},
+        "nodes": [{"id": "repo:a", "label_ru": "A"}],
+        "edges": [{"id": "e:1", "source": "repo:a", "target": "repo:b",
+                   "as_of": "2026-08-29"}],
+        "views": [{"id": "v"}],
+    }
+    b.update(over)
+    return b
+
+
+def test_comparable_bundle_strips_volatile_provenance():
+    a = _bundle()
+    b = _bundle()
+    b["provenance"]["generated"] = "2026-12-12"
+    b["provenance"]["generated_by"] = "y"
+    b["provenance"]["sources"][0]["commit"] = "def"
+    b["edges"][0]["as_of"] = "2026-12-12"
+    assert abb.comparable_bundle(a) == abb.comparable_bundle(b)
+
+
+def test_comparable_bundle_keeps_payload_drift():
+    a = _bundle()
+    b = _bundle(nodes=[{"id": "repo:a", "label_ru": "A2"}])
+    assert abb.comparable_bundle(a) != abb.comparable_bundle(b)
+
+
+def test_diff_bundle_names_added_removed_changed_ids():
+    old = _bundle()
+    new = _bundle(
+        nodes=[{"id": "repo:a", "label_ru": "A2"}, {"id": "repo:c"}],
+        edges=[],
+    )
+    lines = "\n".join(abb.diff_bundle(abb.comparable_bundle(old),
+                                     abb.comparable_bundle(new)))
+    assert "nodes: +1 -0 ~1" in lines
+    assert "+ repo:c" in lines
+    assert "~ repo:a" in lines
+    assert "edges: +0 -1 ~0" in lines

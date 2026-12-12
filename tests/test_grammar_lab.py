@@ -60,6 +60,27 @@ def test_five_representative_topics_present():
     assert required <= ids
 
 
+def test_absolutive_crosswalk_carries_textbook_anchors():
+    """The SG-TOPIC pilot: one neutral topic linked to every digitized grammar's
+    own locus, textbook anchors included (not only Whitney/Zalizniak)."""
+    bundle = json.loads((EXPORT / "grammar_lab.json").read_text(encoding="utf-8"))
+    topic = next(t for t in bundle["topics"]
+                 if t["id"] == "subject:grammar-lab:absolutive")
+    anchors = {e["anchor_id"] for e in topic["sources"]}
+    assert {
+        "whitney-sec:989-995",
+        "zalizniak-1978-sec:165",
+        "zalizniak-1975:morphological-positions",
+        "zalizniak-2004:verb-overview",
+        "buhler-topic:XXIX.absolutivum-tvaa",
+        "kochergina-lesson:XXIII",
+        "knauer-fraza:Nr.19",
+        "apte:158-162",
+        "talmud:talmud-2-1-6",
+        "whitney-root:106",
+    } <= anchors
+
+
 def test_needs_review_omitted_from_bundle():
     bundle = json.loads((EXPORT / "grammar_lab.json").read_text(encoding="utf-8"))
     ids = {t["id"] for t in bundle["topics"]}
@@ -127,3 +148,16 @@ def test_no_sandhi_published_locus():
             assert "sandhi" not in edge["anchor_id"].lower()
             assert "sandhi" not in (edge.get("source_dataset") or "").lower() or True
             assert not edge["anchor_id"].endswith(":sandhi")
+
+
+def test_source_coverage_report_is_fresh():
+    """The committed census report must match the committed bundle."""
+    import subprocess
+    import sys
+
+    result = subprocess.run(
+        [sys.executable, str(REPO / "scripts" / "grammar_lab_source_coverage.py"),
+         "--check"],
+        cwd=REPO, capture_output=True, encoding="utf-8",
+    )
+    assert result.returncode == 0, result.stdout + result.stderr

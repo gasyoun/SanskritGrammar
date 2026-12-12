@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "bundle_version": "1.0.0",
+  "bundle_version": "1.1.0",
   "topics": [
     {
       "id": "subject:grammar-lab:ablaut-grades",
@@ -105,6 +105,42 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ablaut-grades",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:II.guna-ladder",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ablaut-grades",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ablaut-grades",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -138,6 +174,209 @@
         "curator": "Grok 4.6 (grok-4.6) H2492",
         "source_snapshot": "WhitneyRoots@b453ce0e739c761aa0e32a1df6200d9875b148a5 roots.csv",
         "notes": "Shared phenomenon, different models. Do not equate Whitney increment with 1975 position."
+      }
+    },
+    {
+      "id": "subject:grammar-lab:absolutive",
+      "schema_version": "1.0.0",
+      "status": "published",
+      "title_ru": "Деепричастие (абсолютив)",
+      "cluster": "tense-stem",
+      "aliases": {
+        "ru": [
+          "деепричастие",
+          "абсолютив"
+        ],
+        "deva": [
+          "क्त्वा",
+          "ल्यप्",
+          "दृष्ट्वा"
+        ],
+        "iast": [
+          "absolutive",
+          "gerund",
+          "ktvā",
+          "lyap",
+          "dṛṣṭvā"
+        ],
+        "slp1": [
+          "ktvA",
+          "lyap",
+          "dfzwvA"
+        ]
+      },
+      "summary_ru": "Уитни §989–995: деепричастие (абсолютив) — застывшая падежная форма отглагольного имени; в позднем языке два суффикса: -tvā у простого глагола и -ya у префиксального. Очерк §165: корень в слабой ступени, -tvā обычно выводится из причастия на -ta-, после преверба -ya/-tya; §219 — синтаксис оборота. 2004 даёт сводку форм, 1975 относит абсолютивы к морфологическим позициям; Бюлер урок XXIX, Кочергина занятие XXIII, Кнауэр Nr. 19, Апте §158–162, Талмуд 2.1.6 (ABS).",
+      "alignment_note": "Crosswalk pilot for one neutral topic against every digitized grammar's own locus. Speyer 1886 is not digitized in this repo; GasunsDhatu 2014 has no absolutive treatment.",
+      "prerequisites": [
+        "subject:grammar-lab:ppp-ta-na",
+        "subject:grammar-lab:set-anit-vet"
+      ],
+      "difficulty": "intermediate",
+      "sources": [
+        {
+          "anchor_type": "whitney-sec",
+          "anchor_id": "whitney-sec:989-995",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/WhitneyGrammar_1889",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "zalizniak-1975",
+          "anchor_id": "zalizniak-1975:morphological-positions",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/ZalizniakMorphology_1975",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "zalizniak-1978-sec",
+          "anchor_id": "zalizniak-1978-sec:165",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/ZalizniakOcherk_1978",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "zalizniak-2004",
+          "anchor_id": "zalizniak-2004:verb-overview",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/ZalizniakKonspekt_2004",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXIX.absolutivum-tvaa",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXIX.absolutivum-ya",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.19",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "apte",
+          "anchor_id": "apte:158-162",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/ApteSyntax_1885",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "whitney-root",
+          "anchor_id": "whitney-root:106",
+          "anchor_key_slp1": "kf",
+          "target_locus": "subject:grammar-lab:absolutive",
+          "link_type": "thematic",
+          "source_dataset": "WhitneyRoots/crosswalk/roots.csv",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        }
+      ],
+      "dictionary_evidence": [
+        {
+          "kind": "dictionary",
+          "dict": "mw",
+          "entry_id": "mw:54148",
+          "root_slp1": "kf",
+          "whitney_no": 106,
+          "gloss": "make",
+          "homonym": "1"
+        }
+      ],
+      "corpus_evidence": [
+        {
+          "kind": "corpus",
+          "status": "attested",
+          "corpus_snapshot": "WhitneyRoots/crosswalk/roots.csv@b453ce0e dcs_freq",
+          "query": "whitney_no=106 root_slp1=kf",
+          "dcs_freq": 40799,
+          "dcs_rank": 1,
+          "attested_forms": "kṛtvā:6008",
+          "limitation": "DCS token counts from the pinned WhitneyRoots roots.csv fold (revision b453ce0e); the pin carries only top forms, so kṛtvā:6008 is the one absolutive visible and a lower bound. Absence is snapshot-limited, not linguistic impossibility. Homonymous roster rows may share a folded frequency."
+        }
+      ],
+      "exercise_ids": [
+        "ex:grammar-lab:absolutive"
+      ],
+      "provenance": {
+        "curated_date": "12-12-2026",
+        "curator": "SubQ Savant 1.4 Free (subq-savant-1.4-free)",
+        "source_snapshot": "WhitneyRoots@b453ce0e739c761aa0e32a1df6200d9875b148a5 roots.csv",
+        "notes": "Loci read from the digitized texts in this repo. talmud:talmud-2-1-6 uses the file slug (the Talmud has no native § numbering); Speyer and GasunsDhatu are absent for the reasons in alignment_note."
       }
     },
     {
@@ -248,6 +487,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:alternation-series",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -397,6 +648,66 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXXVII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXXVIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "apte",
+          "anchor_id": "apte:206",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/ApteSyntax_1885",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLV.aorist-root-first",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -646,6 +957,54 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXXV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:causative-grade",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "apte",
+          "anchor_id": "apte:42-44",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:causative-grade",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/ApteSyntax_1885",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XVIII.causative",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:causative-grade",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.2",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:causative-grade",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -773,6 +1132,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:future-sya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLIV.future-simple-sya",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:future-sya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -898,6 +1281,54 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:infinitive-tum",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "apte",
+          "anchor_id": "apte:172-175",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:infinitive-tum",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/ApteSyntax_1885",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXX.infinitive-tum",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:infinitive-tum",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:infinitive-tum",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1075,6 +1506,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:morphological-positions",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1462,6 +1905,42 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXIV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:passive-ya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:X.passive",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:passive-ya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.16",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:passive-ya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1600,6 +2079,42 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:perfect-strong-weak",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLIII.perfect-strong-weak-guna",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:perfect-strong-weak",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.15",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:perfect-strong-weak",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1726,6 +2241,54 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "apte",
+          "anchor_id": "apte:115",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ppp-ta-na",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/ApteSyntax_1885",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXVII.ppp-ta-na",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ppp-ta-na",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ppp-ta-na",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ppp-ta-na",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1875,6 +2438,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-aya-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:VII.present-class-x",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-aya-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1999,6 +2586,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-na-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXXVII.class-ix-nin-insertion",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-na-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2124,6 +2735,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-nasal-infix",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLII.class-vii-nasal-infix",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-nasal-infix",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2252,6 +2887,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-nu-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXXV.class-v-nonu",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-nu-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2389,6 +3048,42 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-reduplicating",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLI.class-iii-reduplication-rules",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-reduplicating",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-reduplicating",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2514,6 +3209,42 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-root-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXXVII.class-ii-suffixless-guna",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-root-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:glava5-dhatupatha-panini",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-root-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2642,6 +3373,54 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-a",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:I.present-class-i",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-a",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.1",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-a",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-a",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2766,6 +3545,42 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-vs-athematic",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XVI",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-vs-athematic",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXXV.athematic-strong-weak",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-vs-athematic",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2890,6 +3705,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-ya-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:V.present-class-iv",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-ya-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -3026,6 +3865,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:gasuns-dhatu-phd-text2",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:quasi-roots",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -3150,6 +4001,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:glava7-ukazatel-zaliznyaka",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:root-designation",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:glava4-kross-uok-omonimiya",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:root-designation",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -3286,6 +4161,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:glava4-kross-uok-omonimiya",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:root-homonymy",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -3934,6 +4821,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:gasuns-dhatu-phd-text2",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:root-variants",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:glava4-kross-uok-omonimiya",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:root-variants",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -4069,6 +4980,30 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXV",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:samprasarana",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:gasuns-dhatu-phd-text2",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:samprasarana",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -4236,6 +5171,66 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "kochergina-lesson",
+          "anchor_id": "kochergina-lesson:XXIII",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:set-anit-vet",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXX.infinitive-i-insertion",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:set-anit-vet",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:set-anit-vet",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:glava7-ukazatel-zaliznyaka",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:set-anit-vet",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "dhatu",
+          "anchor_id": "dhatu:gasuns-dhatu-phd-text2",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:set-anit-vet",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/GasunsDhatu_2014",
+          "match_method": "curated",
+          "confidence": 0.9,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -4295,6 +5290,33 @@
       "source_ids": [
         "whitney-sec:235-243",
         "zalizniak-1975:three-grade-alternation"
+      ]
+    },
+    {
+      "id": "ex:grammar-lab:absolutive",
+      "schema_version": "1.0.0",
+      "topic_id": "subject:grammar-lab:absolutive",
+      "risk_class": "deterministic",
+      "status": "published",
+      "prompt_ru": "Деепричастие (абсолютив) от √dṛś «видеть» без преверба:",
+      "choices": [
+        "dṛṣṭvā",
+        "dṛśitvā",
+        "darśitvā",
+        "dṛṣṭya"
+      ],
+      "answer": "dṛṣṭvā",
+      "answer_normalized": "dṛṣṭvā",
+      "distractors": [
+        "dṛśitvā",
+        "darśitvā",
+        "dṛṣṭya"
+      ],
+      "approval_record": null,
+      "source_ids": [
+        "whitney-sec:989-995",
+        "zalizniak-1978-sec:165",
+        "buhler-topic:XXIX.absolutivum-tvaa"
       ]
     },
     {
