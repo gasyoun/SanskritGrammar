@@ -6,9 +6,9 @@
       "kochergina"
     ],
     "n_sentences": 3213,
-    "n_seeded_candidate_pairs": 32216,
+    "n_seeded_candidate_pairs": 48430,
     "baseline_cluster_count": 124,
-    "baseline_raw_match_count": 235
+    "baseline_raw_match_count": 319
   },
   "seed_ngram": 4,
   "min_shared_seeds": 1,
@@ -41,78 +41,98 @@
   },
   "new_candidates_by_chunk_size": {
     "8": {
-      "n_new_candidates": 168,
+      "n_new_candidates": 222,
       "examples": [
-        {
-          "a": "buhler-1923.II.25",
-          "b": "kochergina-1998.XIX.460",
-          "script": "deva",
-          "whole": 0.4255,
-          "w8": 1.0,
-          "w12": 0.75,
-          "w16": 0.5625,
-          "w20": 0.5
-        },
         {
           "a": "buhler-1923.II.25",
           "b": "kochergina-1998.XXIV.586",
           "script": "deva",
-          "whole": 0.5306,
+          "whole": 0.4528,
           "w8": 1.0,
-          "w12": 0.75,
+          "w12": 0.8333,
           "w16": 0.6875,
-          "w20": 0.55
+          "w20": 0.6
         },
         {
           "a": "buhler-1923.II.25",
           "b": "kochergina-1998.XXVII.676",
           "script": "deva",
-          "whole": 0.5,
+          "whole": 0.4898,
           "w8": 1.0,
           "w12": 0.8333,
+          "w16": 0.6875,
+          "w20": 0.6
+        },
+        {
+          "a": "buhler-1923.II.27",
+          "b": "kochergina-1998.XVI.360",
+          "script": "deva",
+          "whole": 0.3492,
+          "w8": 1.0,
+          "w12": 0.6667,
           "w16": 0.625,
-          "w20": 0.55
+          "w20": 0.45
+        },
+        {
+          "a": "buhler-1923.II.27",
+          "b": "kochergina-1998.XXIV.591",
+          "script": "deva",
+          "whole": 0.303,
+          "w8": 1.0,
+          "w12": 0.6667,
+          "w16": 0.5625,
+          "w20": 0.45
         },
         {
           "a": "buhler-1923.II.27",
           "b": "kochergina-1998.XXIX.719",
           "script": "deva",
-          "whole": 0.4407,
-          "w8": 1.0,
-          "w12": 0.6667,
-          "w16": 0.5625,
-          "w20": 0.55
-        },
-        {
-          "a": "buhler-1923.III.33",
-          "b": "knauer-1908.4.83",
-          "script": "deva",
-          "whole": 0.44,
+          "whole": 0.4848,
           "w8": 1.0,
           "w12": 0.75,
-          "w16": 0.5625,
-          "w20": 0.5
+          "w16": 0.625,
+          "w20": 0.55
         }
       ]
     },
     "12": {
-      "n_new_candidates": 35,
+      "n_new_candidates": 45,
       "examples": [
         {
-          "a": "buhler-1923.IX.224",
-          "b": "knauer-1908.1.3",
+          "a": "buhler-1923.IV.51",
+          "b": "kochergina-1998.XIII.266",
           "script": "deva",
-          "whole": 0.5789,
-          "w8": 0.75,
+          "whole": 0.7059,
+          "w8": 1.0,
           "w12": 1.0,
-          "w16": 0.875,
-          "w20": 0.8
+          "w16": 0.8125,
+          "w20": 0.7
+        },
+        {
+          "a": "buhler-1923.IV.73",
+          "b": "knauer-1908.2.22",
+          "script": "deva",
+          "whole": 0.7692,
+          "w8": 1.0,
+          "w12": 1.0,
+          "w16": 0.9677,
+          "w20": 0.8571
+        },
+        {
+          "a": "buhler-1923.VI.115",
+          "b": "knauer-1908.10.207",
+          "script": "deva",
+          "whole": 0.7059,
+          "w8": 1.0,
+          "w12": 1.0,
+          "w16": 0.8125,
+          "w20": 0.7
         },
         {
           "a": "buhler-1923.VI.120",
           "b": "knauer-1908.10.211",
           "script": "deva",
-          "whole": 0.7907,
+          "whole": 0.8095,
           "w8": 1.0,
           "w12": 1.0,
           "w16": 1.0,
@@ -122,80 +142,60 @@
           "a": "buhler-1923.VIII.176",
           "b": "knauer-1908.17.369",
           "script": "deva",
-          "whole": 0.7556,
+          "whole": 0.7843,
           "w8": 1.0,
           "w12": 1.0,
-          "w16": 0.8125,
-          "w20": 0.7
-        },
-        {
-          "a": "buhler-1923.X.254",
-          "b": "knauer-1908.16.350",
-          "script": "deva",
-          "whole": 0.7742,
-          "w8": 1.0,
-          "w12": 1.0,
-          "w16": 0.8571,
-          "w20": 0.7742
-        },
-        {
-          "a": "buhler-1923.XII.288",
-          "b": "kochergina-1998.XXIV.582",
-          "script": "deva",
-          "whole": 0.5818,
-          "w8": 1.0,
-          "w12": 1.0,
-          "w16": 0.8125,
-          "w20": 0.65
+          "w16": 1.0,
+          "w20": 0.8
         }
       ]
     },
     "16": {
-      "n_new_candidates": 6,
+      "n_new_candidates": 14,
       "examples": [
         {
           "a": "buhler-1923.VI.120",
           "b": "knauer-1908.10.211",
           "script": "deva",
-          "whole": 0.7907,
+          "whole": 0.8095,
           "w8": 1.0,
           "w12": 1.0,
           "w16": 1.0,
           "w20": 0.9189
+        },
+        {
+          "a": "buhler-1923.VIII.176",
+          "b": "knauer-1908.17.369",
+          "script": "deva",
+          "whole": 0.7843,
+          "w8": 1.0,
+          "w12": 1.0,
+          "w16": 1.0,
+          "w20": 0.8
+        },
+        {
+          "a": "buhler-1923.XII.288",
+          "b": "kochergina-1998.XXIV.582",
+          "script": "deva",
+          "whole": 0.623,
+          "w8": 1.0,
+          "w12": 1.0,
+          "w16": 1.0,
+          "w20": 0.85
         },
         {
           "a": "buhler-1923.XXII.496",
           "b": "knauer-1908.6.120",
           "script": "deva",
-          "whole": 0.7727,
+          "whole": 0.7826,
           "w8": 1.0,
           "w12": 1.0,
           "w16": 1.0,
-          "w20": 0.9189
+          "w20": 0.9474
         },
         {
           "a": "buhler-1923.XXIV.525",
           "b": "knauer-1908.7.144",
-          "script": "deva",
-          "whole": 0.8052,
-          "w8": 1.0,
-          "w12": 1.0,
-          "w16": 1.0,
-          "w20": 1.0
-        },
-        {
-          "a": "buhler-1923.XXV.541",
-          "b": "kochergina-1998.XXVIII.695",
-          "script": "deva",
-          "whole": 0.76,
-          "w8": 1.0,
-          "w12": 1.0,
-          "w16": 1.0,
-          "w20": 0.9744
-        },
-        {
-          "a": "knauer-1908.15.333",
-          "b": "kochergina-1998.XXII.531",
           "script": "deva",
           "whole": 0.8148,
           "w8": 1.0,
@@ -206,23 +206,23 @@
       ]
     },
     "20": {
-      "n_new_candidates": 7,
+      "n_new_candidates": 6,
       "examples": [
         {
           "a": "buhler-1923.XXIV.525",
           "b": "knauer-1908.7.144",
           "script": "deva",
-          "whole": 0.8052,
+          "whole": 0.8148,
           "w8": 1.0,
           "w12": 1.0,
           "w16": 1.0,
           "w20": 1.0
         },
         {
-          "a": "knauer-1908.15.333",
-          "b": "kochergina-1998.XXII.531",
+          "a": "buhler-1923.XXV.541",
+          "b": "kochergina-1998.XXVIII.695",
           "script": "deva",
-          "whole": 0.8148,
+          "whole": 0.7692,
           "w8": 1.0,
           "w12": 1.0,
           "w16": 1.0,
@@ -239,20 +239,20 @@
           "w20": 1.0
         },
         {
-          "a": "buhler-1923.XXV.541",
-          "b": "kochergina-1998.XXVIII.695",
+          "a": "buhler-1923.XXII.496",
+          "b": "knauer-1908.6.120",
           "script": "deva",
-          "whole": 0.76,
+          "whole": 0.7826,
           "w8": 1.0,
           "w12": 1.0,
           "w16": 1.0,
-          "w20": 0.9744
+          "w20": 0.9474
         },
         {
           "a": "buhler-1923.VI.120",
           "b": "knauer-1908.10.211",
           "script": "deva",
-          "whole": 0.7907,
+          "whole": 0.8095,
           "w8": 1.0,
           "w12": 1.0,
           "w16": 1.0,

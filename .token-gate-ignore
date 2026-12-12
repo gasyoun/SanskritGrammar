@@ -28,3 +28,10 @@ rugram/**
 # topics.yml + the typed-link TSV. Pure derived data: one entry per (page, lesson, spot),
 # ~38k tokens. It cannot be split by hand — the next generator run rewrites it whole.
 src/lesson-backlinks.json
+
+# scripts/data/ concordance pipeline output (extract_sentences.py -> build_catalog.py
+# -> render_catalog_mdx.py): generated data, rewritten whole by the scripts, never
+# hand-edited. The Z63 cross-script run grew matches.json past the grandfather
+# growth limit and catalog.csv past the budget.
+scripts/data/matches.json
+scripts/data/catalog.csv
