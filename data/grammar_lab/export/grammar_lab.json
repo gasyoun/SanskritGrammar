@@ -129,6 +129,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ablaut-grades",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -475,6 +487,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:alternation-series",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -668,6 +692,18 @@
           "target_locus": "subject:grammar-lab:aorist-systems",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -1281,6 +1317,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:infinitive-tum",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1458,6 +1506,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "13-08-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:morphological-positions",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2213,6 +2273,18 @@
           "target_locus": "subject:grammar-lab:ppp-ta-na",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ppp-ta-na",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -3000,6 +3072,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-reduplicating",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -3309,6 +3393,18 @@
           "target_locus": "subject:grammar-lab:present-thematic-a",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-a",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -4999,6 +5095,18 @@
           "target_locus": "subject:grammar-lab:set-anit-vet",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "talmud",
+          "anchor_id": "talmud:talmud-2-1-6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:set-anit-vet",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/TolchelnikovTalmud_2026",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,

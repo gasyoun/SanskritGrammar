@@ -1,0 +1,4 @@
+- **Grammar Lab: дренаж Талмуда по разделам морфологии `Talmud-2.1.6` (12-12-2026, SubQ Savant 1.4 Free `subq-savant-1.4-free`).**
+  9 якорей `talmud:talmud-2-1-6` в существующие темы по разделам трактата: чередование и ряд чередования (ablaut-grades, alternation-series), морфологическая позиция (morphological-positions), соединительная i/ī (set-anit-vet), редупликация (present-reduplicating), причастия (ppp-ta-na), герундивы/инфинитивы (infinitive-tum), правила AORr (aorist-systems) и PRSr (present-thematic-a). Хвост якоря — файловый слаг источника: у Талмуда нет собственной §-нумерации, как и в пилоте абсолютива.
+  **Результат:** покрытие Талмуда 1/33 → 10/33; распределение тем: 4 кн. × 11 · 5 кн. × 3 · 6 кн. × 8 · 7 кн. × 5 · 8 кн. × 5 · 9 кн. × 1; bundle 33 published / 249 типизированных рёбер.
+  `build_grammar_lab.py --check` — `check ok`; `grammar_lab_source_coverage.py --check` — fresh; `pytest tests/test_grammar_lab.py` 13/13.

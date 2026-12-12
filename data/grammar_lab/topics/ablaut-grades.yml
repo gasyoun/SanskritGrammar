@@ -109,6 +109,16 @@ sources:
   confidence: 0.97
   evidence_count: null
   date: 12-12-2026
+- anchor_type: talmud
+  anchor_id: talmud:talmud-2-1-6
+  anchor_key_slp1: ''
+  target_locus: subject:grammar-lab:ablaut-grades
+  link_type: thematic
+  source_dataset: SanskritGrammar/TolchelnikovTalmud_2026
+  match_method: curated
+  confidence: 0.97
+  evidence_count: null
+  date: 12-12-2026
 dictionary_evidence:
 - kind: dictionary
   dict: mw
