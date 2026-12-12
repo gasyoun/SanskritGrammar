@@ -120,6 +120,9 @@
 [taptum](#dict-tap)
 [источник](https://github.com/gasyoun/SanskritGrammar/blob/0121a731d52ab8f68a065e550a1a8239e21275b3/BuhlerLeitfaden_1923/Buhler_Unicode.mdx#L4327) (инфинитив цели)
 <a id="dict-tap"></a>
+**tap**. Для taptum ср. [K24400](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L24400) и [F2696](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L2696). В сочетании tīvraṃ tapas taptuṃ существительное tapas [K24411](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L24411) отсылает к tapa [K24401](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L24401), где 2.4 означает «аскетизм». Отсюда перевод цели «чтобы предаться суровой аскезе». Это перевод сочетания, отдельный номер значения глагола остаётся открытым. [↑](#word-tap)
+**Словарные кандидаты**
+
 [frish:p2696](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L2696) /तप्/ /तपति/ /तपते/ /तप्त/	/tap/ /tapati/ /tapate/ /tapta/	/tap/ /tapati/ /tapate/ /tapta/ [назад](#word-tap)
 - frish · записей 1
 [kochergina:e24400](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L24400) तप् /tap/ (U. pr. /tapati/ /tapte/ — I, /tapya-ti/ /tapyate/ — IV- fut. /tapsyati/ /tapsya [назад](#word-tap)
@@ -132,6 +135,9 @@
 [draṣṭum](#dict-dfS)
 [источник](https://github.com/gasyoun/SanskritGrammar/blob/0121a731d52ab8f68a065e550a1a8239e21275b3/BuhlerLeitfaden_1923/Buhler_Unicode.mdx#L4327) (инфинитив цели)
 <a id="dict-dfS"></a>
+**dṛś**. Инфинитив draṣṭum прямо указан в статье दर्श् [K5598](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L5598), к которой ведёт दृश् I [K6792](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L6792). Ср. глагол у Фриша [F2950](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L2950). Именные формы [K6793](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L6793) [F3173](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L3173) исключает инфинитив. В nāṭakaṃ draṣṭum цель ясна — «чтобы посмотреть пьесу» (значение 1). [↑](#word-dfS)
+**Словарные кандидаты**
+
 [frish:p3173](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L3173) /दृश्/	/dṛś/	/dRz/	/дриш/	dṛś; видящий; f. зрение, взор [назад](#word-dfS)
 - frish · записей 1
 [kochergina:e6792](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L6792) दृश् I /dṛś/ см. दर्श् [назад](#word-dfS)

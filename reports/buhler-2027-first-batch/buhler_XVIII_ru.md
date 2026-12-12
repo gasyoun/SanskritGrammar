@@ -84,6 +84,9 @@
 [kārayati](#dict-kf)
 [источник](https://github.com/gasyoun/SanskritGrammar/blob/0121a731d52ab8f68a065e550a1a8239e21275b3/BuhlerLeitfaden_1923/Buhler_Unicode.mdx#L2322) (каузатив)
 <a id="dict-kf"></a>
+**kṛ**. Фриш [F1815](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L1815) даёт karoti. Это указывает на कृ [K10498](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L10498) → कर् I [K9917](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L9917) «делать», а не на kirati «сыпать» [K10499](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L10499) [K9918](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L9918) или kṛṇoti «повреждать» [K10500](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L10500) [K9919](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L9919). Для kārayati возможен перевод «велит сделать». Без дополнения выбор значения предварителен. [↑](#word-kf)
+**Словарные кандидаты**
+
 [frish:p1815](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L1815) /कृ/ /करोति/	/kṛ/ /karoti/	/kR/ /karoti/	/кри/ /кароти/	√kṛ karoti v. I kar ; [назад](#word-kf)
 - frish · записей 1
 [kochergina:e10498](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L10498) कृ /kṛ/ см. कर् I [назад](#word-kf)
@@ -98,6 +101,9 @@
 [śrāvayati](#dict-Sru)
 [источник](https://github.com/gasyoun/SanskritGrammar/blob/0121a731d52ab8f68a065e550a1a8239e21275b3/BuhlerLeitfaden_1923/Buhler_Unicode.mdx#L2322) (каузатив)
 <a id="dict-Sru"></a>
+**śru**. Основа сравнения — «слышать» [K22927](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L22927) [F6963](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L6963). Каузатив śrāvayati значит «даёт услышать». Без дополнения нельзя уверенно выбрать более узкий перевод «возвещает». [↑](#word-Sru)
+**Словарные кандидаты**
+
 [frish:p6963](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/frish.jsonl#L6963) /श्रु/ /शृणुते/ /श्रुत/	/śru/ /śṛṇute/ /śruta/	/zru/ /zRNute/ /zruta/	/шру/ /шринуте/ /шру [назад](#word-Sru)
 - frish · записей 1
 [kochergina:e22927](https://github.com/gasyoun/SamudraManthanam/blob/f9073a84e2daf4134797507ce0fa026c2b4d24c7/web/corpus_builder/jsonl/kochergina.jsonl#L22927) श्रु /śru/ (U. pr. /śṛṇoti/ śṛṇute/ — V- fut. /śṛoṣyati/ /śroṣyate/- pf. /śuśrāva/ /śuśruv [назад](#word-Sru)

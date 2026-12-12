@@ -113,6 +113,10 @@ def render_words(words, L):
             note = ' (инфинитив цели)'
         L.append(src + note if note else src)
         L.append(f'<a id="dict-{key}"></a>')
+        para = json.loads(Path('reports/buhler-2027-first-batch/ru_decisions.json').read_text(encoding='utf8'))['decisions'][key]
+        para = re.sub(r'\[([KF])(\d+)\]', lambda m: f"[{m.group(0)[1:-1]}]({dict_source_link('kochergina' if m.group(1)=='K' else 'frish', int(m.group(2))-1)})", para)
+        L.append(f"{para} [↑](#word-{key})")
+        L.append("**Словарные кандидаты**\n")
         for name in ('frish', 'kochergina', 'kossovich'):
             path = os.path.join('../SamudraManthanam/web/corpus_builder/jsonl', name + '.jsonl')
             seen = set()
