@@ -5,8 +5,9 @@ and emit scripts/data/catalog.json + scripts/data/catalog.csv.
 
 Devanagari matches are the primary signal (all three books share Devanagari
 unambiguously); IAST matches are included only when both sides have >=4 words,
-since single-word/paradigm-table noise dominates below that (see H311).
-"""
+since single-word/paradigm-table noise dominates below that (see H311). The
+same noise floor applies to cross-script pairs (Devanagari vs IAST, matched
+through IAST normalization), tagged `script: "cross"` in matches.json."""
 import csv
 import json
 import os
@@ -43,17 +44,30 @@ class UnionFind:
             self.parent[ra] = rb
 
 
+def in_catalog_scope(match):
+    """The catalog carries the three chronology books (Bühler/Knauer/Kochergina).
+
+    extract_sentences.py pools five books, so cross-script matching can pair
+    apte/whitney sentences too; those pairs are outside this catalog's contract
+    (a 5-book redesign is a separate follow-up) and are skipped here instead of
+    crashing on a missing BOOK_YEAR key.
+    """
+    return match["a"]["book"] in BOOK_YEAR and match["b"]["book"] in BOOK_YEAR
+
+
 def cluster_matches(matches):
     """Union-find clustering of pairwise matches into catalog rows (pure).
 
-    IAST matches are kept only when both sides have >=4 words (H311 noise floor).
-    Devanagari is the primary signal. Returns rows sorted by (earliest_year, text)
-    with catalog_id C0001… assigned.
+    IAST and cross-script matches are kept only when both sides have >=4 words
+    (H311 noise floor). Devanagari is the primary signal. Returns rows sorted by
+    (earliest_year, text) with catalog_id C0001… assigned.
     """
     uf = UnionFind()
     nodes = {}  # id -> sentence dict
     for m in matches:
-        if m["script"] == "iast":
+        if not in_catalog_scope(m):
+            continue
+        if m["script"] in ("iast", "cross"):
             if len(m["a"]["text"].split()) < 4 or len(m["b"]["text"].split()) < 4:
                 continue
         a, b = m["a"], m["b"]

@@ -6,9 +6,10 @@
 First-pass tool for the Buhler/Knauer/Kochergina exercise-sentence
 concordance (H311), extended to Apte + Whitney (roadmap Q4.3). Each
 extracted sentence keeps a `script` tag ("deva"/"iast") recording which
-script it was originally set in. Matching is done within each script pool
-separately (deva-vs-deva, iast-vs-iast) — cross-script (Devanagari vs IAST)
-matching would need a transliteration step and is a follow-up (see handoff).
+script it was originally set in. Matching normalizes BOTH pools to IAST
+(Devanagari is transliterated before comparison), so the same sentence can
+match across scripts (Bühler set in Devanagari vs Knauer in Latin) as well
+as within one; a cross-script pair is tagged `script: "cross"` in matches.json.
 
 Apte 1885 is lesson-structured like Buhler/Knauer/Kochergina and is
 extracted the same way. Whitney 1889 is a reference grammar, not a graded
@@ -31,6 +32,8 @@ import os
 import re
 import sys
 from difflib import SequenceMatcher
+
+from indic_transliteration import sanscript
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -81,11 +84,13 @@ DEVA_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 
 # IAST diacritics — a run of Latin text must contain at least one of these to
 # count as Sanskrit (filters out plain English/German glosses, "Nr.", "УРОК",
-# footnote Latin abbreviations, etc.)
-IAST_DIACRITIC = re.compile(r"[āīūṛṝḷḹṃḥśṣñṅṭḍṇṅçġ]", re.IGNORECASE)
+# footnote Latin abbreviations, etc.). ṁ (U+1E41, anunāsika) is part of the
+# inventory: it was missing, so runs were cut at every ṁ ("bhavatāṁ" ended as
+# "bhavatā", "…vagantuṁ çakyate" as "…vagantu").
+IAST_DIACRITIC = re.compile(r"[āīūṛṝḷḹṁṃḥśṣñṅṭḍṇṅçġ]", re.IGNORECASE)
 # A run of extended-Latin characters (letters, IAST diacritics, apostrophe/
 # hyphen for sandhi elision, digits for verse numbers).
-LATIN_RUN = re.compile(r"[A-Za-zĀ-ſāīūṛṝḷḹṃḥśṣñṅṭḍṇçġ][A-Za-zĀ-ſāīūṛṝḷḹṃḥśṣñṅṭḍṇçġ'’\-\.\s]*[A-Za-zĀ-ſāīūṛṝḷḹṃḥśṣñṅṭḍṇçġ]")
+LATIN_RUN = re.compile(r"[A-Za-zĀ-ſāīūṛṝḷḹṁṃḥśṣñṅṭḍṇçġ][A-Za-zĀ-ſāīūṛṝḷḹṁṃḥśṣñṅṭḍṇçġ'’\-\.\s]*[A-Za-zĀ-ſāīūṛṝḷḹṁṃḥśṣñṅṭḍṇçġ]")
 IAST_ITEM_SPLIT = re.compile(r"\s*---\s*|\s*—\s*|\n+")
 IAST_ITEM_MARKER = re.compile(r"^\d+[\\)\.]\s*|^[IVXL]+[\\)\.]\s*")
 # Leading grammar-note abbreviations ("impf. отъ ...", "opt. med. ...") — not
@@ -247,12 +252,19 @@ def extract():
     print(f"wrote {out_path}", file=sys.stderr)
 
 
+def to_iast(text, script):
+    """Transliterate Devanagari to IAST for comparison; IAST passes through."""
+    if script == "deva":
+        return sanscript.transliterate(text, sanscript.DEVANAGARI, sanscript.IAST)
+    return text
+
+
 def normalize_for_match(text, script):
     text = re.sub(r"[‌‍]", "", text)  # ZWJ/ZWNJ noise from Word
-    if script == "iast":
-        text = text.lower()
-        text = text.replace("’", "'")
-        text = re.sub(r"['\-\.]", "", text)
+    text = to_iast(text, script)
+    text = text.lower()
+    text = text.replace("’", "'")
+    text = re.sub(r"['\-\.\|]", "", text)
     text = re.sub(r"\s+", "", text)
     return text
 
@@ -260,35 +272,32 @@ def normalize_for_match(text, script):
 def match(threshold=0.82):
     with open(os.path.join(DATA_DIR, "sentences.json"), encoding="utf-8") as f:
         sentences = json.load(f)
-    by_key = {}  # (book, script) -> [sentence, ...]
+    # Normalize once per sentence (both scripts to IAST) and group by book.
+    by_book = {}
     for s in sentences:
-        by_key.setdefault((s["book"], s["script"]), []).append(s)
+        n = normalize_for_match(s["text"], s["script"])
+        if len(n) < 6:
+            continue
+        by_book.setdefault(s["book"], []).append((s, n))
 
     book_ids = list(BOOKS.keys())
     book_pairs = [(book_ids[i], book_ids[j]) for i in range(len(book_ids)) for j in range(i + 1, len(book_ids))]
 
     results = []
     for a, b in book_pairs:
-        for script in ("deva", "iast"):
-            for sa in by_key.get((a, script), []):
-                na = normalize_for_match(sa["text"], script)
-                if len(na) < 6:
+        for sa, na in by_book.get(a, []):
+            for sb, nb in by_book.get(b, []):
+                if abs(len(na) - len(nb)) > max(len(na), len(nb)) * 0.4:
                     continue
-                for sb in by_key.get((b, script), []):
-                    nb = normalize_for_match(sb["text"], script)
-                    if len(nb) < 6:
-                        continue
-                    if abs(len(na) - len(nb)) > max(len(na), len(nb)) * 0.4:
-                        continue
-                    ratio = SequenceMatcher(None, na, nb).ratio()
-                    if ratio >= threshold:
-                        results.append({
-                            "score": round(ratio, 3),
-                            "exact": na == nb,
-                            "script": script,
-                            "a": sa,
-                            "b": sb,
-                        })
+                ratio = SequenceMatcher(None, na, nb).ratio()
+                if ratio >= threshold:
+                    results.append({
+                        "score": round(ratio, 3),
+                        "exact": na == nb,
+                        "script": sa["script"] if sa["script"] == sb["script"] else "cross",
+                        "a": sa,
+                        "b": sb,
+                    })
     results.sort(key=lambda r: -r["score"])
     out_path = os.path.join(DATA_DIR, "matches.json")
     with open(out_path, "w", encoding="utf-8") as f:
