@@ -117,6 +117,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:II.guna-ladder",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ablaut-grades",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -648,6 +660,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLV.aorist-root-first",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:aorist-systems",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -921,6 +945,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XVIII.causative",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:causative-grade",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1056,6 +1092,18 @@
           "target_locus": "subject:grammar-lab:future-sya",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLIV.future-simple-sya",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:future-sya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -1205,6 +1253,18 @@
           "target_locus": "subject:grammar-lab:infinitive-tum",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/ApteSyntax_1885",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXX.infinitive-tum",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:infinitive-tum",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -1785,6 +1845,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:X.passive",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:passive-ya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1935,6 +2007,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLIII.perfect-strong-weak-guna",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:perfect-strong-weak",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2069,6 +2153,18 @@
           "target_locus": "subject:grammar-lab:ppp-ta-na",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/ApteSyntax_1885",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXVII.ppp-ta-na",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ppp-ta-na",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -2234,6 +2330,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:VII.present-class-x",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-aya-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2366,6 +2474,18 @@
           "target_locus": "subject:grammar-lab:present-na-class",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXXVII.class-ix-nin-insertion",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-na-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -2507,6 +2627,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLII.class-vii-nasal-infix",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-nasal-infix",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2643,6 +2775,18 @@
           "target_locus": "subject:grammar-lab:present-nu-class",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXXV.class-v-nonu",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-nu-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -2796,6 +2940,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XLI.class-iii-reduplication-rules",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-reduplicating",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2929,6 +3085,18 @@
           "target_locus": "subject:grammar-lab:present-root-class",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXXVII.class-ii-suffixless-guna",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-root-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -3069,6 +3237,18 @@
           "target_locus": "subject:grammar-lab:present-thematic-a",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:I.present-class-i",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-a",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -3221,6 +3401,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXXV.athematic-strong-weak",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-vs-athematic",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -3353,6 +3545,18 @@
           "target_locus": "subject:grammar-lab:present-ya-class",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:V.present-class-iv",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-ya-class",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -4723,6 +4927,18 @@
           "target_locus": "subject:grammar-lab:set-anit-vet",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/KocherginaUchebnik_1998",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "buhler-topic",
+          "anchor_id": "buhler-topic:XXX.infinitive-i-insertion",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:set-anit-vet",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,

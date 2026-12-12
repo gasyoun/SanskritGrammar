@@ -82,6 +82,16 @@ sources:
   confidence: 0.97
   evidence_count: null
   date: 12-12-2026
+- anchor_type: buhler-topic
+  anchor_id: buhler-topic:V.present-class-iv
+  anchor_key_slp1: ''
+  target_locus: subject:grammar-lab:present-ya-class
+  link_type: thematic
+  source_dataset: SanskritGrammar/BuhlerLeitfaden_1923
+  match_method: curated
+  confidence: 0.97
+  evidence_count: null
+  date: 12-12-2026
 dictionary_evidence:
 - kind: dictionary
   dict: mw
