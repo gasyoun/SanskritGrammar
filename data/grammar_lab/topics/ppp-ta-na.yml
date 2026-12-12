@@ -95,6 +95,16 @@ sources:
   confidence: 0.97
   evidence_count: null
   date: 12-12-2026
+- anchor_type: knauer-fraza
+  anchor_id: knauer-fraza:Nr.6
+  anchor_key_slp1: ''
+  target_locus: subject:grammar-lab:ppp-ta-na
+  link_type: thematic
+  source_dataset: SanskritGrammar/KnauerFrazy_1908
+  match_method: curated
+  confidence: 0.97
+  evidence_count: null
+  date: 12-12-2026
 dictionary_evidence:
 - kind: dictionary
   dict: mw

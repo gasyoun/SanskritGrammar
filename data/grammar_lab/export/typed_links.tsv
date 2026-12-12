@@ -42,6 +42,7 @@ zalizniak-1978-sec	zalizniak-1978-sec:109		subject:grammar-lab:attested-vs-predi
 zalizniak-2004	zalizniak-2004:morphonology		subject:grammar-lab:attested-vs-predicted	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
 apte	apte:42-44		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/ApteSyntax_1885	curated	0.97		12-12-2026
 buhler-topic	buhler-topic:XVIII.causative		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/BuhlerLeitfaden_1923	curated	0.97		12-12-2026
+knauer-fraza	knauer-fraza:Nr.2		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/KnauerFrazy_1908	curated	0.97		12-12-2026
 kochergina-lesson	kochergina-lesson:XXXV		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:causative-grade	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:1041-1052		subject:grammar-lab:causative-grade	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
@@ -84,6 +85,7 @@ zalizniak-1975	zalizniak-1975:series-a2		subject:grammar-lab:open-vs-closed-root
 zalizniak-1978-sec	zalizniak-1978-sec:61		subject:grammar-lab:open-vs-closed-roots	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:open-closed		subject:grammar-lab:open-vs-closed-roots	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
 buhler-topic	buhler-topic:X.passive		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/BuhlerLeitfaden_1923	curated	0.97		12-12-2026
+knauer-fraza	knauer-fraza:Nr.16		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/KnauerFrazy_1908	curated	0.97		12-12-2026
 kochergina-lesson	kochergina-lesson:XXIV		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:passive-ya	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:768-774		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
@@ -91,6 +93,7 @@ zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:passi
 zalizniak-1978-sec	zalizniak-1978-sec:160		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:passive-ya	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
 buhler-topic	buhler-topic:XLIII.perfect-strong-weak-guna		subject:grammar-lab:perfect-strong-weak	thematic	SanskritGrammar/BuhlerLeitfaden_1923	curated	0.97		12-12-2026
+knauer-fraza	knauer-fraza:Nr.15		subject:grammar-lab:perfect-strong-weak	thematic	SanskritGrammar/KnauerFrazy_1908	curated	0.97		12-12-2026
 kochergina-lesson	kochergina-lesson:XXI		subject:grammar-lab:perfect-strong-weak	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:perfect-strong-weak	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:781-823		subject:grammar-lab:perfect-strong-weak	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
@@ -100,6 +103,7 @@ zalizniak-1978-sec	zalizniak-1978-sec:152		subject:grammar-lab:perfect-strong-we
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:perfect-strong-weak	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
 apte	apte:115		subject:grammar-lab:ppp-ta-na	thematic	SanskritGrammar/ApteSyntax_1885	curated	0.97		12-12-2026
 buhler-topic	buhler-topic:XXVII.ppp-ta-na		subject:grammar-lab:ppp-ta-na	thematic	SanskritGrammar/BuhlerLeitfaden_1923	curated	0.97		12-12-2026
+knauer-fraza	knauer-fraza:Nr.6		subject:grammar-lab:ppp-ta-na	thematic	SanskritGrammar/KnauerFrazy_1908	curated	0.97		12-12-2026
 whitney-root	whitney-root:106	kf	subject:grammar-lab:ppp-ta-na	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:952-956		subject:grammar-lab:ppp-ta-na	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026
 zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:ppp-ta-na	thematic	SanskritGrammar/ZalizniakMorphology_1975	curated	0.97		13-08-2026
@@ -151,6 +155,7 @@ zalizniak-1975	zalizniak-1975:morphological-positions		subject:grammar-lab:prese
 zalizniak-1978-sec	zalizniak-1978-sec:127		subject:grammar-lab:present-root-class	thematic	SanskritGrammar/ZalizniakOcherk_1978	curated	0.97		13-08-2026
 zalizniak-2004	zalizniak-2004:verb-overview		subject:grammar-lab:present-root-class	thematic	SanskritGrammar/ZalizniakKonspekt_2004	curated	0.97		13-08-2026
 buhler-topic	buhler-topic:I.present-class-i		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/BuhlerLeitfaden_1923	curated	0.97		12-12-2026
+knauer-fraza	knauer-fraza:Nr.1		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/KnauerFrazy_1908	curated	0.97		12-12-2026
 kochergina-lesson	kochergina-lesson:XV		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/KocherginaUchebnik_1998	curated	0.97		12-12-2026
 whitney-root	whitney-root:528	BU	subject:grammar-lab:present-thematic-a	thematic	WhitneyRoots/crosswalk/roots.csv	curated	0.97		13-08-2026
 whitney-sec	whitney-sec:733-758		subject:grammar-lab:present-thematic-a	thematic	SanskritGrammar/WhitneyGrammar_1889	curated	0.97		13-08-2026

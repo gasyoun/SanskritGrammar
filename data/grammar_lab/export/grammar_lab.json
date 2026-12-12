@@ -957,6 +957,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.2",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:causative-grade",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -1857,6 +1869,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.16",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:passive-ya",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2019,6 +2043,18 @@
           "confidence": 0.97,
           "evidence_count": null,
           "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.15",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:perfect-strong-weak",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
         }
       ],
       "dictionary_evidence": [
@@ -2165,6 +2201,18 @@
           "target_locus": "subject:grammar-lab:ppp-ta-na",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.6",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:ppp-ta-na",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
@@ -3249,6 +3297,18 @@
           "target_locus": "subject:grammar-lab:present-thematic-a",
           "link_type": "thematic",
           "source_dataset": "SanskritGrammar/BuhlerLeitfaden_1923",
+          "match_method": "curated",
+          "confidence": 0.97,
+          "evidence_count": null,
+          "date": "12-12-2026"
+        },
+        {
+          "anchor_type": "knauer-fraza",
+          "anchor_id": "knauer-fraza:Nr.1",
+          "anchor_key_slp1": "",
+          "target_locus": "subject:grammar-lab:present-thematic-a",
+          "link_type": "thematic",
+          "source_dataset": "SanskritGrammar/KnauerFrazy_1908",
           "match_method": "curated",
           "confidence": 0.97,
           "evidence_count": null,
