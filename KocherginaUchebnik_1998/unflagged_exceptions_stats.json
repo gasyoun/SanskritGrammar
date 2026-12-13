@@ -1,0 +1,240 @@
+{
+ "_source": "DCS sqlite snapshot (gasyoun/dcs-conllu (OliverHellwig/sanskrit) @ 04e0778d3dc9, Oliver Hellwig, CC BY)",
+ "_dcs_dir": "C:\\Users\\COMPUTER\\AppData\\Local\\Temp\\opencode\\h7826\\dcs_full.sqlite",
+ "_source_imported": "2026-06-06T16:22:57+00:00",
+ "_source_kind": "sqlite-dcs",
+ "_note": "token counts = running-text surface (IAST); distinct = type-table forms (codes: 10-13 aorist, 15 perfect, 14 precative)",
+ "tokens": {
+  "_corpus_tokens_total": 4233747,
+  "HK174_kurvantī": {
+   "gacchantī (I cls, strong — control)": 37,
+   "kurvatī (weak-grade fem, Whitney §449i)": 30,
+   "kurvantī (fem of athematic P. part.)": 44,
+   "bruvatī (control)": 15
+  },
+  "Z9440_precative_stems": {
+   "pāyās- (pā 'защищать')": 1,
+   "deyās- (dā)": 1
+  },
+  "Z10400_frequentative": {
+   "dandahya- (dah)": 4,
+   "cañcurya- (car)": 2
+  },
+  "Z9345_adhijigāṃsa": {
+   "adhijigāṃsa- (adhī)": 12
+  },
+  "Z9351_Z9390_desiderative": {
+   "śuśrūṣa- (śru)": 345,
+   "jijñāsa- (jñā)": 195,
+   "didṛkṣa- (darś)": 140,
+   "mumūrṣa- (mar)": 90,
+   "susmūrṣa- (smar)": 2
+  },
+  "Z9065_causative_paya": {
+   "pāyáya- (pā 'пить')": 342,
+   "arpáya- (ar — control)": 86,
+   "gāpáya- (gai — control)": 6,
+   "hvāyáya- (hvā)": 2
+  },
+  "HK131_jāyate": {
+   "jany- finite (jan passive)": 117,
+   "jāyat- (jan, '2nd passive stem')": 2322
+  },
+  "Z9659_aorist_II_tokens": {
+   "avocat (vac, aorist II — raw token)": 83,
+   "akhyat (khyā, aorist II — raw token)": 16,
+   "apaptat (pat, aorist II — raw token)": 1
+  },
+  "Z10009_adiṣ_asthiṣ_tokens": {
+   "adāt (dā, aorist I P. — control)": 51,
+   "asthāt (sthā, aorist I P. — control)": 52,
+   "asthiṣ- (sthā, aorist IV Ā.)": 5,
+   "adiṣ- (dā, aorist IV Ā.)": 2
+  },
+  "HK16_controls": {
+   "sakhā (m. nom.sg classical — control)": 350,
+   "rathin- (m. 'возница' — control)": 344
+  },
+  "HK35_controls": {
+   "makṣikā/makṣī (dvandva member)": 80,
+   "yūkā (dvandva member)": 24
+  },
+  "Z5829_passive_div_sas": {
+   "śiṣy- (śās)": 916,
+   "dīvy- pass./denom. (div)": 78
+  },
+  "Z2626_jeya": {
+   "jeya- (gerundive of ji, e unchanged)": 8
+  },
+  "Z4952_jaghana": {
+   "jaghāna-/jaghn- perfect of han": 465
+  },
+  "HK35_triple_dvandva": {},
+  "HK16_masc_ii_uu": {
+   "senānī (m. nom.sg)": 69,
+   "sudhī (m. nom.sg)": 155,
+   "sakhī (m. nom.sg)": 350,
+   "rathī (m. nom.sg)": 138,
+   "ahī (m. nom.sg)": 158,
+   "prāçū/prāśū (m.)": 7
+  },
+  "HK14_masc_aa": {
+   "pathā/paṅthāḥ (nom.sg of panthās)": 340,
+   "gopā (m., Whitney §355a)": 89,
+   "mahā (m., Whitney §355a)": 121
+  },
+  "HK31_two_consonant_final": {
+   "bhavan (bhavant- reduced, control)": 216,
+   "suhārd (§150b exception)": 5,
+   "ūrk (f., final -rk)": 7
+  },
+  "HK234_maha_prior": {
+   "tokens starting mahā- (prior member)": 27979,
+   "standalone mahā (independent word)": 121
+  },
+  "HK108_future_no_guṇa": {
+   "likhiṣy- (likh, no guṇa)": 29,
+   "jīviṣy- (jīv, no guṇa)": 24,
+   "lekhiṣy- (guṇa control)": 1
+  },
+  "HK4a_bhaviṣya": {
+   "bhaviṣy- (bhū, iṣya against unified -sya)": 3388
+  },
+  "HK105_a_roots_present": {
+   "yāti (yā, 3sg)": 1058,
+   "vānti (vā, 3pl)": 26,
+   "yānti (yā, 3pl)": 606,
+   "vāti (vā, 3sg)": 72
+  },
+  "HK112_kinship_vrddhi": {
+   "svasṛ (guṇa)": 19,
+   "naptā (guṇa, 'most' kinship)": 51,
+   "nāptā (vṛddhi variant)": 2
+  }
+ },
+ "distinct_forms": {
+  "HK174_kurvantī": {
+   "15.csv distinct kurvantī*": {
+    "n": 11,
+    "examples": [
+     "kurvantī",
+     "kurvantīṃ",
+     "kurvantīṣu",
+     "nyakkurvantīṃ",
+     "vikurvantī"
+    ]
+   },
+   "15.csv distinct kurvatī*": {
+    "n": 42,
+    "examples": [
+     "anukurvatī",
+     "guṇīkurvatīm",
+     "huṃkurvatī",
+     "kurvatī",
+     "kurvatīm",
+     "kurvatīnāṃ",
+     "kurvatīr",
+     "kurvatīṃ"
+    ]
+   }
+  },
+  "Z10009_adiṣ_asthiṣ": {
+   "15.csv adiṣ* aorist codes": {
+    "n": null,
+    "skipped": "skipped: sqlite snapshot exposes Past for aorist+perfect and carries no tense codes"
+   },
+   "15.csv asthiṣ* aorist codes": {
+    "n": null,
+    "skipped": "skipped: sqlite snapshot exposes Past for aorist+perfect and carries no tense codes"
+   }
+  },
+  "Z9659_aorist_II_stems": {
+   "akhy- aorist (khyā)": {
+    "n": null,
+    "skipped": "skipped: sqlite snapshot exposes Past for aorist+perfect and carries no tense codes"
+   },
+   "apapt- aorist (pat)": {
+    "n": null,
+    "skipped": "skipped: sqlite snapshot exposes Past for aorist+perfect and carries no tense codes"
+   },
+   "avoc- aorist (vac)": {
+    "n": null,
+    "skipped": "skipped: sqlite snapshot exposes Past for aorist+perfect and carries no tense codes"
+   },
+   "asth- aorist (as)": {
+    "n": null,
+    "skipped": "skipped: sqlite snapshot exposes Past for aorist+perfect and carries no tense codes"
+   }
+  },
+  "Z4952_jaghana": {
+   "jaghān/jaghn- perfect": {
+    "n": null,
+    "skipped": "skipped: sqlite snapshot exposes Past for aorist+perfect and carries no tense codes"
+   }
+  },
+  "Z5829_passive_div_sas": {
+   "dīvy- finite (div)": {
+    "n": 84,
+    "examples": [
+     "dīvya",
+     "dīvyadhvam",
+     "dīvyamānam",
+     "dīvyamānaḥ",
+     "dīvyamānān",
+     "dīvyamānāḥ",
+     "dīvyan",
+     "dīvyantaḥ"
+    ]
+   },
+   "śiṣy- finite (śās)": {
+    "n": 1154,
+    "examples": [
+     "śiṣya",
+     "śiṣyair",
+     "śiṣyaiḥ",
+     "śiṣyakaiḥ",
+     "śiṣyakaḥ",
+     "śiṣyakāḥ",
+     "śiṣyam",
+     "śiṣyamāṇau"
+    ]
+   }
+  },
+  "Z9440_precative_stems": {
+   "precative-coded pīyās/pāyās/deyās/stheyās": {
+    "n": 0,
+    "examples": []
+   }
+  },
+  "Z9065_causative_paya": {
+   "15.csv pāyay* (caus. of pā)": {
+    "n": 424,
+    "examples": [
+     "abhyupāyayau",
+     "anupāyayet",
+     "apāyayad",
+     "apāyayam",
+     "apāyayat",
+     "apāyayata",
+     "apāyayoḥ",
+     "niṣpāyayanti"
+    ]
+   },
+   "15.csv hvāyay* (caus. of hvā)": {
+    "n": 2,
+    "examples": [
+     "āhvāyayet"
+    ]
+   }
+  }
+ },
+ "vowel_rare": {
+  "ḷ": 1,
+  "ḹ": 0
+ },
+ "timws": {
+  "precative": 577,
+  "frequentative_note": "inside Present codes",
+  "aorist_total": null
+ }
+}

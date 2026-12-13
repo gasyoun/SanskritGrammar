@@ -62,6 +62,13 @@ jobs:
         run: npm run test:site
       - name: TypeScript seam
         run: npm run typecheck
+      # NEVER path-filter this step, and never make it `continue-on-error`.
+      # It is the only gate that renders a page: `test:site` and `typecheck` both
+      # pass on a generated page whose links point at files that are not routes
+      # (929dc55 shipped six of them), and `onBrokenLinks: 'throw'` only fires
+      # during a build. A `paths-ignore` on the trigger would quietly drop
+      # docs-only changes — the ones that render — from the only check that can
+      # see them. tests/test_ci_site_build_gate.py pins this.
       - name: Build site for this commit
         run: npm run build
 

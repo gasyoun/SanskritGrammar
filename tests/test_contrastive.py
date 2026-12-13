@@ -50,6 +50,19 @@ def edit_loci(data, edit):
     edit_tsv(data, 'loci.tsv', edit)
 
 
+def edit_places(data, edit):
+    edit_tsv(data, 'places.tsv', edit)
+
+
+def edit_place_locator(data, match, locator):
+    """Change a place locator only: place_id is derived, so the validator also reports the ID mismatch.
+    The locator-specific warning is what these tests check."""
+    def edit(rows):
+        row = next(r for r in rows if match(r))
+        row['locator'] = locator
+    edit_places(data, edit)
+
+
 def test_contrastive_data_valid():
     result = run_validator()
     assert result.returncode == 0, result.stdout + result.stderr
@@ -114,14 +127,14 @@ def test_contrastive_data_rejects_missing_optional_panini_source(tmp_path):
     assert 'Panini source file not found' in result.stdout
 
 
-def test_contrastive_data_rejects_duplicate_locus_ids(tmp_path):
+def test_contrastive_data_rejects_duplicate_binding_ids(tmp_path):
     data = copy_contrastive_data(tmp_path)
     edit_loci(data, lambda rows: rows.append(dict(rows[0])))
 
     result = run_validator(data=data)
 
     assert result.returncode == 1
-    assert 'duplicate locus_id' in result.stdout
+    assert 'duplicate binding_id' in result.stdout
 
 
 def test_contrastive_data_rejects_unknown_category(tmp_path):
@@ -170,7 +183,7 @@ def test_contrastive_data_rejects_malformed_panini_reference(tmp_path):
         row = next(r for r in rows if r['book'] == 'panini')
         row['ref'] = 'panini:not-a-sutra-id'
 
-    edit_loci(data, break_panini_ref)
+    edit_places(data, break_panini_ref)
     result = run_validator(data=data)
 
     assert result.returncode == 1
@@ -216,7 +229,7 @@ def test_contrastive_data_rejects_bad_whitney_locator(tmp_path):
         row = next(r for r in rows if r['book'] == 'whitney')
         row['locator'] = 'zz'
 
-    edit_loci(data, break_locator)
+    edit_places(data, break_locator)
     result = run_validator(data=data)
 
     assert result.returncode == 1
@@ -230,37 +243,11 @@ def test_contrastive_data_rejects_descending_whitney_locator_range(tmp_path):
         row = next(r for r in rows if r['book'] == 'whitney')
         row['locator'] = 'd-a'
 
-    edit_loci(data, reverse_range)
+    edit_places(data, reverse_range)
     result = run_validator(data=data)
 
     assert result.returncode == 1
     assert 'bad Whitney locator d-a' in result.stdout
-
-
-def test_contrastive_data_rejects_bad_relation_ag80_reference(tmp_path):
-    data = copy_contrastive_data(tmp_path)
-
-    def break_reference(rows):
-        rows[0]['ag80_ref'] = 'ag80-1980-v1:99999'
-
-    edit_tsv(data, 'relations.tsv', break_reference)
-    result = run_validator(data=data)
-
-    assert result.returncode == 1
-    assert 'bad ag80_ref ag80-1980-v1:99999' in result.stdout
-
-
-def test_contrastive_data_checks_each_semicolon_separated_relation_reference(tmp_path):
-    data = copy_contrastive_data(tmp_path)
-
-    def add_bad_second_reference(rows):
-        rows[0]['ag80_ref'] = 'ag80-1980-v1:28; ag80-1980-v1:99999'
-
-    edit_tsv(data, 'relations.tsv', add_bad_second_reference)
-    result = run_validator(data=data)
-
-    assert result.returncode == 1
-    assert 'bad ag80_ref ag80-1980-v1:99999' in result.stdout
 
 
 def test_contrastive_data_rejects_duplicate_root_ids(tmp_path):
@@ -283,7 +270,7 @@ def test_contrastive_data_rejects_invalid_root_question_marker(tmp_path):
     result = run_validator(data=data)
 
     assert result.returncode == 1
-    assert 'roots.tsv R0001: q must be empty or (?)' in result.stdout
+    assert 'q must be empty or (?)' in result.stdout
 
 
 def test_contrastive_data_rejects_bad_root_list_role(tmp_path):
@@ -293,7 +280,7 @@ def test_contrastive_data_rejects_bad_root_list_role(tmp_path):
     result = run_validator(data=data)
 
     assert result.returncode == 1
-    assert 'root_lists.tsv RL0001: bad role invented_role' in result.stdout
+    assert 'bad role invented_role' in result.stdout
 
 
 def test_contrastive_data_rejects_duplicate_root_list_ids(tmp_path):
@@ -313,7 +300,7 @@ def test_contrastive_data_rejects_unknown_zalizniak_1978_section(tmp_path):
         row = next(r for r in rows if r['book'] == 'zalizniak_ocherk_1978')
         row['ref'] = 'zalizniak-1978-sec:99999'
 
-    edit_loci(data, break_reference)
+    edit_places(data, break_reference)
     result = run_validator(data=data)
 
     assert result.returncode == 1
@@ -327,7 +314,7 @@ def test_contrastive_data_rejects_bad_zalizniak_1978_locator(tmp_path):
         row = next(r for r in rows if r['book'] == 'zalizniak_ocherk_1978')
         row['locator'] = 'nonsense'
 
-    edit_loci(data, break_locator)
+    edit_places(data, break_locator)
     result = run_validator(data=data)
 
     assert result.returncode == 1
@@ -341,7 +328,7 @@ def test_contrastive_data_rejects_unregistered_zalizniak_2004_locus(tmp_path):
         row = next(r for r in rows if r['book'] == 'zalizniak_konspekt_2004')
         row['ref'] = 'zalizniak-2004:missing_slug'
 
-    edit_loci(data, break_reference)
+    edit_places(data, break_reference)
     result = run_validator(data=data)
 
     assert result.returncode == 1
@@ -360,21 +347,6 @@ def test_contrastive_data_reports_question_without_note_as_warning(tmp_path):
 
     assert result.returncode == 0
     assert 'WARN ' in result.stdout and '(?) without note' in result.stdout
-
-
-def test_contrastive_data_reports_duplicate_source_locus_as_warning(tmp_path):
-    data = copy_contrastive_data(tmp_path)
-
-    def duplicate_source(rows):
-        duplicate = dict(next(r for r in rows if r['role'] in ('primary', 'rule')))
-        duplicate['locus_id'] = 'PLTEST99999'
-        rows.append(duplicate)
-
-    edit_loci(data, duplicate_source)
-    result = run_validator(data=data)
-
-    assert result.returncode == 0
-    assert 'duplicate (cat, book, ref, locator)' in result.stdout
 
 
 def test_contrastive_data_reports_root_question_without_note_as_warning(tmp_path):
@@ -407,58 +379,43 @@ def test_contrastive_data_accepts_live_panini_source_with_all_cited_sutras(tmp_p
 
 def test_contrastive_data_warns_when_whitney_locator_letter_is_absent(tmp_path):
     data = copy_contrastive_data(tmp_path)
-
-    def set_absent_letter(rows):
-        row = next(r for r in rows if r['book'] == 'whitney')
-        row['locator'] = 'z'
-
-    edit_loci(data, set_absent_letter)
+    edit_place_locator(data, lambda r: r['book'] == 'whitney' and r['locator'], 'z')
     result = run_validator(data=data)
 
-    assert result.returncode == 0
+    assert result.returncode == 1
     assert 'WARN ' in result.stdout and 'letter z. not found in whitney §' in result.stdout
 
 
 def test_contrastive_data_warns_when_zalizniak_1978_point_is_absent(tmp_path):
     data = copy_contrastive_data(tmp_path)
-
-    def set_absent_point(rows):
-        row = next(r for r in rows if r['book'] == 'zalizniak_ocherk_1978')
-        row['locator'] = 'п.999999'
-
-    edit_loci(data, set_absent_point)
+    edit_place_locator(data, lambda r: r['book'] == 'zalizniak_ocherk_1978' and r['locator'], 'п.999999')
     result = run_validator(data=data)
 
-    assert result.returncode == 0
+    assert result.returncode == 1
     assert 'WARN ' in result.stdout and 'point п.999999 not found as numbered line' in result.stdout
 
 
 def test_contrastive_data_warns_when_zalizniak_1978_heading_is_absent(tmp_path):
     data = copy_contrastive_data(tmp_path)
-
-    def set_absent_heading(rows):
-        row = next(r for r in rows if r['book'] == 'zalizniak_ocherk_1978')
-        row['locator'] = 'Я'
-
-    edit_loci(data, set_absent_heading)
+    edit_place_locator(data, lambda r: r['book'] == 'zalizniak_ocherk_1978' and r['locator'], 'Я')
     result = run_validator(data=data)
 
-    assert result.returncode == 0
+    assert result.returncode == 1
     assert 'WARN ' in result.stdout and 'heading Я. not found in §' in result.stdout
 
 
-def test_contrastive_data_warns_when_ag80_locus_phrase_is_absent(tmp_path):
+def test_contrastive_data_rejects_ag80_locus_phrase_absent(tmp_path):
     data = copy_contrastive_data(tmp_path)
 
     def set_absent_phrase(rows):
         row = next(r for r in rows if r['book'] == 'ag80_1980_v1')
         row['locator'] = 'контрольная фраза отсутствует в источнике'
 
-    edit_loci(data, set_absent_phrase)
+    edit_places(data, set_absent_phrase)
     result = run_validator(data=data)
 
-    assert result.returncode == 0
-    assert 'WARN ' in result.stdout and 'phrase not found in АГ-80' in result.stdout
+    assert result.returncode == 1
+    assert 'phrase matches paragraphs none' in result.stdout
 
 
 def test_contrastive_data_normalizes_ag80_locus_phrase(tmp_path):
@@ -468,11 +425,10 @@ def test_contrastive_data_normalizes_ag80_locus_phrase(tmp_path):
         row = next(r for r in rows if r['book'] == 'ag80_1980_v1' and r['locator'])
         row['locator'] = row['locator'].replace(' ', ' \u00ad  ', 1)
 
-    edit_loci(data, add_soft_hyphen_and_extra_spacing)
+    edit_places(data, add_soft_hyphen_and_extra_spacing)
     result = run_validator(data=data)
 
-    assert result.returncode == 0
-    assert 'phrase not found in АГ-80' not in result.stdout
+    assert result.returncode == 0, result.stdout + result.stderr
 
 
 def test_contrastive_data_rejects_unknown_ag80_locus_section(tmp_path):
@@ -482,11 +438,11 @@ def test_contrastive_data_rejects_unknown_ag80_locus_section(tmp_path):
         row = next(r for r in rows if r['book'] == 'ag80_1980_v1')
         row['ref'] = 'ag80-1980-v1:99999'
 
-    edit_loci(data, set_unknown_section)
+    edit_places(data, set_unknown_section)
     result = run_validator(data=data)
 
     assert result.returncode == 1
-    assert 'АГ-80 section ag80-1980-v1:99999 not found' in result.stdout
+    assert 'АГ-80 §99999 text is not available' in result.stdout
 
 
 def test_contrastive_data_rejects_commentary_link_to_non_rule(tmp_path):
@@ -494,13 +450,14 @@ def test_contrastive_data_rejects_commentary_link_to_non_rule(tmp_path):
 
     def point_to_primary(rows):
         row = next(r for r in rows if r['role'].startswith('commentary_on:'))
-        row['role'] = 'commentary_on:PL0001'
+        primary = next(r for r in rows if r['role'] == 'primary')
+        row['role'] = 'commentary_on:' + primary['binding_id']
 
     edit_loci(data, point_to_primary)
     result = run_validator(data=data)
 
     assert result.returncode == 1
-    assert 'role points to non-rule PL0001' in result.stdout
+    assert 'role points to non-rule' in result.stdout
 
 
 def test_contrastive_data_rejects_malformed_commentary_role(tmp_path):
@@ -508,13 +465,13 @@ def test_contrastive_data_rejects_malformed_commentary_role(tmp_path):
 
     def break_role(rows):
         row = next(r for r in rows if r['role'].startswith('commentary_on:'))
-        row['role'] = 'commentary_on:not-a-locus-id'
+        row['role'] = 'commentary_on:'
 
     edit_loci(data, break_role)
     result = run_validator(data=data)
 
     assert result.returncode == 1
-    assert 'bad role commentary_on:not-a-locus-id' in result.stdout
+    assert 'bad role commentary_on:' in result.stdout
 
 
 def test_contrastive_data_rejects_malformed_whitney_reference(tmp_path):
@@ -524,7 +481,7 @@ def test_contrastive_data_rejects_malformed_whitney_reference(tmp_path):
         row = next(r for r in rows if r['book'] == 'whitney')
         row['ref'] = 'whitney:67'
 
-    edit_loci(data, break_reference)
+    edit_places(data, break_reference)
     result = run_validator(data=data)
 
     assert result.returncode == 1
@@ -548,7 +505,7 @@ def test_contrastive_data_rejects_loci_header_with_extra_column(tmp_path):
     [
         ('loci.tsv', 'note'),
         ('roots.tsv', 'q'),
-        ('relations.tsv', 'ag80_ref'),
+        ('relations.tsv', 'scope'),
         ('root_lists.tsv', 'role'),
     ],
 )
@@ -595,17 +552,12 @@ def test_contrastive_data_rejects_tsv_row_with_wrong_column_count(tmp_path, file
 def test_contrastive_data_warns_when_zalizniak_subitem_is_absent(tmp_path):
     data = copy_contrastive_data(tmp_path)
 
-    def set_absent_subitem(rows):
-        row = next(
-            r for r in rows
-            if r['book'] == 'zalizniak_ocherk_1978'
-            and r['ref'] == 'zalizniak-1978-sec:41'
-            and r['locator'] == 'п.2'
-        )
-        row['locator'] = 'п.2 а)'
-
-    edit_loci(data, set_absent_subitem)
+    edit_place_locator(
+        data,
+        lambda r: r['book'] == 'zalizniak_ocherk_1978' and r['ref'] == 'zalizniak-1978-sec:41' and r['locator'] == 'п.2',
+        'п.2 а)',
+    )
     result = run_validator(data=data)
 
-    assert result.returncode == 0
+    assert result.returncode == 1
     assert 'WARN ' in result.stdout and 'sub-item а) not found in §41' in result.stdout

@@ -12,6 +12,21 @@
 #
 # tier:    (optional) erratum (default) | revision | retraction — the ACL
 #          three-tier corrections model (https://aclanthology.org/info/corrections/).
+# kind:    (optional) print (default) | digitization | lemma — `lemma` is a wrong
+#          headword/root choice (the word is spelled fine, the lexeme is wrong),
+#          kept apart from a print typo because it cannot be fixed by a letter swap.
+# confidence: (optional) certain (default) | probable | possible — how sure we are
+#          that the passage is defective AT ALL (not how sure of the fix).
+# evidence:   (optional) list — where the correction is argued from, so a reader can
+#          re-check it: panini / inner-sandhi / parallel-forms / whitney / konspekt /
+#          kochergina / dhatu / dict / manual.
+#          NB: `panini` is listed first, but it does NOT outrank `whitney`. The two
+#          are different frames and they never meet: `panini` answers "is the form
+#          derivable, and by which sūtra" (Bühler's Leitfaden is a Pāṇinized school
+#          grammar, so this is the frame its rows are argued in); `whitney` answers
+#          "how often is the licensed form actually used". A sūtra cannot settle a
+#          frequency question, a §-number cannot overturn a derivation. Grade a
+#          lemma against the Aṣṭādhyāyī, note usage beside it, never average the two.
 # revises: (revision only) the `id` of the entry this one replaces — its own
 #          id becomes `<that-id>.v2` (or `.v3`, ... for a chain).
 # reason:  (retraction only) why this entry is withdrawn.
@@ -35,3 +50,83 @@ entries:
   - { page: 0, line: "Урок XLV / mdx line 6933",  read: "impf. VI кл.", instead: "impf. VII кл.", found_by: "H797 claims-verification (HB-60)", date_added: "2026-07-15", note: "the a-aorist is thematic (asicam, asicaḥ, asicat), matching a class VI imperfect — the paradigm Bühler prints beside the rule; class VII is athematic nasal-infixing and matches nothing shown" }
   - { page: 0, line: "Урок XLV / mdx line 7009",  read: "удваивают конечный согласный", instead: "удваивают конечный гласный", found_by: "H797 claims-verification (HB-372)", date_added: "2026-07-15", note: "printed 'гласный' (vowel) contradicts every adjacent example — āśayati→āśiśat, arjayati→arjijat, īkṣayati→aicikṣat all double a CONSONANT" }
   - { page: 0, line: "Урок XLI / mdx line 6183", read: "पार्वती", instead: "पर्वती", found_by: "H5692 урок-XLI спот-чек конкорданса", date_added: "2026-10-17", note: "имя богини — Pārvatī с долгой ā (Кнауэр Nr.11.11); глоссарий самой книги (mdx 8639) печатает पार्वती верно; Concordance/catalog.mdx C0078 цитирует печатное написание намеренно; в H5692 спот-чек записан как mdx 6179 — за 08-10 файл сдвинулся на 4 строки" }
+
+  # ── Урок XXX, проход 02-12-2026: разбор «списка вероятностей» ──────────────────
+  #    Ниже — всё, что найдено в тексте урока XXX при сверке его собственных форм
+  #    друг с другом и с четырьмя свидетелями репозитория (Уитни гл. 13, Зализняк
+  #    1978 §164/§173, Кочергина XXIII/XXV, Конспект-2004), а с 02-12-2026 — и с
+  #    самим Панини (текст Аштадхьяи в data/panini_sutra_graph, цитаты слов —
+  #    в data/pwg_panini_crosswalk). Порядок свидетелей в `evidence` намеренный:
+  #    Бюлер — панинист, поэтому сутра стоит ПЕРВОЙ, а Уитни — внешняя проверка
+  #    употребления, не норма. Класс записи задаётся
+  #    `kind`: print (опечатка в слове) | lemma (неверный заголовок словарной статьи —
+  #    отдельный тир, потому что это ошибка не в букве, а в выборе корня).
+  #    `confidence` — насколько мы уверены, что место вообще дефектно; `evidence` —
+  #    на чём держится аргумент, чтобы читатель мог перепроверить, а не поверить.
+  #    Спорные УТВЕРЖДЕНИЯ урока (а не формы) здесь не лежат: они в claims.yml,
+  #    HB-234…245, — две разные вещи с разным провенансом.
+  - { page: 0, line: "Урок XXX / mdx line 4209", read: "bandhum", instead: "banddhum",
+      found_by: "H5692 урок-XXX эррата-чек (HB-234…245; Pāṇini + Whitney §968 как внешняя сверка)",
+      date_added: "2026-12-02", confidence: "certain",
+      evidence: ["panini: перед tumun (3.3.158) и в основе ништхи (kt/ktavatu, 1.1.26 + 3.2.102) работает 8.2.32 (dāder dhātor ghaḥ) — dh → d, затем 8.2.31 (ho ḍhaḥ) — d + t → ddh; двух операций на три d не хватает",
+                 "inner-sandhi: dh + t → ddh, не ddhdh — корень bandh теряет придыхание, как и labh",
+                 "parallel-forms: строка 4215 рядом печатает labh, labdhum — та же группа dh-корней",
+                 "whitney: bandhum — единственная форма, banddhum не встречается в тексте главы 13"],
+      note: "двойное d получается из dh + t; третье d в banddhum неоткуда взять. Опечатка механическая (дубль клавиши), ср. kroddhum ниже" }
+  - { page: 0, line: "Урок XXX / mdx line 4207", read: "krodhum", instead: "kroddhum",
+      found_by: "H5692 урок-XXX эррата-чек (HB-234…245; Pāṇini + Whitney §968 как внешняя сверка)",
+      date_added: "2026-12-02", confidence: "certain",
+      evidence: ["panini: то же сплетение 8.2.32 + 8.2.31, что и для bandh: dh → d → ddh; удвоения нет, значит трёх d быть не может",
+                 "inner-sandhi: dh + t → ddh даёт ровно два d; kroddhum несёт три",
+                 "parallel-forms: krudh и yudh — одна группа, yudh печатается как yoddhum (строка 4211) на два слова выше",
+                 "whitney: kroddhum не встречается в тексте главы 13; форма от krudh — krodhum"],
+      note: "в паре с yoddhum (4211) и bandhum (4209) видно, что дефект — в наборе, а не в понимании сандхи" }
+  - { page: 0, line: "Урок XXX / mdx line 4215", read: "ruh, roḍhum", instead: "ruh, roddhum",
+      found_by: "H5692 урок-XXX эррата-чек (HB-234…245; Pāṇini + Whitney §968 как внешняя сверка)",
+      date_added: "2026-12-02", confidence: "probable",
+      evidence: ["panini: ruh оканчивается на h, а не на dh — 8.2.32 (dh → d) к нему не применима, работает 8.2.31 (ho ḍhaḥ), дающая ровно roḍhum; форма roddhum — от rudh, другого корня",
+                 "inner-sandhi: ruh оканчивается на h (не dh), поэтому h + t → ḍh: roḍhum, как vah, voḍhum (строка 4219) и duh, dogdhum (4223)",
+                 "parallel-forms: roddhum — уже напечатанная форма от rudh двумя строками выше (4213); здесь она повторена по ошибке",
+                 "whitney: в главе 13 текста репозитория нет ни roḍhum, ни roddhum в значении ruh — форма выведена по сандхи, внешней сверки нет"],
+      note: "◐ а не ●, потому что второй половиной пары мог быть не ruh, а rudh, и тогда дефект не в форме, а в выборе корня; см. соседнюю запись про список aniṭ (mdx 4243), где rudh и ruh стоят через запятую" }
+  - { page: 0, line: "Урок XXX / mdx line 4269", read: "ālambhya", instead: "ālabmbhya",
+      found_by: "H5692 урок-XXX эррата-чек (HB-234…245; Pāṇini + Whitney §968 как внешняя сверка)",
+      date_added: "2026-12-02", confidence: "certain",
+      evidence: ["panini: в adhyāya 8 нет ни одной операции, вставляющей согласный внутрь корня перед суффиксом; -ya (3.1.97) присоединяется прямо к основе, давая labhya",
+                 "inner-sandhi: labh + ya → labhya; вставное m между b и h не даёт ни одна сандхи-операция",
+                 "parallel-forms: та же страница печатает labh, labdhum (4215) и labh, labhya (4267)",
+                 "whitney: ālabhya — стандартная форма, ālabmbhya отсутствует во всех текстах репозитория"],
+      note: "лишняя m — самая частая опечатка OCR после дублей согласных" }
+  - { page: 0, line: "Урок XXX / mdx line 4241", read: "śaṃs", instead: "śaṅs",
+      found_by: "H5692 урок-XXX эррата-чек (HB-234…245; Pāṇini + Whitney §968 как внешняя сверка)",
+      date_added: "2026-12-02", confidence: "probable",
+      evidence: ["panini: m перед согласным переходит в анусвару по 8.3.23 (mo 'nusvāraḥ), поэтому корень в школьной записи — śaṃs-; ṅ в этой позиции не пишется никогда, ṅ пишется только перед велярным (ср. 8.3.28, ṅṇoḥ kukṭuk śari)",
+                 "parallel-forms: соседний список aniṭ (строка 4243) печатает sañj и svañj с анусварой, т.е. книга сама различает ṅ- и ṃ-нотацию последовательно",
+                 "kochergina: Кочергина печатает śaṃs 7 раз и ни разу śaṅs",
+                 "inner-sandhi: перед s анусвара обязательна (śaṃsati), а ṅ пишется только перед велярным"],
+      note: "◐: в списках корней XIX–XX вв. нотация śaṅs встречается как орфографический вариант, поэтому это может быть не опечатка, а старая орфография; в самой книге ниже (строка 4271) стоит śaṅs — śasya, т.е. написание непоследовательно" }
+  - { page: 0, line: "Урок XXX / mdx line 4269", read: "dṛś — dṛśya", instead: "dṛ чтить — dṛtya",
+      found_by: "H5692 урок-XXX эррата-чек (HB-234…245; Pāṇini + Whitney §968 как внешняя сверка)", kind: "lemma",
+      date_added: "2026-12-02", confidence: "probable",
+      evidence: ["panini: dṛtya не выводится ни из одного корня: при ṛ-исходе (dṛś → dṛ) 3.1.124 даёт ṇyat с vṛddhi (dṛśya, ср. kārya), а не -tya с guṇa; guṇa-вид -tya в этой позиции не порождается вовсе",
+                 "dhatu: в Дхатупатхе (Гасунс 2014, приложение) есть √dṛś IV 'see' — 14 866 вхождений; корня dṛ 'чтить' нет",
+                 "whitney: герундив от dṛś — dṛśya; dṛtya не встречается ни в одном тексте репозитория",
+                 "parallel-forms: строка 4265 (в) уже даёт ṛ → vṛddhi для kṛ — kārya, так что dṛtya с guṇa-подобным -tya не следует правилу урока"],
+      note: "kind: lemma — ошибка не в букве, а в выборе словарной статьи; поэтому отдельный тир, и его нельзя править простой заменой буквы: меняются лемма, глосса и герундив сразу" }
+  - { page: 0, line: "Урок XXX / mdx line 4251", read: "ḍī", instead: "ḍī (корень не засвидетельствован)",
+      found_by: "H5692 урок-XXX эррата-чек (HB-238)", kind: "lemma",
+      date_added: "2026-12-02", confidence: "possible",
+      evidence: ["panini: для √ḍī в доступном тексте Дхатупатха не находится статьи, под которую подходил бы ḍayitum; если корень взят из X класса, ожидалась бы форма по 3.1.97 без i-вставки — сверка требует печатного Дхатупатха",
+                 "dhatu: √ḍī 'летать' в приложении Дхатупатха не найден; формы ḍayitum в текстах репозитория нет",
+                 "whitney: у Уитни в главе 13 ḍayitum не встречается",
+                 "manual: возможно, имелся в виду корень ḍī 'летать' из списка X класса, который в школьных списках приводится редко"],
+      note: "○: не утверждаю, что формы нет — только что её нет в наших источниках; нужна сверка с печатным Дхатупатхом, а не с приложением" }
+  - { page: 0, line: "Урок XXX / mdx line 4263", read: "gūhaṇīya / mārjaṇīya (?)", instead: "gūhanīya, mārjanīya",
+      found_by: "H5692 урок-XXX эррата-чек (HB-242)", kind: "lemma",
+      date_added: "2026-12-02", confidence: "possible",
+      evidence: ["panini: anīya ставится по 3.1.96 (tavyat-tavyānīyar) без ṇ; ṇ приходит только по общему правилу ретрофлексии 8.4.1 (raṣābhyāṃ no ṇaḥ samānapade) — от r, ṣ, а внутри одного слова. gūh кончается на h, r в слове нет → ṇ невозможен, gūhanīya правилен безусловно; mṛj содержит r → ṇ обязателен, mārjaṇīya правилен, и «но» у Бюлера стоит не на месте",
+                 "panini: 8.4.34 (na bhābhūpūkamigamipyāyīvepām) прямо исключает группу bhū/pū/kami/gami/pyāyi/vep из ṇ — этим и объясняется, почему śrāvaṇīya есть, а *bhāvanīya с ṇ нет; к gūh/mṛj это исключение не относится",
+                 "parallel-forms: всё остальное предложение даёт -aṇīya (śravaṇīya, bodhanīya, coraṇīya, śrāvaṇīya) — формально последовательнее было бы gūhaṇīya",
+                 "whitney: у Уитни anīya присоединяется к основе без ṇ-ретрофлексии, поэтому gūhanīya законен (внешняя проверка употребления, не норма)"],
+      note: "○: это не опечатка, а вопрос, правильно ли форма названа «исключением» — если она следует правилу Панини, то исключением не является; решение за редактором, не за OCR" }
+

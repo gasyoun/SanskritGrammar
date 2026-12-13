@@ -1,0 +1,73 @@
+# Deterministic Bühler topic-locus registry (Grammar Lab anchor-loci wave 1).
+# Tails are LessonConcordance topic keys (`<lesson>.<topic-key>`); titles come from LessonConcordance/topics.yml.
+schema_version: "1.0.0"
+family: buhler-topic
+works:
+  buhler-1923:
+    work_id: buhler-1923
+    title: "Leitfaden für den Elementarcursus des Sanskrit"
+    year: 1923
+    source_path: BuhlerLeitfaden_1923/
+    native_paragraphs: false
+    note: "Tails are LessonConcordance topic keys, not native paragraph ids."
+    loci:
+      - id: "buhler-topic:I.present-class-i"
+        title: "Present indicativus parasmaipada, I класс — тематическая гласная a/ā"
+        order: 1
+      - id: "buhler-topic:II.guna-ladder"
+        title: "Таблица подъёма гласных: guṇa/vṛddhi и правило допустимости (конечные + лёгкие срединные гласные)"
+        order: 2
+      - id: "buhler-topic:V.present-class-iv"
+        title: "Present indicativus IV класса: корень в слабой ступени + ya (lubh → lubhya-, lubhyāmi, lubhyasi, lubhyati)"
+        order: 3
+      - id: "buhler-topic:VII.present-class-x"
+        title: "X класс: корни вставляют aya перед личными окончаниями (pīḍaya); предпоследний i/u/ṛ/ḷ → guṇa (cur→coraya), краткое a большей частью удлиняется (kṣal→kṣālaya), финальный гласный → vṛddhi с āy/āv (jri→jrāyaya, dhū→dhāvaya, pṝ→pāraya)"
+        order: 4
+      - id: "buhler-topic:X.passive"
+        title: "Страдательный залог: суффикс ya присоединяется к корню, личные окончания Ātm.; X класс отбрасывает aya, сохраняя основу перед ya (labhyate, coryate, tāḍyate)"
+        order: 5
+      - id: "buhler-topic:XLI.class-iii-reduplication-rules"
+        title: "Правила удвоения III класса: а) деаспирация (th→t, dh→d); б) веляры→нёбные (k/kh→c, g/gh→j); в) кластер — только первый согласный, кроме sk/skh/st/sth/sp/sph (удваивается второй); г) гласные удвоения только краткие (a ā i ī u ū→краткие; ṛ/ṝ→i)"
+        order: 16
+      - id: "buhler-topic:XLII.class-vii-nasal-infix"
+        title: "Носовой инфикс VII класса: сильные — слог na [ṇa] перед конечной согласной, слабые — n с ассимиляцией следующему согласному (anusvāra перед шипящими и h); корень с внутренним носовым его теряет (bhanakti-тип)"
+        order: 17
+      - id: "buhler-topic:XLIII.perfect-strong-weak-guna"
+        title: "Сильные и слабые формы: сильные — ед.ч. Par.; guṇa подъёмных гласных в сильных (bibheda/bibhid, tutoda/tutud, uvokh/ūkh); внутренний a: 3 sg Par. всегда удлинён (papāca), 1 sg — по желанию (papāca/papaca); конечные подъёмные: 3 sg vṛddhi (nināya), 1 sg vṛddhi/guṇa, 2 sg guṇa (nine)"
+        order: 18
+      - id: "buhler-topic:XLIV.future-simple-sya"
+        title: "Простое будущее: суфф. sya [ṣya] к корню прямо или через i/ī, окончания ind. praes.; подъёмные гласные → guṇa; конечные дифтонги e/ai/o → ā; конечные согласные как в классах II/III/VII перед s-окончаниями: c/j/ś/ṣ/kṣ/h → k (после k sya → ṣya), d/dh → t, bh → p, m/n → anusvāra, s → t; соединительный гласный большей частью как в инфинитиве (ур. XXX): корни на ṛ — всегда i, gam/han — i в Par., vṛt/vṛdh/syand в Par. без i; X класс и каузативы — ayiṣya"
+        order: 19
+      - id: "buhler-topic:XLV.aorist-root-first"
+        title: "Первый аорист (корневой): вторичные окончания без соединительного гласного, как impf. II класса; встречается только Parasmaipada; парадигмы dā (adām/adāva/adāma; adāḥ/adātam/adāta; adāt/adātām/aduḥ — «правильно») и bhū (abhūvam/abhūva/abhūma; abhūḥ/abhūtam/abhūta; abhūt/abhūtām/abhūvan — «неправильно»); примеры: dhā adhāt, sthā asthāt, pā apāt, i agāt"
+        order: 20
+      - id: "buhler-topic:XVIII.causative"
+        title: "Каузатив: paya к корням на ā/двугласные (jñāpayati, dāpayati, gāpayati), aya к остальным с vṛddhi/guṇa/īr (pātayati против gamayati; bodhayati; stīrhayati; nāyayati, kārayati); спряжение как X класс"
+        order: 6
+      - id: "buhler-topic:XXIX.absolutivum-tvaa"
+        title: "Absolutivum на -tvā: простой корень, слабая ступень, соединительный i"
+        order: 8
+      - id: "buhler-topic:XXIX.absolutivum-ya"
+        title: "Absolutivum на -ya/-tya: приставочные корни, guṇa ā-корней, каузативы"
+        order: 9
+      - id: "buhler-topic:XXVII.ppp-ta-na"
+        title: "Причастие прош. страд. на ta, f ā / na [ṇa], f ā от кратчайшей формы корня"
+        order: 7
+      - id: "buhler-topic:XXX.infinitive-i-insertion"
+        title: "i-слой инфинитива: aniṭ-список (~75 корней, 5 групп, «наиболее употребительные»); dṛś/sṛj — r вместо guṇa (kṛṣ/tṛṣ/spṛś — факультативно); i-вставка у ū/ḍī/śī, большинства согласных, X-класс/каузативы -ayitum; veṭ-двойники (gāh, mṛj, sah, guh); mṛj всегда vṛddhi; ṝ-ряды i/ī, grah всегда ī"
+        order: 11
+      - id: "buhler-topic:XXX.infinitive-tum"
+        title: "Инфинитив: суффикс -tum при guṇa допускающих подъём гласных; гласные односложные — прямо (дифтонги e/ai/o → ā), d→t и m→n в группе 5"
+        order: 10
+      - id: "buhler-topic:XXXV.athematic-strong-weak"
+        title: "Атематические классы II, III, V, VII, VIII, IX: сильная и слабая формы основы; сильные — только 1) sg. ind./impf. par., 2) все 1-е лица imper., 3) 3 sg. imper. par.; окончания: ate/ata/atām, потеря n в anti/antu (III класс и нек. др.), uḥ (s) вместо an"
+        order: 12
+      - id: "buhler-topic:XXXV.class-v-nonu"
+        title: "V класс: no/nu (сильн. no [ṇo], слаб. nu); гласные корни: no→nav, nu→nv, перед m/v факультативное n (sunmaḥ~sunumaḥ), hi отпадает (sunu); согласные корни: no→nav, nu→nuv, hi сохраняется (āpnuhi); śru→śṛ (śṛṇomi); полные парадигмы su и āp в 4 наклонениях"
+        order: 13
+      - id: "buhler-topic:XXXVII.class-ii-suffixless-guna"
+        title: "II класс: без суффикса, личные окончания непосредственно на корень; guṇa способных гласных в сильных формах; корни на ā исключительно Parasmaipada (yā; импф. 3 pl. ayān или ayuḥ)"
+        order: 15
+      - id: "buhler-topic:XXXVII.class-ix-nin-insertion"
+        title: "IX класс: вставка nā [ṇā] (сильные формы) / nī [ṇī] (слабые перед согласными) / n [ṇ] (перед гласными); полная парадигма krī в 4 наклонениях (krīṇāmi… krīṇīmaḥ… krīṇanti)"
+        order: 14

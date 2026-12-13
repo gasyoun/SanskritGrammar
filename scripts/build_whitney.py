@@ -323,7 +323,7 @@ def main():
     for c in chapters:
         idx.append(f"| {c['chapter']} | {c['title']} | {c['first']}–{c['last']} |")
     idx.append("")
-    with open(os.path.join(OUT_DIR, "00_index.mdx"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT_DIR, "00_index.mdx"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(idx))
 
     # ---- per-chapter pages ----
@@ -337,6 +337,8 @@ def main():
         lines.append(f"sidebar_position: {pos}")
         lines.append("---")
         lines.append("")
+        lines.append("import LessonBacklinks from '@site/src/components/LessonBacklinks';")
+        lines.append("")
         lines.append(f"# Chapter {rn}. {title}")
         lines.append("")
         lines.append(f"_Whitney §§ {c['first']}–{c['last']}. "
@@ -349,8 +351,13 @@ def main():
             for chunk in render_section_body(n, body):
                 lines.append(chunk.replace("{rn}", rn))
                 lines.append("")
+        # Обратные ссылки «страница Уитни ⇐ поурочный конкорданс Бюлера» (F3):
+        # ключ whitney-<романская>, тот же, что строит locus_page() в
+        # scripts/build_lesson_concordance.py.
+        lines.append(f'<LessonBacklinks page="whitney-{rn}" />')
+        lines.append("")
         fn = f"{pos:02d}_{slugify(title)}.mdx"
-        with open(os.path.join(OUT_DIR, fn), "w", encoding="utf-8") as f:
+        with open(os.path.join(OUT_DIR, fn), "w", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(lines))
         print(f"  wrote {fn} (§{c['first']}-{c['last']})", file=sys.stderr)
 
@@ -379,7 +386,7 @@ def main():
         if para:
             ap.append(mdx_safe(" ".join(para)))
             ap.append("")
-        with open(os.path.join(OUT_DIR, "19_Appendix.mdx"), "w", encoding="utf-8") as f:
+        with open(os.path.join(OUT_DIR, "19_Appendix.mdx"), "w", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(ap))
         print("  wrote 19_Appendix.mdx", file=sys.stderr)
 

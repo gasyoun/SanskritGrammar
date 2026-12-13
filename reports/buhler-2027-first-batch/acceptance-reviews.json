@@ -1,0 +1,107 @@
+{
+  "XVIII.R3d|whitney": {
+    "evidence_sha256": "edea1169d2981de90fac63bce25a550c8592625328f4988be196b730e79d7f84",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXX.R6c|whitney": {
+    "evidence_sha256": "4c1c1b37a0af91cd884c70d4d0aeb5069d564d94f6cec53f56fa9d975113b1cc",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXX.SA-RU.11|textbook_parallel": {
+    "evidence_sha256": "dd29052377910f543daa2661d20d5dd39f60cd7d4c3c37c1cea28a96352301ef",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXX.SA-RU.1|textbook_parallel": {
+    "evidence_sha256": "1f2f8fed8d2fdc4163a10c3d0a9363f9dbbc99872c03425a81628e30741cdeb0",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXX.SA-RU.4|textbook_parallel": {
+    "evidence_sha256": "1de4f363e27dc7fdcdb7419fb1ecbe90328c0d34fee70e6b52c347fd544ae277",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXX.SA-RU.7|textbook_parallel": {
+    "evidence_sha256": "efec44780f0a984547a126b885e54c0b44fd6832d77ab19e6cf14882c3983024",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXX.SA-RU.8|textbook_parallel": {
+    "evidence_sha256": "417975ce62c7fed82639cf5632c31c3135b70e8899553b1c6b19017836fe60f5",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXX.lex.1|russian_lexical": {
+    "evidence_sha256": "8c32809cfea2372fb4cb944fd05e676e2520644b50b8943325bdd731b3f0832e",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXX.lex.2|russian_lexical": {
+    "evidence_sha256": "9c5a5373e6aec33c7b91682a7d7b4f9ce44d048c9e0a27e5661da8fa917c0677",
+    "reviewer": "Sol 6.2 verification of pinned source and reviewed baseline, 2026-12-12/13",
+    "verdict": "PASS"
+  },
+  "XXXI.R3z|russian_grammar": {
+    "evidence_sha256": "955d8205965fd3c3bf4f2e0a26fbfbeeb9d21048cfafe56e476c7d0617eb6f44",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.R3z|whitney": {
+    "evidence_sha256": "bccc8031d87488bccd6fb4394dae9bbe8e071dfe86fe75684ab77f9eb8e63497",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.R5|russian_grammar": {
+    "evidence_sha256": "f3b9b5c7a710a0e8a9eab99d5fcc81862c1cfa6b22aba174c98f7f3471b78f50",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.R5|whitney": {
+    "evidence_sha256": "6b52079a3ad4e20458e45b9187d0cd2d719180fc0adb5499aa5ee03f181a5288",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.SA-RU.2|textbook_parallel": {
+    "evidence_sha256": "9c557d200915027e1013224d791d3240dfd3eae3783cca5c9e0e3ce63a948a04",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.SA-RU.3|textbook_parallel": {
+    "evidence_sha256": "25855bf4050cc078a78bd53ffae41e42666a5845196f0a68fbab873448171596",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.SA-RU.4|textbook_parallel": {
+    "evidence_sha256": "449c1ac732aa93759be706b27be9fa9347f357b52182d5e9f5d1e7ca3971021f",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.SA-RU.6|textbook_parallel": {
+    "evidence_sha256": "0582391d5f7dc6a243ac9c76290c18c6bdd4e5607ae3c7225aa8df1000361c17",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.SA-RU.7|textbook_parallel": {
+    "evidence_sha256": "e4ee05e7b5006f4886f8e058228451d5849263650c029e1cc6598d3b97a233d9",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.SA-RU.8|textbook_parallel": {
+    "evidence_sha256": "ac10f0d4be7af69296a9b1359ca2f5f8e978f23ff99ed59aa21a6840619720bb",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.lex.1|russian_lexical": {
+    "evidence_sha256": "abde2b3788ad030f084d767aaed2bad055686624a2aba8adc3286a17e4f59df5",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  },
+  "XXXI.lex.2|russian_lexical": {
+    "evidence_sha256": "06f468d9f053c7cb6248e1f04b352b5452e362ab5c39c0ac10db8d1f393e4029",
+    "reviewer": "Sol 6.2, independent source inspection 2026-12-13",
+    "verdict": "PASS"
+  }
+}

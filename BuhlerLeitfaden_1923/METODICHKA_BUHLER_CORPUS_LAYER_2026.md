@@ -1,6 +1,6 @@
 # Методичка к Бюлеру — корпусный слой: частотные полосы и живые примеры
 
-_Created: 31-08-2026 · Last updated: 31-08-2026_
+_Created: 31-08-2026 · Last updated: 08-12-2026_
 
 Раздел II методички-компаньона к Г. Бюлеру, «Руководство к элементарному курсу
 санскритского языка» (Стокгольм, 1923; электронное издание 2.0 Н. П. Лихушиной, 2008;
@@ -95,6 +95,32 @@ pūray (633 словоупотребления) заметно чаще «пра
 *jātasya hi dhruvo mṛtyuḥ* — строка, знакомая учащемуся по «Бхагавадгите» (II.27): jāta
 с удлинением по правилу тройки; *khātaṃ… mārgam* — то же удлинение у khan; ведийский
 *sanotu* показывает восстановленный san в его родной среде.
+
+## Урок XXXI — глаголы словаря: шесть живых представителей
+
+Словарь урока дает шесть глаголов — и у каждого нашлась живая строка в DCS. saṃkal стоит
+в точной форме X класса *saṃkalayati*, причем в одном предложении Suśrutasaṃhitā с ним
+соседствует и *kālayati*: обе основы, (kala-, kāla-), которые называет глосса урока.
+Остальные пять показывают, какая форма у глагола реально часта: ati-kram живет
+причастием *atikrānta* «прошедший», bhuj caus. — основой *bhojayed*, abhi-ṣic —
+причастием *abhiṣiktaḥ*, udā-har — формой *udāharet*. Все шесть лемм по полосе
+«редкие» (за первой тысячей), но в текстах встречаются регулярно: редка словарная
+лемма, а не ее употребление.
+
+| Лемма | Полоса | Ранг | Пример | Локус DCS | Перевод |
+|---|---|---|---|---|---|
+| saṃkalay | редкое | 26474 | sa sūkṣmām api kalāṃ na līyata iti kālaḥ saṃkalayati kālayati vā bhūtānīti kālaḥ | Suśrutasaṃhitā: Su, Sū., 6, 3.2 | Он не сливается даже с тончайшей долей (kalā) — потому [он] kāla: он слагает (saṃkalayati) или увлекает (kālayati) существ, потому [он] kāla |
+| atikram | редкое | 1348 | kim idānīm atikrāntopavarṇanena | Hitopadeśa: Hitop, 1, 163.2 | к чему теперь описывать прошедшее? |
+| jalp | редкое | 4387 | sadaivāvadhyabhāvena dūtaḥ sarvaṃ hi jalpati | Hitopadeśa: Hitop, 3, 65.3 | ведь посол всегда неприкосновенен, поэтому говорит всё |
+| bhojay | редкое | 1614 | atithibhyo 'gra evaitān bhojayed avicārayan | Manusmṛti: ManuS, 3, 114.2 | прежде всего пусть угощает ими гостей, не рассуждая |
+| abhiṣic | редкое | 1458 | sa ca sarvair jalacaraiḥ pakṣibhir militvā pakṣirājye'bhiṣiktaḥ | Hitopadeśa: Hitop, 3, 2.4 | и он, соединившись со всеми водными и пернатыми, был помазан на царство птиц |
+| udāhṛ | редкое | 1191 | nodāhared asya nāma parokṣam api kevalam | Manusmṛti: ManuS, 2, 199 | пусть не произносит его имени даже заочно |
+
+*saṃkalayati / kālayati* в одном предложении — редкий случай, когда корпус сам
+показывает морфонологию словарной статьи: X класс с двумя вариантами основы. У
+saṃkalay всего 4 словоупотребления в DCS (самая тонкая строка слоя), поэтому пример
+выбран единственный ясный; у остальных пяти десятки и сотни строк, и взяты самые
+частые формы.
 
 ## Урок XXXIV — samāsānta: rājan → °rāja, sakhi → °sakha, pathin → °patha
 
@@ -214,6 +240,7 @@ asicat, amucat это и показывают. Корневой adāḥ стои
 |---|---|---|
 | 31-08-2026 | Раздел II написан: полосы и живые примеры к урокам XVIII, XXVIII, XXXIV, XXXVIII, XLIII, XLIV, XLV и слою управления — 31 лемма | [H3804](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H3804-Fable_SanskritGrammar_metodichka-buhler-five-artifact-parity_31.08.26.md); Fable 5 (`claude-fable-5`) |
 | 08-10-2026 | Урок XLVIII дописан: 3 леммы corpus_layer (cikīrṣ/śuśrūṣ/rorūy — H5699) встали в рукописную таблицу; красный CI main (test_corpus_layer::test_manuscript_tables_agree_with_tsv) погашен горячим фикс-проходом H5679 | [H5679](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H5679-OxAlpha_SanskritGrammar_buhler-concordance-XXVIII_02.10.26.md); OxAlpha (`opencode/z-ai/glm-5.3-flash`) |
+| 08-12-2026 | Урок XXXI дописан: 6 глаголов словаря (saṃkalay/atikram/jalp/bhojay/abhiṣic/udāhṛ) встали в corpus_layer.tsv и в таблицу раздела; корпус dcs_full.sqlite на этой машине доступен, лакуна «DCS отсутствует» снята | [H8846](https://github.com/gasyoun/Uprava/blob/main/handoffs/H8846-OxAlpha_SanskritGrammar_f8-corpus-layer-fill_08.12.26.md); SubQ Savant 1.4 Free (`opencode-go/subq-savant-1.4-free`) |
 
 _Раздел II методички. Числа полос воспроизводимы скриптом
 [scripts/build_corpus_layer.py](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_corpus_layer.py)

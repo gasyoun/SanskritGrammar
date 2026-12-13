@@ -212,6 +212,12 @@ infra release.
 
 ## Reading the archive
 
+**Russian documentation has one entry point:**
+[`docs/RU_START_HERE_2026-12-07.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/RU_START_HERE_2026-12-07.md) —
+routes a reader by role (student · teacher · editor · planner) to the Lesson XXX
+guide, the five-part Bühler методичка, the roadmap set and the method documents.
+Everything under `docs/` is GitHub-only: only `*.mdx` becomes a site route.
+
 This repo is itself a small Docusaurus site over the book `.mdx` files directly
 (no copy into a `docs/` folder), configured in
 [`docusaurus.config.mjs`](https://github.com/gasyoun/SanskritGrammar/blob/main/docusaurus.config.mjs).
@@ -222,7 +228,7 @@ registered automatically, so adding a work needs no `include` edit:
 ```sh
 npm install
 npm start          # dev server with hot reload
-npm run build      # production build (onBrokenLinks: 'warn')
+npm run build      # production build (onBrokenLinks: 'throw' — a dead link fails the build)
 ```
 
 [`src/remark/rstTable.mjs`](https://github.com/gasyoun/SanskritGrammar/blob/main/src/remark/rstTable.mjs)
@@ -295,7 +301,7 @@ and the extraction/matching/rendering pipeline:
 
 | File | Role |
 |---|---|
-| [`scripts/extract_sentences.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/extract_sentences.py) | pulls Devanagari- and IAST-script sentence candidates out of Bühler/Knauer/Kochergina/Apte (lesson-structured `.mdx`) plus the two connected passages in Whitney's Appendix (roadmap Q4.3, 5 books on the spine), tagged by book/lesson/script; then pairwise-matches them per script pool (`difflib`, similarity ≥ 0.82) |
+| [`scripts/extract_sentences.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/extract_sentences.py) | pulls Devanagari- and IAST-script sentence candidates out of Bühler/Knauer/Kochergina/Apte (lesson-structured `.mdx`) plus the two connected passages in Whitney's Appendix (roadmap Q4.3, 5 books on the spine), tagged by book/lesson/script; then normalizes both script pools to IAST and pairwise-matches them (`difflib`, similarity ≥ 0.82) |
 | [`scripts/build_catalog.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_catalog.py) | clusters pairwise matches (union-find) into `scripts/data/catalog.json` / `.csv` |
 | [`scripts/render_catalog_mdx.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/render_catalog_mdx.py) | renders `catalog.json` into the generated `Concordance/catalog.mdx` page — never hand-edit it |
 

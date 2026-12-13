@@ -10,10 +10,15 @@ name: Claims + errata regen
 # Both generators stamp today's date (DD-MM-YYYY) into every file, so the compare
 # is scripts/check_generated_outputs.py (dates masked, counts kept), never a plain
 # `git diff --exit-code` — that would be red every day, or commit date churn.
-# main is rule-protected (required check: paper-priv-guard), so the bot cannot push
-# HEAD:main (GH013, H6673); it lands via a bot PR. A GITHUB_TOKEN push/PR does not
-# re-trigger workflows, so this cannot loop — and the bot PR carries no checks,
-# so it needs a human merge (--admin).
+# main is rule-protected (required checks: paper-priv-guard + the CI quality job
+# that contains `npm run build`; bypass_actors is empty and current_user_can_bypass
+# is `never`, so --admin cannot jump a red or pending check), so the bot cannot
+# push HEAD:main (GH013, H6673); it lands via a bot PR. A GITHUB_TOKEN push/PR
+# does not re-trigger workflows, so this cannot loop. Those bot PRs DO collect the
+# normal check set (measured 07-12-2026 on #1229–#1239, 11–12 checks each,
+# including `npm run build` in the quality job) — which is why the land step now
+# waits for them instead of merging on creation: a regenerated register is a docs
+# change, and 929dc55 is what a generated page that never got built costs.
 
 on:
   pull_request:
@@ -117,8 +122,23 @@ jobs:
           git add -A -- CLAIMS_VERIFIED.md ERRATA.md '*/CLAIMS_VERIFIED.md' '*/claims.json' '*/ERRATA.mdx'
           git commit -m "chore(claims,errata): regenerate registers from sources [H5423]"
           git push origin "$BR"
-          gh pr create --title "chore(claims,errata): regenerate registers from sources [H5423]" \
+          PR_URL="$(gh pr create --title "chore(claims,errata): regenerate registers from sources [H5423]" \
             --body "Auto-land of regenerated claims/errata registers. Direct pushes to main are declined by repository rules (required check paper-priv-guard), so this lands via PR — merge it to clear the drift." \
-            --head "$BR" || echo "bot PR for $BR is already open"
-          gh pr merge --squash --admin || echo "::warning::bot PR is open — merge it to land the regenerated registers"
+            --head "$BR")" || true
+          if [ -z "$PR_URL" ]; then
+            PR_URL="$(gh pr list --head "$BR" --json url --jq '.[0].url')"
+            echo "bot PR for $BR is already open: $PR_URL"
+          fi
+          # A regenerated register IS a docs change — it is what the site renders.
+          # Merging the PR the moment it opens was the one docs path that landed
+          # without the site build: 929dc55 put a relative link into six generated
+          # ERRATA.mdx pages, `onBrokenLinks: 'throw'` failed `npm run build`, and
+          # nothing had run it. So wait for this PR's checks and merge only on
+          # green. Red, or no checks attached at all, leaves the PR open and says
+          # so — a visible drift beats a silent break.
+          if ! gh pr checks "$PR_URL" --watch --interval 20; then
+            echo "::warning::checks failed or did not attach — $PR_URL is open, merge it by hand once the build is green"
+            exit 0
+          fi
+          gh pr merge "$PR_URL" --squash --admin || echo "::warning::bot PR is open — merge it to land the regenerated registers"
           exit 0

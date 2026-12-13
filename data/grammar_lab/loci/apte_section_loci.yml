@@ -1,0 +1,28 @@
+# Deterministic Apte section-locus registry (Grammar Lab anchor-loci wave 1).
+# Tails are the printed § number or § range.
+schema_version: "1.0.0"
+family: apte
+works:
+  apte-1885:
+    work_id: apte-1885
+    title: "The Student's Guide to Sanskrit Composition"
+    year: 1885
+    source_path: ApteSyntax_1885/
+    native_paragraphs: true
+    note: "Tails are the printed section number or section range."
+    loci:
+      - id: "apte:42-44"
+        title: "§§ 42–44. Каузатив: форма, творительный субъекта, винительный при особых глаголах"
+        order: 42
+      - id: "apte:115"
+        title: "§ 115. Пассивные причастия на -ta с родительным падежом в значении настоящего времени"
+        order: 115
+      - id: "apte:158-162"
+        title: "§§ 158–162. Деепричастия (абсолютив): значение, -tvā / -ya / -am"
+        order: 158
+      - id: "apte:172-175"
+        title: "§§ 172–175. Инфинитив на -tum: значение цели и сочетаемость"
+        order: 172
+      - id: "apte:206"
+        title: "§ 206. Условные предложения: настоящее/будущее вместо оптатива"
+        order: 206

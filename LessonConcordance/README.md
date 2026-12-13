@@ -7,9 +7,15 @@ _Created: 01-10-2026 · Last updated: 06-12-2026_
 оцифрованных источников сайта. Зерно связи «урок+тема» (голос MG D2),
 лемма-слой для проверки полноты грамматик, per-topic вердикты по гипотезе
 об исключениях. План и решения D1–D16:
-[BUHLER_LESSON_CONCORDANCE_PLAN_2026.md](https://github.com/gasyoun/SanskritGrammar/blob/main/BUHLER_LESSON_CONCORDANCE_PLAN_2026.md);
+[docs/BUHLER_LESSON_CONCORDANCE_PLAN_2026/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/BUHLER_LESSON_CONCORDANCE_PLAN_2026);
 пилот — хендофф
 [H5595](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H5595-OxAlpha_SanskritGrammar_buhler-lesson-concordance-pilot_01.10.26.md).
+
+Как читать готовый урок (образец — XXX, все слои сразу):
+[docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md) —
+маршрут чтения, пять тем, реестр утверждений, опечатки, корпусные числа и команды
+перегенерации. Метод «урок-первым» (F1–F13) —
+[DECISIONS_BUHLER_LESSON_FIRST_2026-12-02/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/DECISIONS_BUHLER_LESSON_FIRST_2026-12-02).
 
 ## Слои
 
@@ -34,6 +40,22 @@ _Created: 01-10-2026 · Last updated: 06-12-2026_
   адаптация · неразрешимо), разобранное сравнение 30-1 ↔ Кнауэр 19.5 и три контроля
   (положительный, отрицательный, опровергающий); отделяет измеренные величины от
   неизмеренной точности переводов. Проверка — [check_comparison_method.py](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/check_comparison_method.py).
+
+
+## Русско-первый слой (H8816)
+
+- [`reports/RU_CONCORDANCE_XVIII.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XVIII.md) +
+  [`..._XVIII_EVIDENCE.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XVIII_EVIDENCE.md) и
+  [`reports/RU_CONCORDANCE_XXX.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XXX.md) +
+  [`..._XXX_EVIDENCE.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XXX_EVIDENCE.md) —
+  тот же курированный материал в читательском порядке: читательская часть (русские свидетели первыми,
+  честные пробелы) и доказательная (нерусский аппарат: Уитни, Apte, Speyer, Sangram, Pāṇini, DCS;
+  оба направления упражнений; покрытие, цена, остатки).
+- [`RU_CONCORDANCE_METHODOLOGY_2026.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/RU_CONCORDANCE_METHODOLOGY_2026.md) —
+  оценка метода: чем русско-первый порядок НЕ является (не иерархия доказательности, не датасет,
+  не публикация), где упирается (конвенции локуса, не курирование) и три варианта следующей партии с ценой.
+- Генератор: [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py)
+  (`--check` — побайтовая сверка отчётов и машинной сводки `reports/ru_concordance_coverage.json` с данными; данные свидетелей и рендер — `scripts/ru_concordance_data.py`, `scripts/ru_concordance_render.py`).
 
 ## Указатели на существующие регистры (D3 — индекс, не дубль)
 

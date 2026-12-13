@@ -16,6 +16,22 @@ _Created: 15-07-2026 · Last updated: 15-07-2026_
 (читательская страница сайта, ~497 строк) и `.docx`; журнал изменений —
 [CHANGELOG.md](https://github.com/gasyoun/SanskritGrammar/blob/main/ZalizniakMorphology_1975/CHANGELOG.md).
 
+## Реестр якорей — [ANCHORS.tsv](https://github.com/gasyoun/SanskritGrammar/blob/main/ZalizniakMorphology_1975/ANCHORS.tsv)
+
+**Нумерация наша, не автора.** В статье нет ни §-знаков, ни заголовков (плоский текст,
+497 строк), поэтому адресуемый локус вводится реестром: `id · строка · фраза-зацепка ·
+название · тип` (20 якорей: `three-grade`, `morph-positions`, `pos-1`/`pos-2`/`pos-3`,
+`series-a1`…`series-mn`, `set-anit`, `table-1`…`table-5`). Ссылка собирается как
+`.../zalizniak-morphophonological-classification-en#:~:text=<фраза>` — подсветка без
+правки текста (важно: текст переводной, правка = провенанс-риск). Решения F5–F6:
+[DECISIONS_BUHLER_LESSON_FIRST_2026-12-02/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/DECISIONS_BUHLER_LESSON_FIRST_2026-12-02).
+Реестр потребляет `scripts/build_lesson_concordance.py` (локус `zalizniak-1975:<id>`) и
+валидирует его на сборке: фраза обязана стоять на объявленной строке.
+
+В конце страницы книги — блок обратных ссылок на поурочный конкорданс Бюлера
+(`<LessonBacklinks page="zalizniak-1975" />`, F3 02-12-2026): ученик, пришедший сюда из
+грамматики, видит, какие уроки Бюлера опираются на этот текст.
+
 ## Что уже исследовано (существующие слои)
 
 ### Слой 1 — профиль квантификаторов метаязыка (H800)

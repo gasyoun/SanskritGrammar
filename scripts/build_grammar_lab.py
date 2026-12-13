@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import difflib
 import hashlib
 import json
 import re
@@ -30,7 +31,10 @@ SCHEMAS = LAB / "schemas"
 TOPICS_DIR = LAB / "topics"
 EX_DIR = LAB / "exercises"
 EXPORT = LAB / "export"
-LOCI = LAB / "loci" / "zalizniak_section_loci.yml"
+LOCI_DIR = LAB / "loci"
+ZALIZNIAK_REGISTRY = "zalizniak_section_loci.yml"
+ZALIZNIAK_FAMILIES = ("zalizniak-1975", "zalizniak-1978-sec", "zalizniak-2004")
+SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+$")
 PIN = LAB / "pins" / "whitneyroots_roots_slice.csv"
 QUERIES = LAB / "queries" / "frozen_queries.json"
 REPORT = LAB / "export" / "evidence_contract_report.json"
@@ -40,7 +44,7 @@ LINKS_NAME = "typed_links.tsv"
 MANIFEST_NAME = "manifest.json"
 VECTORS_NAME = "topic_vectors.json"
 SCHEMA_VERSION = "1.0.0"
-BUNDLE_VERSION = "1.0.0"
+BUNDLE_VERSION = "1.1.0"
 GENERATOR = "scripts/build_grammar_lab.py"
 DATE = "13-08-2026"
 
@@ -97,24 +101,187 @@ def _lite_required(instance: dict, schema: dict) -> list[str]:
     return errs
 
 
-def load_loci() -> dict:
-    return yaml.safe_load(LOCI.read_text(encoding="utf-8"))
+def _register_locus(
+    entry: dict, seen: dict[str, str], family: str, aid: str, *, reserved: bool = False
+) -> None:
+    if aid in seen:
+        raise SystemExit(f"duplicate locus id {aid} in {family} and {seen[aid]}")
+    if not aid.startswith(f"{family}:"):
+        raise SystemExit(f"{family}: locus id {aid!r} does not carry the family prefix")
+    seen[aid] = family + (" (reserved)" if reserved else "")
+    entry["reserved" if reserved else "ids"].add(aid)
+
+
+def registry_paths(loci_dir: Path = LOCI_DIR) -> list[Path]:
+    """Every *_loci.yml under loci_dir, Zalizniak first, then name order."""
+    paths = sorted(
+        loci_dir.glob("*_loci.yml"),
+        key=lambda p: (p.name != ZALIZNIAK_REGISTRY, p.name),
+    )
+    if not paths:
+        raise SystemExit(f"no registry files under {loci_dir}")
+    return paths
+
+
+def validate_registry(name: str, data: object) -> list[str]:
+    """Check one registry against architecture §3 (the data contract)."""
+    if not isinstance(data, dict):
+        return [f"{name}: registry root must be a mapping"]
+    errs: list[str] = []
+    if not SEMVER_RE.match(str(data.get("schema_version") or "")):
+        errs.append(f"{name}: schema_version must be MAJOR.MINOR.PATCH")
+    if name == ZALIZNIAK_REGISTRY:
+        return errs  # legacy shape frozen by wave 1 (architecture §6)
+    family = data.get("family")
+    if not isinstance(family, str) or not family:
+        return errs + [f"{name}: missing family"]
+    works = data.get("works")
+    if not isinstance(works, dict) or not works:
+        return errs + [f"{name}: works must be a non-empty mapping"]
+    for work_id, work in works.items():
+        where = f"{name}: works.{work_id}"
+        if not isinstance(work, dict):
+            errs.append(f"{where}: must be a mapping")
+            continue
+        if work.get("work_id") != work_id:
+            errs.append(f"{where}: work_id {work.get('work_id')!r} does not equal the key")
+        if not isinstance(work.get("native_paragraphs"), bool):
+            errs.append(f"{where}: native_paragraphs must be a boolean")
+        source = work.get("source_path")
+        if not isinstance(source, str) or not source:
+            errs.append(f"{where}: missing source_path")
+        elif not (REPO / source).exists():
+            errs.append(f"{where}: source_path does not exist: {source}")
+        rows = work.get("loci")
+        if not isinstance(rows, list) or not rows:
+            errs.append(f"{where}: loci must be a non-empty list")
+            continue
+        orders = [row.get("order") if isinstance(row, dict) else None for row in rows]
+        if any(not isinstance(order, int) for order in orders):
+            errs.append(f"{where}: every locus needs an integer order")
+        elif len(set(orders)) != len(orders):
+            dupes = sorted({o for o in orders if orders.count(o) > 1})
+            errs.append(f"{where}: duplicate locus order {dupes}")
+    reserved = data.get("reserved") or []
+    if not isinstance(reserved, list) or any(not isinstance(r, str) for r in reserved):
+        errs.append(f"{name}: reserved must be a list of strings")
+    return errs
+
+
+def load_loci(loci_dir: Path = LOCI_DIR) -> dict[str, dict]:
+    """Load every registry into {family: {works, ids, reserved, native, file}}.
+
+    The Zalizniak registry keeps its existing shape and is folded in under the
+    three zalizniak-* families; every other registry declares its own `family`.
+    `ids` are registered loci, `reserved` legal-but-unused ids, and `native` ids
+    a work's own § apparatus accepts by construction (1978 §§ 1–242).
+    """
+    merged: dict[str, dict] = {}
+    seen: dict[str, str] = {}
+    family_file: dict[str, str] = {}
+    for path in registry_paths(loci_dir):
+        name = path.name
+        try:
+            data = load_yaml(path)
+        except yaml.YAMLError as exc:
+            raise SystemExit(f"{name}: malformed registry YAML: {exc}") from exc
+        problems = validate_registry(name, data)
+        if problems:
+            raise SystemExit("; ".join(problems))
+        if name == ZALIZNIAK_REGISTRY:
+            works = data["works"]
+            for work_id in ("zalizniak-1975", "zalizniak-2004"):
+                entry = merged.setdefault(
+                    work_id,
+                    {"works": {}, "ids": set(), "reserved": set(),
+                     "native": set(), "file": name},
+                )
+                entry["works"][work_id] = works[work_id]
+                for row in works[work_id]["loci"]:
+                    _register_locus(entry, seen, work_id, row["id"])
+            entry = merged.setdefault(
+                "zalizniak-1978-sec",
+                {"works": {}, "ids": set(), "reserved": set(),
+                 "native": set(), "file": name},
+            )
+            entry["works"]["zalizniak-1978"] = works["zalizniak-1978"]
+            for n in works["zalizniak-1978"]["used_sections"]:
+                _register_locus(entry, seen, "zalizniak-1978-sec", f"zalizniak-1978-sec:{n}")
+            # Native 1978 §§ exist even if unused; accept 1–242 without
+            # counting them as registered rows (they are not drift).
+            for n in range(1, 243):
+                entry["native"].add(f"zalizniak-1978-sec:{n}")
+            continue
+        family = data["family"]
+        if family in family_file:
+            raise SystemExit(f"{family}: declared by both {family_file[family]} and {name}")
+        family_file[family] = name
+        entry = merged.setdefault(
+            family,
+            {"works": {}, "ids": set(), "reserved": set(), "native": set(), "file": name},
+        )
+        for work_id, work in data["works"].items():
+            entry["works"][work_id] = work
+            for row in work["loci"]:
+                _register_locus(entry, seen, family, row["id"])
+        for aid in data.get("reserved") or []:
+            _register_locus(entry, seen, family, aid, reserved=True)
+    return merged
+
+
+def accepted_ids(entry: dict) -> set[str]:
+    return entry["ids"] | entry["reserved"] | entry["native"]
+
+
+# Built once: lint_edge() dispatches on this table, not on an if-chain.
+_LOCI = load_loci()
+FAMILY_REGISTRIES: dict[str, set[str]] = {
+    family: accepted_ids(entry) for family, entry in _LOCI.items()
+}
+REGISTRY_FILE_BY_FAMILY: dict[str, str] = {
+    family: entry["file"] for family, entry in _LOCI.items()
+}
 
 
 def known_zalizniak(loci: dict) -> set[str]:
+    """Thin view over the merged loader result; existing call sites unchanged."""
     known: set[str] = set()
-    z1975 = loci["works"]["zalizniak-1975"]
-    for row in z1975["loci"]:
-        known.add(row["id"])
-    z2004 = loci["works"]["zalizniak-2004"]
-    for row in z2004["loci"]:
-        known.add(row["id"])
-    for n in loci["works"]["zalizniak-1978"]["used_sections"]:
-        known.add(f"zalizniak-1978-sec:{n}")
-    # Native 1978 §§ exist even if unused; accept 1–242.
-    for n in range(1, 243):
-        known.add(f"zalizniak-1978-sec:{n}")
+    for family in ZALIZNIAK_FAMILIES:
+        known |= accepted_ids(loci[family])
     return known
+
+
+def registry_drift(topics: list[dict], loci: dict | None = None) -> dict:
+    """Report registry rows never used and anchor ids with no registry.
+
+    Non-fatal by design (architecture §5): reserved and native ids stay legal.
+    """
+    loci = _LOCI if loci is None else loci
+    used = {
+        str(edge.get("anchor_id") or "")
+        for topic in topics
+        for edge in topic.get("sources") or []
+    }
+    accepted_all: set[str] = set()
+    families: dict[str, dict] = {}
+    for family, entry in sorted(loci.items()):
+        accepted = accepted_ids(entry)
+        accepted_all |= accepted
+        families[family] = {
+            "registry": entry["file"],
+            "registered": len(entry["ids"]),
+            "reserved": sorted(entry["reserved"]),
+            "native": len(entry["native"]),
+            "used": len(entry["ids"] & used),
+            "unused": sorted(entry["ids"] - used),
+        }
+    return {
+        "families": families,
+        "unregistered_used": sorted(
+            aid for aid in used if aid.split(":", 1)[0] in loci and aid not in accepted_all
+        ),
+        "unused_total": sum(len(row["unused"]) for row in families.values()),
+    }
 
 
 def load_pin() -> dict[int, dict]:
@@ -172,6 +339,16 @@ def lint_edge(edge: dict, topic_id: str, known_z: set[str]) -> list[str]:
             errs.append(f"{topic_id}: unknown 2004 locus {aid}")
         if aid.endswith(":sandhi"):
             errs.append(f"{topic_id}: Sandhi locus is fenced")
+    elif at in FAMILY_REGISTRIES:
+        accepted = FAMILY_REGISTRIES[at]
+        if aid not in accepted:
+            nearest = difflib.get_close_matches(aid, sorted(accepted), n=3, cutoff=0.6)
+            hint = f"; nearest {', '.join(nearest)}" if nearest else ""
+            errs.append(
+                f"{topic_id}: unknown {at} locus {aid} "
+                f"(registry {REGISTRY_FILE_BY_FAMILY[at]}; "
+                f"{len(accepted)} accepted ids{hint})"
+            )
     return errs
 
 
@@ -537,6 +714,19 @@ def check() -> int:
     report = json.loads(REPORT.read_text(encoding="utf-8")) if REPORT.is_file() else {}
     if report.get("invalid_published", 1) != 0:
         errs.append("evidence contract reports invalid published topics")
+    drift = registry_drift(load_topics())
+    new_style_unused = sum(
+        len(row["unused"])
+        for family, row in drift["families"].items()
+        if family not in ZALIZNIAK_FAMILIES
+    )
+    if new_style_unused or drift["unregistered_used"]:
+        print(
+            f"registry drift: {new_style_unused} registered id(s) unused, "
+            f"{len(drift['unregistered_used'])} used id(s) unregistered "
+            f"(see --registry-report)",
+            file=sys.stderr,
+        )
     if errs:
         for err in errs:
             print(err, file=sys.stderr)
@@ -548,7 +738,16 @@ def check() -> int:
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
+    p.add_argument(
+        "--registry-report",
+        action="store_true",
+        help="print registry usage drift as JSON and exit 0",
+    )
     args = p.parse_args(argv)
+    if args.registry_report:
+        report = registry_drift(load_topics())
+        print(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True))
+        return 0
     if args.check:
         return check()
     build()

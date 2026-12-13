@@ -59,6 +59,60 @@
     },
     {
       "id": "q007",
+      "query": "деепричастие",
+      "script": "ru",
+      "intent": "exact",
+      "acceptable_topic_ids": [
+        "subject:grammar-lab:absolutive"
+      ]
+    },
+    {
+      "id": "q008",
+      "query": "absolutive",
+      "script": "iast",
+      "intent": "transliteration",
+      "acceptable_topic_ids": [
+        "subject:grammar-lab:absolutive"
+      ]
+    },
+    {
+      "id": "q009",
+      "query": "ktvA",
+      "script": "slp1",
+      "intent": "transliteration",
+      "acceptable_topic_ids": [
+        "subject:grammar-lab:absolutive"
+      ]
+    },
+    {
+      "id": "q010",
+      "query": "क्त्वा",
+      "script": "deva",
+      "intent": "transliteration",
+      "acceptable_topic_ids": [
+        "subject:grammar-lab:absolutive"
+      ]
+    },
+    {
+      "id": "q011",
+      "query": "деепричастие",
+      "script": "ru",
+      "intent": "russian",
+      "acceptable_topic_ids": [
+        "subject:grammar-lab:absolutive"
+      ]
+    },
+    {
+      "id": "q012",
+      "query": "Деепричастие (абсолютив)",
+      "script": "ru",
+      "intent": "form-to-concept",
+      "acceptable_topic_ids": [
+        "subject:grammar-lab:absolutive"
+      ]
+    },
+    {
+      "id": "q013",
       "query": "ряд чередования",
       "script": "ru",
       "intent": "exact",
@@ -67,7 +121,7 @@
       ]
     },
     {
-      "id": "q008",
+      "id": "q014",
       "query": "ablaut series",
       "script": "iast",
       "intent": "transliteration",
@@ -76,7 +130,7 @@
       ]
     },
     {
-      "id": "q009",
+      "id": "q015",
       "query": "A1",
       "script": "slp1",
       "intent": "transliteration",
@@ -85,7 +139,7 @@
       ]
     },
     {
-      "id": "q010",
+      "id": "q016",
       "query": "गुणनपङ्क्ति",
       "script": "deva",
       "intent": "transliteration",
@@ -94,7 +148,7 @@
       ]
     },
     {
-      "id": "q011",
+      "id": "q017",
       "query": "ряд чередования",
       "script": "ru",
       "intent": "russian",
@@ -103,7 +157,7 @@
       ]
     },
     {
-      "id": "q012",
+      "id": "q018",
       "query": "Ряды чередования A–N",
       "script": "ru",
       "intent": "form-to-concept",
@@ -112,7 +166,7 @@
       ]
     },
     {
-      "id": "q013",
+      "id": "q019",
       "query": "аорист",
       "script": "ru",
       "intent": "exact",
@@ -121,7 +175,7 @@
       ]
     },
     {
-      "id": "q014",
+      "id": "q020",
       "query": "aorist",
       "script": "iast",
       "intent": "transliteration",
@@ -130,7 +184,7 @@
       ]
     },
     {
-      "id": "q015",
+      "id": "q021",
       "query": "luN",
       "script": "slp1",
       "intent": "transliteration",
@@ -139,7 +193,7 @@
       ]
     },
     {
-      "id": "q016",
+      "id": "q022",
       "query": "लुङ्",
       "script": "deva",
       "intent": "transliteration",
@@ -148,7 +202,7 @@
       ]
     },
     {
-      "id": "q017",
+      "id": "q023",
       "query": "аорист",
       "script": "ru",
       "intent": "russian",
@@ -157,7 +211,7 @@
       ]
     },
     {
-      "id": "q018",
+      "id": "q024",
       "query": "Системы аориста",
       "script": "ru",
       "intent": "form-to-concept",
@@ -166,7 +220,7 @@
       ]
     },
     {
-      "id": "q019",
+      "id": "q025",
       "query": "засвидетельствованная форма",
       "script": "ru",
       "intent": "exact",
@@ -175,7 +229,7 @@
       ]
     },
     {
-      "id": "q020",
+      "id": "q026",
       "query": "attested",
       "script": "iast",
       "intent": "transliteration",
@@ -184,7 +238,7 @@
       ]
     },
     {
-      "id": "q021",
+      "id": "q027",
       "query": "prayukta",
       "script": "slp1",
       "intent": "transliteration",
@@ -193,7 +247,7 @@
       ]
     },
     {
-      "id": "q022",
+      "id": "q028",
       "query": "प्रयुक्ता",
       "script": "deva",
       "intent": "transliteration",
@@ -202,7 +256,7 @@
       ]
     },
     {
-      "id": "q023",
+      "id": "q029",
       "query": "засвидетельствованная форма",
       "script": "ru",
       "intent": "russian",
@@ -211,7 +265,7 @@
       ]
     },
     {
-      "id": "q024",
+      "id": "q030",
       "query": "Засвидетельствованное и предсказанное",
       "script": "ru",
       "intent": "form-to-concept",
@@ -220,7 +274,7 @@
       ]
     },
     {
-      "id": "q025",
+      "id": "q031",
       "query": "каузатив",
       "script": "ru",
       "intent": "exact",
@@ -229,7 +283,7 @@
       ]
     },
     {
-      "id": "q026",
+      "id": "q032",
       "query": "causative",
       "script": "iast",
       "intent": "transliteration",
@@ -238,7 +292,7 @@
       ]
     },
     {
-      "id": "q027",
+      "id": "q033",
       "query": "Ric",
       "script": "slp1",
       "intent": "transliteration",
@@ -247,7 +301,7 @@
       ]
     },
     {
-      "id": "q028",
+      "id": "q034",
       "query": "णिच्",
       "script": "deva",
       "intent": "transliteration",
@@ -256,7 +310,7 @@
       ]
     },
     {
-      "id": "q029",
+      "id": "q035",
       "query": "каузатив",
       "script": "ru",
       "intent": "russian",
@@ -265,7 +319,7 @@
       ]
     },
     {
-      "id": "q030",
+      "id": "q036",
       "query": "Ступень каузатива",
       "script": "ru",
       "intent": "form-to-concept",
@@ -274,7 +328,7 @@
       ]
     },
     {
-      "id": "q031",
+      "id": "q037",
       "query": "будущее время",
       "script": "ru",
       "intent": "exact",
@@ -283,7 +337,7 @@
       ]
     },
     {
-      "id": "q032",
+      "id": "q038",
       "query": "sya-future",
       "script": "iast",
       "intent": "transliteration",
@@ -292,7 +346,7 @@
       ]
     },
     {
-      "id": "q033",
+      "id": "q039",
       "query": "lfw",
       "script": "slp1",
       "intent": "transliteration",
@@ -301,7 +355,7 @@
       ]
     },
     {
-      "id": "q034",
+      "id": "q040",
       "query": "लृट्",
       "script": "deva",
       "intent": "transliteration",
@@ -310,7 +364,7 @@
       ]
     },
     {
-      "id": "q035",
+      "id": "q041",
       "query": "будущее время",
       "script": "ru",
       "intent": "russian",
@@ -319,7 +373,7 @@
       ]
     },
     {
-      "id": "q036",
+      "id": "q042",
       "query": "Будущее на -sya / -iṣya",
       "script": "ru",
       "intent": "form-to-concept",
@@ -328,7 +382,7 @@
       ]
     },
     {
-      "id": "q037",
+      "id": "q043",
       "query": "инфинитив",
       "script": "ru",
       "intent": "exact",
@@ -337,7 +391,7 @@
       ]
     },
     {
-      "id": "q038",
+      "id": "q044",
       "query": "infinitive",
       "script": "iast",
       "intent": "transliteration",
@@ -346,7 +400,7 @@
       ]
     },
     {
-      "id": "q039",
+      "id": "q045",
       "query": "tumun",
       "script": "slp1",
       "intent": "transliteration",
@@ -355,7 +409,7 @@
       ]
     },
     {
-      "id": "q040",
+      "id": "q046",
       "query": "तुमुन्",
       "script": "deva",
       "intent": "transliteration",
@@ -364,7 +418,7 @@
       ]
     },
     {
-      "id": "q041",
+      "id": "q047",
       "query": "инфинитив",
       "script": "ru",
       "intent": "russian",
@@ -373,7 +427,7 @@
       ]
     },
     {
-      "id": "q042",
+      "id": "q048",
       "query": "Инфинитив на -tum",
       "script": "ru",
       "intent": "form-to-concept",
@@ -382,7 +436,7 @@
       ]
     },
     {
-      "id": "q043",
+      "id": "q049",
       "query": "морфологическая позиция",
       "script": "ru",
       "intent": "exact",
@@ -391,7 +445,7 @@
       ]
     },
     {
-      "id": "q044",
+      "id": "q050",
       "query": "morphological position",
       "script": "iast",
       "intent": "transliteration",
@@ -400,7 +454,7 @@
       ]
     },
     {
-      "id": "q045",
+      "id": "q051",
       "query": "1MP",
       "script": "slp1",
       "intent": "transliteration",
@@ -409,7 +463,7 @@
       ]
     },
     {
-      "id": "q046",
+      "id": "q052",
       "query": "रूपस्थान",
       "script": "deva",
       "intent": "transliteration",
@@ -418,7 +472,7 @@
       ]
     },
     {
-      "id": "q047",
+      "id": "q053",
       "query": "морфологическая позиция",
       "script": "ru",
       "intent": "russian",
@@ -427,7 +481,7 @@
       ]
     },
     {
-      "id": "q048",
+      "id": "q054",
       "query": "Морфологические позиции 1/2/3",
       "script": "ru",
       "intent": "form-to-concept",
@@ -436,7 +490,7 @@
       ]
     },
     {
-      "id": "q049",
+      "id": "q055",
       "query": "носовое чередование",
       "script": "ru",
       "intent": "exact",
@@ -445,7 +499,7 @@
       ]
     },
     {
-      "id": "q050",
+      "id": "q056",
       "query": "nasal alternation",
       "script": "iast",
       "intent": "transliteration",
@@ -454,7 +508,7 @@
       ]
     },
     {
-      "id": "q051",
+      "id": "q057",
       "query": "M1",
       "script": "slp1",
       "intent": "transliteration",
@@ -463,7 +517,7 @@
       ]
     },
     {
-      "id": "q052",
+      "id": "q058",
       "query": "अनुनासिक",
       "script": "deva",
       "intent": "transliteration",
@@ -472,7 +526,7 @@
       ]
     },
     {
-      "id": "q053",
+      "id": "q059",
       "query": "носовое чередование",
       "script": "ru",
       "intent": "russian",
@@ -481,7 +535,7 @@
       ]
     },
     {
-      "id": "q054",
+      "id": "q060",
       "query": "Носовые чередования рядов M и N",
       "script": "ru",
       "intent": "form-to-concept",
@@ -490,7 +544,7 @@
       ]
     },
     {
-      "id": "q055",
+      "id": "q061",
       "query": "открытый корень",
       "script": "ru",
       "intent": "exact",
@@ -499,7 +553,7 @@
       ]
     },
     {
-      "id": "q056",
+      "id": "q062",
       "query": "open root",
       "script": "iast",
       "intent": "transliteration",
@@ -508,7 +562,7 @@
       ]
     },
     {
-      "id": "q057",
+      "id": "q063",
       "query": "open",
       "script": "slp1",
       "intent": "transliteration",
@@ -517,7 +571,7 @@
       ]
     },
     {
-      "id": "q058",
+      "id": "q064",
       "query": "व्यक्तधातु",
       "script": "deva",
       "intent": "transliteration",
@@ -526,7 +580,7 @@
       ]
     },
     {
-      "id": "q059",
+      "id": "q065",
       "query": "открытый корень",
       "script": "ru",
       "intent": "russian",
@@ -535,7 +589,7 @@
       ]
     },
     {
-      "id": "q060",
+      "id": "q066",
       "query": "Открытые и закрытые корни",
       "script": "ru",
       "intent": "form-to-concept",
@@ -544,7 +598,7 @@
       ]
     },
     {
-      "id": "q061",
+      "id": "q067",
       "query": "пассив",
       "script": "ru",
       "intent": "exact",
@@ -553,7 +607,7 @@
       ]
     },
     {
-      "id": "q062",
+      "id": "q068",
       "query": "passive",
       "script": "iast",
       "intent": "transliteration",
@@ -562,7 +616,7 @@
       ]
     },
     {
-      "id": "q063",
+      "id": "q069",
       "query": "kriyate",
       "script": "slp1",
       "intent": "transliteration",
@@ -571,7 +625,7 @@
       ]
     },
     {
-      "id": "q064",
+      "id": "q070",
       "query": "कर्मणि",
       "script": "deva",
       "intent": "transliteration",
@@ -580,7 +634,7 @@
       ]
     },
     {
-      "id": "q065",
+      "id": "q071",
       "query": "пассив",
       "script": "ru",
       "intent": "russian",
@@ -589,7 +643,7 @@
       ]
     },
     {
-      "id": "q066",
+      "id": "q072",
       "query": "Пассив на -ya",
       "script": "ru",
       "intent": "form-to-concept",
@@ -598,7 +652,7 @@
       ]
     },
     {
-      "id": "q067",
+      "id": "q073",
       "query": "перфект",
       "script": "ru",
       "intent": "exact",
@@ -607,7 +661,7 @@
       ]
     },
     {
-      "id": "q068",
+      "id": "q074",
       "query": "perfect",
       "script": "iast",
       "intent": "transliteration",
@@ -616,7 +670,7 @@
       ]
     },
     {
-      "id": "q069",
+      "id": "q075",
       "query": "liw",
       "script": "slp1",
       "intent": "transliteration",
@@ -625,7 +679,7 @@
       ]
     },
     {
-      "id": "q070",
+      "id": "q076",
       "query": "लिट्",
       "script": "deva",
       "intent": "transliteration",
@@ -634,7 +688,7 @@
       ]
     },
     {
-      "id": "q071",
+      "id": "q077",
       "query": "перфект",
       "script": "ru",
       "intent": "russian",
@@ -643,7 +697,7 @@
       ]
     },
     {
-      "id": "q072",
+      "id": "q078",
       "query": "Перфект: сильная и слабая основы",
       "script": "ru",
       "intent": "form-to-concept",
@@ -652,7 +706,7 @@
       ]
     },
     {
-      "id": "q073",
+      "id": "q079",
       "query": "причастие на ta",
       "script": "ru",
       "intent": "exact",
@@ -661,7 +715,7 @@
       ]
     },
     {
-      "id": "q074",
+      "id": "q080",
       "query": "ta-participle",
       "script": "iast",
       "intent": "transliteration",
@@ -670,7 +724,7 @@
       ]
     },
     {
-      "id": "q075",
+      "id": "q081",
       "query": "kta",
       "script": "slp1",
       "intent": "transliteration",
@@ -679,7 +733,7 @@
       ]
     },
     {
-      "id": "q076",
+      "id": "q082",
       "query": "क्त",
       "script": "deva",
       "intent": "transliteration",
@@ -688,7 +742,7 @@
       ]
     },
     {
-      "id": "q077",
+      "id": "q083",
       "query": "причастие на ta",
       "script": "ru",
       "intent": "russian",
@@ -697,7 +751,7 @@
       ]
     },
     {
-      "id": "q078",
+      "id": "q084",
       "query": "Причастие на -ta / -na",
       "script": "ru",
       "intent": "form-to-concept",
@@ -706,7 +760,7 @@
       ]
     },
     {
-      "id": "q079",
+      "id": "q085",
       "query": "десятый класс",
       "script": "ru",
       "intent": "exact",
@@ -715,7 +769,7 @@
       ]
     },
     {
-      "id": "q080",
+      "id": "q086",
       "query": "aya-present",
       "script": "iast",
       "intent": "transliteration",
@@ -724,7 +778,7 @@
       ]
     },
     {
-      "id": "q081",
+      "id": "q087",
       "query": "curAdi",
       "script": "slp1",
       "intent": "transliteration",
@@ -733,7 +787,7 @@
       ]
     },
     {
-      "id": "q082",
+      "id": "q088",
       "query": "चुरादि",
       "script": "deva",
       "intent": "transliteration",
@@ -742,7 +796,7 @@
       ]
     },
     {
-      "id": "q083",
+      "id": "q089",
       "query": "десятый класс",
       "script": "ru",
       "intent": "russian",
@@ -751,7 +805,7 @@
       ]
     },
     {
-      "id": "q084",
+      "id": "q090",
       "query": "Презенс с -aya и X класс",
       "script": "ru",
       "intent": "form-to-concept",
@@ -760,7 +814,7 @@
       ]
     },
     {
-      "id": "q085",
+      "id": "q091",
       "query": "девятый класс",
       "script": "ru",
       "intent": "exact",
@@ -769,7 +823,7 @@
       ]
     },
     {
-      "id": "q086",
+      "id": "q092",
       "query": "nā-class",
       "script": "iast",
       "intent": "transliteration",
@@ -778,7 +832,7 @@
       ]
     },
     {
-      "id": "q087",
+      "id": "q093",
       "query": "kryAdi",
       "script": "slp1",
       "intent": "transliteration",
@@ -787,7 +841,7 @@
       ]
     },
     {
-      "id": "q088",
+      "id": "q094",
       "query": "क्र्यादि",
       "script": "deva",
       "intent": "transliteration",
@@ -796,7 +850,7 @@
       ]
     },
     {
-      "id": "q089",
+      "id": "q095",
       "query": "девятый класс",
       "script": "ru",
       "intent": "russian",
@@ -805,7 +859,7 @@
       ]
     },
     {
-      "id": "q090",
+      "id": "q096",
       "query": "Презенс IX класса (суффикс nā/nī)",
       "script": "ru",
       "intent": "form-to-concept",
@@ -814,7 +868,7 @@
       ]
     },
     {
-      "id": "q091",
+      "id": "q097",
       "query": "седьмой класс",
       "script": "ru",
       "intent": "exact",
@@ -823,7 +877,7 @@
       ]
     },
     {
-      "id": "q092",
+      "id": "q098",
       "query": "nasal infix",
       "script": "iast",
       "intent": "transliteration",
@@ -832,7 +886,7 @@
       ]
     },
     {
-      "id": "q093",
+      "id": "q099",
       "query": "ruDAdi",
       "script": "slp1",
       "intent": "transliteration",
@@ -841,7 +895,7 @@
       ]
     },
     {
-      "id": "q094",
+      "id": "q100",
       "query": "रुधादि",
       "script": "deva",
       "intent": "transliteration",
@@ -850,7 +904,7 @@
       ]
     },
     {
-      "id": "q095",
+      "id": "q101",
       "query": "седьмой класс",
       "script": "ru",
       "intent": "russian",
@@ -859,7 +913,7 @@
       ]
     },
     {
-      "id": "q096",
+      "id": "q102",
       "query": "Презенс VII класса (носовой инфикс)",
       "script": "ru",
       "intent": "form-to-concept",
@@ -868,7 +922,7 @@
       ]
     },
     {
-      "id": "q097",
+      "id": "q103",
       "query": "пятый класс",
       "script": "ru",
       "intent": "exact",
@@ -877,7 +931,7 @@
       ]
     },
     {
-      "id": "q098",
+      "id": "q104",
       "query": "nu-class",
       "script": "iast",
       "intent": "transliteration",
@@ -886,7 +940,7 @@
       ]
     },
     {
-      "id": "q099",
+      "id": "q105",
       "query": "svAdi",
       "script": "slp1",
       "intent": "transliteration",
@@ -895,7 +949,7 @@
       ]
     },
     {
-      "id": "q100",
+      "id": "q106",
       "query": "स्वादि",
       "script": "deva",
       "intent": "transliteration",
@@ -904,7 +958,7 @@
       ]
     },
     {
-      "id": "q101",
+      "id": "q107",
       "query": "пятый класс",
       "script": "ru",
       "intent": "russian",
@@ -913,7 +967,7 @@
       ]
     },
     {
-      "id": "q102",
+      "id": "q108",
       "query": "Презенс V/VIII классов (суффикс no/nu)",
       "script": "ru",
       "intent": "form-to-concept",
@@ -922,7 +976,7 @@
       ]
     },
     {
-      "id": "q103",
+      "id": "q109",
       "query": "третий класс",
       "script": "ru",
       "intent": "exact",
@@ -931,7 +985,7 @@
       ]
     },
     {
-      "id": "q104",
+      "id": "q110",
       "query": "reduplicating class",
       "script": "iast",
       "intent": "transliteration",
@@ -940,7 +994,7 @@
       ]
     },
     {
-      "id": "q105",
+      "id": "q111",
       "query": "juhotyAdi",
       "script": "slp1",
       "intent": "transliteration",
@@ -949,7 +1003,7 @@
       ]
     },
     {
-      "id": "q106",
+      "id": "q112",
       "query": "जुहोत्यादि",
       "script": "deva",
       "intent": "transliteration",
@@ -958,7 +1012,7 @@
       ]
     },
     {
-      "id": "q107",
+      "id": "q113",
       "query": "третий класс",
       "script": "ru",
       "intent": "russian",
@@ -967,7 +1021,7 @@
       ]
     },
     {
-      "id": "q108",
+      "id": "q114",
       "query": "Презенс III класса (удваивающий)",
       "script": "ru",
       "intent": "form-to-concept",
@@ -976,7 +1030,7 @@
       ]
     },
     {
-      "id": "q109",
+      "id": "q115",
       "query": "второй класс",
       "script": "ru",
       "intent": "exact",
@@ -985,7 +1039,7 @@
       ]
     },
     {
-      "id": "q110",
+      "id": "q116",
       "query": "root class",
       "script": "iast",
       "intent": "transliteration",
@@ -994,7 +1048,7 @@
       ]
     },
     {
-      "id": "q111",
+      "id": "q117",
       "query": "adAdi",
       "script": "slp1",
       "intent": "transliteration",
@@ -1003,7 +1057,7 @@
       ]
     },
     {
-      "id": "q112",
+      "id": "q118",
       "query": "अदादि",
       "script": "deva",
       "intent": "transliteration",
@@ -1012,7 +1066,7 @@
       ]
     },
     {
-      "id": "q113",
+      "id": "q119",
       "query": "второй класс",
       "script": "ru",
       "intent": "russian",
@@ -1021,7 +1075,7 @@
       ]
     },
     {
-      "id": "q114",
+      "id": "q120",
       "query": "Презенс II класса (корневой)",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1030,7 +1084,7 @@
       ]
     },
     {
-      "id": "q115",
+      "id": "q121",
       "query": "первый класс",
       "script": "ru",
       "intent": "exact",
@@ -1039,7 +1093,7 @@
       ]
     },
     {
-      "id": "q116",
+      "id": "q122",
       "query": "class 1",
       "script": "iast",
       "intent": "transliteration",
@@ -1048,7 +1102,7 @@
       ]
     },
     {
-      "id": "q117",
+      "id": "q123",
       "query": "Bavati",
       "script": "slp1",
       "intent": "transliteration",
@@ -1057,7 +1111,7 @@
       ]
     },
     {
-      "id": "q118",
+      "id": "q124",
       "query": "भ्वादि",
       "script": "deva",
       "intent": "transliteration",
@@ -1066,7 +1120,7 @@
       ]
     },
     {
-      "id": "q119",
+      "id": "q125",
       "query": "первый класс",
       "script": "ru",
       "intent": "russian",
@@ -1075,7 +1129,7 @@
       ]
     },
     {
-      "id": "q120",
+      "id": "q126",
       "query": "Простой тематический презенс (I и VI)",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1084,7 +1138,7 @@
       ]
     },
     {
-      "id": "q121",
+      "id": "q127",
       "query": "тематическое спряжение",
       "script": "ru",
       "intent": "exact",
@@ -1093,7 +1147,7 @@
       ]
     },
     {
-      "id": "q122",
+      "id": "q128",
       "query": "thematic",
       "script": "iast",
       "intent": "transliteration",
@@ -1102,7 +1156,7 @@
       ]
     },
     {
-      "id": "q123",
+      "id": "q129",
       "query": "tematic",
       "script": "slp1",
       "intent": "transliteration",
@@ -1111,7 +1165,7 @@
       ]
     },
     {
-      "id": "q124",
+      "id": "q130",
       "query": "विकरण",
       "script": "deva",
       "intent": "transliteration",
@@ -1120,7 +1174,7 @@
       ]
     },
     {
-      "id": "q125",
+      "id": "q131",
       "query": "тематическое спряжение",
       "script": "ru",
       "intent": "russian",
@@ -1129,7 +1183,7 @@
       ]
     },
     {
-      "id": "q126",
+      "id": "q132",
       "query": "Тематическое и атематическое спряжение",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1138,7 +1192,7 @@
       ]
     },
     {
-      "id": "q127",
+      "id": "q133",
       "query": "четвёртый класс",
       "script": "ru",
       "intent": "exact",
@@ -1147,7 +1201,7 @@
       ]
     },
     {
-      "id": "q128",
+      "id": "q134",
       "query": "ya-class",
       "script": "iast",
       "intent": "transliteration",
@@ -1156,7 +1210,7 @@
       ]
     },
     {
-      "id": "q129",
+      "id": "q135",
       "query": "divAdi",
       "script": "slp1",
       "intent": "transliteration",
@@ -1165,7 +1219,7 @@
       ]
     },
     {
-      "id": "q130",
+      "id": "q136",
       "query": "दिवादि",
       "script": "deva",
       "intent": "transliteration",
@@ -1174,7 +1228,7 @@
       ]
     },
     {
-      "id": "q131",
+      "id": "q137",
       "query": "четвёртый класс",
       "script": "ru",
       "intent": "russian",
@@ -1183,7 +1237,7 @@
       ]
     },
     {
-      "id": "q132",
+      "id": "q138",
       "query": "Презенс IV класса (суффикс ya)",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1192,7 +1246,7 @@
       ]
     },
     {
-      "id": "q133",
+      "id": "q139",
       "query": "квазикорень",
       "script": "ru",
       "intent": "exact",
@@ -1201,7 +1255,7 @@
       ]
     },
     {
-      "id": "q134",
+      "id": "q140",
       "query": "quasi-root",
       "script": "iast",
       "intent": "transliteration",
@@ -1210,7 +1264,7 @@
       ]
     },
     {
-      "id": "q135",
+      "id": "q141",
       "query": "dad",
       "script": "slp1",
       "intent": "transliteration",
@@ -1219,7 +1273,7 @@
       ]
     },
     {
-      "id": "q136",
+      "id": "q142",
       "query": "गौणधातु",
       "script": "deva",
       "intent": "transliteration",
@@ -1228,7 +1282,7 @@
       ]
     },
     {
-      "id": "q137",
+      "id": "q143",
       "query": "квазикорень",
       "script": "ru",
       "intent": "russian",
@@ -1237,7 +1291,7 @@
       ]
     },
     {
-      "id": "q138",
+      "id": "q144",
       "query": "Квазикорни",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1246,7 +1300,7 @@
       ]
     },
     {
-      "id": "q139",
+      "id": "q145",
       "query": "обозначение корня",
       "script": "ru",
       "intent": "exact",
@@ -1255,7 +1309,7 @@
       ]
     },
     {
-      "id": "q140",
+      "id": "q146",
       "query": "root designation",
       "script": "iast",
       "intent": "transliteration",
@@ -1264,7 +1318,7 @@
       ]
     },
     {
-      "id": "q141",
+      "id": "q147",
       "query": "DAtu",
       "script": "slp1",
       "intent": "transliteration",
@@ -1273,7 +1327,7 @@
       ]
     },
     {
-      "id": "q142",
+      "id": "q148",
       "query": "धातुसंज्ञा",
       "script": "deva",
       "intent": "transliteration",
@@ -1282,7 +1336,7 @@
       ]
     },
     {
-      "id": "q143",
+      "id": "q149",
       "query": "обозначение корня",
       "script": "ru",
       "intent": "russian",
@@ -1291,7 +1345,7 @@
       ]
     },
     {
-      "id": "q144",
+      "id": "q150",
       "query": "Обозначение корня: реальное и условное",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1300,7 +1354,7 @@
       ]
     },
     {
-      "id": "q145",
+      "id": "q151",
       "query": "омонимия корней",
       "script": "ru",
       "intent": "exact",
@@ -1309,7 +1363,7 @@
       ]
     },
     {
-      "id": "q146",
+      "id": "q152",
       "query": "root homonymy",
       "script": "iast",
       "intent": "transliteration",
@@ -1318,7 +1372,7 @@
       ]
     },
     {
-      "id": "q147",
+      "id": "q153",
       "query": "as#1",
       "script": "slp1",
       "intent": "transliteration",
@@ -1327,7 +1381,7 @@
       ]
     },
     {
-      "id": "q148",
+      "id": "q154",
       "query": "समानधातु",
       "script": "deva",
       "intent": "transliteration",
@@ -1336,7 +1390,7 @@
       ]
     },
     {
-      "id": "q149",
+      "id": "q155",
       "query": "омонимия корней",
       "script": "ru",
       "intent": "russian",
@@ -1345,7 +1399,7 @@
       ]
     },
     {
-      "id": "q150",
+      "id": "q156",
       "query": "Омонимия корней",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1354,7 +1408,7 @@
       ]
     },
     {
-      "id": "q151",
+      "id": "q157",
       "query": "тип I",
       "script": "ru",
       "intent": "exact",
@@ -1363,7 +1417,7 @@
       ]
     },
     {
-      "id": "q152",
+      "id": "q158",
       "query": "type I",
       "script": "iast",
       "intent": "transliteration",
@@ -1372,7 +1426,7 @@
       ]
     },
     {
-      "id": "q153",
+      "id": "q159",
       "query": "typeI",
       "script": "slp1",
       "intent": "transliteration",
@@ -1381,7 +1435,7 @@
       ]
     },
     {
-      "id": "q154",
+      "id": "q160",
       "query": "प्रथमवर्ग",
       "script": "deva",
       "intent": "transliteration",
@@ -1390,7 +1444,7 @@
       ]
     },
     {
-      "id": "q155",
+      "id": "q161",
       "query": "тип I",
       "script": "ru",
       "intent": "russian",
@@ -1399,7 +1453,7 @@
       ]
     },
     {
-      "id": "q156",
+      "id": "q162",
       "query": "Тип I — полное чередование",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1408,7 +1462,7 @@
       ]
     },
     {
-      "id": "q157",
+      "id": "q163",
       "query": "тип II",
       "script": "ru",
       "intent": "exact",
@@ -1417,7 +1471,7 @@
       ]
     },
     {
-      "id": "q158",
+      "id": "q164",
       "query": "type II",
       "script": "iast",
       "intent": "transliteration",
@@ -1426,7 +1480,7 @@
       ]
     },
     {
-      "id": "q159",
+      "id": "q165",
       "query": "typeII",
       "script": "slp1",
       "intent": "transliteration",
@@ -1435,7 +1489,7 @@
       ]
     },
     {
-      "id": "q160",
+      "id": "q166",
       "query": "द्वितीयवर्ग",
       "script": "deva",
       "intent": "transliteration",
@@ -1444,7 +1498,7 @@
       ]
     },
     {
-      "id": "q161",
+      "id": "q167",
       "query": "тип II",
       "script": "ru",
       "intent": "russian",
@@ -1453,7 +1507,7 @@
       ]
     },
     {
-      "id": "q162",
+      "id": "q168",
       "query": "Тип II — частичное чередование",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1462,7 +1516,7 @@
       ]
     },
     {
-      "id": "q163",
+      "id": "q169",
       "query": "тип III",
       "script": "ru",
       "intent": "exact",
@@ -1471,7 +1525,7 @@
       ]
     },
     {
-      "id": "q164",
+      "id": "q170",
       "query": "type III",
       "script": "iast",
       "intent": "transliteration",
@@ -1480,7 +1534,7 @@
       ]
     },
     {
-      "id": "q165",
+      "id": "q171",
       "query": "typeIII",
       "script": "slp1",
       "intent": "transliteration",
@@ -1489,7 +1543,7 @@
       ]
     },
     {
-      "id": "q166",
+      "id": "q172",
       "query": "तृतीयवर्ग",
       "script": "deva",
       "intent": "transliteration",
@@ -1498,7 +1552,7 @@
       ]
     },
     {
-      "id": "q167",
+      "id": "q173",
       "query": "тип III",
       "script": "ru",
       "intent": "russian",
@@ -1507,7 +1561,7 @@
       ]
     },
     {
-      "id": "q168",
+      "id": "q174",
       "query": "Тип III — нуль во второй позиции",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1516,7 +1570,7 @@
       ]
     },
     {
-      "id": "q169",
+      "id": "q175",
       "query": "тип IV",
       "script": "ru",
       "intent": "exact",
@@ -1525,7 +1579,7 @@
       ]
     },
     {
-      "id": "q170",
+      "id": "q176",
       "query": "type IV",
       "script": "iast",
       "intent": "transliteration",
@@ -1534,7 +1588,7 @@
       ]
     },
     {
-      "id": "q171",
+      "id": "q177",
       "query": "typeIV",
       "script": "slp1",
       "intent": "transliteration",
@@ -1543,7 +1597,7 @@
       ]
     },
     {
-      "id": "q172",
+      "id": "q178",
       "query": "चतुर्थवर्г",
       "script": "deva",
       "intent": "transliteration",
@@ -1552,7 +1606,7 @@
       ]
     },
     {
-      "id": "q173",
+      "id": "q179",
       "query": "тип IV",
       "script": "ru",
       "intent": "russian",
@@ -1561,7 +1615,7 @@
       ]
     },
     {
-      "id": "q174",
+      "id": "q180",
       "query": "Тип IV — застывшая vṛddhi",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1570,7 +1624,7 @@
       ]
     },
     {
-      "id": "q175",
+      "id": "q181",
       "query": "вариант корня",
       "script": "ru",
       "intent": "exact",
@@ -1579,7 +1633,7 @@
       ]
     },
     {
-      "id": "q176",
+      "id": "q182",
       "query": "root variant",
       "script": "iast",
       "intent": "transliteration",
@@ -1588,7 +1642,7 @@
       ]
     },
     {
-      "id": "q177",
+      "id": "q183",
       "query": "Dam",
       "script": "slp1",
       "intent": "transliteration",
@@ -1597,7 +1651,7 @@
       ]
     },
     {
-      "id": "q178",
+      "id": "q184",
       "query": "धातुभेद",
       "script": "deva",
       "intent": "transliteration",
@@ -1606,7 +1660,7 @@
       ]
     },
     {
-      "id": "q179",
+      "id": "q185",
       "query": "вариант корня",
       "script": "ru",
       "intent": "russian",
@@ -1615,7 +1669,7 @@
       ]
     },
     {
-      "id": "q180",
+      "id": "q186",
       "query": "Варианты корня",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1624,7 +1678,7 @@
       ]
     },
     {
-      "id": "q181",
+      "id": "q187",
       "query": "сампрасарана",
       "script": "ru",
       "intent": "exact",
@@ -1633,7 +1687,7 @@
       ]
     },
     {
-      "id": "q182",
+      "id": "q188",
       "query": "samprasāraṇa",
       "script": "iast",
       "intent": "transliteration",
@@ -1642,7 +1696,7 @@
       ]
     },
     {
-      "id": "q183",
+      "id": "q189",
       "query": "samprasAraRa",
       "script": "slp1",
       "intent": "transliteration",
@@ -1651,7 +1705,7 @@
       ]
     },
     {
-      "id": "q184",
+      "id": "q190",
       "query": "सम्प्रसारण",
       "script": "deva",
       "intent": "transliteration",
@@ -1660,7 +1714,7 @@
       ]
     },
     {
-      "id": "q185",
+      "id": "q191",
       "query": "сампрасарана",
       "script": "ru",
       "intent": "russian",
@@ -1669,7 +1723,7 @@
       ]
     },
     {
-      "id": "q186",
+      "id": "q192",
       "query": "Саспрасарана",
       "script": "ru",
       "intent": "form-to-concept",
@@ -1678,7 +1732,7 @@
       ]
     },
     {
-      "id": "q187",
+      "id": "q193",
       "query": "сеṭ",
       "script": "ru",
       "intent": "exact",
@@ -1687,7 +1741,7 @@
       ]
     },
     {
-      "id": "q188",
+      "id": "q194",
       "query": "seṭ",
       "script": "iast",
       "intent": "transliteration",
@@ -1696,7 +1750,7 @@
       ]
     },
     {
-      "id": "q189",
+      "id": "q195",
       "query": "sew",
       "script": "slp1",
       "intent": "transliteration",
@@ -1705,7 +1759,7 @@
       ]
     },
     {
-      "id": "q190",
+      "id": "q196",
       "query": "सेट्",
       "script": "deva",
       "intent": "transliteration",
@@ -1714,7 +1768,7 @@
       ]
     },
     {
-      "id": "q191",
+      "id": "q197",
       "query": "сеṭ",
       "script": "ru",
       "intent": "russian",
@@ -1723,7 +1777,7 @@
       ]
     },
     {
-      "id": "q192",
+      "id": "q198",
       "query": "seṭ, aniṭ и veṭ",
       "script": "ru",
       "intent": "form-to-concept",
