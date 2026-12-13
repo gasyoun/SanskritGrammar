@@ -32,3 +32,7 @@ For every lesson publish inventoried/expected items; selected word occurrences w
 Freeze XVIII and XXX input revisions, export their item manifests, seed the two published occurrences, add Russian dictionary candidates and source-located grammar comparisons, then generate the reverse index. Verify the corpus/example distinction for kāraya, the Knauer parallel for taptum, and the treatment of unavailable Russian senses. Produce two lesson reports and separate Whitney/Pāṇini outputs. Use their measured cost and throughput to size subsequent batches.
 
 [Published pilot](https://gasyoun.github.io/SanskritGrammar/grammars/LessonConcordance/occurrence_roundtrip/) · [Kochergina dictionary join and its limitations](https://github.com/gasyoun/kosha/blob/main/data/concordance/KOCHERGINA_JOIN_BUILD_REPORT.md)
+
+## 13 December scoped extension
+
+MG added XXXI to the review comparison. See [three-lesson acceptance and cheap-model continuation](THREE-LESSON-ACCEPTANCE.md). This does not authorize the remaining lessons, merge or publication. Keep the three-lesson scholarly gates separate from structural lint success.

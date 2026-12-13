@@ -8,7 +8,7 @@ ANCHOR_FILES = {
         "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
         r"^§\s*{tail}\b|§\s*{tail}\b",
     ),
-    "apte": ("ApteSyntax_1885/Apte-unicode.mdx", r"§\s*{tail}\."),
+    "apte": ("ApteSyntax_1885/Apte-unicode.mdx", r"^\s*(?:\*\*)?§\s*{tail}(?:\*\*|\.|\s|$)"),
     "speyer": ("SpeyerSyntax_1886/Speyer-unicode.mdx", r"§\s*{tail}\b"),
 }
 

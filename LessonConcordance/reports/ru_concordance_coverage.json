@@ -27,7 +27,7 @@
       "wired": 12
     },
     "XXX": {
-      "broken": 3,
+      "broken": 0,
       "corpus_layer_rows": 0,
       "ext_loci": 13,
       "external": 11,
@@ -45,13 +45,35 @@
       "ru_loci": 19,
       "sentences": 38,
       "topics": 5,
-      "wired": 12
+      "wired": 15
+    },
+    "XXXI": {
+      "broken": 0,
+      "corpus_layer_rows": 6,
+      "ext_loci": 5,
+      "external": 7,
+      "lemmas": 6,
+      "matches": {
+        "knauer": {
+          "exact": 1,
+          "fuzzy": 2
+        },
+        "kochergina": {
+          "exact": 5,
+          "fuzzy": 3
+        }
+      },
+      "ru_loci": 12,
+      "sentences": 39,
+      "topics": 6,
+      "wired": 10
     }
   },
   "generated_by": "scripts/build_russian_concordance.py",
   "lessons": [
     "XVIII",
-    "XXX"
+    "XXX",
+    "XXXI"
   ],
   "tsv_rows_total": 904,
   "unwired_ru": [

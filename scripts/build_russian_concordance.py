@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the RUSSIAN-FIRST concordance reports for Bühler lessons XVIII and XXX.
+"""Build the RUSSIAN-FIRST concordance reports for Bühler lessons XVIII, XXX and XXXI.
 
 This is the reader-order layer of LessonConcordance/ (H8816): the same curated
 links as `typed_link_buhler_lessons.tsv`, regrouped so that the Russian witnesses
@@ -61,7 +61,7 @@ PROVENANCE = os.path.join(ROOT, "scripts", "data", "buhler_provenance.csv")
 CORPUS_LAYER = os.path.join(ROOT, "BuhlerLeitfaden_1923", "corpus_layer", "corpus_layer.tsv")
 COVERAGE_JSON = os.path.join(OUT_DIR, "ru_concordance_coverage.json")
 
-LESSONS = ["XVIII", "XXX"]
+LESSONS = ["XVIII", "XXX", "XXXI"]
 
 def read(path):
     with open(path, encoding="utf-8") as fh:
@@ -287,7 +287,7 @@ def main(argv):
                 if old != text:
                     failures.append(f"{os.path.relpath(path, ROOT)} не в синхроне с данными")
             else:
-                with open(path, "w", encoding="utf-8") as fh:
+                with open(path, "w", encoding="utf-8", newline="\n") as fh:
                     fh.write(text)
             written.append(os.path.relpath(path, ROOT))
         wired = sum(1 for t in d["rule_inventory"] for r in t["ru"] + t["ext"] if r["status"] == "WIRED")
@@ -322,7 +322,7 @@ def main(argv):
         if old_json != blob:
             failures.append(os.path.relpath(COVERAGE_JSON, ROOT) + " не в синхроне с данными")
     else:
-        with open(COVERAGE_JSON, "w", encoding="utf-8") as fh:
+        with open(COVERAGE_JSON, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(blob)
 
     for lesson, c in coverage.items():

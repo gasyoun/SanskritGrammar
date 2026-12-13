@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 from bs4 import BeautifulSoup
+from h8816_acceptance import preflight, json_unique
 
 CACHE = Path.home() / ".cache" / "buhler-akshara" / "canonical"
 ROOTS = ("kf", "Sru", "tap", "dfS")
@@ -42,6 +43,11 @@ def _sha256(s):
 
 
 def run():
+    report_dir = Path(__file__).resolve().parents[1] / 'reports' / 'buhler-2027-first-batch'
+    manifest = report_dir / 'akshara_verified.json'
+    errors = preflight(manifest, CACHE.parent)
+    if errors:
+        raise ValueError('; '.join(errors))
     translations = {}
     metadata = {}
     for root in ROOTS:
@@ -74,14 +80,11 @@ def run():
                 "page_sha256": _sha256(raw),
             }
 
-    out = CACHE.parent / "verified_ru.json"
-    out.write_text(json.dumps(translations, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    report_dir = Path(__file__).resolve().parents[1] / "reports" / "buhler-2027-first-batch"
-    report_dir.mkdir(parents=True, exist_ok=True)
-    (report_dir / "akshara_verified.json").write_text(
-        json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
+    if metadata != json_unique(manifest):
+        raise ValueError('Derived metadata differs from immutable reference')
+    if translations != json_unique(CACHE.parent / 'verified_ru.json'):
+        raise ValueError('Derived text differs from verified cache')
+    # Verification only: never rewrite the reference manifest or cache.
 
     for k, v in translations.items():
         print(k, len(v))

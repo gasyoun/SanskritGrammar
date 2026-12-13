@@ -23,3 +23,7 @@ python -m pytest -q tests/test_occurrence_roundtrip.py tests/test_build_lesson_c
 Deliver two acceptance reports, changed paths, commands and results, per-stream denominators, blockers and a measured next-batch estimate. State pass or hold for each lesson. Stop there.
 
 The completed lexical run used 2,131 tokens across six calls. Reuse its [receipts](deepseek-proposals-unreviewed.json). The old six-call allocation is closed. Estimate and cap each new batch before dispatch. Record retries, cached input, output and available charges. Keep estimates separate from billing.
+
+## 13 December extension — XXXI and cheap-model continuation
+
+MG explicitly added lesson XXXI to the comparison. The new scoped acceptance work is recorded in [THREE-LESSON-ACCEPTANCE.md](THREE-LESSON-ACCEPTANCE.md), including the source-pinned inventory, review seed, validator, linter, witness evals and stage-by-stage commands. Sol's local checks repaired three Apte heading matches and the taptum return link. The first 12 Akshara records remain immutable. Cheap models may propose evidence only in bounded batches; Sol retains independent adjudication. All three lessons remain HOLD for full scholarly acceptance; no publication, merge or expansion beyond XXXI. The existing roadmap's 48-lesson inventory is still future scope.
