@@ -1,0 +1,122 @@
+{
+  "kf|mw_ru": {
+    "root": "kf",
+    "dict": "mw",
+    "head": "kf",
+    "url": "https://akshara.ru/kosha/w/kf",
+    "relation": "exact",
+    "chars": 13513,
+    "sha256": "37dd60df32d6d29d3ab25e2199e5dc2a9f3bdeb191e6d151a10f4a261e0d2264",
+    "page_sha256": "72a94c3c2179fa25547110a3b4a5497a88a8bb17a5b47457407e101cb6e63539"
+  },
+  "kf|apte_ru": {
+    "root": "kf",
+    "dict": "apte",
+    "head": "kf",
+    "url": "https://akshara.ru/kosha/w/kf",
+    "relation": "exact",
+    "chars": 7432,
+    "sha256": "fbb828e30698b9f06f439c41080b1fa7cb82c3856ab8a88a42a96dc47d3dad03",
+    "page_sha256": "72a94c3c2179fa25547110a3b4a5497a88a8bb17a5b47457407e101cb6e63539"
+  },
+  "kf|pwg_ru": {
+    "root": "kf",
+    "dict": "pwg",
+    "head": "kar",
+    "url": "https://akshara.ru/kosha/w/kar",
+    "relation": "cross_reference",
+    "chars": 124202,
+    "sha256": "7647701c470f376c88989ee528f915db2e7cd559defe3b4903aa2ad1243d9db4",
+    "page_sha256": "f4aea375c3e019a2057a636ffd05b35936876039788187d5d40d7b5d4000a1a2"
+  },
+  "Sru|mw_ru": {
+    "root": "Sru",
+    "dict": "mw",
+    "head": "Sru",
+    "url": "https://akshara.ru/kosha/w/Sru",
+    "relation": "exact",
+    "chars": 3528,
+    "sha256": "60fefb59a3b5571e1652390d87b1244205c27344d5f58d9dec3142accb111c5f",
+    "page_sha256": "da71ad90b0c0778f67e184135f8119e8c8eee5a4ab266d20d37a5a0ce5481d82"
+  },
+  "Sru|apte_ru": {
+    "root": "Sru",
+    "dict": "apte",
+    "head": "Sru",
+    "url": "https://akshara.ru/kosha/w/Sru",
+    "relation": "exact",
+    "chars": 1188,
+    "sha256": "f18ae94ae12fc49a500873389e536255acddf6d2f869658a36e663e5de7cea7c",
+    "page_sha256": "da71ad90b0c0778f67e184135f8119e8c8eee5a4ab266d20d37a5a0ce5481d82"
+  },
+  "Sru|pwg_ru": {
+    "root": "Sru",
+    "dict": "pwg",
+    "head": "Sru",
+    "url": "https://akshara.ru/kosha/w/Sru",
+    "relation": "exact",
+    "chars": 36663,
+    "sha256": "898ea680d588f7f38fc65b7fb048fca72a1cb92508e4090aefe52ebe3d390571",
+    "page_sha256": "da71ad90b0c0778f67e184135f8119e8c8eee5a4ab266d20d37a5a0ce5481d82"
+  },
+  "tap|mw_ru": {
+    "root": "tap",
+    "dict": "mw",
+    "head": "tap",
+    "url": "https://akshara.ru/kosha/w/tap",
+    "relation": "exact",
+    "chars": 2170,
+    "sha256": "cd2b2921f1c7a201473298817fb7df9f85ef9415061e015af095979ca227c431",
+    "page_sha256": "e369400d5833d46661824497c08541790bdefe9e69e8cf5d1dc95fa91e4c696c"
+  },
+  "tap|apte_ru": {
+    "root": "tap",
+    "dict": "apte",
+    "head": "tap",
+    "url": "https://akshara.ru/kosha/w/tap",
+    "relation": "exact",
+    "chars": 1991,
+    "sha256": "a9093593d33379330632173eb81d3c1626e69888f82943a6846fea24f6324181",
+    "page_sha256": "e369400d5833d46661824497c08541790bdefe9e69e8cf5d1dc95fa91e4c696c"
+  },
+  "tap|pwg_ru": {
+    "root": "tap",
+    "dict": "pwg",
+    "head": "tap",
+    "url": "https://akshara.ru/kosha/w/tap",
+    "relation": "exact",
+    "chars": 37630,
+    "sha256": "08d35a0a23f4cc61366d11200297e34c1d3d0b88a77c835eb1a2472decf891ec",
+    "page_sha256": "e369400d5833d46661824497c08541790bdefe9e69e8cf5d1dc95fa91e4c696c"
+  },
+  "dfS|mw_ru": {
+    "root": "dfS",
+    "dict": "mw",
+    "head": "dfS",
+    "url": "https://akshara.ru/kosha/w/dfS",
+    "relation": "exact",
+    "chars": 3477,
+    "sha256": "fd72b481452392ace1fda85b705d6db11bce12eb858b7ab31bef4272bb8ce593",
+    "page_sha256": "5009373c4ab5c61cdd9be4ac6e0ed45e9148f33b433586c409d28223eb5e4965"
+  },
+  "dfS|apte_ru": {
+    "root": "dfS",
+    "dict": "apte",
+    "head": "dfS",
+    "url": "https://akshara.ru/kosha/w/dfS",
+    "relation": "exact",
+    "chars": 3873,
+    "sha256": "6820d1b2a6fec10cbfc3baf7eeaccf33c43b2de1ede2a47bef028d881d471bad",
+    "page_sha256": "5009373c4ab5c61cdd9be4ac6e0ed45e9148f33b433586c409d28223eb5e4965"
+  },
+  "dfS|pwg_ru": {
+    "root": "dfS",
+    "dict": "pwg",
+    "head": "dfS",
+    "url": "https://akshara.ru/kosha/w/dfS",
+    "relation": "exact",
+    "chars": 2966,
+    "sha256": "a1222094657a7dd78de4ab5d294807e22102014afa6bcfe968298dd4b68809fc",
+    "page_sha256": "5009373c4ab5c61cdd9be4ac6e0ed45e9148f33b433586c409d28223eb5e4965"
+  }
+}

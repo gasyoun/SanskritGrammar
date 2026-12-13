@@ -1,0 +1,92 @@
+{
+  "kf": {
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 179,
+      "completion_tokens": 157,
+      "total_tokens": 336,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 179
+    },
+    "result": "{\"mw\":{\"entry\":\"kar I (kṛ, do/perform)\",\"sense\":\"do, perform; cause another to act (causative kārayati)\",\"reason\":\"MW glosses do/perform and causative 'cause another to act'; isolated causative is provisional, no object given\"},\"apte\":{\"entry\":\"kar I (class V, karoti)\",\"sense\":\"do; kārayati-te cause someone to do\",\"reason\":\"Apte distinguishes class V 'do' from other roots and lists causative kārayati-te; isolated causative provisional\"},\"pwg\":{\"entry\":\"kar I (kṛ)\",\"sense\":\"perform, do\",\"reason\":\"PWG under kar I explicitly kṛ 'perform'; isolated causative provisional, no object\"}}",
+    "prompt": "Write Russian concordance data. Return JSON object only with keys mw, apte, pwg. Each value a JSON object with three brief Russian string fields entry (dictionary lemma or homonym), sense (contextual proposal or no support), reason (cue and excluded alternative). No invented numbering. Isolated causatives are provisional. XVIII kṛ → kārayati, isolated causative. Kochergina 10498→9917 kar I karoti do vs 9918 scatter and 9919 injure. MW do/perform and cause another to act. Apte distinguishes class V from do and lists kārayati-te cause someone to do. PWG under kar I explicitly kṛ, perform. No object."
+  },
+  "Sru": {
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 168,
+      "completion_tokens": 174,
+      "total_tokens": 342,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 168
+    },
+    "result": "{\"mw\":{\"entry\":\"śru\",\"sense\":\"слышать; заставлять слышать, объявлять\",\"reason\":\"MW даёт hear и cause to hear, announce; каузатив śrāvayati принят как изолированный, без объекта.\"},\"apte\":{\"entry\":\"śru\",\"sense\":\"I двигаться; II śṛṇoti слышать, śrāvayati-te сообщать\",\"reason\":\"Apte различает I move и II hear, а также каузатив communicate; объект не указан.\"},\"pwg\":{\"entry\":\"śru\",\"sense\":\"слышать; заставлять слышать, провозглашать\",\"reason\":\"PWG: hear, make heard, proclaim; каузатив изолирован, объект отсутствует.\"}}",
+    "prompt": "Write Russian concordance data. Return JSON object only with keys mw, apte, pwg. Each value a JSON object with three brief Russian string fields entry (dictionary lemma or homonym), sense (contextual proposal or no support), reason (cue and excluded alternative). No invented numbering. Isolated causatives are provisional. XVIII śru → śrāvayati, isolated causative. Kochergina 22927 hear, attend, learn by listening. MW hear, cause to hear, announce. Apte I move vs II śṛṇoti hear and śrāvayati-te communicate. PWG hear, make heard, proclaim. No object."
+  },
+  "tap": {
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 174,
+      "completion_tokens": 183,
+      "total_tokens": 357,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 174
+    },
+    "result": "{\"mw\":{\"entry\":\"tapas\",\"sense\":\"аскеза; жар\",\"reason\":\"MW связывает tapas с аскезой и жаром; конструкция taptuṃ с tīvraṃ tapas указывает на совершение аскезы, а не на отдельный нумерованный смысл\"},\"apte\":{\"entry\":\"tapas\",\"sense\":\"совершать аскезу\",\"reason\":\"Apte явно даёт perform austerity с tapas; taptuṃ здесь управляется tapas, поэтому это конструкция, не отдельный смысл\"},\"pwg\":{\"entry\":\"tapas\",\"sense\":\"подвергаться аскезе; жар\",\"reason\":\"PWG приводит submit to austerity и heat; tīvraṃ tapas taptuṃ — конструкция с tapas, не отдельная нумерация\"}}",
+    "prompt": "Write Russian concordance data. Return JSON object only with keys mw, apte, pwg. Each value a JSON object with three brief Russian string fields entry (dictionary lemma or homonym), sense (contextual proposal or no support), reason (cue and excluded alternative). No invented numbering. Isolated causatives are provisional. XXX tīvraṃ tapas taptuṃ yatir vanāya prasthitaḥ. Kochergina 24400 heat/suffer, tapas 24411→24401 austerity. MW austerity with tapas and heat. Apte explicitly perform austerity with tapas. PWG submit to austerity and heat. Distinguish construction from numbered sense."
+  },
+  "dfS": {
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 182,
+      "completion_tokens": 200,
+      "total_tokens": 382,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 182
+    },
+    "result": "{\"mw\":{\"entry\":\"dṛś\",\"sense\":\"видеть, смотреть (инфинитив draṣṭum при āgacchan)\",\"reason\":\"MW see/watch; форма draṣṭum от dṛś, управляется āgacchan; исключено номинальное употребление по Kochergina 6793\"},\"apte\":{\"entry\":\"paśyati\",\"sense\":\"видеть, смотреть\",\"reason\":\"Apte paśyati see/watch; контекст draṣṭum указывает на зрительное восприятие; исключено иное значение корня\"},\"pwg\":{\"entry\":\"dṛś\",\"sense\":\"нет поддержки для глагольного инфинитива\",\"reason\":\"PWG даёт dṛś как прилагательное 'видящий' и существительное ж.р. 'видение'; глагольных свидетельств нет, поэтому draṣṭum провизорно\"}}",
+    "prompt": "Write Russian concordance data. Return JSON object only with keys mw, apte, pwg. Each value a JSON object with three brief Russian string fields entry (dictionary lemma or homonym), sense (contextual proposal or no support), reason (cue and excluded alternative). No invented numbering. Isolated causatives are provisional. XXX sarve paurāḥ kālidāsena racitaṃ nāṭakaṃ draṣṭum āgacchan. Kochergina 6792→5598 darś explicitly draṣṭum vs 6793 nominal. MW see/watch. Apte paśyati see/watch. PWG exact dṛś adjective seer and feminine noun vision, no verbal infinitive evidence."
+  },
+  "blind_kf": {
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 256,
+      "total_tokens": 387,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 131
+    },
+    "result": "{\"reading\":\"Bühler XVIII: kṛ (V класс, kṛṇoti) в каузативе kārayati — отдельная лемма kar (I класс, karoti), не форма kṛ; чтение «kṛ kārayati» следует понимать как каузатив от kar.\",\"rejected\":\"Отождествление kārayati как каузатива именно от kṛ (V класс) по парадигме Apte; словарные статьи PWG kar 1 и Kochergina kar I/II/III указывают на смешение омонимичных корней.\",\"reason\":\"PWG kar 1 прямо связывает kar с kṛ в значении 'исполнять', но Kochergina и Apte разводят kar (I karoti) и kṛ (V kṛṇoti) как разные леммы; каузатив kārayati морфологически регулярен от kar, а не от kṛ, поэтому контекстная определённость средняя: форма однозначна, но лемматическая привязка в издании требует сверки с аппаратом Bühler.\"}",
+    "prompt": "Independent blind assessment. No prior answer supplied. Give one short Russian judgment with competing reading and reason. JSON object with string fields reading, rejected, reason. Bühler XVIII kṛ kārayati. Candidate evidence: PWG kar 1 cites kṛ, perform. Kochergina kar I karoti, II kirati scatter, III kṛṇoti injure. Apte kṛ I class V kṛṇoti, another paradigm karoti. Decide lemma relationship and contextual certainty."
+  },
+  "blind_dfS": {
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 192,
+      "total_tokens": 327,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 135
+    },
+    "result": "{\"reading\":\"draṣṭum — инфинитив от dṛś (корень darś) со значением «чтобы увидеть»; форма корректна.\",\"rejected\":\"nāṭakaṃ как подлежащее при draṣṭum или понимание draṣṭum как причастия/существительного «видящий/зрение».\",\"reason\":\"Apte (dṛś = paśyati, «смотреть») и Kochergina (dṛś I → darś, draṣṭum; II «видение/глаз») прямо поддерживают инфинитив draṣṭum от dṛś/darś; PWG (dṛś «видящий», f. «зрение») относится к именным/адъективным употреблениям и не объясняет синтаксис цели при āgacchan.\"}",
+    "prompt": "Independent blind assessment. No prior answer supplied. Give one short Russian judgment with competing reading and reason. JSON object with string fields reading, rejected, reason. Bühler XXX nāṭakaṃ draṣṭum āgacchan. Candidate evidence: PWG dṛś adjective one who sees, feminine noun vision. Apte dṛś paśyati watch. Kochergina dṛś I points to darś with draṣṭum, II seeing/eye. Which evidence supports the form?"
+  }
+}

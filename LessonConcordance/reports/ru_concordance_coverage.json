@@ -1,0 +1,89 @@
+{
+  "_note": "Машинная сводка русско-первого конкорданса (H8816). Пересобирается scripts/build_russian_concordance.py; поля времени в файл не пишутся (детерминизм --check).",
+  "absent_ru": [
+    "kossovich",
+    "akshara"
+  ],
+  "coverage": {
+    "XVIII": {
+      "broken": 0,
+      "corpus_layer_rows": 5,
+      "ext_loci": 8,
+      "external": 5,
+      "lemmas": 13,
+      "matches": {
+        "apte": {
+          "exact": 2,
+          "fuzzy": 1
+        },
+        "knauer": {
+          "exact": 5,
+          "fuzzy": 1
+        },
+        "kochergina": {
+          "exact": 2,
+          "fuzzy": 0
+        }
+      },
+      "ru_loci": 9,
+      "sentences": 18,
+      "topics": 4,
+      "wired": 12
+    },
+    "XXX": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 13,
+      "external": 11,
+      "lemmas": 10,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 3
+        },
+        "kochergina": {
+          "exact": 2,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 19,
+      "sentences": 38,
+      "topics": 5,
+      "wired": 15
+    },
+    "XXXI": {
+      "broken": 0,
+      "corpus_layer_rows": 6,
+      "ext_loci": 5,
+      "external": 7,
+      "lemmas": 6,
+      "matches": {
+        "knauer": {
+          "exact": 1,
+          "fuzzy": 3
+        },
+        "kochergina": {
+          "exact": 5,
+          "fuzzy": 3
+        }
+      },
+      "ru_loci": 12,
+      "sentences": 39,
+      "topics": 6,
+      "wired": 10
+    }
+  },
+  "generated_by": "scripts/build_russian_concordance.py",
+  "lessons": [
+    "XVIII",
+    "XXX",
+    "XXXI"
+  ],
+  "tsv_rows_total": 904,
+  "unwired_ru": [
+    "frish",
+    "lihushina",
+    "miller",
+    "knauer-uchebnik-2021"
+  ]
+}
