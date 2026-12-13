@@ -107,6 +107,21 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
+    "text": "अश्वमारोढुमधुना मे पथि श्रान्तस्य मतिर्जाता",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXX"
+      ],
+      "knauer": [
+        "19"
+      ]
+    },
+    "catalog_id": "C0008"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
     "text": "अश्वा अश्राम्यन्भूमावपतंश्च",
     "script": "deva",
     "books": {
@@ -117,7 +132,7 @@
         "X"
       ]
     },
-    "catalog_id": "C0008"
+    "catalog_id": "C0009"
   },
   {
     "earliest_book": "buhler",
@@ -135,7 +150,7 @@
         "XXIV"
       ]
     },
-    "catalog_id": "C0009"
+    "catalog_id": "C0010"
   },
   {
     "earliest_book": "buhler",
@@ -150,7 +165,7 @@
         "12"
       ]
     },
-    "catalog_id": "C0010"
+    "catalog_id": "C0011"
   },
   {
     "earliest_book": "buhler",
@@ -165,7 +180,7 @@
         "6"
       ]
     },
-    "catalog_id": "C0011"
+    "catalog_id": "C0012"
   },
   {
     "earliest_book": "buhler",
@@ -180,7 +195,7 @@
         "11"
       ]
     },
-    "catalog_id": "C0012"
+    "catalog_id": "C0013"
   },
   {
     "earliest_book": "buhler",
@@ -195,7 +210,7 @@
         "XXX"
       ]
     },
-    "catalog_id": "C0013"
+    "catalog_id": "C0014"
   },
   {
     "earliest_book": "buhler",
@@ -210,7 +225,7 @@
         "9"
       ]
     },
-    "catalog_id": "C0014"
+    "catalog_id": "C0015"
   },
   {
     "earliest_book": "buhler",
@@ -225,22 +240,37 @@
         "16"
       ]
     },
-    "catalog_id": "C0015"
+    "catalog_id": "C0016"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "ई ईक्ष्",
+    "text": "उदीच्या दिशो यवनेष्वागच्छत्सु पृथ्वीराज इन्द्रप्रस्थात्सैन्येन सह निष्क्रान्तः",
     "script": "deva",
     "books": {
       "buhler": [
-        "XLVIII"
+        "XXVIII"
       ],
-      "kochergina": [
-        "XXXIV"
+      "knauer": [
+        "18"
       ]
     },
-    "catalog_id": "C0016"
+    "catalog_id": "C0017"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "उपनयने बालान्नवीनानि वस्त्राणि परिधापयेयुः",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XVIII"
+      ],
+      "knauer": [
+        "17"
+      ]
+    },
+    "catalog_id": "C0018"
   },
   {
     "earliest_book": "buhler",
@@ -255,7 +285,7 @@
         "10"
       ]
     },
-    "catalog_id": "C0017"
+    "catalog_id": "C0019"
   },
   {
     "earliest_book": "buhler",
@@ -270,7 +300,37 @@
         "XIII"
       ]
     },
-    "catalog_id": "C0018"
+    "catalog_id": "C0020"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "ऋषेः पुत्रौ तत्र मार्गे तिष्ठतः",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "IV"
+      ],
+      "knauer": [
+        "2"
+      ]
+    },
+    "catalog_id": "C0021"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "एभ्यः क्षुधा सीदद्भ्यो भिक्षुभ्यो ऽन्नं प्रयच्छ",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXVII"
+      ],
+      "knauer": [
+        "9"
+      ]
+    },
+    "catalog_id": "C0022"
   },
   {
     "earliest_book": "buhler",
@@ -285,7 +345,7 @@
         "XXIV"
       ]
     },
-    "catalog_id": "C0019"
+    "catalog_id": "C0023"
   },
   {
     "earliest_book": "buhler",
@@ -300,7 +360,7 @@
         "XIII"
       ]
     },
-    "catalog_id": "C0020"
+    "catalog_id": "C0024"
   },
   {
     "earliest_book": "buhler",
@@ -315,7 +375,7 @@
         "16"
       ]
     },
-    "catalog_id": "C0021"
+    "catalog_id": "C0025"
   },
   {
     "earliest_book": "buhler",
@@ -330,7 +390,7 @@
         "9"
       ]
     },
-    "catalog_id": "C0022"
+    "catalog_id": "C0026"
   },
   {
     "earliest_book": "buhler",
@@ -345,7 +405,7 @@
         "11"
       ]
     },
-    "catalog_id": "C0023"
+    "catalog_id": "C0027"
   },
   {
     "earliest_book": "buhler",
@@ -360,7 +420,7 @@
         "XXXV"
       ]
     },
-    "catalog_id": "C0024"
+    "catalog_id": "C0028"
   },
   {
     "earliest_book": "buhler",
@@ -375,7 +435,7 @@
         "XXX"
       ]
     },
-    "catalog_id": "C0025"
+    "catalog_id": "C0029"
   },
   {
     "earliest_book": "buhler",
@@ -390,7 +450,22 @@
         "7"
       ]
     },
-    "catalog_id": "C0026"
+    "catalog_id": "C0030"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "कुतो भवानागत इति द्वारि स्थितः परिव्राड्गृहस्य पत्या पृष्टः",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXVIII"
+      ],
+      "knauer": [
+        "18"
+      ]
+    },
+    "catalog_id": "C0031"
   },
   {
     "earliest_book": "buhler",
@@ -405,7 +480,7 @@
         "7"
       ]
     },
-    "catalog_id": "C0027"
+    "catalog_id": "C0032"
   },
   {
     "earliest_book": "buhler",
@@ -423,7 +498,7 @@
         "XXXV"
       ]
     },
-    "catalog_id": "C0028"
+    "catalog_id": "C0033"
   },
   {
     "earliest_book": "buhler",
@@ -438,7 +513,22 @@
         "18"
       ]
     },
-    "catalog_id": "C0029"
+    "catalog_id": "C0034"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "गुरव आसने निषीदन्तु भुवि शिष्याः",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "knauer": [
+        "3"
+      ]
+    },
+    "catalog_id": "C0035"
   },
   {
     "earliest_book": "buhler",
@@ -453,7 +543,7 @@
         "7"
       ]
     },
-    "catalog_id": "C0030"
+    "catalog_id": "C0036"
   },
   {
     "earliest_book": "buhler",
@@ -468,7 +558,7 @@
         "4"
       ]
     },
-    "catalog_id": "C0031"
+    "catalog_id": "C0037"
   },
   {
     "earliest_book": "buhler",
@@ -483,7 +573,7 @@
         "3"
       ]
     },
-    "catalog_id": "C0032"
+    "catalog_id": "C0038"
   },
   {
     "earliest_book": "buhler",
@@ -494,11 +584,29 @@
       "buhler": [
         "XVI"
       ],
+      "knauer": [
+        "10"
+      ],
       "kochergina": [
         "XIX"
       ]
     },
-    "catalog_id": "C0033"
+    "catalog_id": "C0039"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "ग्रामे परिव्राण्न तिष्ठेद्वने परिभ्रमन्ब्रह्म ध्यायेत्",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXIV"
+      ],
+      "knauer": [
+        "6"
+      ]
+    },
+    "catalog_id": "C0040"
   },
   {
     "earliest_book": "buhler",
@@ -513,7 +621,7 @@
         "16"
       ]
     },
-    "catalog_id": "C0034"
+    "catalog_id": "C0041"
   },
   {
     "earliest_book": "buhler",
@@ -528,7 +636,7 @@
         "XXXI"
       ]
     },
-    "catalog_id": "C0035"
+    "catalog_id": "C0042"
   },
   {
     "earliest_book": "buhler",
@@ -541,9 +649,12 @@
       ],
       "kochergina": [
         "XXXI"
+      ],
+      "knauer": [
+        "8"
       ]
     },
-    "catalog_id": "C0036"
+    "catalog_id": "C0043"
   },
   {
     "earliest_book": "buhler",
@@ -558,7 +669,7 @@
         "XXIV"
       ]
     },
-    "catalog_id": "C0037"
+    "catalog_id": "C0044"
   },
   {
     "earliest_book": "buhler",
@@ -573,7 +684,7 @@
         "XIII"
       ]
     },
-    "catalog_id": "C0038"
+    "catalog_id": "C0045"
   },
   {
     "earliest_book": "buhler",
@@ -588,7 +699,7 @@
         "10"
       ]
     },
-    "catalog_id": "C0039"
+    "catalog_id": "C0046"
   },
   {
     "earliest_book": "buhler",
@@ -603,7 +714,7 @@
         "10"
       ]
     },
-    "catalog_id": "C0040"
+    "catalog_id": "C0047"
   },
   {
     "earliest_book": "buhler",
@@ -618,7 +729,7 @@
         "7"
       ]
     },
-    "catalog_id": "C0041"
+    "catalog_id": "C0048"
   },
   {
     "earliest_book": "buhler",
@@ -633,7 +744,7 @@
         "3"
       ]
     },
-    "catalog_id": "C0042"
+    "catalog_id": "C0049"
   },
   {
     "earliest_book": "buhler",
@@ -648,7 +759,7 @@
         "10"
       ]
     },
-    "catalog_id": "C0043"
+    "catalog_id": "C0050"
   },
   {
     "earliest_book": "buhler",
@@ -663,7 +774,7 @@
         "XXXI"
       ]
     },
-    "catalog_id": "C0044"
+    "catalog_id": "C0051"
   },
   {
     "earliest_book": "buhler",
@@ -678,7 +789,7 @@
         "19"
       ]
     },
-    "catalog_id": "C0045"
+    "catalog_id": "C0052"
   },
   {
     "earliest_book": "buhler",
@@ -693,7 +804,7 @@
         "7"
       ]
     },
-    "catalog_id": "C0046"
+    "catalog_id": "C0053"
   },
   {
     "earliest_book": "buhler",
@@ -708,7 +819,7 @@
         "8"
       ]
     },
-    "catalog_id": "C0047"
+    "catalog_id": "C0054"
   },
   {
     "earliest_book": "buhler",
@@ -723,7 +834,7 @@
         "XXX"
       ]
     },
-    "catalog_id": "C0048"
+    "catalog_id": "C0055"
   },
   {
     "earliest_book": "buhler",
@@ -738,7 +849,7 @@
         "XIV"
       ]
     },
-    "catalog_id": "C0049"
+    "catalog_id": "C0056"
   },
   {
     "earliest_book": "buhler",
@@ -753,7 +864,7 @@
         "XXXVII"
       ]
     },
-    "catalog_id": "C0050"
+    "catalog_id": "C0057"
   },
   {
     "earliest_book": "buhler",
@@ -768,7 +879,37 @@
         "XIX"
       ]
     },
-    "catalog_id": "C0051"
+    "catalog_id": "C0058"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "द्यौः पिता पृथिवी च माता वो रक्षताम्",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXVI"
+      ],
+      "knauer": [
+        "4"
+      ]
+    },
+    "catalog_id": "C0059"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "धनी वणिग्द्वारि स्थितेभ्यस्तपस्विभ्यो वसु दापयेत्",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXII"
+      ],
+      "knauer": [
+        "6"
+      ]
+    },
+    "catalog_id": "C0060"
   },
   {
     "earliest_book": "buhler",
@@ -783,7 +924,7 @@
         "XXXVII"
       ]
     },
-    "catalog_id": "C0052"
+    "catalog_id": "C0061"
   },
   {
     "earliest_book": "buhler",
@@ -798,7 +939,7 @@
         "10"
       ]
     },
-    "catalog_id": "C0053"
+    "catalog_id": "C0062"
   },
   {
     "earliest_book": "buhler",
@@ -813,7 +954,7 @@
         "16"
       ]
     },
-    "catalog_id": "C0054"
+    "catalog_id": "C0063"
   },
   {
     "earliest_book": "buhler",
@@ -825,10 +966,41 @@
         "XII"
       ],
       "kochergina": [
-        "VI"
+        "VI",
+        "XXXX"
       ]
     },
-    "catalog_id": "C0055"
+    "catalog_id": "C0064"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "नृपे रक्षितरि सुखेन प्रजा वसन्ति",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XV"
+      ],
+      "knauer": [
+        "4"
+      ]
+    },
+    "catalog_id": "C0065"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "नृपो ऽसिना ऽरेः पाणी कृन्तति",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "IV"
+      ],
+      "knauer": [
+        "2"
+      ]
+    },
+    "catalog_id": "C0066"
   },
   {
     "earliest_book": "buhler",
@@ -843,7 +1015,22 @@
         "4"
       ]
     },
-    "catalog_id": "C0056"
+    "catalog_id": "C0067"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "न्यायादीनि षड् दर्शनानि श्रीनीलकण्ठपण्डितस्य गृहे ऽहमध्यैयि",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXXVIII"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0068"
   },
   {
     "earliest_book": "buhler",
@@ -859,7 +1046,7 @@
         "9"
       ]
     },
-    "catalog_id": "C0057"
+    "catalog_id": "C0069"
   },
   {
     "earliest_book": "buhler",
@@ -877,7 +1064,7 @@
         "XIV"
       ]
     },
-    "catalog_id": "C0058"
+    "catalog_id": "C0070"
   },
   {
     "earliest_book": "buhler",
@@ -892,7 +1079,22 @@
         "5"
       ]
     },
-    "catalog_id": "C0059"
+    "catalog_id": "C0071"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पित्रोर्जीवतोर्भ्रातरः स्वसारश्च तयोर्धनस्य स्वामिनो न भवेयुः",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXIII"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0072"
   },
   {
     "earliest_book": "buhler",
@@ -907,7 +1109,7 @@
         "5"
       ]
     },
-    "catalog_id": "C0060"
+    "catalog_id": "C0073"
   },
   {
     "earliest_book": "buhler",
@@ -922,7 +1124,7 @@
         "11"
       ]
     },
-    "catalog_id": "C0061"
+    "catalog_id": "C0074"
   },
   {
     "earliest_book": "buhler",
@@ -937,7 +1139,22 @@
         "16"
       ]
     },
-    "catalog_id": "C0062"
+    "catalog_id": "C0075"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "प्रभूता भिक्षा गृहस्थस्य भार्यया भिक्षुभ्यो दीयते",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "knauer": [
+        "16"
+      ]
+    },
+    "catalog_id": "C0076"
   },
   {
     "earliest_book": "buhler",
@@ -952,7 +1169,7 @@
         "XIV"
       ]
     },
-    "catalog_id": "C0063"
+    "catalog_id": "C0077"
   },
   {
     "earliest_book": "buhler",
@@ -967,7 +1184,7 @@
         "5"
       ]
     },
-    "catalog_id": "C0064"
+    "catalog_id": "C0078"
   },
   {
     "earliest_book": "buhler",
@@ -982,7 +1199,7 @@
         "XIII"
       ]
     },
-    "catalog_id": "C0065"
+    "catalog_id": "C0079"
   },
   {
     "earliest_book": "buhler",
@@ -997,7 +1214,7 @@
         "6"
       ]
     },
-    "catalog_id": "C0066"
+    "catalog_id": "C0080"
   },
   {
     "earliest_book": "buhler",
@@ -1015,7 +1232,7 @@
         "4"
       ]
     },
-    "catalog_id": "C0067"
+    "catalog_id": "C0081"
   },
   {
     "earliest_book": "buhler",
@@ -1031,7 +1248,22 @@
         "9"
       ]
     },
-    "catalog_id": "C0068"
+    "catalog_id": "C0082"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "भ्रात्रो रामो यशसा गरीयान्",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXIII"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0083"
   },
   {
     "earliest_book": "buhler",
@@ -1043,10 +1275,11 @@
         "XII"
       ],
       "kochergina": [
-        "VI"
+        "VI",
+        "XXXX"
       ]
     },
-    "catalog_id": "C0069"
+    "catalog_id": "C0084"
   },
   {
     "earliest_book": "buhler",
@@ -1064,7 +1297,7 @@
         "XIII"
       ]
     },
-    "catalog_id": "C0070"
+    "catalog_id": "C0085"
   },
   {
     "earliest_book": "buhler",
@@ -1079,7 +1312,7 @@
         "6"
       ]
     },
-    "catalog_id": "C0071"
+    "catalog_id": "C0086"
   },
   {
     "earliest_book": "buhler",
@@ -1094,7 +1327,7 @@
         "9"
       ]
     },
-    "catalog_id": "C0072"
+    "catalog_id": "C0087"
   },
   {
     "earliest_book": "buhler",
@@ -1109,7 +1342,22 @@
         "11"
       ]
     },
-    "catalog_id": "C0073"
+    "catalog_id": "C0088"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "मित्रध्नुक्षु पापेषु न विश्वसिति बुद्धिमान्",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XL"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0089"
   },
   {
     "earliest_book": "buhler",
@@ -1124,7 +1372,22 @@
         "4"
       ]
     },
-    "catalog_id": "C0074"
+    "catalog_id": "C0090"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "मूढः खरः क्रोष्टोः स्निग्धाभिर्वाग्भिः प्रतारितः सिंहस्य गुहायामागतस्तेन हतः",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXVIII"
+      ],
+      "knauer": [
+        "18"
+      ]
+    },
+    "catalog_id": "C0091"
   },
   {
     "earliest_book": "buhler",
@@ -1139,7 +1402,7 @@
         "8"
       ]
     },
-    "catalog_id": "C0075"
+    "catalog_id": "C0092"
   },
   {
     "earliest_book": "buhler",
@@ -1154,7 +1417,7 @@
         "12"
       ]
     },
-    "catalog_id": "C0076"
+    "catalog_id": "C0093"
   },
   {
     "earliest_book": "buhler",
@@ -1166,10 +1429,11 @@
         "XVI"
       ],
       "kochergina": [
+        "XI",
         "XVII"
       ]
     },
-    "catalog_id": "C0077"
+    "catalog_id": "C0094"
   },
   {
     "earliest_book": "buhler",
@@ -1184,7 +1448,7 @@
         "11"
       ]
     },
-    "catalog_id": "C0078"
+    "catalog_id": "C0095"
   },
   {
     "earliest_book": "buhler",
@@ -1199,7 +1463,7 @@
         "9"
       ]
     },
-    "catalog_id": "C0079"
+    "catalog_id": "C0096"
   },
   {
     "earliest_book": "buhler",
@@ -1214,7 +1478,7 @@
         "9"
       ]
     },
-    "catalog_id": "C0080"
+    "catalog_id": "C0097"
   },
   {
     "earliest_book": "buhler",
@@ -1229,7 +1493,7 @@
         "7"
       ]
     },
-    "catalog_id": "C0081"
+    "catalog_id": "C0098"
   },
   {
     "earliest_book": "buhler",
@@ -1244,7 +1508,22 @@
         "9"
       ]
     },
-    "catalog_id": "C0082"
+    "catalog_id": "C0099"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "ये द्वे कालं विधत्तस्ते महती ज्योतिषी स्तवीमि",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XLI"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0100"
   },
   {
     "earliest_book": "buhler",
@@ -1259,7 +1538,22 @@
         "10"
       ]
     },
-    "catalog_id": "C0083"
+    "catalog_id": "C0101"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "रामेण पुत्रावद्योपनीयेते इति श्रूयते",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "knauer": [
+        "16"
+      ]
+    },
+    "catalog_id": "C0102"
   },
   {
     "earliest_book": "buhler",
@@ -1274,7 +1568,7 @@
         "4"
       ]
     },
-    "catalog_id": "C0084"
+    "catalog_id": "C0103"
   },
   {
     "earliest_book": "buhler",
@@ -1289,7 +1583,7 @@
         "IX"
       ]
     },
-    "catalog_id": "C0085"
+    "catalog_id": "C0104"
   },
   {
     "earliest_book": "buhler",
@@ -1304,7 +1598,7 @@
         "IX"
       ]
     },
-    "catalog_id": "C0086"
+    "catalog_id": "C0105"
   },
   {
     "earliest_book": "buhler",
@@ -1319,7 +1613,7 @@
         "3"
       ]
     },
-    "catalog_id": "C0087"
+    "catalog_id": "C0106"
   },
   {
     "earliest_book": "buhler",
@@ -1334,7 +1628,7 @@
         "12"
       ]
     },
-    "catalog_id": "C0088"
+    "catalog_id": "C0107"
   },
   {
     "earliest_book": "buhler",
@@ -1349,7 +1643,7 @@
         "17"
       ]
     },
-    "catalog_id": "C0089"
+    "catalog_id": "C0108"
   },
   {
     "earliest_book": "buhler",
@@ -1362,9 +1656,12 @@
       ],
       "kochergina": [
         "XXVIII"
+      ],
+      "knauer": [
+        "7"
       ]
     },
-    "catalog_id": "C0090"
+    "catalog_id": "C0109"
   },
   {
     "earliest_book": "buhler",
@@ -1379,7 +1676,7 @@
         "2"
       ]
     },
-    "catalog_id": "C0091"
+    "catalog_id": "C0110"
   },
   {
     "earliest_book": "buhler",
@@ -1392,9 +1689,12 @@
       ],
       "kochergina": [
         "XII"
+      ],
+      "knauer": [
+        "10"
       ]
     },
-    "catalog_id": "C0092"
+    "catalog_id": "C0111"
   },
   {
     "earliest_book": "buhler",
@@ -1409,7 +1709,7 @@
         "XIV"
       ]
     },
-    "catalog_id": "C0093"
+    "catalog_id": "C0112"
   },
   {
     "earliest_book": "buhler",
@@ -1424,7 +1724,7 @@
         "XXX"
       ]
     },
-    "catalog_id": "C0094"
+    "catalog_id": "C0113"
   },
   {
     "earliest_book": "buhler",
@@ -1439,7 +1739,7 @@
         "2"
       ]
     },
-    "catalog_id": "C0095"
+    "catalog_id": "C0114"
   },
   {
     "earliest_book": "buhler",
@@ -1452,9 +1752,12 @@
       ],
       "kochergina": [
         "XIX"
+      ],
+      "knauer": [
+        "4"
       ]
     },
-    "catalog_id": "C0096"
+    "catalog_id": "C0115"
   },
   {
     "earliest_book": "buhler",
@@ -1469,7 +1772,22 @@
         "10"
       ]
     },
-    "catalog_id": "C0097"
+    "catalog_id": "C0116"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "शुना दष्टो द्विजातिः स्नानमाचरेत्",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXV"
+      ],
+      "knauer": [
+        "6"
+      ]
+    },
+    "catalog_id": "C0117"
   },
   {
     "earliest_book": "buhler",
@@ -1484,7 +1802,7 @@
         "18"
       ]
     },
-    "catalog_id": "C0098"
+    "catalog_id": "C0118"
   },
   {
     "earliest_book": "buhler",
@@ -1499,7 +1817,7 @@
         "8"
       ]
     },
-    "catalog_id": "C0099"
+    "catalog_id": "C0119"
   },
   {
     "earliest_book": "buhler",
@@ -1514,7 +1832,7 @@
         "18"
       ]
     },
-    "catalog_id": "C0100"
+    "catalog_id": "C0120"
   },
   {
     "earliest_book": "buhler",
@@ -1529,7 +1847,7 @@
         "3"
       ]
     },
-    "catalog_id": "C0101"
+    "catalog_id": "C0121"
   },
   {
     "earliest_book": "buhler",
@@ -1544,7 +1862,7 @@
         "XXXIV"
       ]
     },
-    "catalog_id": "C0102"
+    "catalog_id": "C0122"
   },
   {
     "earliest_book": "buhler",
@@ -1559,7 +1877,52 @@
         "4"
       ]
     },
-    "catalog_id": "C0103"
+    "catalog_id": "C0123"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सदा देवा जनान्मुञ्चन्ति पापात्",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "IV"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0124"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सर्वत्र दानानि वर्षन्ति नृपाः",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "II"
+      ],
+      "knauer": [
+        "1"
+      ]
+    },
+    "catalog_id": "C0125"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सर्वासु दिक्षु द्विषो ऽदृश्यन्त",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXI"
+      ],
+      "knauer": [
+        "5"
+      ]
+    },
+    "catalog_id": "C0126"
   },
   {
     "earliest_book": "buhler",
@@ -1574,7 +1937,7 @@
         "18"
       ]
     },
-    "catalog_id": "C0104"
+    "catalog_id": "C0127"
   },
   {
     "earliest_book": "buhler",
@@ -1592,7 +1955,22 @@
         "19"
       ]
     },
-    "catalog_id": "C0105"
+    "catalog_id": "C0128"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "साधोः पत्न्या भिक्षवे रूपकाणि दीयन्ते",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XI"
+      ],
+      "knauer": [
+        "3"
+      ]
+    },
+    "catalog_id": "C0129"
   },
   {
     "earliest_book": "buhler",
@@ -1607,7 +1985,7 @@
         "11"
       ]
     },
-    "catalog_id": "C0106"
+    "catalog_id": "C0130"
   },
   {
     "earliest_book": "buhler",
@@ -1622,7 +2000,37 @@
         "17"
       ]
     },
-    "catalog_id": "C0107"
+    "catalog_id": "C0131"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सूर्यश्च चन्द्रमाश्च जगतो ज्योतिषी",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXII"
+      ],
+      "knauer": [
+        "6"
+      ]
+    },
+    "catalog_id": "C0132"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "स्तेनेभ्यः सुरापाः पापीयांसः स्मर्यन्ते",
+    "script": "deva",
+    "books": {
+      "buhler": [
+        "XXXII"
+      ],
+      "knauer": [
+        "8"
+      ]
+    },
+    "catalog_id": "C0133"
   },
   {
     "earliest_book": "buhler",
@@ -1637,7 +2045,7 @@
         "3"
       ]
     },
-    "catalog_id": "C0108"
+    "catalog_id": "C0134"
   },
   {
     "earliest_book": "buhler",
@@ -1652,7 +2060,7 @@
         "3"
       ]
     },
-    "catalog_id": "C0109"
+    "catalog_id": "C0135"
   },
   {
     "earliest_book": "buhler",
@@ -1667,7 +2075,7 @@
         "5"
       ]
     },
-    "catalog_id": "C0110"
+    "catalog_id": "C0136"
   },
   {
     "earliest_book": "buhler",
@@ -1682,7 +2090,7 @@
         "19"
       ]
     },
-    "catalog_id": "C0111"
+    "catalog_id": "C0137"
   },
   {
     "earliest_book": "buhler",
@@ -1697,7 +2105,7 @@
         "19"
       ]
     },
-    "catalog_id": "C0112"
+    "catalog_id": "C0138"
   },
   {
     "earliest_book": "buhler",
@@ -1712,7 +2120,7 @@
         "2"
       ]
     },
-    "catalog_id": "C0113"
+    "catalog_id": "C0139"
   },
   {
     "earliest_book": "buhler",
@@ -1727,7 +2135,7 @@
         "5"
       ]
     },
-    "catalog_id": "C0114"
+    "catalog_id": "C0140"
   },
   {
     "earliest_book": "buhler",
@@ -1742,7 +2150,7 @@
         "3"
       ]
     },
-    "catalog_id": "C0115"
+    "catalog_id": "C0141"
   },
   {
     "earliest_book": "buhler",
@@ -1757,7 +2165,7 @@
         "10"
       ]
     },
-    "catalog_id": "C0116"
+    "catalog_id": "C0142"
   },
   {
     "earliest_book": "buhler",
@@ -1772,7 +2180,7 @@
         "16"
       ]
     },
-    "catalog_id": "C0117"
+    "catalog_id": "C0143"
   },
   {
     "earliest_book": "buhler",
@@ -1790,7 +2198,7 @@
         "XIX"
       ]
     },
-    "catalog_id": "C0118"
+    "catalog_id": "C0144"
   },
   {
     "earliest_book": "buhler",
@@ -1805,7 +2213,7 @@
         "19"
       ]
     },
-    "catalog_id": "C0119"
+    "catalog_id": "C0145"
   },
   {
     "earliest_book": "knauer",
@@ -1820,7 +2228,22 @@
         "XXXIV"
       ]
     },
-    "catalog_id": "C0120"
+    "catalog_id": "C0146"
+  },
+  {
+    "earliest_book": "knauer",
+    "earliest_year": 1908,
+    "text": "गतेषु पार्थिवेषु भीमो विवाहं कारयामास दमयन्त्या नलस्य च",
+    "script": "deva",
+    "books": {
+      "knauer": [
+        "15"
+      ],
+      "kochergina": [
+        "XXII"
+      ]
+    },
+    "catalog_id": "C0147"
   },
   {
     "earliest_book": "knauer",
@@ -1835,7 +2258,7 @@
         "XXII"
       ]
     },
-    "catalog_id": "C0121"
+    "catalog_id": "C0148"
   },
   {
     "earliest_book": "knauer",
@@ -1850,7 +2273,7 @@
         "XVIII"
       ]
     },
-    "catalog_id": "C0122"
+    "catalog_id": "C0149"
   },
   {
     "earliest_book": "knauer",
@@ -1865,7 +2288,7 @@
         "X"
       ]
     },
-    "catalog_id": "C0123"
+    "catalog_id": "C0150"
   },
   {
     "earliest_book": "knauer",
@@ -1880,6 +2303,6 @@
         "X"
       ]
     },
-    "catalog_id": "C0124"
+    "catalog_id": "C0151"
   }
 ]

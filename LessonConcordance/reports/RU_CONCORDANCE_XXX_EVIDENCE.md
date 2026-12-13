@@ -24,7 +24,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Свидетель | Дословно (уровень 1) | С расхождением (уровень 2–3) |
 |---|---|---|
-| knauer | 3 | 2 |
+| knauer | 3 | 3 |
 | kochergina | 2 | 1 |
 
 | Строка Бюлера | Свидетель | Score |
@@ -32,8 +32,9 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `buhler-1923.XXX.650` | `knauer-1908.19.418` | 1.0 |
 | `buhler-1923.XXX.653` | `knauer-1908.19.416` | 1.0 |
 | `buhler-1923.XXX.657` | `knauer-1908.19.417` | 1.0 |
-| `buhler-1923.XXX.647` | `knauer-1908.19.415` | 0.977 |
-| `buhler-1923.XXX.654` | `knauer-1908.18.393` | 0.931 |
+| `buhler-1923.XXX.647` | `knauer-1908.19.415` | 0.99 |
+| `buhler-1923.XXX.651` | `knauer-1908.19.425` | 0.953 |
+| `buhler-1923.XXX.654` | `knauer-1908.18.393` | 0.924 |
 | `buhler-1923.XXX.647` | `kochergina-1998.XXIII.564` | 1.0 |
 | `buhler-1923.XXX.658` | `kochergina-1998.XXIII.572` | 1.0 |
 | `buhler-1923.XXX.670` | `kochergina-1998.XXV.638` | 0.923 |

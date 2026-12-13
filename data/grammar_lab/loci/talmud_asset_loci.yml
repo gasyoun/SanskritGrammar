@@ -1,0 +1,16 @@
+# Deterministic Talmud asset-locus registry (Grammar Lab anchor-loci wave 1).
+# Tails are data-file slugs (kebab case, no extension).
+schema_version: "1.0.0"
+family: talmud
+works:
+  tolchelnikov-2026:
+    work_id: tolchelnikov-2026
+    title: "Талмуд санскрита"
+    year: 2026
+    source_path: TolchelnikovTalmud_2026/
+    native_paragraphs: false
+    note: "Tails are asset slugs (kebab case, no extension)."
+    loci:
+      - id: "talmud:talmud-2-1-6"
+        title: "Талмуд санскрита, v. 2.1.6"
+        order: 1

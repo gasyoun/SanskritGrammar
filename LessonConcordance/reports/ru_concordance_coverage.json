@@ -12,8 +12,12 @@
       "external": 5,
       "lemmas": 13,
       "matches": {
+        "apte": {
+          "exact": 2,
+          "fuzzy": 1
+        },
         "knauer": {
-          "exact": 4,
+          "exact": 5,
           "fuzzy": 1
         },
         "kochergina": {
@@ -35,7 +39,7 @@
       "matches": {
         "knauer": {
           "exact": 3,
-          "fuzzy": 2
+          "fuzzy": 3
         },
         "kochergina": {
           "exact": 2,
@@ -56,7 +60,7 @@
       "matches": {
         "knauer": {
           "exact": 1,
-          "fuzzy": 2
+          "fuzzy": 3
         },
         "kochergina": {
           "exact": 5,
