@@ -209,7 +209,10 @@ def test_family_registry_rejects_unknown(family):
         "subject:grammar-lab:probe",
         bgl.known_zalizniak(bgl.load_loci()),
     )
-    assert errs == [f"subject:grammar-lab:probe: unknown {family} locus {aid}"]
+    assert len(errs) == 1
+    assert errs[0].startswith(f"subject:grammar-lab:probe: unknown {family} locus {aid}")
+    assert "registry " in errs[0]
+    assert "accepted ids" in errs[0]
 
 
 def test_registry_ids_unique():
@@ -227,3 +230,162 @@ def test_registry_family_matches_prefix():
         assert entry["ids"], family
         for aid in entry["ids"]:
             assert aid.startswith(f"{family}:"), (family, aid)
+
+
+# ---- anchor-loci registry wave 2: discovery, contract, drift, diagnostics ----
+
+LOCI_DIR = REPO / "data" / "grammar_lab" / "loci"
+
+
+def _registry_text(*, family="dhatu", reserved=None, order=(2,),
+                   source="GasunsDhatu_2014/"):
+    reserved_block = ""
+    if reserved is not None:
+        reserved_block = "reserved:\n" + "".join(f'  - "{r}"\n' for r in reserved)
+    rows = "".join(
+        f'      - {{id: "{family}:row-{i}", title: "Row {i}", order: {o!r}}}\n'
+        for i, o in enumerate(order, 1)
+    )
+    return (
+        'schema_version: "1.0.0"\n'
+        f"family: {family}\n"
+        "works:\n"
+        "  gs-2014:\n"
+        "    work_id: gs-2014\n"
+        '    title: "Fixture"\n'
+        "    year: 2014\n"
+        f"    source_path: {source}\n"
+        "    native_paragraphs: false\n"
+        "    loci:\n"
+        f"{rows}"
+        f"{reserved_block}"
+    )
+
+
+def _write_registry(tmp_path, name, text):
+    path = tmp_path / name
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
+def test_registry_discovery_covers_every_file():
+    on_disk = {p.name for p in LOCI_DIR.glob("*_loci.yml")}
+    discovered = [p.name for p in bgl.registry_paths()]
+    assert set(discovered) == on_disk
+    assert discovered[0] == bgl.ZALIZNIAK_REGISTRY  # deterministic precedence
+    assert discovered[1:] == sorted(discovered[1:])
+
+
+def test_registry_discovery_refuses_empty_dir(tmp_path):
+    with pytest.raises(SystemExit, match="no registry files"):
+        bgl.registry_paths(tmp_path)
+
+
+def test_committed_registries_pass_contract():
+    for path in bgl.registry_paths():
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))
+        assert bgl.validate_registry(path.name, data) == []
+
+
+def test_registry_contract_rejects_missing_schema_version():
+    text = _registry_text().replace('schema_version: "1.0.0"\n', "")
+    errs = bgl.validate_registry("dhatu_section_loci.yml", yaml.safe_load(text))
+    assert any("schema_version" in e for e in errs)
+
+
+def test_registry_contract_rejects_missing_source_path():
+    errs = bgl.validate_registry(
+        "dhatu_section_loci.yml",
+        yaml.safe_load(_registry_text(source="NoSuchSourceDir/")),
+    )
+    assert any("source_path does not exist" in e for e in errs)
+
+
+def test_registry_contract_rejects_duplicate_order():
+    errs = bgl.validate_registry(
+        "dhatu_section_loci.yml", yaml.safe_load(_registry_text(order=(2, 2)))
+    )
+    assert any("duplicate locus order" in e for e in errs)
+
+
+def test_registry_contract_rejects_non_integer_order():
+    errs = bgl.validate_registry(
+        "dhatu_section_loci.yml", yaml.safe_load(_registry_text(order=("2",)))
+    )
+    assert any("integer order" in e for e in errs)
+
+
+def test_registry_contract_rejects_bad_native_paragraphs():
+    text = _registry_text().replace("native_paragraphs: false",
+                                    "native_paragraphs: sometimes")
+    errs = bgl.validate_registry("dhatu_section_loci.yml", yaml.safe_load(text))
+    assert any("native_paragraphs" in e for e in errs)
+
+
+def test_load_loci_rejects_two_files_for_one_family(tmp_path):
+    _write_registry(tmp_path, "a_loci.yml", _registry_text())
+    _write_registry(tmp_path, "b_loci.yml", _registry_text())
+    with pytest.raises(SystemExit, match="declared by both"):
+        bgl.load_loci(tmp_path)
+
+
+def test_reserved_ids_are_legal_and_not_drift(tmp_path, monkeypatch):
+    reserved = "dhatu:reserved-row"
+    _write_registry(tmp_path, "dhatu_section_loci.yml",
+                    _registry_text(reserved=[reserved]))
+    loci = bgl.load_loci(tmp_path)
+    assert reserved in loci["dhatu"]["reserved"]
+    assert reserved in bgl.accepted_ids(loci["dhatu"])
+    monkeypatch.setitem(bgl.FAMILY_REGISTRIES, "dhatu", bgl.accepted_ids(loci["dhatu"]))
+    errs = bgl.lint_edge(
+        _probe_edge("dhatu", reserved),
+        "subject:grammar-lab:probe",
+        bgl.known_zalizniak(bgl.load_loci()),
+    )
+    assert errs == []
+    drift = bgl.registry_drift([], loci)
+    assert reserved not in drift["families"]["dhatu"]["unused"]
+
+
+def test_reserved_prefix_is_enforced(tmp_path):
+    _write_registry(tmp_path, "dhatu_section_loci.yml",
+                    _registry_text(reserved=["apte:borrowed"]))
+    with pytest.raises(SystemExit, match="family prefix"):
+        bgl.load_loci(tmp_path)
+
+
+def test_registry_drift_reports_unused_and_unregistered():
+    loci = bgl.load_loci()
+    drift = bgl.registry_drift(
+        [{"sources": [{"anchor_id": "dhatu:not-registered"}]}], loci
+    )
+    assert drift["unregistered_used"] == ["dhatu:not-registered"]
+    assert "dhatu:glava4-kross-uok-omonimiya" in drift["families"]["dhatu"]["unused"]
+
+
+def test_1978_native_sections_are_not_drift():
+    loci = bgl.load_loci()
+    entry = loci["zalizniak-1978-sec"]
+    assert "zalizniak-1978-sec:242" in entry["native"]
+    assert "zalizniak-1978-sec:242" not in entry["ids"]
+    drift = bgl.registry_drift([], loci)
+    assert "zalizniak-1978-sec:242" not in drift["families"]["zalizniak-1978-sec"]["unused"]
+
+
+def test_registry_error_names_file_and_nearest():
+    errs = bgl.lint_edge(
+        _probe_edge("dhatu", "dhatu:glava4-kross-uok-omonimya"),  # one letter lost
+        "subject:grammar-lab:probe",
+        bgl.known_zalizniak(bgl.load_loci()),
+    )
+    assert len(errs) == 1
+    assert "dhatu_section_loci.yml" in errs[0]
+    assert "nearest dhatu:glava4-kross-uok-omonimiya" in errs[0]
+
+
+def test_registry_report_cli(capsys):
+    assert bgl.main(["--registry-report"]) == 0
+    report = json.loads(capsys.readouterr().out)
+    assert {"apte", "buhler-topic", "dhatu", "knauer-fraza",
+            "kochergina-lesson", "talmud"} <= set(report["families"])
+    assert report["unregistered_used"] == []
