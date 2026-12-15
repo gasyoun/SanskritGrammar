@@ -18,26 +18,28 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 ## 4. Упражнения — оба направления
 
-**Деванагарских строк урока в корпусе:** 38 (buhler-1923.XXX.647, buhler-1923.XXX.648, buhler-1923.XXX.649 …).
+**Деванагарских строк урока в корпусе:** 38 (buhler-1923.XXX.c8dc3734, buhler-1923.XXX.e531f9b3, buhler-1923.XXX.e91d10c9 …).
 
 ### 4.1. Прямое: строка Бюлера → свидетель
 
 | Свидетель | Дословно (уровень 1) | С расхождением (уровень 2–3) |
 |---|---|---|
-| knauer | 3 | 3 |
+| knauer | 3 | 5 |
 | kochergina | 2 | 1 |
 
 | Строка Бюлера | Свидетель | Score |
 |---|---|---|
-| `buhler-1923.XXX.650` | `knauer-1908.19.418` | 1.0 |
-| `buhler-1923.XXX.653` | `knauer-1908.19.416` | 1.0 |
-| `buhler-1923.XXX.657` | `knauer-1908.19.417` | 1.0 |
-| `buhler-1923.XXX.647` | `knauer-1908.19.415` | 0.99 |
-| `buhler-1923.XXX.651` | `knauer-1908.19.425` | 0.953 |
-| `buhler-1923.XXX.654` | `knauer-1908.18.393` | 0.924 |
-| `buhler-1923.XXX.647` | `kochergina-1998.XXIII.564` | 1.0 |
-| `buhler-1923.XXX.658` | `kochergina-1998.XXIII.572` | 1.0 |
-| `buhler-1923.XXX.670` | `kochergina-1998.XXV.638` | 0.923 |
+| `buhler-1923.XXX.6e7cdf33` | `knauer-1908.19.6e7cdf33` | 1.0 |
+| `buhler-1923.XXX.8b1947b9` | `knauer-1908.19.8b1947b9` | 1.0 |
+| `buhler-1923.XXX.ee74f36f` | `knauer-1908.19.ee74f36f` | 1.0 |
+| `buhler-1923.XXX.c8dc3734` | `knauer-1908.19.a8bdd0b6` | 0.99 |
+| `buhler-1923.XXX.81f5265c` | `knauer-1908.19.65a1b67d` | 0.953 |
+| `buhler-1923.XXX.c4b9d65c` | `knauer-1908.18.ed8a5aea` | 0.951 |
+| `buhler-1923.XXX.f0849ba4` | `knauer-1908.18.1ec4f2da` | 0.924 |
+| `buhler-1923.XXX.0721e059` | `knauer-1908.19.5dec299d` | 0.885 |
+| `buhler-1923.XXX.c8dc3734` | `kochergina-1998.XXIII.c8dc3734` | 1.0 |
+| `buhler-1923.XXX.bf6a1a71` | `kochergina-1998.XXIII.bf6a1a71` | 1.0 |
+| `buhler-1923.XXX.cf028f7d` | `kochergina-1998.XXV.35690dd1` | 0.923 |
 
 ### 4.2. Обратное: свидетель → уроки (русский поурочный указатель)
 

@@ -16,29 +16,31 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 ## 4. Упражнения — оба направления
 
-**Деванагарских строк урока в корпусе:** 39 (buhler-1923.XXXI.685, buhler-1923.XXXI.686, buhler-1923.XXXI.687 …).
+**Деванагарских строк урока в корпусе:** 39 (buhler-1923.XXXI.a46e6a52, buhler-1923.XXXI.6a685251, buhler-1923.XXXI.944058b6 …).
 
 ### 4.1. Прямое: строка Бюлера → свидетель
 
 | Свидетель | Дословно (уровень 1) | С расхождением (уровень 2–3) |
 |---|---|---|
-| knauer | 1 | 3 |
+| knauer | 1 | 5 |
 | kochergina | 5 | 3 |
 
 | Строка Бюлера | Свидетель | Score |
 |---|---|---|
-| `buhler-1923.XXXI.692` | `knauer-1908.8.160` | 1.0 |
-| `buhler-1923.XXXI.693` | `knauer-1908.8.161` | 0.982 |
-| `buhler-1923.XXXI.688` | `knauer-1908.8.175` | 0.907 |
-| `buhler-1923.XXXI.694` | `knauer-1908.8.162` | 0.885 |
-| `buhler-1923.XXXI.688` | `kochergina-1998.XXXI.762` | 1.0 |
-| `buhler-1923.XXXI.689` | `kochergina-1998.XXXI.763` | 1.0 |
-| `buhler-1923.XXXI.690` | `kochergina-1998.XXXI.764` | 1.0 |
-| `buhler-1923.XXXI.717` | `kochergina-1998.XXXI.780` | 1.0 |
-| `buhler-1923.XXXI.720` | `kochergina-1998.XXXIV.1418` | 1.0 |
-| `buhler-1923.XXXI.719` | `kochergina-1998.XXXIV.1417` | 0.923 |
-| `buhler-1923.XXXI.716` | `kochergina-1998.XXXI.779` | 0.917 |
-| `buhler-1923.XXXI.698` | `kochergina-1998.X.168` | 0.857 |
+| `buhler-1923.XXXI.5eaa9518` | `knauer-1908.8.5eaa9518` | 1.0 |
+| `buhler-1923.XXXI.eb2bedfd` | `knauer-1908.8.65290025` | 0.982 |
+| `buhler-1923.XXXI.944058b6` | `knauer-1908.8.882f817a` | 0.932 |
+| `buhler-1923.XXXI.1b9e9448` | `knauer-1908.8.7db0956d` | 0.923 |
+| `buhler-1923.XXXI.ccac2856` | `knauer-1908.8.0764fd20` | 0.919 |
+| `buhler-1923.XXXI.c93df661` | `knauer-1908.8.ab103bfb` | 0.885 |
+| `buhler-1923.XXXI.1b9e9448` | `kochergina-1998.XXXI.1b9e9448` | 1.0 |
+| `buhler-1923.XXXI.ccac2856` | `kochergina-1998.XXXI.ccac2856` | 1.0 |
+| `buhler-1923.XXXI.4e545084` | `kochergina-1998.XXXI.4e545084` | 1.0 |
+| `buhler-1923.XXXI.7c6b3e24` | `kochergina-1998.XXXI.7c6b3e24` | 1.0 |
+| `buhler-1923.XXXI.a12a0064` | `kochergina-1998.XXXX.a12a0064` | 1.0 |
+| `buhler-1923.XXXI.3cf949d0` | `kochergina-1998.XXXX.5dc00fa6` | 0.923 |
+| `buhler-1923.XXXI.96acb18b` | `kochergina-1998.XXXI.f5bd5452` | 0.917 |
+| `buhler-1923.XXXI.46ae9e61` | `kochergina-1998.X.814fc0e0` | 0.857 |
 
 ### 4.2. Обратное: свидетель → уроки (русский поурочный указатель)
 
