@@ -1,6 +1,6 @@
 # LessonConcordance — поурочный конкорданс Бюлера (урок × все источники)
 
-_Created: 01-10-2026 · Last updated: 06-12-2026_
+_Created: 01-10-2026 · Last updated: 16-12-2026_
 
 Для каждого урока [Бюлера-1923](https://gasyoun.github.io/SanskritGrammar/grammars/BuhlerLeitfaden_1923/Buhler_Unicode/)
 (48 уроков) и каждой темы внутри него — связи с локусами всех остальных
@@ -75,5 +75,13 @@ _Created: 01-10-2026 · Last updated: 06-12-2026_
 пишет `resources/data/lesson_first_guides.json` дословно из topics.yml; после любой правки route:/gaps: — прогон
 `python scripts/export_lesson_first_guides.py --check --out <Systema>/resources/data/lesson_first_guides.json`
 (байт-сверка, Z9V фаза 2).
+
+Канонический генератор клубного конкорданса (H9062):
+[`scripts/export_grammar_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/export_grammar_concordance.py)
+проектирует topics.yml (все 48 уроков, включая лемма-слой root/gloss/z1975/z1978/crosswalk) в
+`resources/data/grammar_concordance.json`; topics.yml — единственный источник правды, править клубный JSON руками запрещено.
+После любой правки topics.yml — прогон
+`python scripts/export_grammar_concordance.py --check --out <Systema>/resources/data/grammar_concordance.json`
+(байт-сверка; контракт проекции закреплён тестами `tests/test_concordance_export.py`).
 
 _Гасунс_
