@@ -63,16 +63,20 @@ def test_real_run_gold_recall_floor_and_reproducibility():
 
     gold = q42.load_gold()
     gold_true = [r for r in gold if r["verdict"] in (q42.TP_VERDICT, q42.BOUNDARY_VERDICT)]
-    assert len(gold_true) == 78  # 58 spelling_variant + 20 length_mismatch
+    # H9050: 76 true pairs (56 spelling_variant + 20 length_mismatch); the
+    # pre-fix gold had 78 — 2 spelling_variant rows had vanished fragment
+    # sides and are skipped by load_gold.
+    assert len(gold_true) == 76
 
     recovered = sum(
         1 for r in gold_true
         if q42.pair_key({"id": r["a_id"]}, {"id": r["b_id"]}) in by_pair_key
     )
     # deterministic on committed data — the shingle-seeded candidate step must
-    # not regress below its known floor (2 transposition-edit pairs are a
-    # documented, explained miss; a THIRD miss would be a real regression)
-    assert recovered == 76
+    # not regress below its known floor (1 transposition-edit pair is a
+    # documented, explained miss post-H9050; a SECOND miss would be a real
+    # regression)
+    assert recovered == 75
 
 
 def test_committed_json_matches_a_fresh_run(tmp_path, monkeypatch):

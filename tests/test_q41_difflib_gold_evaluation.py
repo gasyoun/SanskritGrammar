@@ -76,18 +76,22 @@ def test_load_gold_rejects_unknown_verdict(tmp_path, monkeypatch):
 
 def test_real_gold_set_smoke_and_reproducibility():
     rows = q41.load_gold()
-    assert len(rows) == 128
+    # H9050 (15-12-2026): gold carries 128 rows, 5 with a vanished side are
+    # skipped by load_gold -> 123 effective rows.
+    assert len(rows) == 123
     verdicts = {r["verdict"] for r in rows}
     assert verdicts <= q41.KNOWN_VERDICTS
     assert all(0.82 <= r["score"] <= 1.0 for r in rows)
 
     op = q41.precision_at(rows, q41.OPERATING_THRESHOLD)
-    assert op["n_retained"] == 128
+    assert op["n_retained"] == 123
     # deterministic on committed data — pin the actual counts so a silent
     # regeneration of matches_review.tsv is caught, not silently re-derived
-    assert op["tp_spelling_variant"] == 58
+    # (pre-H9050 pins were 128/58/20/50; the ṁ-fix migration healed 2
+    # spelling_variant rows into containers and moved one pair to boundary)
+    assert op["tp_spelling_variant"] == 56
     assert op["boundary_length_mismatch"] == 20
-    assert op["fp_low_similarity"] == 50
+    assert op["fp_low_similarity"] == 47
 
     # raising the cutoff must never increase the retained pool or the FP count
     prev = None

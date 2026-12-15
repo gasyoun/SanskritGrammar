@@ -27,6 +27,7 @@ Usage:
     python scripts/extract_sentences.py extract   # writes data/sentences.json
     python scripts/extract_sentences.py match      # writes data/matches.json
 """
+import hashlib
 import json
 import os
 import re
@@ -85,10 +86,15 @@ DEVA_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # IAST diacritics — a run of Latin text must contain at least one of these to
 # count as Sanskrit (filters out plain English/German glosses, "Nr.", "УРОК",
 # footnote Latin abbreviations, etc.)
-IAST_DIACRITIC = re.compile(r"[āīūṛṝḷḹṃḥśṣñṅṭḍṇṅçġ]", re.IGNORECASE)
+# H9050 (GTD ZE9): ṁ (U+1E41, anusvāra dot ABOVE, used by Knauer 1908 Latin
+# setting and Whitney's appendix) joins ṃ (U+1E43, dot below, Bühler 1923).
+# Missing ṁ truncated every IAST run at each anusvāra, so cross-book pairs
+# whose Latin witness spells anusvāra as ṁ (Bühler–Knauer 30-6 / 30-9) could
+# never form a candidate sentence.
+IAST_DIACRITIC = re.compile(r"[āīūṛṝḷḹṃṁḥśṣñṅṭḍṇṅçġ]", re.IGNORECASE)
 # A run of extended-Latin characters (letters, IAST diacritics, apostrophe/
 # hyphen for sandhi elision, digits for verse numbers).
-LATIN_RUN = re.compile(r"[A-Za-zĀ-ſāīūṛṝḷḹṃḥśṣñṅṭḍṇçġ][A-Za-zĀ-ſāīūṛṝḷḹṃḥśṣñṅṭḍṇçġ'’\-\.\s]*[A-Za-zĀ-ſāīūṛṝḷḹṃḥśṣñṅṭḍṇçġ]")
+LATIN_RUN = re.compile(r"[A-Za-zĀ-ſāīūṛṝḷḹṃṁḥśṣñṅṭḍṇçġ][A-Za-zĀ-ſāīūṛṝḷḹṃṁḥśṣñṅṭḍṇçġ'’\-\.\s]*[A-Za-zĀ-ſāīūṛṝḷḹṃṁḥśṣñṅṭḍṇçġ]")
 IAST_ITEM_SPLIT = re.compile(r"\s*---\s*|\s*—\s*|\n+")
 IAST_ITEM_MARKER = re.compile(r"^\d+[\\)\.]\s*|^[IVXL]+[\\)\.]\s*")
 # Leading grammar-note abbreviations ("impf. отъ ...", "opt. med. ...") — not
@@ -189,10 +195,38 @@ def extract_whitney_appendix():
     return results
 
 
-def sentence_id(book_id, edition_year, lesson_id, idx):
-    """Stable per-item id, `<book>-<edition-year>.<lesson>.<n>`, mirroring the
-    ACL `YEAR.VOLUME.NUMBER` id policy (https://aclanthology.org/info/ids/) —
-    e.g. `buhler-1923.XIV.10` (roadmap B2)."""
+def sentence_hash(text, script):
+    """Content hash (first 8 hex chars of sha256 over the match-normalized
+    text) — the stable part of the id. Immune to extractor drift: adding a
+    candidate upstream (e.g. the H9050 ṁ fix) can no longer shift ids of
+    unrelated sentences, because ids are derived from content, not from
+    enumeration order (GTD ZE9, 12-12-2026)."""
+    norm = normalize_for_match(text, script)
+    return hashlib.sha256(norm.encode("utf-8")).hexdigest()[:8]
+
+
+def sentence_id(book_id, edition_year, lesson_id, text, script, seen):
+    """Stable per-item id, `<book>-<edition-year>.<lesson>.<hash8>`, mirroring
+    the ACL `YEAR.VOLUME.NUMBER` id policy (https://aclanthology.org/info/ids/)
+    — e.g. `buhler-1923.XIV.3f2a91c0` (roadmap B2; hash form since H9050).
+    Collisions inside one lesson (practically impossible) extend the hash to
+    12 hex chars."""
+    digest = hashlib.sha256(
+        normalize_for_match(text, script).encode("utf-8")
+    ).hexdigest()
+    base = f"{book_id}-{edition_year}.{lesson_id}.{digest[:8]}"
+    while base in seen:
+        base = f"{book_id}-{edition_year}.{lesson_id}.{digest[:12]}"
+        break
+    seen.add(base)
+    return base
+
+
+def positional_id(book_id, edition_year, lesson_id, idx):
+    """Legacy enumeration id, `<book>-<year>.<lesson>.<n>` (pre-H9050 scheme).
+    Kept as the `positional_id` field: prose written before H9050 (inventory,
+    methodichka, adjudication) cites these, and the id-migration map resolves
+    them to hash ids. NOT stable — any extractor change shifts them."""
     return f"{book_id}-{edition_year}.{lesson_id}.{idx}"
 
 
@@ -202,12 +236,14 @@ def extract():
         with open(cfg["path"], encoding="utf-8") as f:
             text = f.read()
         idx = 0
+        seen = set()
         for lesson_id, start, end in lesson_spans(text, cfg["lesson_re"]):
             chunk = text[start:end]
             for sent in split_devanagari_sentences(chunk):
                 idx += 1
                 all_sentences.append({
-                    "id": sentence_id(book_id, cfg["edition_year"], lesson_id, idx),
+                    "id": sentence_id(book_id, cfg["edition_year"], lesson_id, sent, "deva", seen),
+                    "positional_id": positional_id(book_id, cfg["edition_year"], lesson_id, idx),
                     "book": book_id,
                     "book_label": cfg["label"],
                     "year": cfg["year"],
@@ -218,7 +254,8 @@ def extract():
             for sent in split_iast_sentences(chunk):
                 idx += 1
                 all_sentences.append({
-                    "id": sentence_id(book_id, cfg["edition_year"], lesson_id, idx),
+                    "id": sentence_id(book_id, cfg["edition_year"], lesson_id, sent, "iast", seen),
+                    "positional_id": positional_id(book_id, cfg["edition_year"], lesson_id, idx),
                     "book": book_id,
                     "book_label": cfg["label"],
                     "year": cfg["year"],
@@ -231,10 +268,12 @@ def extract():
         print(f"{book_id}: {n_deva} deva + {n_iast} iast sentence candidates", file=sys.stderr)
 
     idx = 0
+    seen = set()
     for lesson_id, sent in extract_whitney_appendix():
         idx += 1
         all_sentences.append({
-            "id": sentence_id("whitney", WHITNEY_EDITION_YEAR, lesson_id, idx),
+            "id": sentence_id("whitney", WHITNEY_EDITION_YEAR, lesson_id, sent, "iast", seen),
+            "positional_id": positional_id("whitney", WHITNEY_EDITION_YEAR, lesson_id, idx),
             "book": "whitney",
             "book_label": WHITNEY_LABEL,
             "year": WHITNEY_YEAR,

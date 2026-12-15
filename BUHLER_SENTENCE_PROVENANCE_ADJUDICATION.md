@@ -1,6 +1,16 @@
-_Created: 19-07-2026 · Last updated: 19-07-2026_
+_Created: 19-07-2026 · Last updated: 15-12-2026_
 
 # Where Bühler got his exercise sentences — provenance adjudication (H1212)
+
+> **Id scheme note (H9050, 15-12-2026):** the `id` column of
+> [`scripts/data/buhler_provenance.csv`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/data/buhler_provenance.csv)
+> (and of `sentences.json` / `matches.json`) switched from positional
+> `buhler-1923.XXX.650` to content-hash `buhler-1923.XXX.<sha8>`; the legacy
+> enumeration survives as the `positional_id` field, and
+> [`scripts/data/id_migration_map.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/data/id_migration_map.tsv)
+> maps every pre-H9050 id (this file's prose citations included) to its live
+> hash id. The 603 deva verdicts below are unchanged — only the id column was
+> remapped.
 
 **For:** anyone citing the quotation/adaptation/invention split of Bühler's *Leitfaden*
 exercises, or extending the matcher. This is the judgment record behind
