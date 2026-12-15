@@ -70,4 +70,10 @@ _Created: 01-10-2026 · Last updated: 06-12-2026_
 Один урок = один дренажный проход (хендофф); DoD — план-док § «Definition of Done».
 Автопроверка гипотезы об исключениях: вердикт по каждой теме копится в topics.yml.
 
+Экспорт гид-слоёв (route:/gaps:) в клубный сервис Systema:
+[`scripts/export_lesson_first_guides.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/export_lesson_first_guides.py)
+пишет `resources/data/lesson_first_guides.json` дословно из topics.yml; после любой правки route:/gaps: — прогон
+`python scripts/export_lesson_first_guides.py --check --out <Systema>/resources/data/lesson_first_guides.json`
+(байт-сверка, Z9V фаза 2).
+
 _Гасунс_

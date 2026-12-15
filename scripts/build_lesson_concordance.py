@@ -372,12 +372,59 @@ def main():
                " Гипотеза МГ об исключениях проверяется по каждой теме (блок «Исключения»);"
                " карта связей книг — [GrammarRelations](https://gasyoun.github.io/SanskritGrammar/grammars/GrammarRelations/grammar-relations-map).")
     out.append("")
+    # H8849 D9 / Z9V (08-12-2026, phase 2 gated on the live Systema club
+    # service, deployed 15-12-2026): the public site shows exactly the first
+    # five lessons; lessons 6–48 are served by the club (resources/data/
+    # grammar_concordance.json + lesson_first_guides.json). The curated
+    # deep-dives for 6–48 (XVIII/XXX/XXXI) live in topics.yml and the private
+    # export — they must not render here.
+    public_lessons = ["I", "II", "III", "IV", "V"]
     n_all = 48
-    landed = ", ".join(f"**{rn}**" for rn in topics_doc["lessons"])
-    out.append(f"*Уроки ({n_all}): {landed} — остальные по мере batch-минта (E8: каркас на 48).*")
+    landed = ", ".join(f"**{rn}**" for rn in public_lessons)
+    out.append(f"*Публичные уроки ({len(public_lessons)} из {n_all}): {landed}."
+               " Уроки 6–48 отдаёт клубный сервис в личном кабинете; полные материалы"
+               " этих уроков не входят в публичную сборку (H8849 D9).*")
     out.append("")
 
-    for rn, lesson in topics_doc["lessons"].items():
+    def render_tsv_lesson(rn):
+        """Thematic section from the typed-link TSV for a not-yet-curated
+        public lesson (the seed layer MG voted D2: урок+тема + лемма-слой)."""
+        out.append(f"## Урок {rn}")
+        out.append("")
+        out.append(f"*Тематический слой поурочных связей"
+                   f" ([typed_link_buhler_lessons.tsv](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv));"
+                   f" углублённый разбор урока — по мере batch-минта (план D1–D16).*")
+        out.append("")
+        anchors_rn = {}
+        for aid, rows in by_anchor.items():
+            lesson_part = aid.split(":", 1)[1].split(".", 1)[0]
+            if lesson_part == rn:
+                anchors_rn[aid] = rows
+        for aid, rows in sorted(anchors_rn.items()):
+            topic_key = aid.split(".", 1)[1]
+            for row in rows:
+                prefix, _, tail = row["target_locus"].partition(":")
+                page = locus_page(prefix, tail)
+                if page:
+                    add_backlink(page, f"урок {rn} — {topic_key}", topic_key)
+            out.append(f"### {topic_key}")
+            out.append("")
+            out.append("| Источник | Локус | Тип связи | Уверенность | Строк-доказательств |")
+            out.append("|---|---|---|---|---|")
+            for row in rows:
+                prefix, _, tail = row["target_locus"].partition(":")
+                label = TARGET_LABELS.get(prefix, prefix)
+                url, display = target_url(row["target_locus"])
+                loc = f"[{display}]({url})" if url else display
+                ev = row.get("evidence_count") or "—"
+                out.append(f"| {label} | {loc} | {row['link_type']} | {row['confidence']} | {ev} |")
+            out.append("")
+
+    for rn in public_lessons:
+        lesson = topics_doc["lessons"].get(rn)
+        if lesson is None:
+            render_tsv_lesson(rn)
+            continue
         out.append(f"## Урок {rn} — {lesson['title']}")
         out.append("")
         out.append(f"*Локус текста:* {lesson['mdx']}")
