@@ -92,7 +92,7 @@ TARGET_LABELS = {
     "speyer": "Speyer 1886 (синтаксис)",
     "dhatu": "Гасунс, Dhātu 2014",
     "talmud": "Толчельников 2026 (morphoclass)",
-    "frish": "Фриш, хрестоматия",
+    "frish": "Фриш, Хрестоматия т. I",
 }
 
 
@@ -273,7 +273,11 @@ def target_url(locus, spot=None):
     if prefix == "subject":
         return f"{SITE}/SubjectConcordance/catalog{frag('Present, a-class')}", tail
     if prefix == "frish":
-        return f"{GH}/BibliothecaSanscritica/", tail
+        # Локус frish:pc-N — печатная страница «Читанки» т. I по оцифрованному
+        # словарю FRI (копия в репо, CC BY-SA 4.0). Текстов т. I в репо нет —
+        # диплинк ведёт на словарь-указатель, не на несуществующую страницу текста.
+        page = tail[len("pc-"):] if tail.startswith("pc-") else tail
+        return f"{GH}/BibliothecaSanscritica/FriVocabulary_1956/", "с. " + page
     return None, locus
 
 

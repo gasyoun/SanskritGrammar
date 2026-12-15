@@ -46,19 +46,20 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский локус | Уроки Бюлера, которые на него ссылаются | Этот урок? |
 |---|---|---|
+| `frish:pc-111` | II, XLIII, IX, XLIV, XLVIII, XXXI | ✅ |
 | `knauer-fraza:Nr.8` | XXXI, XXXII | ✅ |
 | `kochergina-lesson:XXXI` | XXIII, XXV, XXVI, XXXI | ✅ |
 | `zalizniak-1978-sec:108` | XXXI | ✅ |
 | `zalizniak-1978-sec:184` | XXXI | ✅ |
 | `zalizniak-1978-sec:190` | XXXI | ✅ |
-| `knauer-fraza:Nr.11` | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | — |
-| `kochergina-lesson:X` | II, III, VI, IX, XI, XIII … (+1) | — |
-| `kochergina-lesson:XIII` | II, IV, V, VI, IX, XII … (+1) | — |
-| `kochergina-lesson:XV` | I, III, IV, V, VI, VII … (+1) | — |
-| `kochergina-lesson:XVII` | XL, XLI, XIX, XXXV, XXXVI, XXXVIII … (+1) | — |
-| `knauer-fraza:Nr.2` | I, IV, V, VI, VIII, XII | — |
-| `knauer-fraza:Nr.5` | VII, XIII, XXI, XXII, XXV, XXVI | — |
-| `zalizniak-1978-sec:115` | VIII, XIII, XIV, XV, XVI, XXVII | — |
+| `frish:pc-90` | II, V, XLIII, IX, XLIV, XLV … (+5) | — |
+| `frish:pc-135` | II, XLIII, XLIV, XLV, XLVI, XLVII … (+3) | — |
+| `frish:pc-155` | II, XLIII, IX, XLIV, XLVI, XLVII … (+3) | — |
+| `frish:pc-128` | I, XLI, XLIV, XLV, XLVI, XLVII … (+2) | — |
+| `frish:pc-80` | XLIII, XLIV, XLV, XLVI, XLVII, XLVIII … (+2) | — |
+| `frish:pc-108` | VIII, XL, XLIII, XIII, XLVI, XLVII … (+1) | — |
+| `frish:pc-122` | I, II, XLIII, XLIV, XLV, XLVIII … (+1) | — |
+| `frish:pc-129` | XLI, XLIV, XLV, XLVI, XLVII, XLVIII … (+1) | — |
 
 Универсальные русские индексы (стоят почти на всех уроках, как обратный указатель бесполезны): `dhatu:glava7-ukazatel-zaliznyaka`, `talmud:morphoclass-crosswalk-1975-2014-2026`. Полный обратный индекс — `reports/ru_concordance_coverage.json`.
 
@@ -75,11 +76,11 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Величина | Значение |
 |---|---|
-| Строк-локусов урока | 17 |
-| Из них `WIRED` (якорь резолвится в файле репо) | 10 |
+| Строк-локусов урока | 18 |
+| Из них `WIRED` (якорь резолвится в файле репо) | 11 |
 | Из них `EXTERNAL` (страница вне репо) | 7 |
 | Из них `BROKEN` (якорь не резолвится) | 0 |
-| Русских локусов | 12 |
+| Русских локусов | 13 |
 | Тем | 6 |
 | Лемм в лемма-слое | 6 |
 | Деванагарских строк урока | 39 |
