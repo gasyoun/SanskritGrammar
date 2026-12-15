@@ -4,7 +4,7 @@ import re
 
 from build_lesson_concordance import TARGET_LABELS
 
-from ru_concordance_data import ABSENT_RU, UNWIRED_RU
+from ru_concordance_data import ABSENT_RU, REPO_STATE_MARKS, UNWIRED_RU
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -118,8 +118,9 @@ def render_lesson(d, ru_reverse):
     a("| Свидетель | Что даст уроку | Цена подключения |")
     a("|---|---|---|")
     for slug, label, path, gain, cost in UNWIRED_RU:
-        exists = os.path.exists(os.path.join(ROOT, path))
-        mark = "текст в репо ✅" if exists else "текста в репо нет"
+        mark = REPO_STATE_MARKS.get(slug)
+        if not mark:
+            mark = "текст в репо ✅" if os.path.exists(os.path.join(ROOT, path)) else "текста в репо нет"
         a(f"| {label} (`{slug}`, {mark}) | {gain} | {cost} |")
     a("")
     for slug, label, why, cost in ABSENT_RU:

@@ -18,29 +18,32 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 ## 4. Упражнения — оба направления
 
-**Деванагарских строк урока в корпусе:** 18 (buhler-1923.XVIII.404, buhler-1923.XVIII.405, buhler-1923.XVIII.406 …).
+**Деванагарских строк урока в корпусе:** 18 (buhler-1923.XVIII.dde1243a, buhler-1923.XVIII.7054953f, buhler-1923.XVIII.a98e6127 …).
 
 ### 4.1. Прямое: строка Бюлера → свидетель
 
 | Свидетель | Дословно (уровень 1) | С расхождением (уровень 2–3) |
 |---|---|---|
 | apte | 2 | 1 |
-| knauer | 5 | 1 |
+| knauer | 5 | 4 |
 | kochergina | 2 | 0 |
 
 | Строка Бюлера | Свидетель | Score |
 |---|---|---|
-| `buhler-1923.XVIII.409` | `knauer-1908.17.375` | 1.0 |
-| `buhler-1923.XVIII.410` | `knauer-1908.9.179` | 1.0 |
-| `buhler-1923.XVIII.410` | `knauer-1908.17.368` | 1.0 |
-| `buhler-1923.XVIII.412` | `knauer-1908.17.369` | 1.0 |
-| `buhler-1923.XVIII.413` | `knauer-1908.17.367` | 1.0 |
-| `buhler-1923.XVIII.406` | `knauer-1908.17.366` | 0.936 |
-| `buhler-1923.XVIII.408` | `kochergina-1998.XXXV.865` | 1.0 |
-| `buhler-1923.XVIII.413` | `kochergina-1998.XXXV.864` | 1.0 |
-| `buhler-1923.XVIII.405` | `apte-1885.30.3010` | 1.0 |
-| `buhler-1923.XVIII.407` | `apte-1885.27.2350` | 1.0 |
-| `buhler-1923.XVIII.404` | `apte-1885.30.3009` | 0.976 |
+| `buhler-1923.XVIII.cdb90169` | `knauer-1908.17.cdb90169` | 1.0 |
+| `buhler-1923.XVIII.4b0d4a34` | `knauer-1908.9.4b0d4a34` | 1.0 |
+| `buhler-1923.XVIII.4b0d4a34` | `knauer-1908.17.4b0d4a34` | 1.0 |
+| `buhler-1923.XVIII.b97875cf` | `knauer-1908.17.b97875cf` | 1.0 |
+| `buhler-1923.XVIII.c9a0b832` | `knauer-1908.17.c9a0b832` | 1.0 |
+| `buhler-1923.XVIII.215683b7` | `knauer-1908.17.b2d73823` | 0.957 |
+| `buhler-1923.XVIII.a98e6127` | `knauer-1908.17.135bee75` | 0.936 |
+| `buhler-1923.XVIII.0946aa9a` | `knauer-1908.9.a91b52dc` | 0.921 |
+| `buhler-1923.XVIII.72cf62bb` | `knauer-1908.17.bef07935` | 0.893 |
+| `buhler-1923.XVIII.72cf62bb` | `kochergina-1998.XXXV.72cf62bb` | 1.0 |
+| `buhler-1923.XVIII.c9a0b832` | `kochergina-1998.XXXV.c9a0b832` | 1.0 |
+| `buhler-1923.XVIII.7054953f` | `apte-1885.30.7054953f` | 1.0 |
+| `buhler-1923.XVIII.a03c6915` | `apte-1885.27.a03c6915` | 1.0 |
+| `buhler-1923.XVIII.dde1243a` | `apte-1885.30.2689c4a2` | 0.976 |
 
 ### 4.2. Обратное: свидетель → уроки (русский поурочный указатель)
 
