@@ -13,11 +13,11 @@
 # hedges cluster in a few prose passages, not spread through mechanical tables).
 #
 # INSTRUMENT BUILT (15-07-2026, Fable 5 `claude-fable-5`): rigveda_kz_fractions.py isolates
-# the Ṛgveda inside the pinned VisualDCS SQLite master (dcs_full.sqlite, dcs-conllu 04e0778 —
+# the Ṛgveda inside the pinned VisualDCS SQLite main (dcs_full.sqlite, dcs-conllu 04e0778 —
 # the same snapshot the Sangram a-stems pilot consumes) and measures the five fraction claims
 # plus the two Vedic-vs-Epic claims directly. The paragraph below records the gap AS FOUND by
 # the seed pass; it is now closed for RV isolation (period-tagging for arbitrary strata remains
-# open only in the flat CSV exports — the SQLite master slices any text by name).
+# open only in the flat CSV exports — the SQLite main slices any text by name).
 #
 # GAP AS FOUND (seed pass, superseded above): several of this book's richest claims are
 # UNUSUALLY well-specified — Zaliznyak states exact fractions for Rigveda-specific declension-
