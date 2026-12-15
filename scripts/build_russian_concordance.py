@@ -83,7 +83,11 @@ def anchor_status(prefix, tail, cache):
         cache[rel] = read(path) if os.path.exists(path) else None
     text = cache[rel]
     if text is None:
-        return "BROKEN", "файла нет в репо: " + rel
+        # H9065: «файла нет» ≠ «якорь сломан» — проба не запускается. Так live
+        # ведёт себя fri.txt (H9061 сгенерил WIRED-отчёты из песочницы, где
+        # файл существовал; в репо и на машинах его нет). UNKNOWN держит
+        # byte-parity --check детерминированным на любом свежем чекауте.
+        return "UNKNOWN", "файла пробы нет в репо: " + rel
     if prefix == "frish" and tail.startswith("pc-"):
         tail = tail[len("pc-"):]  # frish:pc-141-142 → страница/диапазон
     first = tail.split("-")[0]
