@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the RUSSIAN-FIRST concordance reports for Bühler lessons XVIII, XXX and XXXI.
+"""Build the RUSSIAN-FIRST concordance reports for all 48 Bühler lessons (I–XLVIII).
 
 This is the reader-order layer of LessonConcordance/ (H8816): the same curated
 links as `typed_link_buhler_lessons.tsv`, regrouped so that the Russian witnesses
@@ -44,7 +44,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from ru_concordance_data import ABSENT_RU, ANCHOR_FILES, RU_PREFIXES, UNWIRED_RU  # noqa: E402
-from ru_concordance_render import render_lesson  # noqa: E402
+from ru_concordance_render import render_lesson, sort_lessons  # noqa: E402
 from build_lesson_concordance import (  # noqa: E402  (reuse, do not duplicate)
     CLAIMS,
     GH,
@@ -60,8 +60,6 @@ SENTENCES = os.path.join(ROOT, "scripts", "data", "sentences.json")
 PROVENANCE = os.path.join(ROOT, "scripts", "data", "buhler_provenance.csv")
 CORPUS_LAYER = os.path.join(ROOT, "BuhlerLeitfaden_1923", "corpus_layer", "corpus_layer.tsv")
 COVERAGE_JSON = os.path.join(OUT_DIR, "ru_concordance_coverage.json")
-
-LESSONS = ["XVIII", "XXX", "XXXI"]
 
 def read(path):
     with open(path, encoding="utf-8") as fh:
@@ -258,6 +256,7 @@ def main(argv):
 
     with open(TOPICS, encoding="utf-8") as fh:
         topics_doc = yaml.safe_load(fh)["lessons"]
+    lessons = sort_lessons(topics_doc.keys())  # все уроки из topics.yml (сейчас 48: I–XLVIII)
     rows = load_csv(TSV, "\t")
     with open(MATCHES, encoding="utf-8") as fh:
         mdata = json.load(fh)
@@ -273,7 +272,7 @@ def main(argv):
     written, failures = [], []
     coverage = OrderedDict()
 
-    for lesson in LESSONS:
+    for lesson in lessons:
         if lesson not in topics_doc:
             failures.append(f"урок {lesson} отсутствует в topics.yml")
             continue

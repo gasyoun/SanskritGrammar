@@ -5,6 +5,521 @@
     "akshara"
   ],
   "coverage": {
+    "I": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 3,
+      "external": 4,
+      "lemmas": 13,
+      "matches": {},
+      "ru_loci": 9,
+      "sentences": 13,
+      "topics": 3,
+      "wired": 8
+    },
+    "II": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 5,
+      "external": 6,
+      "lemmas": 11,
+      "matches": {
+        "apte": {
+          "exact": 0,
+          "fuzzy": 1
+        },
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 3
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 12,
+      "sentences": 15,
+      "topics": 5,
+      "wired": 11
+    },
+    "III": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 4,
+      "external": 5,
+      "lemmas": 12,
+      "matches": {
+        "knauer": {
+          "exact": 2,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 7,
+      "sentences": 17,
+      "topics": 4,
+      "wired": 6
+    },
+    "IV": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 4,
+      "external": 5,
+      "lemmas": 6,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 4
+        },
+        "kochergina": {
+          "exact": 3,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 11,
+      "sentences": 31,
+      "topics": 4,
+      "wired": 10
+    },
+    "IX": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 6,
+      "external": 7,
+      "lemmas": 11,
+      "matches": {
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 3
+        }
+      },
+      "ru_loci": 14,
+      "sentences": 33,
+      "topics": 5,
+      "wired": 13
+    },
+    "V": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 6,
+      "external": 6,
+      "lemmas": 10,
+      "matches": {
+        "knauer": {
+          "exact": 2,
+          "fuzzy": 2
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 13,
+      "sentences": 31,
+      "topics": 5,
+      "wired": 13
+    },
+    "VI": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 4,
+      "external": 5,
+      "lemmas": 12,
+      "matches": {
+        "knauer": {
+          "exact": 5,
+          "fuzzy": 3
+        },
+        "kochergina": {
+          "exact": 3,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 11,
+      "sentences": 35,
+      "topics": 4,
+      "wired": 10
+    },
+    "VII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 3,
+      "external": 4,
+      "lemmas": 11,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 8,
+      "sentences": 33,
+      "topics": 3,
+      "wired": 7
+    },
+    "VIII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 5,
+      "external": 6,
+      "lemmas": 15,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 1
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 12,
+      "sentences": 37,
+      "topics": 5,
+      "wired": 11
+    },
+    "X": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 7,
+      "external": 5,
+      "lemmas": 20,
+      "matches": {
+        "knauer": {
+          "exact": 7,
+          "fuzzy": 5
+        },
+        "kochergina": {
+          "exact": 3,
+          "fuzzy": 0
+        }
+      },
+      "ru_loci": 8,
+      "sentences": 20,
+      "topics": 4,
+      "wired": 10
+    },
+    "XI": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 5,
+      "external": 6,
+      "lemmas": 4,
+      "matches": {
+        "knauer": {
+          "exact": 2,
+          "fuzzy": 1
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 9,
+      "sentences": 20,
+      "topics": 4,
+      "wired": 8
+    },
+    "XII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 3,
+      "external": 5,
+      "lemmas": 3,
+      "matches": {
+        "knauer": {
+          "exact": 2,
+          "fuzzy": 2
+        },
+        "kochergina": {
+          "exact": 4,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 10,
+      "sentences": 19,
+      "topics": 4,
+      "wired": 8
+    },
+    "XIII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 6,
+      "external": 6,
+      "lemmas": 13,
+      "matches": {
+        "knauer": {
+          "exact": 1,
+          "fuzzy": 1
+        },
+        "kochergina": {
+          "exact": 3,
+          "fuzzy": 0
+        }
+      },
+      "ru_loci": 12,
+      "sentences": 20,
+      "topics": 5,
+      "wired": 12
+    },
+    "XIV": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 5,
+      "external": 5,
+      "lemmas": 7,
+      "matches": {
+        "knauer": {
+          "exact": 6,
+          "fuzzy": 5
+        },
+        "kochergina": {
+          "exact": 2,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 13,
+      "sentences": 18,
+      "topics": 5,
+      "wired": 13
+    },
+    "XIX": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 8,
+      "external": 7,
+      "lemmas": 10,
+      "matches": {
+        "apte": {
+          "exact": 1,
+          "fuzzy": 0
+        },
+        "knauer": {
+          "exact": 5,
+          "fuzzy": 1
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 6
+        }
+      },
+      "ru_loci": 17,
+      "sentences": 25,
+      "topics": 6,
+      "wired": 18
+    },
+    "XL": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 6,
+      "external": 6,
+      "lemmas": 13,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 3
+        },
+        "kochergina": {
+          "exact": 1,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 10,
+      "sentences": 27,
+      "topics": 5,
+      "wired": 10
+    },
+    "XLI": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 9,
+      "external": 10,
+      "lemmas": 17,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 3
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 12,
+      "sentences": 31,
+      "topics": 5,
+      "wired": 11
+    },
+    "XLII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 4,
+      "external": 5,
+      "lemmas": 13,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 1
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 10,
+      "sentences": 29,
+      "topics": 4,
+      "wired": 9
+    },
+    "XLIII": {
+      "broken": 0,
+      "corpus_layer_rows": 3,
+      "ext_loci": 10,
+      "external": 10,
+      "lemmas": 53,
+      "matches": {
+        "kochergina": {
+          "exact": 1,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 18,
+      "sentences": 56,
+      "topics": 7,
+      "wired": 18
+    },
+    "XLIV": {
+      "broken": 0,
+      "corpus_layer_rows": 2,
+      "ext_loci": 5,
+      "external": 7,
+      "lemmas": 46,
+      "matches": {},
+      "ru_loci": 12,
+      "sentences": 5,
+      "topics": 5,
+      "wired": 10
+    },
+    "XLV": {
+      "broken": 0,
+      "corpus_layer_rows": 3,
+      "ext_loci": 14,
+      "external": 12,
+      "lemmas": 51,
+      "matches": {},
+      "ru_loci": 16,
+      "sentences": 30,
+      "topics": 6,
+      "wired": 18
+    },
+    "XLVI": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 7,
+      "external": 6,
+      "lemmas": 23,
+      "matches": {
+        "kochergina": {
+          "exact": 1,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 10,
+      "sentences": 14,
+      "topics": 5,
+      "wired": 11
+    },
+    "XLVII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 10,
+      "external": 10,
+      "lemmas": 26,
+      "matches": {},
+      "ru_loci": 11,
+      "sentences": 9,
+      "topics": 6,
+      "wired": 11
+    },
+    "XLVIII": {
+      "broken": 0,
+      "corpus_layer_rows": 3,
+      "ext_loci": 6,
+      "external": 7,
+      "lemmas": 53,
+      "matches": {
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 53
+        }
+      },
+      "ru_loci": 16,
+      "sentences": 279,
+      "topics": 6,
+      "wired": 15
+    },
+    "XV": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 4,
+      "external": 4,
+      "lemmas": 4,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 4
+        },
+        "kochergina": {
+          "exact": 3,
+          "fuzzy": 0
+        }
+      },
+      "ru_loci": 8,
+      "sentences": 19,
+      "topics": 3,
+      "wired": 8
+    },
+    "XVI": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 9,
+      "external": 8,
+      "lemmas": 5,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 4
+        },
+        "kochergina": {
+          "exact": 5,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 13,
+      "sentences": 27,
+      "topics": 5,
+      "wired": 14
+    },
+    "XVII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 4,
+      "external": 5,
+      "lemmas": 4,
+      "matches": {
+        "knauer": {
+          "exact": 5,
+          "fuzzy": 2
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 10,
+      "sentences": 20,
+      "topics": 4,
+      "wired": 9
+    },
     "XVIII": {
       "broken": 0,
       "corpus_layer_rows": 5,
@@ -18,7 +533,7 @@
         },
         "knauer": {
           "exact": 5,
-          "fuzzy": 1
+          "fuzzy": 4
         },
         "kochergina": {
           "exact": 2,
@@ -30,6 +545,200 @@
       "topics": 4,
       "wired": 12
     },
+    "XX": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 7,
+      "external": 6,
+      "lemmas": 2,
+      "matches": {
+        "kochergina": {
+          "exact": 4,
+          "fuzzy": 0
+        }
+      },
+      "ru_loci": 12,
+      "sentences": 17,
+      "topics": 5,
+      "wired": 13
+    },
+    "XXI": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 5,
+      "external": 6,
+      "lemmas": 7,
+      "matches": {
+        "knauer": {
+          "exact": 1,
+          "fuzzy": 4
+        },
+        "kochergina": {
+          "exact": 1,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 11,
+      "sentences": 24,
+      "topics": 5,
+      "wired": 10
+    },
+    "XXII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 6,
+      "external": 5,
+      "lemmas": 1,
+      "matches": {
+        "knauer": {
+          "exact": 1,
+          "fuzzy": 3
+        }
+      },
+      "ru_loci": 11,
+      "sentences": 16,
+      "topics": 4,
+      "wired": 12
+    },
+    "XXIII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 6,
+      "external": 7,
+      "lemmas": 3,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 4
+        }
+      },
+      "ru_loci": 15,
+      "sentences": 18,
+      "topics": 5,
+      "wired": 14
+    },
+    "XXIV": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 6,
+      "external": 7,
+      "lemmas": 4,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 2
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 13,
+      "sentences": 18,
+      "topics": 5,
+      "wired": 12
+    },
+    "XXIX": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 7,
+      "external": 6,
+      "lemmas": 12,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 11,
+      "sentences": 16,
+      "topics": 5,
+      "wired": 12
+    },
+    "XXV": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 8,
+      "external": 8,
+      "lemmas": 2,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 6
+        },
+        "kochergina": {
+          "exact": 1,
+          "fuzzy": 0
+        }
+      },
+      "ru_loci": 17,
+      "sentences": 16,
+      "topics": 5,
+      "wired": 17
+    },
+    "XXVI": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 13,
+      "external": 14,
+      "lemmas": 3,
+      "matches": {
+        "knauer": {
+          "exact": 1,
+          "fuzzy": 5
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 11,
+      "sentences": 41,
+      "topics": 5,
+      "wired": 10
+    },
+    "XXVII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 13,
+      "external": 12,
+      "lemmas": 12,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 5
+        },
+        "kochergina": {
+          "exact": 2,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 13,
+      "sentences": 21,
+      "topics": 6,
+      "wired": 14
+    },
+    "XXVIII": {
+      "broken": 0,
+      "corpus_layer_rows": 6,
+      "ext_loci": 11,
+      "external": 10,
+      "lemmas": 17,
+      "matches": {
+        "knauer": {
+          "exact": 3,
+          "fuzzy": 4
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 16,
+      "sentences": 16,
+      "topics": 6,
+      "wired": 17
+    },
     "XXX": {
       "broken": 0,
       "corpus_layer_rows": 0,
@@ -39,7 +748,7 @@
       "matches": {
         "knauer": {
           "exact": 3,
-          "fuzzy": 3
+          "fuzzy": 5
         },
         "kochergina": {
           "exact": 2,
@@ -60,7 +769,7 @@
       "matches": {
         "knauer": {
           "exact": 1,
-          "fuzzy": 3
+          "fuzzy": 5
         },
         "kochergina": {
           "exact": 5,
@@ -71,13 +780,193 @@
       "sentences": 39,
       "topics": 6,
       "wired": 10
+    },
+    "XXXII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 4,
+      "external": 4,
+      "lemmas": 0,
+      "matches": {
+        "knauer": {
+          "exact": 2,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 9,
+      "sentences": 15,
+      "topics": 4,
+      "wired": 9
+    },
+    "XXXIII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 10,
+      "external": 7,
+      "lemmas": 5,
+      "matches": {},
+      "ru_loci": 16,
+      "sentences": 27,
+      "topics": 6,
+      "wired": 19
+    },
+    "XXXIV": {
+      "broken": 0,
+      "corpus_layer_rows": 5,
+      "ext_loci": 9,
+      "external": 9,
+      "lemmas": 0,
+      "matches": {
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 10,
+      "sentences": 41,
+      "topics": 6,
+      "wired": 10
+    },
+    "XXXIX": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 13,
+      "external": 13,
+      "lemmas": 10,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 7,
+      "sentences": 32,
+      "topics": 5,
+      "wired": 7
+    },
+    "XXXV": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 8,
+      "external": 7,
+      "lemmas": 10,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 16,
+      "sentences": 20,
+      "topics": 5,
+      "wired": 17
+    },
+    "XXXVI": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 6,
+      "external": 6,
+      "lemmas": 5,
+      "matches": {
+        "knauer": {
+          "exact": 0,
+          "fuzzy": 1
+        }
+      },
+      "ru_loci": 10,
+      "sentences": 20,
+      "topics": 5,
+      "wired": 10
+    },
+    "XXXVII": {
+      "broken": 0,
+      "corpus_layer_rows": 0,
+      "ext_loci": 7,
+      "external": 7,
+      "lemmas": 19,
+      "matches": {
+        "knauer": {
+          "exact": 1,
+          "fuzzy": 2
+        },
+        "kochergina": {
+          "exact": 0,
+          "fuzzy": 2
+        }
+      },
+      "ru_loci": 14,
+      "sentences": 24,
+      "topics": 5,
+      "wired": 14
+    },
+    "XXXVIII": {
+      "broken": 0,
+      "corpus_layer_rows": 2,
+      "ext_loci": 5,
+      "external": 5,
+      "lemmas": 7,
+      "matches": {
+        "knauer": {
+          "exact": 2,
+          "fuzzy": 5
+        }
+      },
+      "ru_loci": 8,
+      "sentences": 22,
+      "topics": 4,
+      "wired": 8
     }
   },
   "generated_by": "scripts/build_russian_concordance.py",
   "lessons": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VIII",
+    "XL",
+    "XLI",
+    "XLII",
+    "XLIII",
+    "VII",
+    "IX",
+    "XI",
+    "XIII",
+    "XII",
+    "XLIV",
+    "XLV",
+    "XLVI",
+    "XLVII",
+    "XLVIII",
+    "X",
+    "XIV",
+    "XV",
+    "XVI",
+    "XVII",
     "XVIII",
+    "XXII",
+    "XIX",
+    "XX",
+    "XXI",
+    "XXIII",
+    "XXVIII",
+    "XXIV",
+    "XXV",
+    "XXVI",
+    "XXVII",
+    "XXIX",
     "XXX",
-    "XXXI"
+    "XXXI",
+    "XXXII",
+    "XXXIII",
+    "XXXVIII",
+    "XXXIV",
+    "XXXV",
+    "XXXVI",
+    "XXXVII",
+    "XXXIX"
   ],
   "tsv_rows_total": 904,
   "unwired_ru": [

@@ -134,8 +134,8 @@ _Коррекция 15-12-2026 (проба строки GTD ZLN): «текст �
 
     python3 scripts/build_russian_concordance.py --check
 
-Проверяет: четыре отчёта (`LessonConcordance/reports/RU_CONCORDANCE_{XVIII,XXX}.md` — читательская
-часть, `..._EVIDENCE.md` — доказательная) и машинную сводку `reports/ru_concordance_coverage.json` — побайтово против пересчёта из
+Проверяет: 96 отчётов (48 уроков × читательская `LessonConcordance/reports/RU_CONCORDANCE_<урок>.md`
++ доказательная `..._EVIDENCE.md`) и машинную сводку `reports/ru_concordance_coverage.json` — побайтово против пересчёта из
 `topics.yml`, TSV, `matches.json`, `sentences.json`, `buhler_provenance.csv`,
 `corpus_layer.tsv`; каждый локус с конвенцией пробуется на разрешимость якоря в файле
 источника (статус `WIRED`/`EXTERNAL`/`BROKEN` — проба, не утверждение). Любое расхождение —
