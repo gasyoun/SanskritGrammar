@@ -1,6 +1,6 @@
 # Методика четырёхуровневого сравнения упражнений (конкорданс Бюлера)
 
-_Created: 06-12-2026 · Last updated: 06-12-2026_
+_Created: 06-12-2026 · Last updated: 15-12-2026_
 
 Редакционная методика к [LessonConcordance](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/README.md):
 как сравнивать строку упражнения Бюлера с более ранним свидетелем и с поздней
@@ -123,9 +123,9 @@ Kochergina её нет (0 вхождений). Процедура обязана
 | Деванагарских строк урока XXX в корпусе | 11 (`XXX.647`–`XXX.657`) | [`scripts/data/sentences.json`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/data/sentences.json) |
 | Вердикт «более ранний свидетель» по этим строкам | 11/11 `invented` | [`scripts/data/buhler_provenance.csv`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/data/buhler_provenance.csv) |
 | Лучший containment по одиннадцати | 0,438 (30-11) | там же |
-| Каталожных пар урока XXX | 6: C0008, C0052, C0127, C0128, C0137, C0138 | [`Concordance/catalog.mdx`](https://github.com/gasyoun/SanskritGrammar/blob/main/Concordance/catalog.mdx) |
-| Пар Кнауэра вне каталога, найденных вручную | 2: 19.5(Lat.), 18.10(Lat.) | [инвентарь § 3](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/INVENTORY_BUHLER_XXX_UNSCOPED_2026.md) |
-| Строк урока XXX, переписанных Кнауэром (итого) | 8 из 11 | 6 каталожных (5 deva + 1 cross) + 2 латинских вне каталога |
+| Каталожных пар урока XXX | 8: C0008, C0052, C0166, C0169, C0127, C0128, C0137, C0138 | [`Concordance/catalog.mdx`](https://github.com/gasyoun/SanskritGrammar/blob/main/Concordance/catalog.mdx) |
+| Пар Кнауэра вне каталога, найденных вручную | 2: 19.5(Lat.), 18.10(Lat.) | [инвентарь § 3](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/INVENTORY_BUHLER_XXX_UNSCOPED_2026.md); с H9050 (15-12-2026) обе вошли в каталог как C0166/C0169 |
+| Строк урока XXX, переписанных Кнауэром (итого) | 8 из 11 | 8 каталожных (5 deva + 3 cross; с H9050 19.5/18.10 Lat. вошли как C0166/C0169) |
 | Проверенных пар Kochergina | 1 заявленная → 0 подтверждённых | сверка 06-12-2026, § 5 CTRL-3 |
 | Орфографических вариантов уровня 2 | 1 (`च्छ`/`छ`, 30-1) | § 4 |
 | Дефектов печати в строке упражнений | 3 (30-6, 30-8, 30-10) | [раздел IV](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/METODICHKA_BUHLER_V1_UPRAZHNENIIA_2026.md) |

@@ -8,20 +8,20 @@ _Created: 24-09-2026 · Last updated: 24-09-2026_
 
 `extract_sentences.py match(threshold=0.82)` flags a pair as a candidate reuse whenever `difflib.SequenceMatcher(None, a, b).ratio() >= 0.82`. The 128 non-exact pairs it has flagged so far each carry an H327 verdict (`spelling_variant` / `length_mismatch` / `low_similarity`) from [`scripts/review_near_matches.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/review_near_matches.py), whose own docstring calls `low_similarity` "a candidate false positive". That is the ground truth this script scores difflib's `ratio()` against.
 
-## Verdict counts (n=128)
+## Verdict counts (n=123)
 
 | Verdict | n | score min | median | mean | max |
 |---|---|---|---|---|---|
-| `spelling_variant` | 58 | 0.851 | 0.921 | 0.9123 | 0.99 |
+| `spelling_variant` | 56 | 0.851 | 0.923 | 0.9139 | 0.99 |
 | `length_mismatch` | 20 | 0.833 | 0.923 | 0.8956 | 0.947 |
-| `low_similarity` | 50 | 0.833 | 0.833 | 0.8337 | 0.857 |
+| `low_similarity` | 47 | 0.833 | 0.833 | 0.8337 | 0.857 |
 
 ## Precision at the shipped operating point (score ≥ 0.82)
 
 Two readings over the same 128-pair pool, both reported (neither is hidden behind the other):
 
-- **Strict** (TP = `spelling_variant` only; FP = `length_mismatch` + `low_similarity`): 58/128 = **0.4531**.
-- **Lenient** (TP = `spelling_variant` + `length_mismatch`, both are genuine textual echoes even if the boundary slipped; FP = `low_similarity` only, per the pipeline's own documented false-positive class): 78/128 = **0.6094**.
+- **Strict** (TP = `spelling_variant` only; FP = `length_mismatch` + `low_similarity`): 56/123 = **0.4553**.
+- **Lenient** (TP = `spelling_variant` + `length_mismatch`, both are genuine textual echoes even if the boundary slipped; FP = `low_similarity` only, per the pipeline's own documented false-positive class): 76/123 = **0.6179**.
 
 ## Precision sweep across score cutoffs
 
@@ -29,8 +29,8 @@ Same strict/lenient definitions as above, applied to the sub-pool with score ≥
 
 | cutoff | n retained | spelling_variant | length_mismatch | low_similarity | precision (strict) | precision (lenient) |
 |---|---|---|---|---|---|---|
-| 0.82 | 128 | 58 | 20 | 50 | 0.4531 | 0.6094 |
-| 0.85 | 75 | 58 | 16 | 1 | 0.7733 | 0.9867 |
+| 0.82 | 123 | 56 | 20 | 47 | 0.4553 | 0.6179 |
+| 0.85 | 73 | 56 | 16 | 1 | 0.7671 | 0.9863 |
 | 0.9 | 44 | 33 | 11 | 0 | 0.7500 | 1.0000 |
 | 0.95 | 15 | 15 | 0 | 0 | 1.0000 | 1.0000 |
 | 0.98 | 3 | 3 | 0 | 0 | 1.0000 | 1.0000 |

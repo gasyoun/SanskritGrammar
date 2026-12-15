@@ -179,9 +179,26 @@ def check_quotes(doc: str, buhler: str, knauer: str, kochergina: str) -> None:
 
 def check_absence_control(knauer: str, sentences: list[dict]) -> None:
     """CTRL-2: the three sentences without a Knauer parallel must stay absent."""
-    by_id = {row["id"]: row for row in sentences}
-    kn_norm = normalize(knauer)
     absent_ids = [f"buhler-1923.{LESSON}.{n}" for n in (648, 649, 656)]
+    by_id = {row["id"]: row for row in sentences}
+    # Legacy positional citations (COMPARISON_METHOD.md § 6.1 predates the
+    # H9050 hash-id migration). Resolution order matters: the migration map
+    # is authoritative (positional ids DRIFTED in the new extraction, so a
+    # positional_id match would silently resolve to the wrong sentence).
+    if not all(sid in by_id for sid in absent_ids):
+        import csv as _csv
+
+        _map_path = REPO / "scripts" / "data" / "id_migration_map.tsv"
+        if _map_path.exists():
+            with open(_map_path, encoding="utf-8", newline="") as _f:
+                for _r in _csv.DictReader(_f, delimiter="\t"):
+                    if _r["new_id"] and _r["new_id"] in by_id:
+                        by_id.setdefault(_r["legacy_id"], by_id[_r["new_id"]])
+        for row in sentences:
+            pid = row.get("positional_id")
+            if pid and pid not in by_id:
+                by_id.setdefault(pid, row)
+    kn_norm = normalize(knauer)
     for sid in absent_ids:
         text = normalize(by_id[sid]["text"])
         if text in kn_norm:
@@ -280,25 +297,42 @@ def check_metrics(doc: str, buhler: str, knauer: str, sentences: list[dict]) -> 
         fail("metrics", "§ 6.1 table not parseable")
         return
 
+    # H9050: sentence ids are content hashes now. The § 6.1 contract keeps its
+    # v1 positional labels for display; resolution goes through the migration
+    # map (legacy id → live hash id), never through the drifted positional
+    # stream.
+    alias = {}
+    _map_path = REPO / "scripts" / "data" / "id_migration_map.tsv"
+    if _map_path.exists():
+        with open(_map_path, encoding="utf-8", newline="") as _f:
+            for _r in csv.DictReader(_f, delimiter="\t"):
+                if _r["new_id"]:
+                    alias[_r["legacy_id"]] = _r["new_id"]
+    alias_to_legacy = {v: k for k, v in alias.items()}
+
+    rows_in_range = [
+        row for row in sentences
+        if row.get("lesson") == LESSON
+        and row["id"] in {alias[f"buhler-1923.{LESSON}.{n}"] for n in ID_RANGE
+                          if f"buhler-1923.{LESSON}.{n}" in alias}
+    ]
     ids = sorted(
-        row["id"].rsplit(".", 1)[-1]
-        for row in sentences
-        if row.get("lesson") == LESSON and int(row["id"].rsplit(".", 1)[-1]) in ID_RANGE
+        alias_to_legacy[row["id"]].rsplit(".", 1)[-1] for row in rows_in_range
     )
     expected_ids = [str(n) for n in ID_RANGE]
     if ids != expected_ids:
-        fail("metrics", f"lesson {LESSON} sentence ids drifted: {ids[:3]}…{ids[-3:]}")
+        fail("metrics", f"lesson {LESSON} v1 ids drifted after migration: {ids[:3]}…{ids[-3:]}")
         return
 
     provenance = {
         row["id"]: row
         for row in csv.DictReader(open(PROVENANCE, encoding="utf-8", newline=""))
     }
-    prov_rows = [provenance[f"buhler-1923.{LESSON}.{n}"] for n in expected_ids]
+    prov_rows = [provenance[alias[f"buhler-1923.{LESSON}.{n}"]] for n in expected_ids]
     invented = sum(1 for row in prov_rows if row["verdict"] == "invented")
     top = max(float(row["top_containment"]) for row in prov_rows)
     top_id = next(
-        row["id"].rsplit(".", 1)[-1]
+        alias_to_legacy[row["id"]].rsplit(".", 1)[-1]
         for row in prov_rows
         if float(row["top_containment"]) == top
     )

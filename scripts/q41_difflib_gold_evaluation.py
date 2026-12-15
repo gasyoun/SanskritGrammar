@@ -76,14 +76,28 @@ KNOWN_VERDICTS = {TP_VERDICT, FP_VERDICT, BOUNDARY_VERDICT}
 def load_gold():
     with open(GOLD_TSV, encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
+    # H9050: rows with a vanished side (a_status/b_status == "vanished") lost
+    # both endpoints in the id migration — a fragment the fixed extractor no
+    # longer produces. They stay in the TSV for the audit trail but leave the
+    # effective gold (the human verdict has no live pair to attach to).
+    skipped = 0
+    live = []
     for row in rows:
+        if row.get("a_status") == "vanished" or row.get("b_status") == "vanished":
+            skipped += 1
+            continue
+        live.append(row)
+    if skipped:
+        print(f"gold: skipping {skipped} row(s) with a vanished side (H9050 migration)",
+              file=sys.stderr)
+    for row in live:
         row["score"] = float(row["score"])
         if row["verdict"] not in KNOWN_VERDICTS:
             raise ValueError(
                 "unknown verdict %r in %s (row %s/%s) — extend KNOWN_VERDICTS or "
                 "fix the source row" % (row["verdict"], GOLD_TSV, row["a_id"], row["b_id"])
             )
-    return rows
+    return live
 
 
 def precision_at(rows, cutoff):

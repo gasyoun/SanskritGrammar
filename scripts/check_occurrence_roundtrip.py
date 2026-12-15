@@ -148,7 +148,7 @@ def check_data(entries: list[dict[str, str]], occurrences: list[dict[str, str]])
 
     taptum = k["taptum-c0045"]
     assert taptum["source_kind"] == "textbook", "taptum must be textbook-selected"
-    assert taptum["source_id"] == "buhler-1923.XXX.650", "taptum source id drift"
+    assert taptum["source_id"] == "buhler-1923.XXX.6e7cdf33", "taptum source id drift"
     assert not taptum["corpus_occurrence_locus"].strip(), (
         "taptum must not claim a corpus occurrence"
     )

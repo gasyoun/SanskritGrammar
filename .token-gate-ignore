@@ -35,3 +35,13 @@ src/lesson-backlinks.json
 # growth limit and catalog.csv past the budget.
 scripts/data/matches.json
 scripts/data/catalog.csv
+# H9050 (15-12-2026): the ṁ-fix data refresh regrew the rest of the pipeline
+# outputs past the budget — same rationale as matches.json/catalog.csv above:
+# rewritten whole by the scripts (extract -> map -> remap -> catalog -> fidelity),
+# never hand-edited. id_migration_map.tsv is the one-off legacy->hash id map.
+scripts/data/sentences.json
+scripts/data/buhler_provenance.json
+scripts/data/catalog.json
+scripts/data/fidelity.json
+scripts/data/fidelity.csv
+scripts/data/id_migration_map.tsv

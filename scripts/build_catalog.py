@@ -55,6 +55,60 @@ def in_catalog_scope(match):
     return match["a"]["book"] in BOOK_YEAR and match["b"]["book"] in BOOK_YEAR
 
 
+def load_prev_catalog(path):
+    """Read the previous catalog.csv for id preservation (H9050)."""
+    rows = []
+    if not os.path.exists(path):
+        return rows
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            rows.append(r)
+    return rows
+
+
+def preserve_catalog_ids(rows, prev_rows):
+    """Pin existing C-ids onto their clusters (H9050 stable-id policy).
+
+    C-ids are cited across repos (topics.yml, occurrences.tsv, REUSE_INDEX);
+    positional renumbering on a changed match set would silently re-point
+    every citation. A new cluster inherits the previous id of the old row whose
+    canonical text it still contains (exemplar switches included); freed ids
+    are never reused — new clusters continue from C<max+1> in sort order.
+    """
+    from extract_sentences import normalize_for_match
+
+    def norm(t):
+        # normalize with the deva path: transliterate Devanagari → IAST, then
+        # case/punctuation-strip. Latin text passes through unchanged, so one
+        # normalization serves both scripts (same rule the matcher uses).
+        return normalize_for_match(t, "deva")
+
+    pool = {}
+    for p in prev_rows:
+        pool[p["catalog_id"]] = norm(p["text"])
+    member_norms = [{norm(t) for t in r["member_texts"]} for r in rows]
+    inherited = {}
+    for i, norms in enumerate(member_norms):
+        hits = [cid for cid, norm in pool.items() if norm in norms]
+        if hits:
+            hits.sort()
+            inherited[i] = hits[0]
+            for extra in hits[1:]:
+                del pool[extra]  # merged old rows: keep lowest id, free the rest
+            del pool[hits[0]]
+    used = set(inherited.values())
+    max_id = max([int(cid[1:]) for cid in used] +
+                 [int(p["catalog_id"][1:]) for p in prev_rows] + [0])
+    next_new = max_id + 1
+    for i, r in enumerate(rows):
+        if i in inherited:
+            r["catalog_id"] = inherited[i]
+        else:
+            r["catalog_id"] = f"C{next_new:04d}"
+            next_new += 1
+    return rows
+
+
 def cluster_matches(matches):
     """Union-find clustering of pairwise matches into catalog rows (pure).
 
@@ -94,6 +148,7 @@ def cluster_matches(matches):
             "earliest_year": BOOK_YEAR[earliest_book],
             "text": exemplar["text"],
             "script": exemplar["script"],
+            "member_texts": sorted({m["text"] for m in members}),
             "books": {
                 book: sorted({f"{m['lesson']}" for m in ms})
                 for book, ms in by_book.items()
@@ -131,7 +186,8 @@ def main():
     with open(os.path.join(DATA_DIR, "matches.json"), encoding="utf-8") as f:
         matches = json.load(f)
 
-    rows = cluster_matches(matches)
+    prev_rows = load_prev_catalog(os.path.join(DATA_DIR, "catalog.csv"))
+    rows = preserve_catalog_ids(cluster_matches(matches), prev_rows)
     out_json, out_csv = write_catalog(rows)
 
     n_all3 = sum(1 for r in rows if len(r["books"]) == 3)
