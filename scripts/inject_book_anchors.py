@@ -57,20 +57,34 @@ def book_lessons():
 
 
 def topic_ranges():
-    """[(lesson, topic_key, first_line, last_line)] parsed from topics.yml."""
-    import yaml
+    """[(lesson, topic_key, first_line, last_line)] parsed from topics.yml.
 
-    with open(TOPICS, encoding="utf-8") as fh:
-        doc = yaml.safe_load(fh)
+    Dependency-free line parser (the npm postbuild environment has no
+    pyyaml): topics.yml is a controlled format — lesson headings sit at
+    exactly two spaces, topic blocks start with `- key:`, and the mdx range
+    lives in the buhler_locus string.
+    """
     out = []
-    for rn, lesson in doc["lessons"].items():
-        if rn not in RENDERED_LESSONS:
-            continue
-        for t in lesson.get("topics") or []:
-            m = MDX_RANGE_RE.search(t.get("buhler_locus") or "")
-            if not m:
+    lesson = None
+    topic = None
+    loc_re = re.compile(r"buhler_locus:.*?(?:mdx|строки)\s*(\d+)[–—-](\d+)")
+    with io.open(TOPICS, encoding="utf-8", newline="") as fh:
+        for line in fh:
+            m = re.match(r"^  ([IVXLC]+):\s*$", line)
+            if m:
+                lesson = m.group(1)
+                topic = None
                 continue
-            out.append((rn, t["key"], int(m.group(1)), int(m.group(2))))
+            km = re.match(r"^\s*-\s*key:\s*(\S+)\s*$", line)
+            if km and lesson in RENDERED_LESSONS:
+                topic = km.group(1)
+                continue
+            if topic is None or lesson not in RENDERED_LESSONS:
+                continue
+            lm = loc_re.search(line)
+            if lm:
+                out.append((lesson, topic, int(lm.group(1)), int(lm.group(2))))
+                topic = None
     return out
 
 
