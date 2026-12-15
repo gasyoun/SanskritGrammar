@@ -85,6 +85,44 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский локус | Уроки Бюлера, которые на него ссылаются | Этот урок? |
 |---|---|---|
+| `frish:pc-106` | VII, XLIV, XLV, XLVII, XLVIII, XXIX | ✅ |
+| `frish:pc-111` | II, XLIII, IX, XLIV, XLVIII, XXXI | ✅ |
+| `frish:pc-116` | XLVI, XLVIII, XXXVI | ✅ |
+| `frish:pc-122` | I, II, XLIII, XLIV, XLV, XLVIII … (+1) | ✅ |
+| `frish:pc-128` | I, XLI, XLIV, XLV, XLVI, XLVII … (+2) | ✅ |
+| `frish:pc-129` | XLI, XLIV, XLV, XLVI, XLVII, XLVIII … (+1) | ✅ |
+| `frish:pc-131` | III, VI, XII, XLVII, XLVIII, XIV | ✅ |
+| `frish:pc-135` | II, XLIII, XLIV, XLV, XLVI, XLVII … (+3) | ✅ |
+| `frish:pc-139` | XLIV, XLVIII, XXXIX | ✅ |
+| `frish:pc-155` | II, XLIII, IX, XLIV, XLVI, XLVII … (+3) | ✅ |
+| `frish:pc-158` | I, XLIII, XLVIII | ✅ |
+| `frish:pc-160` | I, XLV, XLVIII | ✅ |
+| `frish:pc-161` | IX, XIII, XLVI, XLVIII | ✅ |
+| `frish:pc-162` | IX, XIII, XLVI, XLVIII | ✅ |
+| `frish:pc-205` | XLI, X, XLIV, XLVIII, XXXVII | ✅ |
+| `frish:pc-211` | XLVIII, XXVII | ✅ |
+| `frish:pc-214` | XLIV, XLVIII, XVI, XXVIII, XXXVI | ✅ |
+| `frish:pc-220` | XLI, X, XLIV, XLVIII, XXXVII | ✅ |
+| `frish:pc-226` | XLIV, XLVIII, XVIII | ✅ |
+| `frish:pc-227` | XLVIII, XXIV, XXXIX | ✅ |
+| `frish:pc-232` | XLVI, XLVIII | ✅ |
+| `frish:pc-243` | VIII, XLVIII, XXXVIII | ✅ |
+| `frish:pc-262` | I, XLIV, XLVIII, XIV, XXXIX | ✅ |
+| `frish:pc-263` | I, XLIII, XLIV, XLVIII, XIV | ✅ |
+| `frish:pc-281` | II, IX, XLIV, XLV, XLVIII, XIV | ✅ |
+| `frish:pc-287` | I, XLIV, XLV, XLVIII, XVI, XXXV | ✅ |
+| `frish:pc-296` | VI, XLV, XLVIII, XV | ✅ |
+| `frish:pc-297` | X, XLIV, XLVII, XLVIII, XXXV | ✅ |
+| `frish:pc-340` | XL, XLIII, X, XLV, XLVIII, XXI | ✅ |
+| `frish:pc-343` | XLI, XLIII, XIII, XLVII, XLVIII, XIX … (+1) | ✅ |
+| `frish:pc-36` | XLIII, XLVIII, XVIII, XXXV, XXXVII | ✅ |
+| `frish:pc-43` | XLIII, XLV, XLVIII, XXIX, XXXV | ✅ |
+| `frish:pc-52` | III, VIII, XLIII, XLV, XLVIII, XVII | ✅ |
+| `frish:pc-58` | XLIII, XLVIII | ✅ |
+| `frish:pc-63` | VI, XLIII, XLVIII | ✅ |
+| `frish:pc-80` | XLIII, XLIV, XLV, XLVI, XLVII, XLVIII … (+2) | ✅ |
+| `frish:pc-90` | II, V, XLIII, IX, XLIV, XLV … (+5) | ✅ |
+| `frish:pc-95` | XLI, XLIII, X, XLIV, XLVII, XLVIII … (+1) | ✅ |
 | `knauer-fraza:Nr.17` | V, XLVIII, XVIII | ✅ |
 | `kochergina-lesson:XXXV` | XLVIII, XVIII, XX | ✅ |
 | `kochergina-lesson:XXXVI` | XLVIII | ✅ |
@@ -94,14 +132,14 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `zalizniak-1978-sec:170` | XLVIII | ✅ |
 | `zalizniak-1978-sec:171` | XLVIII | ✅ |
 | `zalizniak-1978-sec:172` | XLVIII, XXXVI | ✅ |
+| `frish:pc-108` | VIII, XL, XLIII, XIII, XLVI, XLVII … (+1) | — |
+| `frish:pc-225` | IV, XLIV, XLV, XVI, XXVIII, XXIX … (+1) | — |
 | `knauer-fraza:Nr.11` | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | — |
 | `kochergina-lesson:X` | II, III, VI, IX, XI, XIII … (+1) | — |
 | `kochergina-lesson:XIII` | II, IV, V, VI, IX, XII … (+1) | — |
 | `kochergina-lesson:XV` | I, III, IV, V, VI, VII … (+1) | — |
 | `kochergina-lesson:XVII` | XL, XLI, XIX, XXXV, XXXVI, XXXVIII … (+1) | — |
-| `knauer-fraza:Nr.2` | I, IV, V, VI, VIII, XII | — |
-| `knauer-fraza:Nr.5` | VII, XIII, XXI, XXII, XXV, XXVI | — |
-| `zalizniak-1978-sec:115` | VIII, XIII, XIV, XV, XVI, XXVII | — |
+| `frish:pc-229` | I, VIII, XLIII, XLIV, XVIII, XXX | — |
 
 Универсальные русские индексы (стоят почти на всех уроках, как обратный указатель бесполезны): `dhatu:glava7-ukazatel-zaliznyaka`, `talmud:morphoclass-crosswalk-1975-2014-2026`. Полный обратный индекс — `reports/ru_concordance_coverage.json`.
 
@@ -115,11 +153,11 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Величина | Значение |
 |---|---|
-| Строк-локусов урока | 22 |
-| Из них `WIRED` (якорь резолвится в файле репо) | 15 |
+| Строк-локусов урока | 60 |
+| Из них `WIRED` (якорь резолвится в файле репо) | 53 |
 | Из них `EXTERNAL` (страница вне репо) | 7 |
 | Из них `BROKEN` (якорь не резолвится) | 0 |
-| Русских локусов | 16 |
+| Русских локусов | 54 |
 | Тем | 6 |
 | Лемм в лемма-слое | 53 |
 | Деванагарских строк урока | 279 |

@@ -36,6 +36,16 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский локус | Уроки Бюлера, которые на него ссылаются | Этот урок? |
 |---|---|---|
+| `frish:pc-108` | VIII, XL, XLIII, XIII, XLVI, XLVII … (+1) | ✅ |
+| `frish:pc-216` | VIII | ✅ |
+| `frish:pc-229` | I, VIII, XLIII, XLIV, XVIII, XXX | ✅ |
+| `frish:pc-243` | VIII, XLVIII, XXXVIII | ✅ |
+| `frish:pc-255` | VIII, X, XLVII | ✅ |
+| `frish:pc-292` | VIII | ✅ |
+| `frish:pc-318` | VIII, XIX | ✅ |
+| `frish:pc-328` | VIII, XLIII, XIII, XLV | ✅ |
+| `frish:pc-52` | III, VIII, XLIII, XLV, XLVIII, XVII | ✅ |
+| `frish:pc-69` | VIII, X | ✅ |
 | `knauer-fraza:Nr.14` | VIII, XLIII, XIII, XLV, XXIX | ✅ |
 | `knauer-fraza:Nr.2` | I, IV, V, VI, VIII, XII | ✅ |
 | `kochergina-lesson:VII` | II, VIII | ✅ |
@@ -45,14 +55,14 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `zalizniak-1978-sec:118` | V, VI, VIII | ✅ |
 | `zalizniak-1978-sec:41` | II, VIII | ✅ |
 | `zalizniak-1978-sec:42` | VIII, IX | ✅ |
-| `knauer-fraza:Nr.11` | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | — |
-| `kochergina-lesson:X` | II, III, VI, IX, XI, XIII … (+1) | — |
-| `kochergina-lesson:XIII` | II, IV, V, VI, IX, XII … (+1) | — |
-| `kochergina-lesson:XV` | I, III, IV, V, VI, VII … (+1) | — |
-| `kochergina-lesson:XVII` | XL, XLI, XIX, XXXV, XXXVI, XXXVIII … (+1) | — |
-| `knauer-fraza:Nr.5` | VII, XIII, XXI, XXII, XXV, XXVI | — |
-| `knauer-fraza:Nr.10` | IV, VI, XIV, XVI, XVII | — |
-| `knauer-fraza:Nr.6` | IX, XX, XXII, XXIV, XXV | — |
+| `frish:pc-90` | II, V, XLIII, IX, XLIV, XLV … (+5) | — |
+| `frish:pc-135` | II, XLIII, XLIV, XLV, XLVI, XLVII … (+3) | — |
+| `frish:pc-155` | II, XLIII, IX, XLIV, XLVI, XLVII … (+3) | — |
+| `frish:pc-128` | I, XLI, XLIV, XLV, XLVI, XLVII … (+2) | — |
+| `frish:pc-80` | XLIII, XLIV, XLV, XLVI, XLVII, XLVIII … (+2) | — |
+| `frish:pc-122` | I, II, XLIII, XLIV, XLV, XLVIII … (+1) | — |
+| `frish:pc-129` | XLI, XLIV, XLV, XLVI, XLVII, XLVIII … (+1) | — |
+| `frish:pc-225` | IV, XLIV, XLV, XVI, XXVIII, XXIX … (+1) | — |
 
 Универсальные русские индексы (стоят почти на всех уроках, как обратный указатель бесполезны): `dhatu:glava7-ukazatel-zaliznyaka`, `talmud:morphoclass-crosswalk-1975-2014-2026`. Полный обратный индекс — `reports/ru_concordance_coverage.json`.
 
@@ -67,11 +77,11 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Величина | Значение |
 |---|---|
-| Строк-локусов урока | 17 |
-| Из них `WIRED` (якорь резолвится в файле репо) | 11 |
+| Строк-локусов урока | 27 |
+| Из них `WIRED` (якорь резолвится в файле репо) | 21 |
 | Из них `EXTERNAL` (страница вне репо) | 6 |
 | Из них `BROKEN` (якорь не резолвится) | 0 |
-| Русских локусов | 12 |
+| Русских локусов | 22 |
 | Тем | 5 |
 | Лемм в лемма-слое | 15 |
 | Деванагарских строк урока | 37 |

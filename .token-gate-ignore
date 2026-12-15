@@ -2,3 +2,11 @@
 # «Не править руками») — класс «сгенерированное», который гейт пропускает по умолчанию
 # только по маркерам @generated/linguist-generated; у этих .md маркера нет.
 LessonConcordance/reports/**
+# Оцифрованный корпусной текст словаря Фриша (FRI, Cologne, CC BY-SA 4.0) —
+# data-asset 2,3 МБ, не проза и не код; провенанс в соседнем README.md.
+BibliothecaSanscritica/FriVocabulary_1956/fri.txt
+# Реестровые TSV (курированные связи + seeds-слой) — data-записи, а не проза:
+# партиционирование сломало бы всех потребителей (build_lesson_concordance,
+# build_russian_concordance, build_buhler_2027_first_batch читают файл целиком).
+LessonConcordance/typed_link_buhler_lessons.tsv
+scripts/data/frish_vocab_seeds.tsv

@@ -84,6 +84,8 @@ def anchor_status(prefix, tail, cache):
     text = cache[rel]
     if text is None:
         return "BROKEN", "файла нет в репо: " + rel
+    if prefix == "frish" and tail.startswith("pc-"):
+        tail = tail[len("pc-"):]  # frish:pc-141-142 → страница/диапазон
     first = tail.split("-")[0]
     if prefix == "knauer-fraza":
         first = first.replace("Nr.", "").strip()
@@ -157,7 +159,7 @@ def exceptions_delta(topic):
     return exc.get("verdict", ""), out
 
 
-def build_lesson(lesson, topics_doc, rows_by_lesson, rev, mdata, sentences, prov, corpus):
+def build_lesson(lesson, topics_doc, rows_by_lesson, rev, mdata, sentences, prov, corpus, frish_spots=None):
     lesson_block = topics_doc[lesson]
     topics = lesson_block.get("topics") or []
     tsv_topics = rows_by_lesson.get(lesson, {})
@@ -174,6 +176,10 @@ def build_lesson(lesson, topics_doc, rows_by_lesson, rev, mdata, sentences, prov
             prefix = r["target_locus"].split(":")[0]
             status, detail = anchor_status(prefix, r["target_locus"].split(":", 1)[1], cache)
             spot = (t.get("spots") or {}).get(r["target_locus"], "")
+            if not spot and prefix == "frish" and frish_spots:
+                # фраза-утверждение frish = русский глосс Фриша из словаря FRI
+                # (scripts/data/frish_vocab_seeds.tsv) + лемма урока, которую он глоссирует
+                spot = frish_spots.get(r["target_locus"], "")
             rec = {
                 "locus": r["target_locus"],
                 "label": TARGET_LABELS.get(prefix, prefix),
@@ -250,6 +256,23 @@ def build_ru_reverse(rows, lesson):
     return {k: sorted(set(v)) for k, v in sorted(out.items()) if lesson in v or len(v) >= 2}
 
 
+def load_frish_spots():
+    """locus → «лемма: русский глосс Фриша» из seeds-файла build_frish_seeds.py."""
+    path = os.path.join(ROOT, "scripts", "data", "frish_vocab_seeds.tsv")
+    if not os.path.exists(path):
+        return {}
+    import csv
+
+    out = defaultdict(list)
+    with open(path, encoding="utf-8", newline="") as fh:
+        for r in csv.DictReader(fh, delimiter="\t"):
+            if r["match_type"] == "exact" and r["gloss_ru"]:
+                gloss = r["gloss_ru"]
+                gloss = gloss[:90].rstrip() + ("…" if len(gloss) > 90 else "")
+                out[r["target_locus"]].append(f"{r['lemma_root']}: {gloss}")
+    return {k: "; ".join(OrderedDict.fromkeys(v)) for k, v in out.items()}
+
+
 def main(argv):
     check = "--check" in argv
     t0 = time.time()
@@ -267,6 +290,7 @@ def main(argv):
 
     rows_by_lesson = lesson_rows(rows)
     rev = reverse_index(rows)
+    frish_spots = load_frish_spots()
 
     os.makedirs(OUT_DIR, exist_ok=True)
     written, failures = [], []
@@ -276,7 +300,7 @@ def main(argv):
         if lesson not in topics_doc:
             failures.append(f"урок {lesson} отсутствует в topics.yml")
             continue
-        d = build_lesson(lesson, topics_doc, rows_by_lesson, rev, mdata, sentences, prov, corpus)
+        d = build_lesson(lesson, topics_doc, rows_by_lesson, rev, mdata, sentences, prov, corpus, frish_spots)
         ru_rev = build_ru_reverse(rows, lesson)
         reader_md, evidence_md = render_lesson(d, ru_rev)
         for text, suffix in ((reader_md, ""), (evidence_md, "_EVIDENCE")):
