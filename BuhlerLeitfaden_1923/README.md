@@ -26,6 +26,8 @@ Elementarcursus des Sanskrit*, 1883), электронная версия 2.0 Н
 перепроверки, а также правило двух рамок — Панини генеративен, Уитни дистрибутивен,
 ранжировать их нельзя. Тот же порядок слоёв повторяется на остальных 47 уроках.
 
+Урок XXXI (числительные) — по тому же образцу: [`docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md) — 31 строка-связь, матрица «тема × книга» и найденные расхождения.
+
 Вся русская документация репозитория (справочник, методичка, дорожные карты) собрана
 в одной точке входа: [`docs/RU_START_HERE_2026-12-07.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/RU_START_HERE_2026-12-07.md).
 

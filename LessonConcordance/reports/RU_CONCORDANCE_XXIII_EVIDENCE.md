@@ -45,7 +45,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `knauer-fraza:Nr.11` | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | ✅ |
 | `knauer-fraza:Nr.7` | XX, XXIII, XXIV, XXV, XXXII | ✅ |
 | `kochergina-lesson:XXIX` | XX, XXII, XXIII, XXIV, XXXII | ✅ |
-| `kochergina-lesson:XXVI` | XI, XXIII, XXV, XXVIII, XXXV | ✅ |
+| `kochergina-lesson:XXVI` | XI, XXIII, XXV, XXVIII, XXXI, XXXV | ✅ |
 | `kochergina-lesson:XXXI` | XXIII, XXV, XXVI, XXXI | ✅ |
 | `zalizniak-1978-sec:185` | XXIII, XXXII | ✅ |
 | `zalizniak-1978-sec:91` | XXIII, XXIV | ✅ |

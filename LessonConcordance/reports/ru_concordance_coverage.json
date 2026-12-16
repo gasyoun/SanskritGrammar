@@ -763,8 +763,8 @@
     "XXXI": {
       "broken": 0,
       "corpus_layer_rows": 6,
-      "ext_loci": 5,
-      "external": 7,
+      "ext_loci": 15,
+      "external": 12,
       "lemmas": 6,
       "matches": {
         "knauer": {
@@ -776,10 +776,10 @@
           "fuzzy": 3
         }
       },
-      "ru_loci": 13,
+      "ru_loci": 17,
       "sentences": 39,
       "topics": 6,
-      "wired": 11
+      "wired": 18
     },
     "XXXII": {
       "broken": 0,
@@ -968,7 +968,7 @@
     "XXXVII",
     "XXXIX"
   ],
-  "tsv_rows_total": 1342,
+  "tsv_rows_total": 1356,
   "unwired_ru": [
     "lihushina",
     "miller",

@@ -23,7 +23,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | Зализняк, Очерк 1978 | `zalizniak-1978-sec:94` | ✅ wired | 0.95 | XLIII, XXV | в сильных формах -vāṁs- и -vaṁs-, в средних -vat-, в слабейших -uṣ- |
 | Зализняк, Очерк 1978 | `zalizniak-1978-sec:155` | ✅ wired | 0.9 | XLIII, XXV | женский род -uṣī-, например, cakruṣī- |
 | Кочергина 1998 | `kochergina-lesson:XXVIII` | ✅ wired | 0.9 | XX, XXIV, XXV | Образец склонения перфектного причастия на -vaṃs: |
-| Кочергина 1998 | `kochergina-lesson:XXVI` | ✅ wired | 0.85 | XI, XXIII, XXV, XXVIII, XXXV | первичного суффикса -(i)vaṃs- (перфектные причастия) |
+| Кочергина 1998 | `kochergina-lesson:XXVI` | ✅ wired | 0.85 | XI, XXIII, XXV, XXVIII, XXXI, XXXV | первичного суффикса -(i)vaṃs- (перфектные причастия) |
 | Кнауэр, Frazy 1908 | `knauer-fraza:Nr.7` | ✅ wired | 0.85 | XX, XXIII, XXIV, XXV, XXXII | काश्या आजग्मुषो |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**

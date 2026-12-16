@@ -50,7 +50,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `kochergina-lesson:XII` | XI, XIV, XVI, XVII, XXXV | ✅ |
 | `kochergina-lesson:XVI` | XLII, XXXV, XXXVI, XXXVII, XXXVIII | ✅ |
 | `kochergina-lesson:XVII` | XL, XLI, XIX, XXXV, XXXVI, XXXVIII … (+1) | ✅ |
-| `kochergina-lesson:XXVI` | XI, XXIII, XXV, XXVIII, XXXV | ✅ |
+| `kochergina-lesson:XXVI` | XI, XXIII, XXV, XXVIII, XXXI, XXXV | ✅ |
 | `zalizniak-1978-sec:122` | XVI, XVII, XXXV | ✅ |
 | `zalizniak-1978-sec:134` | XLII, XXXV | ✅ |
 | `zalizniak-1978-sec:135` | XXXV, XXXVI | ✅ |

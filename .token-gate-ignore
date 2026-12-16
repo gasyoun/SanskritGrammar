@@ -10,3 +10,8 @@ BibliothecaSanscritica/FriVocabulary_1956/fri.txt
 # build_russian_concordance, build_buhler_2027_first_batch читают файл целиком).
 LessonConcordance/typed_link_buhler_lessons.tsv
 scripts/data/frish_vocab_seeds.tsv
+
+# 16-12-2026 (landing files2): карта GrammarRelations — гибрид: таблицы §1/§12 генерит build_relations.py (--check в CI), прозу ведёт человек; уже перегейт на main
+GrammarRelations/grammar-relations-map.mdx
+# гайд урока XXXI — монолитная шпаргалка 20.7 КБ (гейт ×1.0), резать на части — в ущерб читателю
+docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md

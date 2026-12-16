@@ -54,7 +54,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `frish:pc-78` | V, XXVIII | ✅ |
 | `knauer-fraza:Nr.18` | XXVIII | ✅ |
 | `kochergina-lesson:XXV` | XIX, XX, XXVII, XXVIII, XXX | ✅ |
-| `kochergina-lesson:XXVI` | XI, XXIII, XXV, XXVIII, XXXV | ✅ |
+| `kochergina-lesson:XXVI` | XI, XXIII, XXV, XXVIII, XXXI, XXXV | ✅ |
 | `zalizniak-1978-sec:162` | XXVII, XXVIII | ✅ |
 | `zalizniak-1978-sec:34` | XX, XXI, XXVII, XXVIII | ✅ |
 | `zalizniak-1978-sec:63` | XXVIII | ✅ |

@@ -54,7 +54,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `kochergina-lesson:XXIV` | X, XXVII | ✅ |
 | `kochergina-lesson:XXV` | XIX, XX, XXVII, XXVIII, XXX | ✅ |
 | `zalizniak-1978-sec:105` | XXVII | ✅ |
-| `zalizniak-1978-sec:106` | XIX, XXVII | ✅ |
+| `zalizniak-1978-sec:106` | XIX, XXVII, XXXI | ✅ |
 | `zalizniak-1978-sec:115` | VIII, XIII, XIV, XV, XVI, XXVII | ✅ |
 | `zalizniak-1978-sec:162` | XXVII, XXVIII | ✅ |
 | `zalizniak-1978-sec:34` | XX, XXI, XXVII, XXVIII | ✅ |

@@ -93,7 +93,7 @@ _Заметка:_ Apte §192 — единственный свидетель, г
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
 | Зализняк, Очерк 1978 | `zalizniak-1978-sec:134` | ✅ wired | 0.9 | XLII, XXXV | chind-āna- (m, n), -ā- (f) |
-| Кочергина 1998 | `kochergina-lesson:XXVI` | ✅ wired | 0.9 | XI, XXIII, XXV, XXVIII, XXXV | sunvāna (sunu-āna) |
+| Кочергина 1998 | `kochergina-lesson:XXVI` | ✅ wired | 0.9 | XI, XXIII, XXV, XXVIII, XXXI, XXXV | sunvāna (sunu-āna) |
 | Кнауэр, Frazy 1908 | `knauer-fraza:Nr.12` | ✅ wired | 0.85 | XLII, XXXV, XXXVI, XXXVII | yajñeṣv adhvaryavaḥ somaṁ sunvatām |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**

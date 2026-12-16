@@ -1,0 +1,470 @@
+{
+  "_note": "Unreviewed proposals for XXXI russian_grammar and whitney; none is supported. Candidate rows for lint --ledger, not a replacement of the ledger.",
+  "rows": {
+    "XXXI.R1.table|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "ekonaviṃśati",
+          "line": 8148,
+          "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+          "relation": "russian_grammar"
+        },
+        {
+          "excerpt": "названия десятков склоняются по §§ 84, 100",
+          "line": 1786,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "Table items: ekonaviṃśati 19 (Kochergina, nasal notation differs from Bühler ekonaviṅśati) and the tens in §§ 84, 100 (Zalizniak). Compare each form before accepting.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R1.table|whitney": {
+      "evidence": [
+        {
+          "excerpt": "The odd numbers between the even tens are made by prefixing",
+          "line": 17,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§476: odd numbers made by prefixing the unit to the ten; irregularities.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R1|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "Числительные, обозначающие несколько сотен или тысяч",
+          "line": 8174,
+          "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+          "relation": "russian_grammar"
+        },
+        {
+          "excerpt": "Названия чисел, больших, чем 19",
+          "line": 1786,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "Cardinals: Kochergina states the composite formation and the free combinations for hundreds/thousands used in the Bühler table; Zalizniak gives the tens as ordinary nouns.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R1|whitney": {
+      "evidence": [
+        {
+          "excerpt": "The simple cardinal numerals for the first ten numbers",
+          "line": 13,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§475: simple cardinals 1–10, tens and some higher ones as the foundation of the class.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R2.feminine|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "изменением конечного -a на -ī для прочих числительных",
+          "line": 8243,
+          "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "Kochergina: feminine ordinals in -ī except 1st–3rd, which lengthen -a to -ā (Bühler: ī for all but the first three).",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R2.feminine|whitney": {
+      "evidence": [
+        {
+          "excerpt": "feminine",
+          "line": 49,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§487: feminine of the ordinals; compare Bühler ī for all but the first three.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R2.ordinals|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "caturtha- и turīya-",
+          "line": 2662,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "Ordinal stems 1–10 in Zalizniak §184; caturtha-/turīya- both given.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R2.ordinals|whitney": {
+      "evidence": [
+        {
+          "excerpt": "the mode of their forma",
+          "line": 47,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§487: formation of the ordinals from the cardinals.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R2|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "Порядковые числительные (ср. § 108)",
+          "line": 2662,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "Ordinals: Zalizniak §184 lists 1–10 and refers back to §108.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R2|whitney": {
+      "evidence": [
+        {
+          "excerpt": "the ordinals are by far the most important",
+          "line": 47,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§487: ordinals are the most important derivatives of the cardinals.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3a|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "eka- склоняется как sarva-",
+          "line": 1752,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        },
+        {
+          "excerpt": "Числительное eka склоняется по местоименному склонению",
+          "line": 8199,
+          "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "eka declines like sarva- (Zalizniak §108 and §106; Kochergina cross-refers to Занятие XXVI,3). Bühler adds sg. and pl. («некоторые»).",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3a|whitney": {
+      "evidence": [
+        {
+          "excerpt": "Eka one is declined after the",
+          "line": 33,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§482a: eka declined after the pronominal model (compare §524 for the neuter -am).",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3b|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "N.V.A. m dvau, n и f dve",
+          "line": 1754,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "dva: dual only; forms dvau/dve, dvābhyām, dvayoḥ in Zalizniak §108.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3b|whitney": {
+      "evidence": [
+        {
+          "excerpt": "dvá",
+          "line": 33,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§482: dvá in the list of numerals with gender.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3c|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "trayaḥ",
+          "line": 1762,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "tri paradigm table in Zalizniak §108 (m trayaḥ, n trīṇi, f tisraḥ).",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3c|whitney": {
+      "evidence": [
+        {
+          "excerpt": "Gender is distinguished only by the first four",
+          "line": 33,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§482: gender distinguished only by the first four, i.e. tri and catur have separate feminines.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3d|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "catvāraḥ",
+          "line": 1762,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "catur paradigm table in Zalizniak §108 (m catvāraḥ, n catvāri, f catasraḥ).",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3d|whitney": {
+      "evidence": [
+        {
+          "excerpt": "catúr",
+          "line": 33,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§482: catúr with its feminine stem.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3e|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "pañca- N.V.A. pañca",
+          "line": 1778,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        },
+        {
+          "excerpt": "7 sapta-, 8 aṣṭa-, 9 nava-, 10 daça- склоняются как pañca",
+          "line": 1782,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "pañca- model and sapta-, aṣṭa-, nava-, daça- following it in Zalizniak §108.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3e|whitney": {
+      "evidence": [
+        {
+          "excerpt": "The numbers from 5 to 19 have no distinction of gender",
+          "line": 37,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§483: 5 to 19 without gender, inflected as plurals except nom.-acc.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3i|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "Числительные на -i и -t склоняются как существительные женского рода",
+          "line": 8241,
+          "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "Numerals in -i/-t decline as feminine nouns: Kochergina (XIII,2 and XXX,2); Zalizniak §108 sends tens to §§ 84, 100.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3i|whitney": {
+      "evidence": [
+        {
+          "excerpt": "are declined regularly, as feminine stems",
+          "line": 43,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§485a: tens decline regularly as feminine stems (viṅçatí, triṅçát).",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3k|russian_grammar": {
+      "evidence": [],
+      "reason": "Not found: neither Zalizniak §184 nor Kochergina XXXI mentions pronominal forms of ordinals (prathame, dvitīyasmai). Searched §§ 108, 184 and the XXXI numeral section.",
+      "reviewed": false,
+      "status": "unresolved"
+    },
+    "XXXI.R3k|whitney": {
+      "evidence": [
+        {
+          "excerpt": "prathamásyās, tṛtī́yasyām",
+          "line": 113,
+          "path": "WhitneyGrammar_1889/07_Pronouns.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§526 (not §525c): prathamásyās, tṛtī́yasyām — pronominal forms from numeral adjectives.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3zh|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "ṣaṣ-: N.V.A. ṣaṭ",
+          "line": 1780,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        },
+        {
+          "excerpt": "N.A.V. ṣaṭ",
+          "line": 8237,
+          "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "ṣaṣ-: N.V.A. ṣaṭ, ṣaḍbhiḥ, ṣaḍbhyaḥ, ṣaṇṇām, ṣaṭsu in Zalizniak §108 and Kochergina.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3zh|whitney": {
+      "evidence": [
+        {
+          "excerpt": "The numbers from 5 to 19 have no distinction of gender",
+          "line": 37,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§483 covers 5–19 incl. 6; ṣáṣ-specific forms need a separate line check.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "Склонение числительных (количественных)",
+          "line": 1750,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "Section heading and scope: Zalizniak §108 «Склонение числительных (количественных)».",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R3|whitney": {
+      "evidence": [
+        {
+          "excerpt": "Inflection. The inflection of the cardinal numerals is in many respects irregular",
+          "line": 33,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§482: inflection of the cardinals is in many respects irregular; gender only in the first four.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R4a|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "sakṛt",
+          "line": 2688,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "§190 lists sakṛt, dviḥ, triḥ, catuḥ and the -kṛtvaḥ series (pañca-kṛtvaḥ).",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R4a|whitney": {
+      "evidence": [
+        {
+          "excerpt": "multiplicative adverbs, as dvís twice",
+          "line": 55,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§489a: multiplicative adverbs dvís, trís, catús.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R4b|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "dvidhā",
+          "line": 2688,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "§190: suffix -dhā (dvidhā «надвое, двояко») and -çaḥ (ekaçaḥ «по одному»).",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R4b|whitney": {
+      "evidence": [
+        {
+          "excerpt": "By the suffix dhā are formed adverbs especially from numerals",
+          "line": 35,
+          "path": "WhitneyGrammar_1889/16_Indeclinables.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§1104: suffix -dhā, ekadhā́, dvidhā́ / dvedhā́.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R4|russian_grammar": {
+      "evidence": [
+        {
+          "excerpt": "о счетных наречиях § 190",
+          "line": 1790,
+          "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+          "relation": "russian_grammar"
+        }
+      ],
+      "reason": "Numeral adverbs: Zalizniak §108 refers to §190 for counting adverbs.",
+      "reviewed": false,
+      "status": "proposed"
+    },
+    "XXXI.R4|whitney": {
+      "evidence": [
+        {
+          "excerpt": "There are other numeral derivatives",
+          "line": 55,
+          "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+          "relation": "whitney"
+        }
+      ],
+      "reason": "§489: other numeral derivatives, among them multiplicative adverbs and suffix -dhā (1104).",
+      "reviewed": false,
+      "status": "proposed"
+    }
+  }
+}
