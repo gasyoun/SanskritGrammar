@@ -1,0 +1,368 @@
+# GrammarRelations/relations.yml — источник данных для карты связей.
+# Таблицы «Оригинал и издание» (§ 1) и «Типизированные рёбра» (§ 12) в
+# grammar-relations-map.mdx ГЕНЕРИРУЮТСЯ из этого файла:
+#   python scripts/build_relations.py           # перегенерировать
+#   python scripts/build_relations.py --check   # проверка в CI (данные + дрейф .mdx)
+#
+# tsv_prefix: вес ребра считается из typed_link_buhler_lessons.tsv (число строк с target_locus, начинающимся
+#   с этого префикса); вручную не задаётся. {total} в locus заменяется общим числом строк файла.
+# Поля ребра:
+#   kind:   attested = автор сам называет/рекомендует; textual = измерено по текстам
+#           (конкорданс, кроссволк); inferred = интерпретация карты (помечается ⚠).
+#   status: verified (нужна дата в `verified`) | unverified.
+#   locus:  обязательное место в источнике или в регистре репозитория.
+#   directed: false для симметричных связей (τ Кендалла, общие упражнения).
+
+version: 1
+updated: "11-12-2026"
+
+nodes:
+  - id: apte-1885
+    label: "Апте, Syntax"
+    original_year: "1885"
+    edition_used: "электронная редакция (метаданные .doc — 2022); год в имени папки — репринт 1885"
+    in_repo: true
+
+  - id: whitney-1889
+    label: "Уитни, Grammar"
+    original_year: "1889"
+    edition_used: "2-е изд. 1889 (7-й тираж 1950); текст сгенерирован из WhitneyRoots (плоский OCR, без таблиц парадигм)"
+    in_repo: true
+
+  - id: knauer-1908
+    label: "Кнауэр, Учебник"
+    original_year: "1908"
+    edition_used: "электронная транскрипция 2022–2023 (Frazy-Knauer-03.05.2023); оцифрованы «Фразы» (19 наборов), грамматика Кнауэра — отдельный том, не оцифрован"
+    in_repo: true
+
+  - id: buhler-1923
+    label: "Бюлер, Leitfaden"
+    original_year: "1878"
+    edition_used: "Стокгольм 1923, электронная редакция v2.0 (Н. П. Лихушина); не сверена с изданием 1878 (ворота D4)"
+    in_repo: true
+
+  - id: zal-1975
+    label: "Зализняк, Морфология глагола"
+    original_year: "1975"
+    edition_used: "английский перевод И. Толчельникова, ред. М. Ишимбаев"
+    in_repo: true
+
+  - id: zal-1978
+    label: "Зализняк, Грамматический очерк"
+    original_year: "1978"
+    edition_used: "выровненная редакция (Zalizniak-Ocherk_29-11-20-aligned)"
+    in_repo: true
+
+  - id: kochergina-1998
+    label: "Кочергина, Учебник санскрита"
+    original_year: "1998"
+    edition_used: "оцифровка Kochergina_unicode; цитаты «Заключения» в § 2–3 относятся к изд. 2017, совпадение с изд. 1998 не сверено"
+    in_repo: true
+
+  - id: zal-2004
+    label: "Зализняк, Конспект"
+    original_year: "2004"
+    edition_used: "оцифровка zalizniak-konspekt-2015-11-X_bd_t"
+    in_repo: true
+
+  - id: gasuns-2014
+    label: "Гасунс, Дхату"
+    original_year: "2014"
+    edition_used: "диссертация; в 2026 идёт редакторская ревизия под печатное издание (revision-2026/)"
+    in_repo: true
+
+  - id: tolchelnikov-2026
+    label: "Толчельников, «Талмуд»"
+    original_year: "2026"
+    edition_used: "уроки и аппарат, 2026"
+    in_repo: true
+
+  - id: sangram-2026
+    label: "Sangram, программа и статьи"
+    original_year: "2026"
+    edition_used: "исследовательская программа 2026–2031 и статьи (sangram/); не книга"
+    in_repo: true
+
+  - id: kochergina-1956
+    label: "Кочергина, «Начальный курс санскрита»"
+    original_year: "1956"
+    edition_used: "вне репозитория; назван в библиографии Очерка 1978"
+    in_repo: false
+
+edges:
+  # ── Кто кого называет (библиографические рёбра) ─────────────────────────
+  - id: E01
+    from: zal-1978
+    to: buhler-1923
+    type: cites
+    directed: true
+    kind: attested
+    locus: "Очерк 1978, раздел «Грамматические описания и словари» (Бюлер, Стокгольм, 1923)"
+    status: verified
+    verified: "12-07-2026"
+
+  - id: E02
+    from: zal-1978
+    to: knauer-1908
+    type: cites
+    directed: true
+    kind: attested
+    locus: "Очерк 1978, раздел «Грамматические описания и словари» (Кнауэр, Лейпциг, 1908)"
+    status: verified
+    verified: "12-07-2026"
+
+  - id: E03
+    from: zal-1978
+    to: whitney-1889
+    type: cites
+    directed: true
+    kind: attested
+    locus: "Очерк 1978, раздел «Грамматические описания и словари» (грамматика и «The Roots»)"
+    status: verified
+    verified: "12-07-2026"
+
+  - id: E04
+    from: zal-1978
+    to: kochergina-1956
+    type: cites
+    directed: true
+    kind: attested
+    locus: "Очерк 1978, раздел «Грамматические описания и словари»"
+    status: verified
+    verified: "12-07-2026"
+    note: "Названа именно «Начальный курс санскрита» 1956 г., не учебник 1998 г.; на учебник 1998 г. Очерк не ссылается."
+
+  - id: E05
+    from: kochergina-1998
+    to: zal-1978
+    type: recommends
+    directed: true
+    kind: attested
+    locus: "Учебник, «Заключение» (рекомендация); сноска о h₁/h₂, j₁/j₂ → «§ 34» Очерка"
+    status: verified
+    verified: "12-07-2026"
+    note: "Обратной ссылки нет. Текст «Заключения» — по изд. 2017 (§ 2); наличие рекомендации в изд. 1998 не сверено."
+
+  - id: E06
+    from: kochergina-1998
+    to: whitney-1889
+    type: recommends
+    directed: true
+    kind: attested
+    locus: "Учебник, «Заключение», список рекомендуемой литературы"
+    status: verified
+    verified: "12-07-2026"
+
+  # ── Общие упражнения (симметричные, измеренные) ─────────────────────────
+  - id: E07
+    from: buhler-1923
+    to: knauer-1908
+    type: shares-examples
+    directed: false
+    kind: textual
+    weight: 86
+    locus: "Concordance/catalog (79 кластеров только у этих двух + 7 общих для трёх); S1_TEXTBOOK_SEQUENCING_TAU_RESULT.md"
+    status: verified
+    verified: "12-07-2026"
+    note: "τ-b = 0.236, p = 2.1×10⁻³. Направление заимствования недоказуемо: Бюлер 1923 не сверен с 1878 (D4), Кнауэр 1908 старше этого переиздания."
+
+  - id: E08
+    from: buhler-1923
+    to: kochergina-1998
+    type: shares-examples
+    directed: false
+    kind: textual
+    weight: 40
+    locus: "Concordance/catalog (33 + 7); S1_TEXTBOOK_SEQUENCING_TAU_RESULT.md; SG-H2"
+    status: verified
+    verified: "12-07-2026"
+    note: "τ-b = 0.446. По SG-H2 общие упражнения у Кочергиной в медиане на +0.14 глубже по курсу."
+
+  - id: E09
+    from: knauer-1908
+    to: kochergina-1998
+    type: shares-examples
+    directed: false
+    kind: textual
+    weight: 12
+    locus: "Concordance/catalog (5 + 7); S1_TEXTBOOK_SEQUENCING_TAU_RESULT.md"
+    status: verified
+    verified: "12-07-2026"
+    note: "τ-b = 0.835, но n = 12 — только ориентир."
+
+  # ── Линия Зализняка и ветви от корня 1975 ───────────────────────────────
+  - id: E10
+    from: zal-1975
+    to: zal-1978
+    type: same-author
+    directed: true
+    kind: textual
+    locus: "ZALIZNIAK_1975_1978_2004_COMPARISON.md (12 осей, 5 крупных различий)"
+    status: verified
+    verified: "12-07-2026"
+    note: "Не редакция одного текста: разные жанры и разный аппарат (позиции 1/2/3 и типы I–IV есть только в 1975)."
+
+  - id: E11
+    from: zal-1978
+    to: zal-2004
+    type: same-author
+    directed: true
+    kind: textual
+    locus: "ZALIZNIAK_1975_1978_2004_COMPARISON.md"
+    status: verified
+    verified: "12-07-2026"
+    note: "Конспект 2004 одноуровневый, диахрония вынесена вперёд; двухуровневая запись I/II — только Очерк (§§ 28–30)."
+
+  - id: E12
+    from: zal-1975
+    to: gasuns-2014
+    type: develops
+    directed: true
+    kind: attested
+    locus: "Авторская аннотация Гасунса 2014 («развивает разработки акад. Зализняка»); MORPHOCLASS_3WAY_MEMO.md"
+    status: verified
+    verified: "12-07-2026"
+    note: "Развивается нотация (√vAsH → √vás(i)), не Очерк 1978."
+
+  - id: E13
+    from: zal-1975
+    to: tolchelnikov-2026
+    type: develops
+    directed: true
+    kind: textual
+    locus: "MORPHOCLASS_3WAY_MEMO.md; кроссволк на 876 корней по номерам Уитни"
+    status: verified
+    verified: "12-07-2026"
+    note: "Нумерация позиций инвертирована (у Зализняка 1 = нулевая ступень, у Толчельникова 1 = vṛddhi); согласие по seṭ 91.3%."
+
+  - id: E14
+    from: whitney-1889
+    to: zal-1975
+    type: builds-on
+    directed: true
+    kind: textual
+    locus: "Статья 1975: ~750 корней по Уитни (§ 1 карты); кроссволк по номерам Уитни"
+    status: verified
+    verified: "12-07-2026"
+
+  - id: E15
+    from: whitney-1889
+    to: zal-1978
+    type: genre-ladder
+    directed: true
+    kind: inferred
+    locus: "§ 1 карты: «Уитни описывает → Зализняк абстрагирует → Толчельников порождает»"
+    status: unverified
+    note: "Интерпретация карты, не заявление авторов. Толчельников при этом растёт из статьи 1975 г., а не из Очерка (см. E13)."
+
+  # ── Поурочный слой: темы Бюлера → параграфы и уроки других книг ──────────
+
+  - id: E16
+    from: buhler-1923
+    to: whitney-1889
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "whitney-sec"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида whitney-sec:… (всего {total} связей, link_type=thematic)"
+    status: unverified
+    note: "Число связей по таблице; у каждой есть оценка уверенности (в среднем 0.8–0.95), ручная выверка не подтверждена."
+
+  - id: E17
+    from: buhler-1923
+    to: zal-1978
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "zalizniak-1978-sec"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида zalizniak-1978-sec:… (всего {total} связей, link_type=thematic)"
+    status: unverified
+    note: "Число связей по таблице; у каждой есть оценка уверенности (в среднем 0.8–0.95), ручная выверка не подтверждена."
+
+  - id: E18
+    from: buhler-1923
+    to: kochergina-1998
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "kochergina-lesson"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида kochergina-lesson:… (всего {total} связей, link_type=thematic)"
+    status: unverified
+    note: "Число связей по таблице; у каждой есть оценка уверенности (в среднем 0.8–0.95), ручная выверка не подтверждена."
+
+  - id: E19
+    from: buhler-1923
+    to: knauer-1908
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "knauer-fraza"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида knauer-fraza:… (всего {total} связей, link_type=thematic)"
+    status: unverified
+    note: "Число связей по таблице; у каждой есть оценка уверенности (в среднем 0.8–0.95), ручная выверка не подтверждена."
+
+  - id: E20
+    from: buhler-1923
+    to: apte-1885
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "apte"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида apte:… (всего {total} связей, link_type=thematic)"
+    status: unverified
+    note: "Число связей по таблице; у каждой есть оценка уверенности (в среднем 0.8–0.95), ручная выверка не подтверждена."
+
+  - id: E21
+    from: buhler-1923
+    to: zal-2004
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "zalizniak-2004"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида zalizniak-2004:… (всего {total} связей, link_type=thematic)"
+    status: unverified
+    note: "Число связей по таблице; у каждой есть оценка уверенности (в среднем 0.8–0.95), ручная выверка не подтверждена."
+
+  - id: E22
+    from: buhler-1923
+    to: zal-1975
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "zalizniak-1975"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида zalizniak-1975:… (всего {total} связей, link_type=thematic)"
+    status: unverified
+    note: "Число связей по таблице; у каждой есть оценка уверенности (в среднем 0.8–0.95), ручная выверка не подтверждена."
+
+  - id: E23
+    from: buhler-1923
+    to: gasuns-2014
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "dhatu"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида dhatu:glava7-ukazatel-zaliznyaka (всего {total} связей)"
+    status: unverified
+    note: "Число связей по таблице; ручная выверка не подтверждена."
+
+  - id: E24
+    from: buhler-1923
+    to: tolchelnikov-2026
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "talmud"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида talmud:morphoclass-crosswalk-1975-2014-2026 (всего {total} связей)"
+    status: unverified
+    note: "Число связей по таблице; ручная выверка не подтверждена."
+
+  - id: E25
+    from: buhler-1923
+    to: sangram-2026
+    type: thematic-links
+    directed: false
+    kind: textual
+    tsv_prefix: "sangram-article"
+    locus: "LessonConcordance/typed_link_buhler_lessons.tsv, цели вида sangram-article:… (всего {total} связей)"
+    status: unverified
+    note: "Число связей по таблице; ручная выверка не подтверждена."

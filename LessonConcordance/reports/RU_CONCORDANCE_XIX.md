@@ -66,7 +66,7 @@ _Заметка:_ Кнауэр Nr.9.4: «tad anyasmai kasmaicid dīyatām» — 
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:106` | ✅ wired | 0.97 | XIX, XXVII | Местоимение sarva- *весь*: N.sg sarvaḥ |
+| Зализняк, Очерк 1978 | `zalizniak-1978-sec:106` | ✅ wired | 0.97 | XIX, XXVII, XXXI | Местоимение sarva- *весь*: N.sg sarvaḥ |
 | Кочергина 1998 | `kochergina-lesson:XIII` | ✅ wired | 0.9 | II, IV, V, VI, IX, XII … (+1) | Местоимение sarva |
 | Кнауэр, Frazy 1908 | `knauer-fraza:Nr.9` | ✅ wired | 0.85 | XVIII, XIX, XXVII | viçve devās tvā rakṣantu |
 

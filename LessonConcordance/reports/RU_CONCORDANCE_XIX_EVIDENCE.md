@@ -62,7 +62,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 | `kochergina-lesson:XXV` | XIX, XX, XXVII, XXVIII, XXX | ✅ |
 | `zalizniak-1978-sec:104` | XIX | ✅ |
 | `zalizniak-1978-sec:105-106` | XIX | ✅ |
-| `zalizniak-1978-sec:106` | XIX, XXVII | ✅ |
+| `zalizniak-1978-sec:106` | XIX, XXVII, XXXI | ✅ |
 | `zalizniak-1978-sec:227` | XIX | ✅ |
 | `zalizniak-1978-sec:44` | IV, V, XIX | ✅ |
 | `frish:pc-90` | II, V, XLIII, IX, XLIV, XLV … (+5) | — |
