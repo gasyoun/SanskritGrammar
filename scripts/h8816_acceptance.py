@@ -202,7 +202,9 @@ def main():
         print(dump(summarize(ledger)),end='')
         if a.mode=="check":
             cov=json_unique(root/'LessonConcordance/reports/ru_concordance_coverage.json')['coverage']
-            if set(cov)!=set(LESSONS) or any(c['broken'] for c in cov.values()):
+            # The shared report now includes all 48 lessons. Require every
+            # pilot lesson and keep the report-wide broken-locus check.
+            if not set(LESSONS).issubset(cov) or any(c['broken'] for c in cov.values()):
                 print('HOLD: missing lesson coverage or broken concordance loci'); return 2
         if a.mode=="check" and any(r["status"] not in {"supported","excluded"} for r in ledger):
             print("HOLD: unresolved questions; lint PASS is not scholarly acceptance"); return 2

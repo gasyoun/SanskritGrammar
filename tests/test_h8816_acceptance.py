@@ -127,3 +127,30 @@ def test_precise_pilot_return():
     with p.open(encoding="utf8") as f: row=next(r for r in csv.DictReader(f,delimiter="\t") if r["occurrence_id"]=="taptum-c0045")
     assert row["source_url"].endswith("Buhler_Unicode.mdx#L4327")
     assert "तप्तुं" in (h.ROOT/h.SOURCE).read_text(encoding="utf8").splitlines()[4326]
+
+def test_check_accepts_expanded_coverage_but_keeps_holds(tmp_path, monkeypatch, capsys):
+    source = tmp_path / h.SOURCE
+    source.parent.mkdir(parents=True)
+    source.write_bytes((h.ROOT / h.SOURCE).read_bytes())
+    (tmp_path / h.REPORT).mkdir(parents=True)
+    coverage = tmp_path / "LessonConcordance/reports/ru_concordance_coverage.json"
+    coverage.parent.mkdir(parents=True)
+    args = ["--root", str(tmp_path)]
+    monkeypatch.setattr(sys, "argv", ["h8816_acceptance.py", "generate", *args])
+    assert h.main() == 0
+    capsys.readouterr()
+
+    def check(rows):
+        coverage.write_text(json.dumps({"coverage": rows}), encoding="utf-8")
+        monkeypatch.setattr(sys, "argv", ["h8816_acceptance.py", "check", *args])
+        assert h.main() == 2  # no scholarly acceptance from a fresh ledger
+        return capsys.readouterr().out
+
+    pilot = {lesson: {"broken": 0} for lesson in h.LESSONS}
+    expanded = {**pilot, "I": {"broken": 0}}
+    assert "HOLD: unresolved questions" in check(pilot)
+    assert "HOLD: unresolved questions" in check(expanded)
+    blocked = "HOLD: missing lesson coverage or broken concordance loci"
+    assert blocked in check({k: v for k, v in expanded.items() if k != "XXXI"})
+    assert blocked in check({**expanded, "XVIII": {"broken": 1}})
+    assert blocked in check({**expanded, "I": {"broken": 1}})
