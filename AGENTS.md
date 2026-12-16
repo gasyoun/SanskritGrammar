@@ -17,3 +17,5 @@ This file orients Codex and other non-Claude agent sessions. The section between
 - Off-git assets: [shadow-assets registry](https://github.com/gasyoun/Uprava/blob/main/SHADOW_ASSETS_POINTERS.md).
 
 [/generated-block]
+
+- frish:pc-N locus: UNKNOWN when fri.txt absent from repo; do not treat as a broken anchor — H9065 probe-missing honesty fix reclassifies absent probe files from BROKEN to UNKNOWN so `--check` byte-parity stays deterministic on fresh checkouts (see [H9093](https://github.com/gasyoun/Uprava/blob/main/handoffs/H9093-DeepSeek_sanskritgrammar_retro-grillme_16.12.26.md)).
