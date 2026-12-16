@@ -151,6 +151,7 @@ def test_check_accepts_expanded_coverage_but_keeps_holds(tmp_path, monkeypatch, 
     assert "HOLD: unresolved questions" in check(pilot)
     assert "HOLD: unresolved questions" in check(expanded)
     blocked = "HOLD: missing lesson coverage or broken concordance loci"
-    assert blocked in check({k: v for k, v in expanded.items() if k != "XXXI"})
-    assert blocked in check({**expanded, "XVIII": {"broken": 1}})
+    for lesson in ("XVIII", "XXX", "XXXI"):
+        assert blocked in check({k: v for k, v in expanded.items() if k != lesson})
+        assert blocked in check({**expanded, lesson: {"broken": 1}})
     assert blocked in check({**expanded, "I": {"broken": 1}})
