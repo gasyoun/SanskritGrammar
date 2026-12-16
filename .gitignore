@@ -55,6 +55,15 @@ BibliothecaSanscritica/*
 !BibliothecaSanscritica/MillerRukovodstvo_2021/*.mdx
 !BibliothecaSanscritica/KanunDrevneindiyskoyFilosofii_2022/
 !BibliothecaSanscritica/KanunDrevneindiyskoyFilosofii_2022/*.mdx
+# H9069 wave: Friš, Vocabulary to the Sanskrit Reader (1956) — Cologne
+# digitization (CC BY-SA 4.0) as the frish:pc-N anchor file, plus the
+# transcribed TOC of the reader vol. I (bridge asset for the OCR track).
+!BibliothecaSanscritica/FriVocabulary_1956/
+!BibliothecaSanscritica/FriVocabulary_1956/fri.txt
+!BibliothecaSanscritica/FriVocabulary_1956/README.md
+!BibliothecaSanscritica/FriReaderVol1_1956/
+!BibliothecaSanscritica/FriReaderVol1_1956/frish_reader_vol1_toc.tsv
+!BibliothecaSanscritica/FriReaderVol1_1956/README.md
 !TolchelnikovTalmud_2026/student-roadmap.md
 !TolchelnikovTalmud_2026/visual-grammar.md
 !TolchelnikovTalmud_2026/talmud-refactoring.md

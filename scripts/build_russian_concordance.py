@@ -16,7 +16,7 @@ Speyer, Sangram, Pāṇini, DCS) comes second. Both directions are reported:
 Witness status is PROBED, never asserted: a locus is WIRED only when its anchor
 resolves in the local source file committed to this repo; EXTERNAL when the page
 is off-repo (Wikisource, GitHub CSV); GAP-UNWIRED when no locus convention exists
-yet (Фриш, Коссович, Лихушина, Миллер, Akshara) — those are listed as gaps with
+yet (Коссович, Лихушина, Миллер, Akshara) — those are listed as gaps with
 the cost of closing them, not silently dropped.
 
 Measured and unmeasured quantities are kept apart (COMPARISON_METHOD.md § 6):
