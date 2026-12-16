@@ -50,7 +50,7 @@ SUPPLEMENTARY = {
     "speyer": "Speyer 1886 (syntax, outside the ten)",
     "gra": "Grassmann RV dictionary",
     "sutra": "Pāṇini Aṣṭādhyāyī",
-    "frish": "Frish chrestomathy",
+    "frish": "Friš, Vocabulary to the Sanskrit Reader (1956, Cologne FRI)",
 }
 BOOK_BY_TYPE = {t: i for i, (_s, _f, ts) in enumerate(BOOKS) for t in ts}
 DATE_LINE = re.compile(r"^_Created: .*_$", re.MULTILINE)
