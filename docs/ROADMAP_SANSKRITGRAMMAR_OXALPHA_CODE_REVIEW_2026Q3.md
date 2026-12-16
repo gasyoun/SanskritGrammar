@@ -1,8 +1,10 @@
 # SanskritGrammar OxAlpha code-review roadmap
 
-_Created: 29-08-2026 · Last updated: 29-08-2026_
+_Created: 29-08-2026 · Last updated: 16-12-2026_
 
-Owner: H3550 (OxAlpha) — SanskritGrammar 30-day risk-ranked code review and future independent review gate; intended executor OxAlpha (`x-preview-f-free`).
+> **Truth-pass 16-12-2026.** The ten-slice review and future gate design landed. The gate was not enabled by this review. Evidence: [#889](https://github.com/gasyoun/SanskritGrammar/pull/889).
+
+Original review plan (H3550): SanskritGrammar 30-day risk-ranked code review and future independent review gate.
 
 ## Wave 0
 
