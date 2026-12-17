@@ -979,10 +979,10 @@ entries:
       Женcк. р. всех порядковых, за исключением первых трех, образуется при помощи ī.
     kind: universality
     falsifiable_as: "ordinals from the 4th on form feminines in -ī, only the first three in -ā"
-    sources: [whitney]
+    sources: [panini, whitney]
     verdict_fact: TRUE
     number: "systemic: caturthī, pañcamī, ṣaṣṭhī... vs prathamā, dvitīyā, tṛtīyā"
-    ref: "Whitney §487"
+    ref: "Pāṇini 5.2.48 (तस्य पूरणे डट्) · 5.2.49 (मट्: pañcama) · 5.2.51 (थुक्: caturtha, ṣaṣṭha) · 5.2.56 (तमट् по выбору: viṃśa / viṃśatitama) · 5.2.58 (обязательно: ṣaṣṭitama). У डट् есть показатель ṭ, поэтому по 4.1.15 в ж. р. добавляется ङीप् (-ī). 5.2.54 · 5.2.55 (तीय вместо डट्: dvitīya, tṛtīya); 4.1.4 (टाप्, -ā у первых трёх; prathama здесь готовая основа). Whitney §487h: вне ряда Бюлера turīya и turya «четвёртый» тоже дают -ā."
     verdict_pedagogy: JUSTIFIED
     note: >-
       Clean closed-class universal, correctly stated with its exact exception set.
@@ -4218,12 +4218,12 @@ entries:
     claim_ru: >-
       От prathama N. pl. m. гласит prathamāḥ или prathame; dvitīya и tṛtīya в D. Abl. L. sing. всех трех родов могут следовать либо местоименному, либо именному склонению. Все остальные порядковые следуют именному склонению.
     kind: universality
-    falsifiable_as: "Only prathama/dvitīya/tṛtīya admit optional pronominal endings (prathame, dvitīyasmai); ordinals from caturtha on show exclusively nominal declension — attested forms confirm (Whitney 525c)"
-    sources: [whitney]
+    falsifiable_as: "Only prathama/dvitīya/tṛtīya admit optional pronominal endings (prathame, dvitīyasmai); ordinals from caturtha on show exclusively nominal declension — attested forms confirm (Whitney §526: individual attestations only)"
+    sources: [panini, whitney]
     verdict_fact: TRUE
     number: >-
       systemic: prathama has optional pronominal N.pl.m. (Pāṇini 1.1.33), dvitīya/tṛtīya optional pronominal D.Abl.L. sg. (sarvādi vārttika); caturtha onward are plain a-stems
-    ref: "Whitney §525c"
+    ref: "Pāṇini 1.1.27 · 1.1.32 (विभाषा जसि) · 1.1.33 (prathama) → 7.1.17 (जसः शी): prathame / prathamāḥ. Для dvitīya, tṛtīya: варттика तीयस्य ङित्सु वा (Laghu-Siddhāntakaumudī к 1.1.33, не तय самой сутры) + 7.1.14 · 7.1.15 (м. и ср. р.: स्मै, स्मात्, स्मिन्); 7.3.114 · 7.3.115 (विभाषा द्वितीयातृतीयाभ्याम्; ж. р. по Kāśikā). Whitney §526: отдельные формы prathamásyās, tṛtī́yasyām, не вся парадигма."
     verdict_pedagogy: JUSTIFIED
     note: >-
       Matches the Paninian optionality rules exactly, including the restriction of the pronominal option to the first three ordinals.
