@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XXVII](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L3541) · [Доказательная часть](RU_CONCORDANCE_XXVII_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 3541–3734 (заголовок «# УРОК XXVII» — без точки)  
 **Тем:** 6 · **лемм в лемма-слое:** 12 · **утверждений:** HB-37, HB-38, HB-39, HB-203, HB-204, HB-205, HB-206, HB-207
 
@@ -20,9 +24,9 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:105` | ✅ wired | 0.9 | XXVII | Склонение основных указательных местоимений |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:106` | ✅ wired | 0.85 | XIX, XXVII, XXXI | — |
-| Кочергина 1998 | `kochergina-lesson:XXIV` | ✅ wired | 0.9 | X, XXVII | указательные местоимения ближнего плана idam |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-105"></a>[`zalizniak-1978-sec:105`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1678) | ✅ wired | 0.9 | [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-105) | Склонение основных указательных местоимений |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-106"></a>[`zalizniak-1978-sec:106`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1734) | ✅ wired | 0.85 | [XIX](RU_CONCORDANCE_XIX.md#xref-zalizniak-1978-sec-106), [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-106), [XXXI](RU_CONCORDANCE_XXXI.md#xref-zalizniak-1978-sec-106) | — |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxiv"></a>[`kochergina-lesson:XXIV`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L5785) | ✅ wired | 0.9 | [X](RU_CONCORDANCE_X.md#xref-kochergina-lesson-xxiv), [XXVII](RU_CONCORDANCE_XXVII.md#xref-kochergina-lesson-xxiv) | указательные местоимения ближнего плана idam |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -31,9 +35,9 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:501-503` | 🔗 external | 0.97 |
-| Уитни 1889 | `whitney-sec:500` | 🔗 external | 0.9 |
-| Sangram | `sangram-article:pronouns` | ✅ wired | 0.8 |
+| Уитни 1889 | <a name="xref-whitney-sec-501-503"></a>[`whitney-sec:501-503`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/07_Pronouns.mdx?plain=1#L47-L55) | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-500"></a>[`whitney-sec:500`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/07_Pronouns.mdx?plain=1#L45) | 🔗 external | 0.9 |
+| Sangram | <a name="xref-sangram-article-pronouns"></a>[`sangram-article:pronouns`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/pronouns/index.mdx?plain=1#L8) | ✅ wired | 0.8 |
 
 _Заметка:_ HB-203 (amī) — редкий случай, где один факт даёт три подачи: Бюлер — запретом без термина, Уитни — прагритья (§503 + §138b), Зализняк — фактом таблицы (N.pl m amī при n amūni); Кнауэр Nr.9-фразы посаж … *(полностью — topics.yml)*
 
@@ -44,8 +48,8 @@ _Заметка:_ HB-203 (amī) — редкий случай, где один �
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:115` | ✅ wired | 0.85 | VIII, XIII, XIV, XV, XVI, XXVII | | причастие | pacamāna |
-| Кочергина 1998 | `kochergina-lesson:XXIV` | ✅ wired | 0.9 | X, XXVII | Пассивные причастия настоящего времени образуются от основы пассива прибавлением суффикса -māna |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-115"></a>[`zalizniak-1978-sec:115`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1870) | ✅ wired | 0.85 | [VIII](RU_CONCORDANCE_VIII.md#xref-zalizniak-1978-sec-115), [XIII](RU_CONCORDANCE_XIII.md#xref-zalizniak-1978-sec-115), [XIV](RU_CONCORDANCE_XIV.md#xref-zalizniak-1978-sec-115), [XV](RU_CONCORDANCE_XV.md#xref-zalizniak-1978-sec-115), [XVI](RU_CONCORDANCE_XVI.md#xref-zalizniak-1978-sec-115), [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-115) | | причастие | pacamāna |
+| Кочергина 1998 | [`kochergina-lesson:XXIV`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L5785) | ✅ wired | 0.9 | [X](RU_CONCORDANCE_X.md#xref-kochergina-lesson-xxiv), [XXVII](RU_CONCORDANCE_XXVII.md#xref-kochergina-lesson-xxiv) | Пассивные причастия настоящего времени образуются от основы пассива прибавлением суффикса -māna |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -54,10 +58,10 @@ _Заметка:_ HB-203 (amī) — редкий случай, где один �
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:741` | 🔗 external | 0.9 |
-| Уитни 1889 | `whitney-sec:767` | 🔗 external | 0.95 |
-| Уитни 1889 | `whitney-sec:1043` | 🔗 external | 0.85 |
-| Sangram | `sangram-article:present-perfect-participles` | ✅ wired | 0.8 |
+| Уитни 1889 | <a name="xref-whitney-sec-741"></a>[`whitney-sec:741`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L357) | 🔗 external | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-767"></a>[`whitney-sec:767`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L423) | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-1043"></a>[`whitney-sec:1043`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L137) | 🔗 external | 0.85 |
+| Sangram | <a name="xref-sangram-article-present-perfect-participles"></a>[`sangram-article:present-perfect-participles`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/present-perfect-participles/index.mdx?plain=1#L8) | ✅ wired | 0.8 |
 
 _Заметка:_ Фрейм-расхождение свидетелей: Бюлер и Кочергина подают māna в пассивном фрейме («причастие страдательного залога», «пассивные причастия»), Уитни разделяет медий (§741) и пассив (§767); sangram present … *(полностью — topics.yml)*
 
@@ -68,9 +72,9 @@ _Заметка:_ Фрейм-расхождение свидетелей: Бюл
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:162` | ✅ wired | 0.9 | XXVII, XXVIII | Их вместе называют также пассивным причастием прошедшего времени |
-| Кочергина 1998 | `kochergina-lesson:XXV` | ✅ wired | 0.9 | XIX, XX, XXVII, XXVIII, XXX | (participium perfecti passivi, pp.) образуется прибавлением суффиксов |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.9` | ✅ wired | 0.85 | XVIII, XIX, XXVII | पथ्यस्माकं रथो भग्नः |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-162"></a>[`zalizniak-1978-sec:162`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2510) | ✅ wired | 0.9 | [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-162), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-zalizniak-1978-sec-162) | Их вместе называют также пассивным причастием прошедшего времени |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxv"></a>[`kochergina-lesson:XXV`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L6133) | ✅ wired | 0.9 | [XIX](RU_CONCORDANCE_XIX.md#xref-kochergina-lesson-xxv), [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxv), [XXVII](RU_CONCORDANCE_XXVII.md#xref-kochergina-lesson-xxv), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-kochergina-lesson-xxv), [XXX](RU_CONCORDANCE_XXX.md#xref-kochergina-lesson-xxv) | (participium perfecti passivi, pp.) образуется прибавлением суффиксов |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-9"></a>[`knauer-fraza:Nr.9`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L78) | ✅ wired | 0.85 | [XVIII](RU_CONCORDANCE_XVIII.md#xref-knauer-fraza-nr-9), [XIX](RU_CONCORDANCE_XIX.md#xref-knauer-fraza-nr-9), [XXVII](RU_CONCORDANCE_XXVII.md#xref-knauer-fraza-nr-9) | पथ्यस्माकं रथो भग्नः |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -79,8 +83,8 @@ _Заметка:_ Фрейм-расхождение свидетелей: Бюл
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:952-957` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:ta-na-participles` | ✅ wired | 0.8 |
+| Уитни 1889 | <a name="xref-whitney-sec-952-957"></a>[`whitney-sec:952-957`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/13_Verbal_Adjectives_and_Nouns_Participles_Infinitives_Gerunds.mdx?plain=1#L13-L29) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-ta-na-participles"></a>[`sangram-article:ta-na-participles`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/ta-na-participles/index.mdx?plain=1#L8) | ✅ wired | 0.8 |
 
 _Заметка:_ Кнауэр Nr.9 (§§99–109) — источник 3 из 4 совпадений урока, в т.ч. «पथ्यस्माकं रथो भग्नः» — bhagnaḥ из списка §4 урока (bhañj→bhagna), exact ×2 (Nr.9.186 + Nr.18.389); sangram ta-na-participles (SG-MO- … *(полностью — topics.yml)*
 
@@ -91,8 +95,8 @@ _Заметка:_ Кнауэр Nr.9 (§§99–109) — источник 3 из 4
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:34` | ✅ wired | 0.9 | XX, XXI, XXVII, XXVIII | дают соответственно n, g, k |
-| Кочергина 1998 | `kochergina-lesson:XXV` | ✅ wired | 0.85 | XIX, XX, XXVII, XXVIII, XXX | меняют m на n |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-34"></a>[`zalizniak-1978-sec:34`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L472) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-zalizniak-1978-sec-34), [XXI](RU_CONCORDANCE_XXI.md#xref-zalizniak-1978-sec-34), [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-34), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-zalizniak-1978-sec-34) | дают соответственно n, g, k |
+| Кочергина 1998 | [`kochergina-lesson:XXV`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L6133) | ✅ wired | 0.85 | [XIX](RU_CONCORDANCE_XIX.md#xref-kochergina-lesson-xxv), [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxv), [XXVII](RU_CONCORDANCE_XXVII.md#xref-kochergina-lesson-xxv), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-kochergina-lesson-xxv), [XXX](RU_CONCORDANCE_XXX.md#xref-kochergina-lesson-xxv) | меняют m на n |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -101,9 +105,9 @@ _Заметка:_ Кнауэр Nr.9 (§§99–109) — источник 3 из 4
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:954` | 🔗 external | 0.85 |
-| Уитни 1889 | `whitney-sec:956` | 🔗 external | 0.95 |
-| Уитни 1889 | `whitney-sec:957` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-954"></a>[`whitney-sec:954`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/13_Verbal_Adjectives_and_Nouns_Participles_Infinitives_Gerunds.mdx?plain=1#L19) | 🔗 external | 0.85 |
+| Уитни 1889 | <a name="xref-whitney-sec-956"></a>[`whitney-sec:956`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/13_Verbal_Adjectives_and_Nouns_Participles_Infinitives_Gerunds.mdx?plain=1#L25) | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-957"></a>[`whitney-sec:957`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/13_Verbal_Adjectives_and_Nouns_Participles_Infinitives_Gerunds.mdx?plain=1#L29) | 🔗 external | 0.97 |
 
 _Заметка:_ Плотнейший исключительный локус серии: ~35 форм-примеров у Бюлера против поимённых групп Уитни (§§956–957) и одного морфонологического пункта Зализняка (§§34/36 прим.)
 
@@ -114,7 +118,7 @@ _Заметка:_ Плотнейший исключительный локус �
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXV` | ✅ wired | 0.9 | XIX, XX, XXVII, XXVIII, XXX | как эквивалент конструкции с личной формой глагола в прошедшем времени |
+| Кочергина 1998 | [`kochergina-lesson:XXV`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L6133) | ✅ wired | 0.9 | [XIX](RU_CONCORDANCE_XIX.md#xref-kochergina-lesson-xxv), [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxv), [XXVII](RU_CONCORDANCE_XXVII.md#xref-kochergina-lesson-xxv), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-kochergina-lesson-xxv), [XXX](RU_CONCORDANCE_XXX.md#xref-kochergina-lesson-xxv) | как эквивалент конструкции с личной формой глагола в прошедшем времени |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -123,7 +127,7 @@ _Заметка:_ Плотнейший исключительный локус �
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:952` | 🔗 external | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-952"></a>[`whitney-sec:952`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/13_Verbal_Adjectives_and_Nouns_Participles_Infinitives_Gerunds.mdx?plain=1#L13) | 🔗 external | 0.9 |
 
 _Заметка:_ Прямое пересечение корпусов: пример §6 урока XXVII = фраза текста Занятия XXV Кочергиной; sangram ta-na-participles: предикатив 57 % (Nom.) — статистика за «часто» Бюлера
 
@@ -134,13 +138,13 @@ _Заметка:_ Прямое пересечение корпусов: прим
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-211` | ✅ wired | 0.85 | XLVIII, XXVII | majj: падать, погружаться, купаться |
-| Фриш, Словарь к читанке (1956) | `frish:pc-234` | ✅ wired | 0.85 | XLII, XXVII | yuj: запрягать, укреплять, устраивать, подготовлять, соединять, сосредотачивать (мысль), класть… |
-| Фриш, Словарь к читанке (1956) | `frish:pc-246` | ✅ wired | 0.85 | XXVII | lag: льнуть к чему-нибудь, вязнуть, висеть, примыкать (к чему-нибудь), общаться, следовать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-309` | ✅ wired | 0.85 | III, XLV, XIV, XXVII | sad: сидеть, садиться, падать под (тяжестью) чего-нибудь, быть побежденным, отчаяться, попадать… |
-| Фриш, Словарь к читанке (1956) | `frish:pc-310` | ✅ wired | 0.85 | III, XLV, XIV, XXVII, XXVIII | san: приобретать, иметь, оказывать |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-211"></a>[`frish:pc-211`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E211%3Ck1%3E) | ✅ wired | 0.85 | [XLVIII](RU_CONCORDANCE_XLVIII.md#xref-frish-pc-211), [XXVII](RU_CONCORDANCE_XXVII.md#xref-frish-pc-211) | majj: падать, погружаться, купаться |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-234"></a>[`frish:pc-234`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E234%3Ck1%3E) | ✅ wired | 0.85 | [XLII](RU_CONCORDANCE_XLII.md#xref-frish-pc-234), [XXVII](RU_CONCORDANCE_XXVII.md#xref-frish-pc-234) | yuj: запрягать, укреплять, устраивать, подготовлять, соединять, сосредотачивать (мысль), класть… |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-246"></a>[`frish:pc-246`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E246%3Ck1%3E) | ✅ wired | 0.85 | [XXVII](RU_CONCORDANCE_XXVII.md#xref-frish-pc-246) | lag: льнуть к чему-нибудь, вязнуть, висеть, примыкать (к чему-нибудь), общаться, следовать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-309"></a>[`frish:pc-309`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E309%3Ck1%3E) | ✅ wired | 0.85 | [III](RU_CONCORDANCE_III.md#xref-frish-pc-309), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-309), [XIV](RU_CONCORDANCE_XIV.md#xref-frish-pc-309), [XXVII](RU_CONCORDANCE_XXVII.md#xref-frish-pc-309) | sad: сидеть, садиться, падать под (тяжестью) чего-нибудь, быть побежденным, отчаяться, попадать… |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-310"></a>[`frish:pc-310`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E310%3Ck1%3E) | ✅ wired | 0.85 | [III](RU_CONCORDANCE_III.md#xref-frish-pc-310), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-310), [XIV](RU_CONCORDANCE_XIV.md#xref-frish-pc-310), [XXVII](RU_CONCORDANCE_XXVII.md#xref-frish-pc-310), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-frish-pc-310) | san: приобретать, иметь, оказывать |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

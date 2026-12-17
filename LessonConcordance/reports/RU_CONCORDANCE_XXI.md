@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XXI](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2715) · [Доказательная часть](RU_CONCORDANCE_XXI_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 2715–2862 (заголовок «# УРОК XXI», без точки — нормализованный реестр)  
 **Тем:** 5 · **лемм в лемма-слое:** 7 · **утверждений:** HB-32, HB-159, HB-160, HB-161, HB-162, HB-163
 
@@ -20,8 +24,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:34` | ✅ wired | 0.9 | XX, XXI, XXVII, XXVIII | Особые случаи: вопреки правилу, именные основы diç |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.5` | ✅ wired | 0.85 | VII, XIII, XXI, XXII, XXV, XXVI | समेताः शिष्या गुरुं नोपतिष्ठेरन् |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-34"></a>[`zalizniak-1978-sec:34`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L472) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-zalizniak-1978-sec-34), [XXI](RU_CONCORDANCE_XXI.md#xref-zalizniak-1978-sec-34), [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-34), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-zalizniak-1978-sec-34) | Особые случаи: вопреки правилу, именные основы diç |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-5"></a>[`knauer-fraza:Nr.5`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L46) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-5), [XIII](RU_CONCORDANCE_XIII.md#xref-knauer-fraza-nr-5), [XXI](RU_CONCORDANCE_XXI.md#xref-knauer-fraza-nr-5), [XXII](RU_CONCORDANCE_XXII.md#xref-knauer-fraza-nr-5), [XXV](RU_CONCORDANCE_XXV.md#xref-knauer-fraza-nr-5), [XXVI](RU_CONCORDANCE_XXVI.md#xref-knauer-fraza-nr-5) | समेताः शिष्या गुरुं नोपतिष्ठेरन् |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -30,8 +34,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:217-219` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:consonant-stems` | ✅ wired | 0.8 |
+| Уитни 1889 | <a name="xref-whitney-sec-217-219"></a>[`whitney-sec:217-219`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/03_Rules_of_Euphonic_Combination.mdx?plain=1#L307-L311) (в MDX нет метки: [§218 на Wikisource](https://en.wikisource.org/wiki/Sanskrit_Grammar_%28Whitney%29/Chapter_III#218)) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-consonant-stems"></a>[`sangram-article:consonant-stems`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/consonant-stems/index.mdx?plain=1#L8) | ✅ wired | 0.8 |
 
 _Заметка:_ Развилка «правило vs исключение»: одна и та же диc-группа у Бюлера — заголовочное правило §1, у Уитни (§218a) и Зализняка (§34 А «особые случаи») — реверсия-исключение; паниниевская перспектива (ṣ-кла … *(полностью — topics.yml)*
 
@@ -42,9 +46,9 @@ _Заметка:_ Развилка «правило vs исключение»: �
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:34` | ✅ wired | 0.9 | XX, XXI, XXVII, XXVIII | дают k перед s, но ṭ в конце словоформы |
-| Кочергина 1998 | `kochergina-lesson:XXX` | ✅ wired | 0.9 | XXI, XXII | в конце словоформы и перед s дают ṭ |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.5` | ✅ wired | 0.85 | VII, XIII, XXI, XXII, XXV, XXVI | parivrāḍ |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:34`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L472) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-zalizniak-1978-sec-34), [XXI](RU_CONCORDANCE_XXI.md#xref-zalizniak-1978-sec-34), [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-34), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-zalizniak-1978-sec-34) | дают k перед s, но ṭ в конце словоформы |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxx"></a>[`kochergina-lesson:XXX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7602) | ✅ wired | 0.9 | [XXI](RU_CONCORDANCE_XXI.md#xref-kochergina-lesson-xxx), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxx) | в конце словоформы и перед s дают ṭ |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.5`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L46) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-5), [XIII](RU_CONCORDANCE_XIII.md#xref-knauer-fraza-nr-5), [XXI](RU_CONCORDANCE_XXI.md#xref-knauer-fraza-nr-5), [XXII](RU_CONCORDANCE_XXII.md#xref-knauer-fraza-nr-5), [XXV](RU_CONCORDANCE_XXV.md#xref-knauer-fraza-nr-5), [XXVI](RU_CONCORDANCE_XXVI.md#xref-knauer-fraza-nr-5) | parivrāḍ |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -53,7 +57,7 @@ _Заметка:_ Развилка «правило vs исключение»: �
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:218-219` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-218-219"></a>[`whitney-sec:218-219`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/03_Rules_of_Euphonic_Combination.mdx?plain=1#L311) (в MDX нет метки: [§218 на Wikisource](https://en.wikisource.org/wiki/Sanskrit_Grammar_%28Whitney%29/Chapter_III#218)) | 🔗 external | 0.97 |
 
 _Заметка:_ Паниниевский ṣ-класс (8.2.36) — системный каркас §2а (HB-159: «почти все»/«большинство» — загрузочные кванторы); у Бюлера — единственный в уроке случай явных исключений в сносках. Кнауэр Nr.5: «parivr … *(полностью — topics.yml)*
 
@@ -64,8 +68,8 @@ _Заметка:_ Паниниевский ṣ-класс (8.2.36) — сист�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:34` | ✅ wired | 0.9 | XX, XXI, XXVII, XXVIII | перенос придыхания |
-| Кочергина 1998 | `kochergina-lesson:XXX` | ✅ wired | 0.9 | XXI, XXII | изменяется в зубные -t- и -d- |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:34`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L472) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-zalizniak-1978-sec-34), [XXI](RU_CONCORDANCE_XXI.md#xref-zalizniak-1978-sec-34), [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-34), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-zalizniak-1978-sec-34) | перенос придыхания |
+| Кочергина 1998 | [`kochergina-lesson:XXX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7602) | ✅ wired | 0.9 | [XXI](RU_CONCORDANCE_XXI.md#xref-kochergina-lesson-xxx), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxx) | изменяется в зубные -t- и -d- |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -74,7 +78,7 @@ _Заметка:_ Паниниевский ṣ-класс (8.2.36) — сист�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:222-223` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-222-223"></a>[`whitney-sec:222-223`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/03_Rules_of_Euphonic_Combination.mdx?plain=1#L317-L319) | 🔗 external | 0.97 |
 
 _Заметка:_ Оси классификации расходятся: Бюлер делит по деклинационному рефлексу (k/g против ṭ/ḍ против t/d), Уитни §222–223 — по внутреннему (adhok против līḍha/buddha); lih у Бюлера и Кнауэра склоняется с ṭ/ḍ … *(полностью — topics.yml)*
 
@@ -85,8 +89,8 @@ _Заметка:_ Оси классификации расходятся: Бюл
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:45` | ✅ wired | 0.95 | XIII, XXI | регулярно в окончании su |
-| Кочергина 1998 | `kochergina-lesson:X` | ✅ wired | 0.9 | II, III, VI, IX, XI, XIII … (+1) | начальное -s следующей морфемы изменяется в -ṣ |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-45"></a>[`zalizniak-1978-sec:45`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L652) | ✅ wired | 0.95 | [XIII](RU_CONCORDANCE_XIII.md#xref-zalizniak-1978-sec-45), [XXI](RU_CONCORDANCE_XXI.md#xref-zalizniak-1978-sec-45) | регулярно в окончании su |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-x"></a>[`kochergina-lesson:X`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L1871) | ✅ wired | 0.9 | [II](RU_CONCORDANCE_II.md#xref-kochergina-lesson-x), [III](RU_CONCORDANCE_III.md#xref-kochergina-lesson-x), [VI](RU_CONCORDANCE_VI.md#xref-kochergina-lesson-x), [IX](RU_CONCORDANCE_IX.md#xref-kochergina-lesson-x), [XI](RU_CONCORDANCE_XI.md#xref-kochergina-lesson-x), [XIII](RU_CONCORDANCE_XIII.md#xref-kochergina-lesson-x) … [(+1)](BOOK_TO_BUHLER.md#xref-kochergina-lesson-x) | начальное -s следующей морфемы изменяется в -ṣ |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -95,7 +99,7 @@ _Заметка:_ Оси классификации расходятся: Бюл
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:180-183` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-180-183"></a>[`whitney-sec:180-183`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/03_Rules_of_Euphonic_Combination.mdx?plain=1#L215-L223) | 🔗 external | 0.97 |
 
 _Заметка:_ Триггер l у Бюлера есть, у Зализняка §35 и Уитни §§180–183 не назван — редкий случай, где школьник шире академиков (паниниевский iṣṭa-объект iṇ-koḥ, HB-163 number); применение правила к gir — мост к у … *(полностью — topics.yml)*
 
@@ -106,11 +110,11 @@ _Заметка:_ Триггер l у Бюлера есть, у Зализняк
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-126` | ✅ wired | 0.85 | XLV, XLVII, XXI | dam: быть смирным или спокойным; приручать, усмирять, подчинять, обладать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-138` | ✅ wired | 0.85 | XLV, XXI | druh: питать ненависть к кому-нибудь, обижать; dru: бежать, убегать, нападать; растекаться |
-| Фриш, Словарь к читанке (1956) | `frish:pc-340` | ✅ wired | 0.85 | XL, XLIII, X, XLV, XLVIII, XXI | svaj: обнимать; svap: спать, засыпать, ложиться |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-126"></a>[`frish:pc-126`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E126%3Ck1%3E) | ✅ wired | 0.85 | [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-126), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-126), [XXI](RU_CONCORDANCE_XXI.md#xref-frish-pc-126) | dam: быть смирным или спокойным; приручать, усмирять, подчинять, обладать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-138"></a>[`frish:pc-138`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E138%3Ck1%3E) | ✅ wired | 0.85 | [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-138), [XXI](RU_CONCORDANCE_XXI.md#xref-frish-pc-138) | druh: питать ненависть к кому-нибудь, обижать; dru: бежать, убегать, нападать; растекаться |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-340"></a>[`frish:pc-340`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E340%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-340), [XLIII](RU_CONCORDANCE_XLIII.md#xref-frish-pc-340), [X](RU_CONCORDANCE_X.md#xref-frish-pc-340), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-340), [XLVIII](RU_CONCORDANCE_XLVIII.md#xref-frish-pc-340), [XXI](RU_CONCORDANCE_XXI.md#xref-frish-pc-340) | svaj: обнимать; svap: спать, засыпать, ложиться |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

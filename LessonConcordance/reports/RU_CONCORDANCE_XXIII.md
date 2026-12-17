@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XXIII](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L3026) · [Доказательная часть](RU_CONCORDANCE_XXIII_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 3026–3113 (заголовок «# УРОК XXIII»)  
 **Тем:** 5 · **лемм в лемма-слое:** 3 · **утверждений:** HB-169, HB-170, HB-171, HB-172, HB-173, HB-174, HB-175, HB-33
 
@@ -20,10 +24,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:93` | ✅ wired | 0.9 | XXIII, XXXII | Образец: kanīyaṁs- (m, n) |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:185` | ✅ wired | 0.9 | XXIII, XXXII | Особую группу составляют производные, связанные с мерой качества или оценкой |
-| Кочергина 1998 | `kochergina-lesson:XXIX` | ✅ wired | 0.9 | XX, XXII, XXIII, XXIV, XXXII | Прилагательные в сравнительной степени на -īyaṃs имеют сильную основу на -īyāṃs |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.7` | ✅ wired | 0.85 | XX, XXIII, XXIV, XXV, XXXII | गुरुषु पिताचार्यो माता च गरीयांसः |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-93"></a>[`zalizniak-1978-sec:93`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1494) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-zalizniak-1978-sec-93), [XXXII](RU_CONCORDANCE_XXXII.md#xref-zalizniak-1978-sec-93) | Образец: kanīyaṁs- (m, n) |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-185"></a>[`zalizniak-1978-sec:185`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2664) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-zalizniak-1978-sec-185), [XXXII](RU_CONCORDANCE_XXXII.md#xref-zalizniak-1978-sec-185) | Особую группу составляют производные, связанные с мерой качества или оценкой |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxix"></a>[`kochergina-lesson:XXIX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7247) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxix), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxix), [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxix), [XXIV](RU_CONCORDANCE_XXIV.md#xref-kochergina-lesson-xxix), [XXXII](RU_CONCORDANCE_XXXII.md#xref-kochergina-lesson-xxix) | Прилагательные в сравнительной степени на -īyaṃs имеют сильную основу на -īyāṃs |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-7"></a>[`knauer-fraza:Nr.7`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L62) | ✅ wired | 0.85 | [XX](RU_CONCORDANCE_XX.md#xref-knauer-fraza-nr-7), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-7), [XXIV](RU_CONCORDANCE_XXIV.md#xref-knauer-fraza-nr-7), [XXV](RU_CONCORDANCE_XXV.md#xref-knauer-fraza-nr-7), [XXXII](RU_CONCORDANCE_XXXII.md#xref-knauer-fraza-nr-7) | गुरुषु पिताचार्यो माता च गरीयांसः |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -32,7 +36,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:463-470` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-463-470"></a>[`whitney-sec:463-470`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L407-L423) (в MDX нет метки: [§465 на Wikisource](https://en.wikisource.org/wiki/Sanskrit_Grammar_%28Whitney%29/Chapter_V#465)) | 🔗 external | 0.97 |
 
 _Заметка:_ Кнауэр Nr.7.6 (exact-match 517↔7.145) — garīyāṃsaḥ живым текстом упражнения; N.sg. yān без n-вставки при Acc. yāṃsam — то же ants→an-стяжение, что §445 Уитни для at-основ: yas- и at-основы урока схлоп … *(полностью — topics.yml)*
 
@@ -43,9 +47,9 @@ _Заметка:_ Кнауэр Nr.7.6 (exact-match 517↔7.145) — garīyāṃs
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:91` | ✅ wired | 0.9 | XXIII, XXIV | Образцы: для причастий --- pacant- |
-| Кочергина 1998 | `kochergina-lesson:XXVI` | ✅ wired | 0.9 | XI, XXIII, XXV, XXVIII, XXXI, XXXV | Активные причастия настоящего времени образуются от основы настоящего времени |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.7` | ✅ wired | 0.85 | XX, XXIII, XXIV, XXV, XXXII | जीवतः पुत्रस्य मुखं पश्यन्तौ पितरौ तुष्यतः |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-91"></a>[`zalizniak-1978-sec:91`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1408) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-zalizniak-1978-sec-91), [XXIV](RU_CONCORDANCE_XXIV.md#xref-zalizniak-1978-sec-91) | Образцы: для причастий --- pacant- |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxvi"></a>[`kochergina-lesson:XXVI`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L6399) | ✅ wired | 0.9 | [XI](RU_CONCORDANCE_XI.md#xref-kochergina-lesson-xxvi), [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxvi), [XXV](RU_CONCORDANCE_XXV.md#xref-kochergina-lesson-xxvi), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-kochergina-lesson-xxvi), [XXXI](RU_CONCORDANCE_XXXI.md#xref-kochergina-lesson-xxvi), [XXXV](RU_CONCORDANCE_XXXV.md#xref-kochergina-lesson-xxvi) | Активные причастия настоящего времени образуются от основы настоящего времени |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.7`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L62) | ✅ wired | 0.85 | [XX](RU_CONCORDANCE_XX.md#xref-knauer-fraza-nr-7), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-7), [XXIV](RU_CONCORDANCE_XXIV.md#xref-knauer-fraza-nr-7), [XXV](RU_CONCORDANCE_XXV.md#xref-knauer-fraza-nr-7), [XXXII](RU_CONCORDANCE_XXXII.md#xref-knauer-fraza-nr-7) | जीवतः पुत्रस्य मुखं पश्यन्तौ पितरौ तुष्यतः |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -54,9 +58,9 @@ _Заметка:_ Кнауэр Nr.7.6 (exact-match 517↔7.145) — garīyāṃs
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:442-447` | 🔗 external | 0.97 |
-| Уитни 1889 | `whitney-sec:655` | 🔗 external | 0.9 |
-| Sangram | `sangram-article:present-perfect-participles` | ✅ wired | 0.8 |
+| Уитни 1889 | <a name="xref-whitney-sec-442-447"></a>[`whitney-sec:442-447`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L351-L363) | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-655"></a>[`whitney-sec:655`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L155) | 🔗 external | 0.9 |
+| Sangram | <a name="xref-sangram-article-present-perfect-participles"></a>[`sangram-article:present-perfect-participles`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/present-perfect-participles/index.mdx?plain=1#L8) | ✅ wired | 0.8 |
 
 _Заметка:_ Кнауэр Nr.7.1 (exact-match 510↔7.140): jīvataḥ/tuṣyataḥ/paśyantau — три причастия урока живым текстом; sangram SG-MO-022 даёт частотную рамку: презентное причастие 64 209 токенов DCS-снапшота (активно … *(полностью — topics.yml)*
 
@@ -67,10 +71,10 @@ _Заметка:_ Кнауэр Nr.7.1 (exact-match 510↔7.140): jīvataḥ/tu�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:91` | ✅ wired | 0.9 | XXIII, XXIV | Вообще эта форма всегда совпадает с N.sg f |
-| Кочергина 1998 | `kochergina-lesson:XXIX` | ✅ wired | 0.9 | XX, XXII, XXIII, XXIV, XXXII | у причастий от глаголов I, VI (иногда), IV и X классов перед конечной гласной -t появляется -n- |
-| Кочергина 1998 | `kochergina-lesson:XXXI` | ✅ wired | 0.9 | XXIII, XXV, XXVI, XXXI | Как активное причастие настоящего времени bhavant образует основу женского рода от |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.11` | ✅ wired | 0.85 | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:91`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1408) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-zalizniak-1978-sec-91), [XXIV](RU_CONCORDANCE_XXIV.md#xref-zalizniak-1978-sec-91) | Вообще эта форма всегда совпадает с N.sg f |
+| Кочергина 1998 | [`kochergina-lesson:XXIX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7247) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxix), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxix), [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxix), [XXIV](RU_CONCORDANCE_XXIV.md#xref-kochergina-lesson-xxix), [XXXII](RU_CONCORDANCE_XXXII.md#xref-kochergina-lesson-xxix) | у причастий от глаголов I, VI (иногда), IV и X классов перед конечной гласной -t появляется -n- |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxxi"></a>[`kochergina-lesson:XXXI`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7981) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxxi), [XXV](RU_CONCORDANCE_XXV.md#xref-kochergina-lesson-xxxi), [XXVI](RU_CONCORDANCE_XXVI.md#xref-kochergina-lesson-xxxi), [XXXI](RU_CONCORDANCE_XXXI.md#xref-kochergina-lesson-xxxi) | Как активное причастие настоящего времени bhavant образует основу женского рода от |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-11"></a>[`knauer-fraza:Nr.11`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L94) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-11), [XL](RU_CONCORDANCE_XL.md#xref-knauer-fraza-nr-11), [XLI](RU_CONCORDANCE_XLI.md#xref-knauer-fraza-nr-11), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-11), [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-knauer-fraza-nr-11), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-knauer-fraza-nr-11) … [(+1)](BOOK_TO_BUHLER.md#xref-knauer-fraza-nr-11) | भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -79,7 +83,7 @@ _Заметка:_ Кнауэр Nr.7.1 (exact-match 510↔7.140): jīvataḥ/tu�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:444-449` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-444-449"></a>[`whitney-sec:444-449`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L355-L369) | 🔗 external | 0.97 |
 
 _Заметка:_ Кнауэр Nr.11.4 «pradviṣatīṃ bhāryām» — феминитив VII кл. БЕЗ n (atī-ряд: «остальные никогда») — живой контраст к kirantī-ряду урока; в упражнении Бюлера та же конструкция с snihyantīṃ (fem от śvi~snih … *(полностью — topics.yml)*
 
@@ -90,8 +94,8 @@ _Заметка:_ Кнауэр Nr.11.4 «pradviṣatīṃ bhāryām» — фем
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:91` | ✅ wired | 0.9 | XXIII, XXIV | mahant- (m, n) |
-| Кочергина 1998 | `kochergina-lesson:XXIX` | ✅ wired | 0.9 | XX, XXII, XXIII, XXIV, XXXII | имеет сильную основу на -ānt |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:91`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1408) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-zalizniak-1978-sec-91), [XXIV](RU_CONCORDANCE_XXIV.md#xref-zalizniak-1978-sec-91) | mahant- (m, n) |
+| Кочергина 1998 | [`kochergina-lesson:XXIX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7247) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxix), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxix), [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxix), [XXIV](RU_CONCORDANCE_XXIV.md#xref-kochergina-lesson-xxix), [XXXII](RU_CONCORDANCE_XXXII.md#xref-kochergina-lesson-xxix) | имеет сильную основу на -ānt |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -100,7 +104,7 @@ _Заметка:_ Кнауэр Nr.11.4 «pradviṣatīṃ bhāryām» — фем
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:450` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-450"></a>[`whitney-sec:450`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L373) | 🔗 external | 0.97 |
 
 _Заметка:_ mahān/mahāntam удлинение — тот же ван-ряд структур, что comparative yāṃs-тема (сильная ступень расширяется), но лексикализован; sant «сущий» — топ-лемма презентного причастия в sangram-статье (3430 то … *(полностью — topics.yml)*
 
@@ -111,11 +115,11 @@ _Заметка:_ mahān/mahāntam удлинение — тот же ван-р�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-151` | ✅ wired | 0.85 | XXIII | nind: упрекать, порицать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-241` | ✅ wired | 0.85 | XXIII | rāj: сиять, представляться, быть ясным, управлять, царствовать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-315` | ✅ wired | 0.85 | XXIII | sar: бежать, течь, спешить, убегать |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-151"></a>[`frish:pc-151`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E151%3Ck1%3E) | ✅ wired | 0.85 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-frish-pc-151) | nind: упрекать, порицать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-241"></a>[`frish:pc-241`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E241%3Ck1%3E) | ✅ wired | 0.85 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-frish-pc-241) | rāj: сиять, представляться, быть ясным, управлять, царствовать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-315"></a>[`frish:pc-315`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E315%3Ck1%3E) | ✅ wired | 0.85 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-frish-pc-315) | sar: бежать, течь, спешить, убегать |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

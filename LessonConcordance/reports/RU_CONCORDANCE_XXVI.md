@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XXVI](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L3417) · [Доказательная часть](RU_CONCORDANCE_XXVI_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 3417–3540 (заголовок «# УРОК XXVI» — без точки)  
 **Тем:** 5 · **лемм в лемма-слое:** 3 · **утверждений:** HB-36, HB-188, HB-189, HB-190, HB-191, HB-192, HB-193, HB-194, HB-195, HB-196, HB-197, HB-198, HB-199, HB-200, HB-201, HB-202
 
@@ -20,8 +24,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:98` | ✅ wired | 0.9 | XIII, XIV, XXVI | Слово strī- *женщина* имеет ряд черт некорневого склонения |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.3` | ✅ wired | 0.85 | II, XIV, XVII, XXVI | — |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-98"></a>[`zalizniak-1978-sec:98`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1558) | ✅ wired | 0.9 | [XIII](RU_CONCORDANCE_XIII.md#xref-zalizniak-1978-sec-98), [XIV](RU_CONCORDANCE_XIV.md#xref-zalizniak-1978-sec-98), [XXVI](RU_CONCORDANCE_XXVI.md#xref-zalizniak-1978-sec-98) | Слово strī- *женщина* имеет ряд черт некорневого склонения |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-3"></a>[`knauer-fraza:Nr.3`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L30) | ✅ wired | 0.85 | [II](RU_CONCORDANCE_II.md#xref-knauer-fraza-nr-3), [XIV](RU_CONCORDANCE_XIV.md#xref-knauer-fraza-nr-3), [XVII](RU_CONCORDANCE_XVII.md#xref-knauer-fraza-nr-3), [XXVI](RU_CONCORDANCE_XXVI.md#xref-knauer-fraza-nr-3) | — |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -30,8 +34,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:343-366` | 🔗 external | 0.97 |
-| Уитни 1889 | `whitney-sec:431` | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-343-366"></a>[`whitney-sec:343-366`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L75-L145) | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-431"></a>[`whitney-sec:431`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L323) | 🔗 external | 0.95 |
 
 _Заметка:_ strī у Бюлера = HB-188 (nadī-окончания обязательны в D.Abl.G.L.sg.), у Уитни §366 «mixed declension», у Зализняка §98 «Особый случай» — три Witness-подачи одного факта; kochergina-строка на тему не по … *(полностью — topics.yml)*
 
@@ -42,7 +46,7 @@ _Заметка:_ strī у Бюлера = HB-188 (nadī-окончания об�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:99-100` | ✅ wired | 0.9 | XXVI | ap- (f) *вода* (употребляется только в pl) |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-99-100"></a>[`zalizniak-1978-sec:99-100`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1596-L1604) | ✅ wired | 0.9 | [XXVI](RU_CONCORDANCE_XXVI.md#xref-zalizniak-1978-sec-99-100) | ap- (f) *вода* (употребляется только в pl) |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -51,8 +55,8 @@ _Заметка:_ strī у Бюлера = HB-188 (nadī-окончания об�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:361` | 🔗 external | 0.97 |
-| Уитни 1889 | `whitney-sec:393` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-361"></a>[`whitney-sec:361`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L125) | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-393"></a>[`whitney-sec:393`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L221) | 🔗 external | 0.97 |
 
 _Заметка:_ Триод ap/div/rai — классическая зона расхождения школьной и академической подачи: Бюлер — три компактные парадигмы подряд, Уитни — те же §§361/393 с ведийским фоном, Зализняк — ap/pad в §100 (чередова … *(полностью — topics.yml)*
 
@@ -63,9 +67,9 @@ _Заметка:_ Триод ap/div/rai — классическая зона р
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:100-102` | ✅ wired | 0.9 | XXVI | — |
-| Кочергина 1998 | `kochergina-lesson:XXXI` | ✅ wired | 0.9 | XXIII, XXV, XXVI, XXXI | Среди параллельно существующих основ имеется несколько разносклоняемых, так называемое гетероклитическое склонение |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.5` | ✅ wired | 0.85 | VII, XIII, XXI, XXII, XXV, XXVI | अद्भिः पादौ क्षालयति |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-100-102"></a>[`zalizniak-1978-sec:100-102`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1604-L1638) | ✅ wired | 0.9 | [XXVI](RU_CONCORDANCE_XXVI.md#xref-zalizniak-1978-sec-100-102) | — |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxxi"></a>[`kochergina-lesson:XXXI`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7981) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxxi), [XXV](RU_CONCORDANCE_XXV.md#xref-kochergina-lesson-xxxi), [XXVI](RU_CONCORDANCE_XXVI.md#xref-kochergina-lesson-xxxi), [XXXI](RU_CONCORDANCE_XXXI.md#xref-kochergina-lesson-xxxi) | Среди параллельно существующих основ имеется несколько разносклоняемых, так называемое гетероклитическое склонение |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-5"></a>[`knauer-fraza:Nr.5`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L46) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-5), [XIII](RU_CONCORDANCE_XIII.md#xref-knauer-fraza-nr-5), [XXI](RU_CONCORDANCE_XXI.md#xref-knauer-fraza-nr-5), [XXII](RU_CONCORDANCE_XXII.md#xref-knauer-fraza-nr-5), [XXV](RU_CONCORDANCE_XXV.md#xref-knauer-fraza-nr-5), [XXVI](RU_CONCORDANCE_XXVI.md#xref-knauer-fraza-nr-5) | अद्भिः पादौ क्षालयति |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -74,8 +78,8 @@ _Заметка:_ Триод ap/div/rai — классическая зона р
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:397-398` | 🔗 external | 0.97 |
-| Уитни 1889 | `whitney-sec:401` | 🔗 external | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-397-398"></a>[`whitney-sec:397-398`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L231-L233) | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-401"></a>[`whitney-sec:401`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L241) | 🔗 external | 0.9 |
 
 _Заметка:_ Кнауэр Nr.5.6 (адбхиḥ пāдау — совпадение 0.912 с упражнением урока) — подставные/слабые формы в живой фразе; jarā у Бюлера и jaras у Уитни §415a — направление вывода основы противоположно (Бюлер: от j … *(полностью — topics.yml)*
 
@@ -86,9 +90,9 @@ _Заметка:_ Кнауэр Nr.5.6 (адбхиḥ пāдау — совпад
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:89-101` | ✅ wired | 0.9 | XXVI | склоняются также прилагательные на -han- (m, n) *убивающий* |
-| Кочергина 1998 | `kochergina-lesson:XXXI` | ✅ wired | 0.9 | XXIII, XXV, XXVI, XXXI | Параллелизм основ и гетероклитическое склонение |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.5` | ✅ wired | 0.85 | VII, XIII, XXI, XXII, XXV, XXVI | हृदि साधुः पुमान्परं ब्रह्म |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-89-101"></a>[`zalizniak-1978-sec:89-101`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1344-L1626) | ✅ wired | 0.9 | [XXVI](RU_CONCORDANCE_XXVI.md#xref-zalizniak-1978-sec-89-101) | склоняются также прилагательные на -han- (m, n) *убивающий* |
+| Кочергина 1998 | [`kochergina-lesson:XXXI`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7981) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxxi), [XXV](RU_CONCORDANCE_XXV.md#xref-kochergina-lesson-xxxi), [XXVI](RU_CONCORDANCE_XXVI.md#xref-kochergina-lesson-xxxi), [XXXI](RU_CONCORDANCE_XXXI.md#xref-kochergina-lesson-xxxi) | Параллелизм основ и гетероклитическое склонение |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.5`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L46) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-5), [XIII](RU_CONCORDANCE_XIII.md#xref-knauer-fraza-nr-5), [XXI](RU_CONCORDANCE_XXI.md#xref-knauer-fraza-nr-5), [XXII](RU_CONCORDANCE_XXII.md#xref-knauer-fraza-nr-5), [XXV](RU_CONCORDANCE_XXV.md#xref-knauer-fraza-nr-5), [XXVI](RU_CONCORDANCE_XXVI.md#xref-knauer-fraza-nr-5) | हृदि साधुः पुमान्परं ब्रह्म |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -97,13 +101,13 @@ _Заметка:_ Кнауэр Nr.5.6 (адбхиḥ пāдау — совпад
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:374` | 🔗 external | 0.9 |
-| Уитни 1889 | `whitney-sec:394-395` | 🔗 external | 0.95 |
-| Уитни 1889 | `whitney-sec:402-404` | 🔗 external | 0.95 |
-| Уитни 1889 | `whitney-sec:416-419` | 🔗 external | 0.95 |
-| Уитни 1889 | `whitney-sec:426` | 🔗 external | 0.95 |
-| Уитни 1889 | `whitney-sec:432-434` | 🔗 external | 0.95 |
-| Sangram | `sangram-article:declension-overview` | ✅ wired | 0.8 |
+| Уитни 1889 | <a name="xref-whitney-sec-374"></a>[`whitney-sec:374`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L171) | 🔗 external | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-394-395"></a>[`whitney-sec:394-395`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L223-L227) | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-402-404"></a>[`whitney-sec:402-404`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L243-L249) | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-416-419"></a>[`whitney-sec:416-419`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L283-L291) | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-426"></a>[`whitney-sec:426`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L311) | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-432-434"></a>[`whitney-sec:432-434`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L325-L331) | 🔗 external | 0.95 |
+| Sangram | <a name="xref-sangram-article-declension-overview"></a>[`sangram-article:declension-overview`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/declension-overview/index.mdx?plain=1#L8) | ✅ wired | 0.8 |
 
 _Заметка:_ Терминология свидетелей: «гетероклитическое склонение» Кочергиной = «разносклоняемые имена (heteroclita)» Зализняка = разбор Бюлера в этом уроке; Кнауэр Nr.5.4/5.5 (пумāн, сāдхūнāм пантхāнаḥ) — живые … *(полностью — topics.yml)*
 
@@ -114,11 +118,11 @@ _Заметка:_ Терминология свидетелей: «гетеро�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-119` | ✅ wired | 0.85 | XXVI | tarp: насыщаться, тешиться |
-| Фриш, Словарь к читанке (1956) | `frish:pc-31` | ✅ wired | 0.85 | XXVI | ar: приводить в движение, поднимать (голос); intr. двигаться, итти, направляться, достигать, н… |
-| Фриш, Словарь к читанке (1956) | `frish:pc-93` | ✅ wired | 0.85 | III, IV, XLVII, XXVI | guh: скрывать, таить; guh: укрытие; gup: защищать, охранять, соблюдать (закон) |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-119"></a>[`frish:pc-119`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E119%3Ck1%3E) | ✅ wired | 0.85 | [XXVI](RU_CONCORDANCE_XXVI.md#xref-frish-pc-119) | tarp: насыщаться, тешиться |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-31"></a>[`frish:pc-31`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E031%3Ck1%3E) | ✅ wired | 0.85 | [XXVI](RU_CONCORDANCE_XXVI.md#xref-frish-pc-31) | ar: приводить в движение, поднимать (голос); intr. двигаться, итти, направляться, достигать, н… |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-93"></a>[`frish:pc-93`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E093%3Ck1%3E) | ✅ wired | 0.85 | [III](RU_CONCORDANCE_III.md#xref-frish-pc-93), [IV](RU_CONCORDANCE_IV.md#xref-frish-pc-93), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-93), [XXVI](RU_CONCORDANCE_XXVI.md#xref-frish-pc-93) | guh: скрывать, таить; guh: укрытие; gup: защищать, охранять, соблюдать (закон) |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

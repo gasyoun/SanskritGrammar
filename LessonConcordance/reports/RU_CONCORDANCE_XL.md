@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XL](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L5860) · [Доказательная часть](RU_CONCORDANCE_XL_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 5860–6006 (заголовок «# УРОК XL»; дальше урок XLI — обычный заголовок, mdx 6007; сквозная нумерация II класса: §§11–14 — завершение серии (§1 — XXXVII, §§2–5 — XXXVIII, §§6–10 — XXXIX); помета H6674)  
 **Тем:** 5 · **лемм в лемма-слое:** 13 · **утверждений:** HB-52, HB-308, HB-309, HB-310, HB-311, HB-312, HB-313, HB-314
 
@@ -20,8 +24,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:127` | ✅ wired | 0.9 | XL, XXXVII, XXXIX | сильная и слабая основы презенса II в послеведийский период фактически различны только у |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.11` | ✅ wired | 0.85 | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | çiṣyān dharmaṁ guruḥ çāsti |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-127"></a>[`zalizniak-1978-sec:127`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2114) | ✅ wired | 0.9 | [XL](RU_CONCORDANCE_XL.md#xref-zalizniak-1978-sec-127), [XXXVII](RU_CONCORDANCE_XXXVII.md#xref-zalizniak-1978-sec-127), [XXXIX](RU_CONCORDANCE_XXXIX.md#xref-zalizniak-1978-sec-127) | сильная и слабая основы презенса II в послеведийский период фактически различны только у |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-11"></a>[`knauer-fraza:Nr.11`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L94) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-11), [XL](RU_CONCORDANCE_XL.md#xref-knauer-fraza-nr-11), [XLI](RU_CONCORDANCE_XLI.md#xref-knauer-fraza-nr-11), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-11), [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-knauer-fraza-nr-11), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-knauer-fraza-nr-11) … [(+1)](BOOK_TO_BUHLER.md#xref-knauer-fraza-nr-11) | çiṣyān dharmaṁ guruḥ çāsti |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -30,8 +34,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:620-641` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:thematic-present` | ✅ wired | 0.8 |
+| Уитни 1889 | <a name="xref-whitney-sec-620-641"></a>[`whitney-sec:620-641`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L69-L121) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-thematic-present"></a>[`sangram-article:thematic-present`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/thematic-present/index.mdx?plain=1#L8) | ✅ wired | 0.8 |
 
 _Заметка:_ cakās — редуплицированная форма kāś: Уитни §641 относит к «очевидно редуплицированным» корням, трактуемым традицией как простые; sangram: класс II = 5 931 токен DCS — атематический, концентрируется в … *(полностью — topics.yml)*
 
@@ -42,8 +46,8 @@ _Заметка:_ cakās — редуплицированная форма kāś
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:127` | ✅ wired | 0.9 | XL, XXXVII, XXXIX | √as *быть* (as-/s-) |
-| Кочергина 1998 | `kochergina-lesson:XVII` | ✅ wired | 0.9 | XL, XLI, XIX, XXXV, XXXVI, XXXVIII … (+1) | часто употребляемый и самостоятельно |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:127`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2114) | ✅ wired | 0.9 | [XL](RU_CONCORDANCE_XL.md#xref-zalizniak-1978-sec-127), [XXXVII](RU_CONCORDANCE_XXXVII.md#xref-zalizniak-1978-sec-127), [XXXIX](RU_CONCORDANCE_XXXIX.md#xref-zalizniak-1978-sec-127) | √as *быть* (as-/s-) |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xvii"></a>[`kochergina-lesson:XVII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L3872) | ✅ wired | 0.9 | [XL](RU_CONCORDANCE_XL.md#xref-kochergina-lesson-xvii), [XLI](RU_CONCORDANCE_XLI.md#xref-kochergina-lesson-xvii), [XIX](RU_CONCORDANCE_XIX.md#xref-kochergina-lesson-xvii), [XXXV](RU_CONCORDANCE_XXXV.md#xref-kochergina-lesson-xvii), [XXXVI](RU_CONCORDANCE_XXXVI.md#xref-kochergina-lesson-xvii), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-kochergina-lesson-xvii) … [(+1)](BOOK_TO_BUHLER.md#xref-kochergina-lesson-xvii) | часто употребляемый и самостоятельно |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -52,8 +56,8 @@ _Заметка:_ cakās — редуплицированная форма kāś
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:636` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:imperfect` | ✅ wired | 0.85 |
+| Уитни 1889 | <a name="xref-whitney-sec-636"></a>[`whitney-sec:636`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L107) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-imperfect"></a>[`sangram-article:imperfect`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/imperfect/index.mdx?plain=1#L8) | ✅ wired | 0.85 |
 
 _Заметка:_ syām/sīya — супплетивная оптативная основа (от √as же): Бюлер даёт однострочно, Уитни — полную таблицу §636, Кочергина — парадигму XVII; sangram-imperfect: as/āsīt — частотнейший статический глагол на … *(полностью — topics.yml)*
 
@@ -64,8 +68,8 @@ _Заметка:_ syām/sīya — супплетивная оптативная 
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:127` | ✅ wired | 0.9 | XL, XXXVII, XXXIX | dohmi, dhokṣi, dogdhi |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.11` | ✅ wired | 0.85 | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | गां दुग्धि पयः |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:127`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2114) | ✅ wired | 0.9 | [XL](RU_CONCORDANCE_XL.md#xref-zalizniak-1978-sec-127), [XXXVII](RU_CONCORDANCE_XXXVII.md#xref-zalizniak-1978-sec-127), [XXXIX](RU_CONCORDANCE_XXXIX.md#xref-zalizniak-1978-sec-127) | dohmi, dhokṣi, dogdhi |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.11`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L94) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-11), [XL](RU_CONCORDANCE_XL.md#xref-knauer-fraza-nr-11), [XLI](RU_CONCORDANCE_XLI.md#xref-knauer-fraza-nr-11), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-11), [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-knauer-fraza-nr-11), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-knauer-fraza-nr-11) … [(+1)](BOOK_TO_BUHLER.md#xref-knauer-fraza-nr-11) | गां दुग्धि पयः |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -74,7 +78,7 @@ _Заметка:_ syām/sīya — супплетивная оптативная 
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:630-635` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-630-635"></a>[`whitney-sec:630-635`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L95-L105) | 🔗 external | 0.97 |
 
 _Заметка:_ īḍ формально u-корневой (ряд I₂ crosswalk), но у Бюлера открывает урок именно ḍ→ṭṭ — зубной кластер как у h-корней; HB-313 «удлиняются предшествующие a, i, u» подтверждается (līḍha, gūḍha, ūḍha); пере … *(полностью — topics.yml)*
 
@@ -85,8 +89,8 @@ _Заметка:_ īḍ формально u-корневой (ряд I₂ cross
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:129` | ✅ wired | 0.95 | XL, XXX, XXXVIII | перед согласной, кроме y, появляется соединительная гласная i |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.11` | ✅ wired | 0.8 | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | सुन्दरि समाश्वसिहि |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-129"></a>[`zalizniak-1978-sec:129`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2126) | ✅ wired | 0.95 | [XL](RU_CONCORDANCE_XL.md#xref-zalizniak-1978-sec-129), [XXX](RU_CONCORDANCE_XXX.md#xref-zalizniak-1978-sec-129), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-zalizniak-1978-sec-129) | перед согласной, кроме y, появляется соединительная гласная i |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.11`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L94) | ✅ wired | 0.8 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-11), [XL](RU_CONCORDANCE_XL.md#xref-knauer-fraza-nr-11), [XLI](RU_CONCORDANCE_XLI.md#xref-knauer-fraza-nr-11), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-11), [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-knauer-fraza-nr-11), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-knauer-fraza-nr-11) … [(+1)](BOOK_TO_BUHLER.md#xref-knauer-fraza-nr-11) | सुन्दरि समाश्वसिहि |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -95,7 +99,7 @@ _Заметка:_ īḍ формально u-корневой (ряд I₂ cross
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:631` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-631"></a>[`whitney-sec:631`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L97) | 🔗 external | 0.97 |
 
 _Заметка:_ jakṣ — «двойной корень» (редупликация ghas/has, Уитни §640) — классификационная вилка тот же ряд, что dhū урока XXXVII; samā-śvas/ā-śvas из словаря урока — i-вставочные в Кнауэре Nr.11 (समाश्वसिहि) — … *(полностью — topics.yml)*
 
@@ -106,20 +110,20 @@ _Заметка:_ jakṣ — «двойной корень» (редуплика
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-108` | ✅ wired | 0.85 | VIII, XL, XLIII, XIII, XLVI, XLVII … (+1) | jan: trans. + caus. плодить, рождать, создавать, причинять; intr. рождаться, возникать, случать…; jakṣ: есть |
-| Фриш, Словарь к читанке (1956) | `frish:pc-132` | ✅ wired | 0.85 | XL, XLVII | dih: натирать, запятнать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-134` | ✅ wired | 0.85 | XL, XLIV, XLVII, XXXVI | duṣ: провиниться, согрешить; duh: доить, выдавливать, исчерпывать (землю), собирать (налог), давать (молоко), выдавать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-19` | ✅ wired | 0.85 | XL | an: дышать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-244` | ✅ wired | 0.85 | IV, V, XL, IX, XX | ruh: подниматься, восходить, расти, удаваться; rud: плакать, рыдать, сетовать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-249` | ✅ wired | 0.85 | IV, XL, XLIV, XLVII | lip: натирать, мазать, загрязнить; lih: лизать, облизывать, хлебать, пробовать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-291` | ✅ wired | 0.85 | XL, X, XLIV, XLV | śās: упрекать, наказывать, поправлять, учить, приказывать, управлять, владеть |
-| Фриш, Словарь к читанке (1956) | `frish:pc-299` | ✅ wired | 0.85 | XL | śvas: дуть, сипеть, дышать, вздыхать; śvas: пользоваться доверием, быть без страха; śvas: завтра |
-| Фриш, Словарь к читанке (1956) | `frish:pc-340` | ✅ wired | 0.85 | XL, XLIII, X, XLV, XLVIII, XXI | svaj: обнимать; svap: спать, засыпать, ложиться |
-| Фриш, Словарь к читанке (1956) | `frish:pc-38` | ✅ wired | 0.85 | V, XL, XLV, XIV, XXIX | as: быть, существовать, случаться; пребывать, находиться; быть под рукой, помогать; быть в сос…; as: бросать, метать, разбрасывать, поднимать (пыль) |
-| Фриш, Словарь к читанке (1956) | `frish:pc-47` | ✅ wired | 0.85 | XL, XIX | ās: междометие употребляющееся в гневе или воспоминании; ās: сидеть, быть посаженным, оставаться, неустанно (без перерыва) делать что-нибудь |
-| Фриш, Словарь к читанке (1956) | `frish:pc-76` | ✅ wired | 0.85 | XL | kāś: сиять, быть явным |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-108"></a>[`frish:pc-108`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E108%3Ck1%3E) | ✅ wired | 0.85 | [VIII](RU_CONCORDANCE_VIII.md#xref-frish-pc-108), [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-108), [XLIII](RU_CONCORDANCE_XLIII.md#xref-frish-pc-108), [XIII](RU_CONCORDANCE_XIII.md#xref-frish-pc-108), [XLVI](RU_CONCORDANCE_XLVI.md#xref-frish-pc-108), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-108) … [(+1)](BOOK_TO_BUHLER.md#xref-frish-pc-108) | jan: trans. + caus. плодить, рождать, создавать, причинять; intr. рождаться, возникать, случать…; jakṣ: есть |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-132"></a>[`frish:pc-132`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E132%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-132), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-132) | dih: натирать, запятнать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-134"></a>[`frish:pc-134`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E134%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-134), [XLIV](RU_CONCORDANCE_XLIV.md#xref-frish-pc-134), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-134), [XXXVI](RU_CONCORDANCE_XXXVI.md#xref-frish-pc-134) | duṣ: провиниться, согрешить; duh: доить, выдавливать, исчерпывать (землю), собирать (налог), давать (молоко), выдавать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-19"></a>[`frish:pc-19`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E019%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-19) | an: дышать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-244"></a>[`frish:pc-244`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E244%3Ck1%3E) | ✅ wired | 0.85 | [IV](RU_CONCORDANCE_IV.md#xref-frish-pc-244), [V](RU_CONCORDANCE_V.md#xref-frish-pc-244), [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-244), [IX](RU_CONCORDANCE_IX.md#xref-frish-pc-244), [XX](RU_CONCORDANCE_XX.md#xref-frish-pc-244) | ruh: подниматься, восходить, расти, удаваться; rud: плакать, рыдать, сетовать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-249"></a>[`frish:pc-249`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E249%3Ck1%3E) | ✅ wired | 0.85 | [IV](RU_CONCORDANCE_IV.md#xref-frish-pc-249), [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-249), [XLIV](RU_CONCORDANCE_XLIV.md#xref-frish-pc-249), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-249) | lip: натирать, мазать, загрязнить; lih: лизать, облизывать, хлебать, пробовать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-291"></a>[`frish:pc-291`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E291%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-291), [X](RU_CONCORDANCE_X.md#xref-frish-pc-291), [XLIV](RU_CONCORDANCE_XLIV.md#xref-frish-pc-291), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-291) | śās: упрекать, наказывать, поправлять, учить, приказывать, управлять, владеть |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-299"></a>[`frish:pc-299`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E299%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-299) | śvas: дуть, сипеть, дышать, вздыхать; śvas: пользоваться доверием, быть без страха; śvas: завтра |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-340"></a>[`frish:pc-340`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E340%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-340), [XLIII](RU_CONCORDANCE_XLIII.md#xref-frish-pc-340), [X](RU_CONCORDANCE_X.md#xref-frish-pc-340), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-340), [XLVIII](RU_CONCORDANCE_XLVIII.md#xref-frish-pc-340), [XXI](RU_CONCORDANCE_XXI.md#xref-frish-pc-340) | svaj: обнимать; svap: спать, засыпать, ложиться |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-38"></a>[`frish:pc-38`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E038%3Ck1%3E) | ✅ wired | 0.85 | [V](RU_CONCORDANCE_V.md#xref-frish-pc-38), [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-38), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-38), [XIV](RU_CONCORDANCE_XIV.md#xref-frish-pc-38), [XXIX](RU_CONCORDANCE_XXIX.md#xref-frish-pc-38) | as: быть, существовать, случаться; пребывать, находиться; быть под рукой, помогать; быть в сос…; as: бросать, метать, разбрасывать, поднимать (пыль) |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-47"></a>[`frish:pc-47`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E047%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-47), [XIX](RU_CONCORDANCE_XIX.md#xref-frish-pc-47) | ās: междометие употребляющееся в гневе или воспоминании; ās: сидеть, быть посаженным, оставаться, неустанно (без перерыва) делать что-нибудь |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-76"></a>[`frish:pc-76`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E076%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-76) | kāś: сиять, быть явным |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XVI](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2071) · [Доказательная часть](RU_CONCORDANCE_XVI_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 2071–2196 (заголовок «# УРОК XVI»)  
 **Тем:** 5 · **лемм в лемма-слое:** 5 · **утверждений:** HB-23, HB-24, HB-25, HB-130, HB-131
 
@@ -20,10 +24,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:115` | ✅ wired | 0.9 | VIII, XIII, XIV, XV, XVI, XXVII | В оптативе между основой (первичной, § 27) и окончаниями выступает суффикс ī |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:122` | ✅ wired | 0.9 | XVI, XVII, XXXV | В оптативе между основой (первичной, § 27) и окончаниями выступает суффикс yā/ī |
-| Кочергина 1998 | `kochergina-lesson:XII` | ✅ wired | 0.9 | XI, XIV, XVI, XVII, XXXV | Мы знакомимся сейчас с глаголами первого спряжения, образующими формы желательного наклонения с суффиксом -ī-, при этом происходят внутренние saṃdhi гласных основы: -a- + -ī- → e. |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.4` | ✅ wired | 0.85 | XV, XVI, XVII, XXXV | हे स्वसः पित्रोर्गृहे तिष्ठेः |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-115"></a>[`zalizniak-1978-sec:115`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1870) | ✅ wired | 0.9 | [VIII](RU_CONCORDANCE_VIII.md#xref-zalizniak-1978-sec-115), [XIII](RU_CONCORDANCE_XIII.md#xref-zalizniak-1978-sec-115), [XIV](RU_CONCORDANCE_XIV.md#xref-zalizniak-1978-sec-115), [XV](RU_CONCORDANCE_XV.md#xref-zalizniak-1978-sec-115), [XVI](RU_CONCORDANCE_XVI.md#xref-zalizniak-1978-sec-115), [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-115) | В оптативе между основой (первичной, § 27) и окончаниями выступает суффикс ī |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-122"></a>[`zalizniak-1978-sec:122`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1998) | ✅ wired | 0.9 | [XVI](RU_CONCORDANCE_XVI.md#xref-zalizniak-1978-sec-122), [XVII](RU_CONCORDANCE_XVII.md#xref-zalizniak-1978-sec-122), [XXXV](RU_CONCORDANCE_XXXV.md#xref-zalizniak-1978-sec-122) | В оптативе между основой (первичной, § 27) и окончаниями выступает суффикс yā/ī |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xii"></a>[`kochergina-lesson:XII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L2287) | ✅ wired | 0.9 | [XI](RU_CONCORDANCE_XI.md#xref-kochergina-lesson-xii), [XIV](RU_CONCORDANCE_XIV.md#xref-kochergina-lesson-xii), [XVI](RU_CONCORDANCE_XVI.md#xref-kochergina-lesson-xii), [XVII](RU_CONCORDANCE_XVII.md#xref-kochergina-lesson-xii), [XXXV](RU_CONCORDANCE_XXXV.md#xref-kochergina-lesson-xii) | Мы знакомимся сейчас с глаголами первого спряжения, образующими формы желательного наклонения с суффиксом -ī-, при этом происходят внутренние saṃdhi гласных основы: -a- + -ī- → e. |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-4"></a>[`knauer-fraza:Nr.4`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L38) | ✅ wired | 0.85 | [XV](RU_CONCORDANCE_XV.md#xref-knauer-fraza-nr-4), [XVI](RU_CONCORDANCE_XVI.md#xref-knauer-fraza-nr-4), [XVII](RU_CONCORDANCE_XVII.md#xref-knauer-fraza-nr-4), [XXXV](RU_CONCORDANCE_XXXV.md#xref-knauer-fraza-nr-4) | हे स्वसः पित्रोर्गृहे तिष्ठेः |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -32,10 +36,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:564-568` | 🔗 external | 0.97 |
-| Уитни 1889 | `whitney-sec:733` | 🔗 external | 0.95 |
-| Уитни 1889 | `whitney-sec:739` | 🔗 external | 0.95 |
-| Sangram | `sangram-article:imperative-optative` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-564-568"></a>[`whitney-sec:564-568`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/08_Conjugation.mdx?plain=1#L103-L115) | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-733"></a>[`whitney-sec:733`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L335) | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-739"></a>[`whitney-sec:739`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/09_The_Present_System.mdx?plain=1#L351) | 🔗 external | 0.95 |
+| Sangram | <a name="xref-sangram-article-imperative-optative"></a>[`sangram-article:imperative-optative`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/imperative-optative/index.mdx?plain=1#L10) | ✅ wired | 0.9 |
 
 _Заметка:_ Гипотеза МГ на этом локусе: списка исключений у Бюлера опять нет, но обе «странности» (e-стяжение, yuḥ) у всех трёх свидетелей прописаны механикой; Кнауэр Nr.4 дублирует оптативные упражнения урока (t … *(полностью — topics.yml)*
 
@@ -46,8 +50,8 @@ _Заметка:_ Гипотеза МГ на этом локусе: списка
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:109` | ✅ wired | 0.9 | VIII, XIV, XVI | Оптатив выражает прежде всего пожелание, рекомендацию |
-| Кочергина 1998 | `kochergina-lesson:XII` | ✅ wired | 0.85 | XI, XIV, XVI, XVII, XXXV | Optativus в санскрите употребляется для выражения |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-109"></a>[`zalizniak-1978-sec:109`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1794) | ✅ wired | 0.9 | [VIII](RU_CONCORDANCE_VIII.md#xref-zalizniak-1978-sec-109), [XIV](RU_CONCORDANCE_XIV.md#xref-zalizniak-1978-sec-109), [XVI](RU_CONCORDANCE_XVI.md#xref-zalizniak-1978-sec-109) | Оптатив выражает прежде всего пожелание, рекомендацию |
+| Кочергина 1998 | [`kochergina-lesson:XII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L2287) | ✅ wired | 0.85 | [XI](RU_CONCORDANCE_XI.md#xref-kochergina-lesson-xii), [XIV](RU_CONCORDANCE_XIV.md#xref-kochergina-lesson-xii), [XVI](RU_CONCORDANCE_XVI.md#xref-kochergina-lesson-xii), [XVII](RU_CONCORDANCE_XVII.md#xref-kochergina-lesson-xii), [XXXV](RU_CONCORDANCE_XXXV.md#xref-kochergina-lesson-xii) | Optativus в санскрите употребляется для выражения |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -56,8 +60,8 @@ _Заметка:_ Гипотеза МГ на этом локусе: списка
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:573-582` | 🔗 external | 0.9 |
-| Apte 1885 (синтаксис) | `apte:196` | ✅ wired | 0.85 |
+| Уитни 1889 | <a name="xref-whitney-sec-573-582"></a>[`whitney-sec:573-582`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/08_Conjugation.mdx?plain=1#L129-L155) | 🔗 external | 0.9 |
+| Apte 1885 (синтаксис) | <a name="xref-apte-196"></a>[`apte:196`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ApteSyntax_1885/Apte-unicode.mdx?plain=1#L4836) | ✅ wired | 0.85 |
 
 _Заметка:_ Apte §196: оптатив vs латинский/английский конъюнктив — рамка, которой нет у школьной линии; сангра́м-профиль (94,6 % 3 sg) объясняет, почему упражнение ведёт 3-м лицом; будущее-значение подтверждено … *(полностью — topics.yml)*
 
@@ -68,9 +72,9 @@ _Заметка:_ Apte §196: оптатив vs латинский/англий�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:226` | ✅ wired | 0.8 | XV, XVI | pitā́, pitáram, pitrā́, pitúḥ, pitári, pitṛ́bhiḥ |
-| Кочергина 1998 | `kochergina-lesson:XIX` | ✅ wired | 0.9 | XLIV, XV, XVI | а имена родства - в ступени guṇa (a) |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.10` | ✅ wired | 0.85 | IV, VI, XIV, XVI, XVII | हे शिशवः पितॄन्सेवध्वं भ्रातॄणां स्निह्यत |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-226"></a>[`zalizniak-1978-sec:226`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2914) | ✅ wired | 0.8 | [XV](RU_CONCORDANCE_XV.md#xref-zalizniak-1978-sec-226), [XVI](RU_CONCORDANCE_XVI.md#xref-zalizniak-1978-sec-226) | pitā́, pitáram, pitrā́, pitúḥ, pitári, pitṛ́bhiḥ |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xix"></a>[`kochergina-lesson:XIX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L4531) | ✅ wired | 0.9 | [XLIV](RU_CONCORDANCE_XLIV.md#xref-kochergina-lesson-xix), [XV](RU_CONCORDANCE_XV.md#xref-kochergina-lesson-xix), [XVI](RU_CONCORDANCE_XVI.md#xref-kochergina-lesson-xix) | а имена родства - в ступени guṇa (a) |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-10"></a>[`knauer-fraza:Nr.10`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L86) | ✅ wired | 0.85 | [IV](RU_CONCORDANCE_IV.md#xref-knauer-fraza-nr-10), [VI](RU_CONCORDANCE_VI.md#xref-knauer-fraza-nr-10), [XIV](RU_CONCORDANCE_XIV.md#xref-knauer-fraza-nr-10), [XVI](RU_CONCORDANCE_XVI.md#xref-knauer-fraza-nr-10), [XVII](RU_CONCORDANCE_XVII.md#xref-knauer-fraza-nr-10) | हे शिशवः पितॄन्सेवध्वं भ्रातॄणां स्निह्यत |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -79,8 +83,8 @@ _Заметка:_ Apte §196: оптатив vs латинский/англий�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:369-373` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:consonant-stems` | ✅ wired | 0.8 |
+| Уитни 1889 | <a name="xref-whitney-sec-369-373"></a>[`whitney-sec:369-373`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L155-L165) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-consonant-stems"></a>[`sangram-article:consonant-stems`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/consonant-stems/index.mdx?plain=1#L8) | ✅ wired | 0.8 |
 
 _Заметка:_ Словарь урока — 9 ṛ-слов родства (pitar, mātar, bhrātar, duhitar, jāmātar, devṛ, nanandṛ, yātṛ + nṛ), все внутри списка HB-25; ж. р. Acc.pl mātṝḥ таблицы — продолжение HB-128 (урок XV); Кнауэр Nr.10.2 … *(полностью — topics.yml)*
 
@@ -91,8 +95,8 @@ _Заметка:_ Словарь урока — 9 ṛ-слов родства (p
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:99` | ✅ wired | 0.9 | XVI, XVII | С чередованием ступеней: go- (m, f) *бык, корова* |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.4` | ✅ wired | 0.85 | XV, XVI, XVII, XXXV | गोः क्षीरेण शिशवो मोदन्ताम् |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-99"></a>[`zalizniak-1978-sec:99`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1596) | ✅ wired | 0.9 | [XVI](RU_CONCORDANCE_XVI.md#xref-zalizniak-1978-sec-99), [XVII](RU_CONCORDANCE_XVII.md#xref-zalizniak-1978-sec-99) | С чередованием ступеней: go- (m, f) *бык, корова* |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.4`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L38) | ✅ wired | 0.85 | [XV](RU_CONCORDANCE_XV.md#xref-knauer-fraza-nr-4), [XVI](RU_CONCORDANCE_XVI.md#xref-knauer-fraza-nr-4), [XVII](RU_CONCORDANCE_XVII.md#xref-knauer-fraza-nr-4), [XXXV](RU_CONCORDANCE_XXXV.md#xref-knauer-fraza-nr-4) | गोः क्षीरेण शिशवो मोदन्ताम् |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -101,7 +105,7 @@ _Заметка:_ Словарь урока — 9 ṛ-слов родства (p
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:360-361` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-360-361"></a>[`whitney-sec:360-361`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L123-L125) | 🔗 external | 0.97 |
 
 _Заметка:_ Три из четырёх свидетелей дают полную картину: Бюлер — таблица, Уитни — диахрония и нерегулярность, Очерк — ступенчатая морфонология с NB; Кочергина — пробел. Кнауэр Nr.4.77 «गोः क्षीरेण शिशवो मोदन्ता … *(полностью — topics.yml)*
 
@@ -112,12 +116,12 @@ _Заметка:_ Три из четырёх свидетелей дают по�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-102` | ✅ wired | 0.85 | I, VI, XV, XVI | car: шагать, ходить, бродить; итти на что-нибудь, предпринимать (покаяние, обет), жить, быть за…; cam: хлебать, пить |
-| Фриш, Словарь к читанке (1956) | `frish:pc-214` | ✅ wired | 0.85 | XLIV, XLVIII, XVI, XXVIII, XXXVI | man: воспринимать, думать, додумываться, верить, думать о чем-нибудь, наблюдать, считать чем-ни… |
-| Фриш, Словарь к читанке (1956) | `frish:pc-225` | ✅ wired | 0.85 | IV, XLIV, XLV, XVI, XXVIII, XXIX … (+1) | muc: выделяющий (капли пота); muh: упасть в обморок, помешаться, запутаться; mud: радоваться, веселиться, тешиться; mud: веселье, радость; muṣ: грабить, опустошать, относить |
-| Фриш, Словарь к читанке (1956) | `frish:pc-287` | ✅ wired | 0.85 | I, XLIV, XLV, XLVIII, XVI, XXXV | śaṃs: декламировать, восхвалять, сообщать, говорить; śak: мочь, быть способным, помогать; + inf. быть способным, мочь; impers. можно |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-102"></a>[`frish:pc-102`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E102%3Ck1%3E) | ✅ wired | 0.85 | [I](RU_CONCORDANCE_I.md#xref-frish-pc-102), [VI](RU_CONCORDANCE_VI.md#xref-frish-pc-102), [XV](RU_CONCORDANCE_XV.md#xref-frish-pc-102), [XVI](RU_CONCORDANCE_XVI.md#xref-frish-pc-102) | car: шагать, ходить, бродить; итти на что-нибудь, предпринимать (покаяние, обет), жить, быть за…; cam: хлебать, пить |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-214"></a>[`frish:pc-214`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E214%3Ck1%3E) | ✅ wired | 0.85 | [XLIV](RU_CONCORDANCE_XLIV.md#xref-frish-pc-214), [XLVIII](RU_CONCORDANCE_XLVIII.md#xref-frish-pc-214), [XVI](RU_CONCORDANCE_XVI.md#xref-frish-pc-214), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-frish-pc-214), [XXXVI](RU_CONCORDANCE_XXXVI.md#xref-frish-pc-214) | man: воспринимать, думать, додумываться, верить, думать о чем-нибудь, наблюдать, считать чем-ни… |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-225"></a>[`frish:pc-225`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E225%3Ck1%3E) | ✅ wired | 0.85 | [IV](RU_CONCORDANCE_IV.md#xref-frish-pc-225), [XLIV](RU_CONCORDANCE_XLIV.md#xref-frish-pc-225), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-225), [XVI](RU_CONCORDANCE_XVI.md#xref-frish-pc-225), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-frish-pc-225), [XXIX](RU_CONCORDANCE_XXIX.md#xref-frish-pc-225) … [(+1)](BOOK_TO_BUHLER.md#xref-frish-pc-225) | muc: выделяющий (капли пота); muh: упасть в обморок, помешаться, запутаться; mud: радоваться, веселиться, тешиться; mud: веселье, радость; muṣ: грабить, опустошать, относить |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-287"></a>[`frish:pc-287`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E287%3Ck1%3E) | ✅ wired | 0.85 | [I](RU_CONCORDANCE_I.md#xref-frish-pc-287), [XLIV](RU_CONCORDANCE_XLIV.md#xref-frish-pc-287), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-287), [XLVIII](RU_CONCORDANCE_XLVIII.md#xref-frish-pc-287), [XVI](RU_CONCORDANCE_XVI.md#xref-frish-pc-287), [XXXV](RU_CONCORDANCE_XXXV.md#xref-frish-pc-287) | śaṃs: декламировать, восхвалять, сообщать, говорить; śak: мочь, быть способным, помогать; + inf. быть способным, мочь; impers. можно |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

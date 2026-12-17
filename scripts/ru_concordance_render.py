@@ -3,6 +3,7 @@ import os
 import re
 
 from build_lesson_concordance import TARGET_LABELS
+from buhler_crosslinks import INDEX, anchor, lesson_link, source_link
 
 from ru_concordance_data import ABSENT_RU, REPO_STATE_MARKS, UNWIRED_RU
 
@@ -24,11 +25,28 @@ def sort_lessons(lessons):
     return sorted(lessons, key=roman_value)
 
 
-def fmt_lessons(lessons, limit=6):
+def fmt_lessons(lessons, locus, limit=6):
     ordered = sort_lessons(lessons)
+    shown = ", ".join(lesson_link(n, locus) for n in ordered[:limit])
     if len(ordered) > limit:
-        return ", ".join(ordered[:limit]) + f" … (+{len(ordered) - limit})"
-    return ", ".join(ordered)
+        shown += f" … [(+{len(ordered) - limit})]({INDEX}#{anchor(locus)})"
+    return shown
+
+
+def linked_witness(row, seen):
+    """The reverse index returns to the first occurrence in this lesson."""
+    locus = row["locus"]
+    link = source_link(locus, status=row["status"])
+    if locus in seen:
+        return link
+    seen.add(locus)
+    return f'<a name="{anchor(locus)}"></a>{link}'
+
+
+def navigation(lesson):
+    book = source_link("buhler:" + lesson, label=f"Бюлер, урок {lesson}")
+    return (f"{book} · [Доказательная часть](RU_CONCORDANCE_{lesson}_EVIDENCE.md) · "
+            f"[От книги к урокам]({INDEX})")
 
 
 def clip(text, n, pointer="topics.yml"):
@@ -48,6 +66,7 @@ def fmt_status(status):
 
 def render_lesson(d, ru_reverse):
     L = d["lesson"]
+    seen = set()
     out = []
     out2 = []
     a = out.append
@@ -61,6 +80,12 @@ def render_lesson(d, ru_reverse):
         "[`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + "
         "`matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**"
     )
+    a("")
+    a(navigation(L))
+    a("")
+    a("Ссылки открывают строки источника. Статус отражает исходную проверку, "
+      "а не наличие ссылки. У Фриша `pc` означает страницу словаря. "
+      "Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.")
     a("")
     a(f"**Локус урока:** {d['mdx_locus']}  ")
     a(f"**Тем:** {d['topic_count']} · **лемм в лемма-слое:** {d['lemma_count']} · "
@@ -79,6 +104,9 @@ def render_lesson(d, ru_reverse):
         "§ 2 (уровни 1–4) отдельно."
     )
     a("")
+    if not any(t["ru"] or t["ext"] for t in d["rule_inventory"]):
+        a("_В реестре пока нет связей для этого урока._")
+        a("")
     for i, t in enumerate(d["rule_inventory"], 1):
         a(f"### 1.{i}. {t['key']} — {clip(t['title'], 130)}")
         a("")
@@ -90,8 +118,8 @@ def render_lesson(d, ru_reverse):
             a("|---|---|---|---|---|---|")
             for r in t["ru"]:
                 a(
-                    f"| {r['label']} | `{r['locus']}` | {fmt_status(r['status'])} | {r['confidence']} | "
-                    f"{fmt_lessons(r['lessons']) or '—'} | {r['spot'] or '—'} |"
+                    f"| {r['label']} | {linked_witness(r, seen)} | {fmt_status(r['status'])} | {r['confidence']} | "
+                    f"{fmt_lessons(r['lessons'], r['locus']) or '—'} | {r['spot'] or '—'} |"
                 )
         else:
             a("_Русских свидетелей по теме в конкордансе нет._")
@@ -106,7 +134,7 @@ def render_lesson(d, ru_reverse):
             a("| Нерусский / внешний свидетель | Локус | Статус | Уверенность |")
             a("|---|---|---|---|")
             for r in t["ext"]:
-                a(f"| {r['label']} | `{r['locus']}` | {fmt_status(r['status'])} | {r['confidence']} |")
+                a(f"| {r['label']} | {linked_witness(r, seen)} | {fmt_status(r['status'])} | {r['confidence']} |")
             a("")
         if t["notes"]:
             a(f"_Заметка:_ {clip(t['notes'], 200)}")
@@ -138,7 +166,7 @@ def render_lesson(d, ru_reverse):
     a("")
     a(
         "Вторая половина отчёта: нерусский аппарат, оба направления упражнений, покрытие и цена. "
-        "Читательская часть — [`RU_CONCORDANCE_" + L + ".md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_" + L + ".md)."
+        f"Читательская часть — [урок {L}](RU_CONCORDANCE_{L}.md). [От книги к урокам]({INDEX})."
     )
     a("")
     # 3. Внешний слой
@@ -148,7 +176,7 @@ def render_lesson(d, ru_reverse):
     a("|---|---|")
     for prefix, loci in sorted(d["ext_loci"].items()):
         label = TARGET_LABELS.get(prefix, prefix)
-        a(f"| {label} | {', '.join('`' + x + '`' for x in sorted(set(loci)))} |")
+        a(f"| {label} | {', '.join(source_link(x) for x in sorted(set(loci)))} |")
     a("")
     a(
         "**Пāṇini.** В конкордансе урок не несёт `panini-sutra:`-строк: сутры цитируются внутри "
@@ -196,15 +224,15 @@ def render_lesson(d, ru_reverse):
     a("| Русский локус | Уроки Бюлера, которые на него ссылаются | Этот урок? |")
     a("|---|---|---|")
     for locus, lessons in sorted(relevant.items()):
-        a(f"| `{locus}` | {fmt_lessons(lessons)} | ✅ |")
+        a(f"| {source_link(locus)} | {fmt_lessons(lessons, locus)} | ✅ |")
     for locus, lessons in shared:
-        a(f"| `{locus}` | {fmt_lessons(lessons)} | — |")
+        a(f"| {source_link(locus)} | {fmt_lessons(lessons, locus)} | — |")
     a("")
     if universal:
         a(
             "Универсальные русские индексы (стоят почти на всех уроках, как обратный указатель "
-            "бесполезны): " + ", ".join(f"`{loc}`" for loc in sorted(universal)) + ". "
-            "Полный обратный индекс — `reports/ru_concordance_coverage.json`."
+            "бесполезны): " + ", ".join(source_link(loc) for loc in sorted(universal)) + ". "
+            f"[Полный обратный индекс]({INDEX})."
         )
         a("")
     a("### 4.3. Кластеры переиспользования (из topics.yml)")

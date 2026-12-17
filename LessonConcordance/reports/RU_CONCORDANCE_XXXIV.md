@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XXXIV](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4757) · [Доказательная часть](RU_CONCORDANCE_XXXIV_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 4757–4884 (заголовок «# УРОК XXXIV» — БЕЗ точки, кривой делимитер — план, риск-строка)  
 **Тем:** 6 · **лемм в лемма-слое:** 0 · **утверждений:** HB-269, HB-270, HB-271, HB-272, HB-273, HB-274, HB-275, HB-276
 
@@ -20,7 +24,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXXIII` | ✅ wired | 0.9 | XXIX, XXXIV | Входя в состав сложного слова, некоторые основы и корни изменяются |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxxiii"></a>[`kochergina-lesson:XXXIII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8654) | ✅ wired | 0.9 | [XXIX](RU_CONCORDANCE_XXIX.md#xref-kochergina-lesson-xxxiii), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxiii) | Входя в состав сложного слова, некоторые основы и корни изменяются |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -29,7 +33,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1315` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-1315"></a>[`whitney-sec:1315`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L213) | 🔗 external | 0.97 |
 
 _Заметка:_ Та же пара уроков, что у Композиты XXXIII→К-XXXII: Бюлер §3 ↔ Кочергина XXXIII §1 (основосложение: особые случаи); Уитни §1315 — третий систематический двойник; Зализняк-1978 молчит — единственная из … *(полностью — topics.yml)*
 
@@ -40,9 +44,9 @@ _Заметка:_ Та же пара уроков, что у Композиты 
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXXII` | ✅ wired | 0.9 | XXXIII, XXXIV | Слова bahuvrīhi являются сложным определением живых существ со стороны принадлежности им какого-либо качества или предмета |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:194` | ✅ wired | 0.9 | XXXIV | являются прилагательными и имеют значение *обладающий тем, что обозначено соответствующим* |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.15` | ✅ wired | 0.85 | XLIII, XI, XIII, XXXIV | prajākāmas toṣayām āsa |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxxii"></a>[`kochergina-lesson:XXXII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8403) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-kochergina-lesson-xxxii), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxii) | Слова bahuvrīhi являются сложным определением живых существ со стороны принадлежности им какого-либо качества или предмета |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-194"></a>[`zalizniak-1978-sec:194`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2730) | ✅ wired | 0.9 | [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-zalizniak-1978-sec-194) | являются прилагательными и имеют значение *обладающий тем, что обозначено соответствующим* |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-15"></a>[`knauer-fraza:Nr.15`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L126) | ✅ wired | 0.85 | [XLIII](RU_CONCORDANCE_XLIII.md#xref-knauer-fraza-nr-15), [XI](RU_CONCORDANCE_XI.md#xref-knauer-fraza-nr-15), [XIII](RU_CONCORDANCE_XIII.md#xref-knauer-fraza-nr-15), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-knauer-fraza-nr-15) | prajākāmas toṣayām āsa |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -51,9 +55,9 @@ _Заметка:_ Та же пара уроков, что у Композиты 
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1292-1299` | 🔗 external | 0.97 |
-| Уитни 1889 | `whitney-sec:1304-1306` | 🔗 external | 0.95 |
-| Sangram | `sangram-article:bahuvrihi` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-1292-1299"></a>[`whitney-sec:1292-1299`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L141-L161) | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-1304-1306"></a>[`whitney-sec:1304-1306`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L179-L187) | 🔗 external | 0.95 |
+| Sangram | <a name="xref-sangram-article-bahuvrihi"></a>[`sangram-article:bahuvrihi`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/bahuvrihi/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Тройное совпадение определения: Бюлер «разрешается относительным придаточным» ↔ Зализняк §194 «обладающий тем, что…» ↔ sangram «того, у кого много риса»; Knauer Nr.15.7 prajākāmaḥ — посессив-двойник в … *(полностью — topics.yml)*
 
@@ -71,7 +75,7 @@ _Русских свидетелей по теме в конкордансе н�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1298` | 🔗 external | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-1298"></a>[`whitney-sec:1298`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L159) | 🔗 external | 0.9 |
 
 _Заметка:_ Кванторное пересечение: у Бюлера «большей частью, кроме недоразумения» — та же оговорка sense-disambiguation, что в Pāṇini 6.3.34 ff. (HB-273 number); Уитни и Кочергина дают феномен без термина; Зализ … *(полностью — topics.yml)*
 
@@ -82,8 +86,8 @@ _Заметка:_ Кванторное пересечение: у Бюлера �
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:195` | ✅ wired | 0.9 | XXXIV | основа мужского рода bahuvrīhi оканчивается на a |
-| Кочергина 1998 | `kochergina-lesson:XXXII` | ✅ wired | 0.9 | XXXIII, XXXIV | Если последняя основа слова, переходящего в сложное определение bahuvrīhi, - некорневая и оканчивается на ā, то при согласовании с определяемым мужского рода ā → a |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-195"></a>[`zalizniak-1978-sec:195`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2740) | ✅ wired | 0.9 | [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-zalizniak-1978-sec-195) | основа мужского рода bahuvrīhi оканчивается на a |
+| Кочергина 1998 | [`kochergina-lesson:XXXII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8403) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-kochergina-lesson-xxxii), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxii) | Если последняя основа слова, переходящего в сложное определение bahuvrīhi, - некорневая и оканчивается на ā, то при согласовании с определяемым мужского рода ā → a |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -92,8 +96,8 @@ _Заметка:_ Кванторное пересечение: у Бюлера �
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1307` | 🔗 external | 0.97 |
-| Уитни 1889 | `whitney-sec:1315` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-1307"></a>[`whitney-sec:1307`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L189) | 🔗 external | 0.97 |
+| Уитни 1889 | [`whitney-sec:1315`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L213) | 🔗 external | 0.97 |
 
 _Заметка:_ Двухчастная асимметрия свидетелей: ā→a есть у всех четырёх (Бюлер/Уитни §1315+§334c/Зализняк §195/Кочергина XXXII), десяток согласных замен — только у Бюлера и Уитни; «всегда»-квантор ka у Бюлера пана … *(полностью — topics.yml)*
 
@@ -104,8 +108,8 @@ _Заметка:_ Двухчастная асимметрия свидетеле
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXXX` | ✅ wired | 0.9 | XXXIV | Такие наречия входят в класс слов, называемых avyayībhava |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:200` | ✅ wired | 0.85 | XXXIV | Возможно, однако, и прямое соединение преверба с именной основой |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxxx"></a>[`kochergina-lesson:XXXX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L10602) | ✅ wired | 0.9 | [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxx) | Такие наречия входят в класс слов, называемых avyayībhava |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-200"></a>[`zalizniak-1978-sec:200`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2782) | ✅ wired | 0.85 | [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-zalizniak-1978-sec-200) | Возможно, однако, и прямое соединение преверба с именной основой |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -114,8 +118,8 @@ _Заметка:_ Двухчастная асимметрия свидетеле
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1313` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:compounds-overview` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-1313"></a>[`whitney-sec:1313`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L207) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-compounds-overview"></a>[`sangram-article:compounds-overview`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/compounds-overview/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Тройное совпадение лексем: anugaṅgam (Бюлер §5) ↔ anugan̄gam (Кочергина XXXX) ↔ §1313 upanadam (Уитни = Бюлеровское upanadi); 4-й разряд классической тетрады (татпуруша/двандва/бахуврихи/авьяибхава, s … *(полностью — topics.yml)*
 
@@ -126,8 +130,8 @@ _Заметка:_ Тройное совпадение лексем: anugaṅgam 
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | — |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
 
 ## 2. Русские свидетели без конвенции локуса (честные пробелы)
 

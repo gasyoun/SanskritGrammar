@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XVII](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2197) · [Доказательная часть](RU_CONCORDANCE_XVII_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 2197–2299 (заголовок «# УРОК XVII»)  
 **Тем:** 4 · **лемм в лемма-слое:** 4 · **утверждений:** HB-132, HB-133, HB-134, HB-135
 
@@ -20,9 +24,9 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:122` | ✅ wired | 0.9 | XVI, XVII, XXXV | В оптативе между основой (первичной, § 27) и окончаниями выступает суффикс yā/ī |
-| Кочергина 1998 | `kochergina-lesson:XII` | ✅ wired | 0.97 | XI, XIV, XVI, XVII, XXXV | Optativus в санскрите употребляется для выражения |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.10` | ✅ wired | 0.9 | IV, VI, XIV, XVI, XVII | जामातरः श्वशुरान्स्नुषाः श्वश्रूर्दुहितरश्च पुत्राश्च पितरौ सेवेरन् |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-122"></a>[`zalizniak-1978-sec:122`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1998) | ✅ wired | 0.9 | [XVI](RU_CONCORDANCE_XVI.md#xref-zalizniak-1978-sec-122), [XVII](RU_CONCORDANCE_XVII.md#xref-zalizniak-1978-sec-122), [XXXV](RU_CONCORDANCE_XXXV.md#xref-zalizniak-1978-sec-122) | В оптативе между основой (первичной, § 27) и окончаниями выступает суффикс yā/ī |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xii"></a>[`kochergina-lesson:XII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L2287) | ✅ wired | 0.97 | [XI](RU_CONCORDANCE_XI.md#xref-kochergina-lesson-xii), [XIV](RU_CONCORDANCE_XIV.md#xref-kochergina-lesson-xii), [XVI](RU_CONCORDANCE_XVI.md#xref-kochergina-lesson-xii), [XVII](RU_CONCORDANCE_XVII.md#xref-kochergina-lesson-xii), [XXXV](RU_CONCORDANCE_XXXV.md#xref-kochergina-lesson-xii) | Optativus в санскрите употребляется для выражения |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-10"></a>[`knauer-fraza:Nr.10`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L86) | ✅ wired | 0.9 | [IV](RU_CONCORDANCE_IV.md#xref-knauer-fraza-nr-10), [VI](RU_CONCORDANCE_VI.md#xref-knauer-fraza-nr-10), [XIV](RU_CONCORDANCE_XIV.md#xref-knauer-fraza-nr-10), [XVI](RU_CONCORDANCE_XVI.md#xref-knauer-fraza-nr-10), [XVII](RU_CONCORDANCE_XVII.md#xref-knauer-fraza-nr-10) | जामातरः श्वशुरान्स्नुषाः श्वश्रूर्दुहितरश्च पुत्राश्च पितरौ सेवेरन् |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -31,8 +35,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:564-566` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:imperative-optative` | ✅ wired | 0.85 |
+| Уитни 1889 | <a name="xref-whitney-sec-564-566"></a>[`whitney-sec:564-566`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/08_Conjugation.mdx?plain=1#L103-L109) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-imperative-optative"></a>[`sangram-article:imperative-optative`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/imperative-optative/index.mdx?plain=1#L10) | ✅ wired | 0.85 |
 
 _Заметка:_ Reuse-доказательство: два упражнения урока дословно в Кнауэре Nr.10 (severan 3 pl. Ātm. оптатив + शत्रून्पराजयेथा), vartet-предложение — в Кочергиной Занятии XII (XVII.389 ↔ XII.236, 0.925); сангра́м- … *(полностью — topics.yml)*
 
@@ -43,8 +47,8 @@ _Заметка:_ Reuse-доказательство: два упражнени�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:99` | ✅ wired | 0.9 | XVI, XVII | Без чередования ступеней: nau- (f) |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.4` | ✅ wired | 0.9 | XV, XVI, XVII, XXXV | संदिग्धां नावं नारोहेत् |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-99"></a>[`zalizniak-1978-sec:99`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1596) | ✅ wired | 0.9 | [XVI](RU_CONCORDANCE_XVI.md#xref-zalizniak-1978-sec-99), [XVII](RU_CONCORDANCE_XVII.md#xref-zalizniak-1978-sec-99) | Без чередования ступеней: nau- (f) |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-4"></a>[`knauer-fraza:Nr.4`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L38) | ✅ wired | 0.9 | [XV](RU_CONCORDANCE_XV.md#xref-knauer-fraza-nr-4), [XVI](RU_CONCORDANCE_XVI.md#xref-knauer-fraza-nr-4), [XVII](RU_CONCORDANCE_XVII.md#xref-knauer-fraza-nr-4), [XXXV](RU_CONCORDANCE_XXXV.md#xref-knauer-fraza-nr-4) | संदिग्धां नावं नारोहेत् |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -53,7 +57,7 @@ _Заметка:_ Reuse-доказательство: два упражнени�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:361` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-361"></a>[`whitney-sec:361`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L125) | 🔗 external | 0.97 |
 
 _Заметка:_ Гипотеза МГ на этом локусе: у Бюлера исключений нет (обычное чистое правило), у Уитни — систематические оговорки (§360/§361a + односложное ударение §317), у З-1978 — группировка без исключений; курьёз … *(полностью — topics.yml)*
 
@@ -64,9 +68,9 @@ _Заметка:_ Гипотеза МГ на этом локусе: у Бюле�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:97-98` | ✅ wired | 0.9 | XVII | могут сокращать (вопреки § 55, п. 2) uv до v и iy до y |
-| Кочергина 1998 | `kochergina-lesson:XIV` | ✅ wired | 0.97 | XIV, XV, XVII | Склонение корневых основ на -ā, -ī, -ū |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.3` | ✅ wired | 0.85 | II, XIV, XVII, XXVI | स्तेनाः शरानमुञ्चन् |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-97-98"></a>[`zalizniak-1978-sec:97-98`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1554-L1558) | ✅ wired | 0.9 | [XVII](RU_CONCORDANCE_XVII.md#xref-zalizniak-1978-sec-97-98) | могут сокращать (вопреки § 55, п. 2) uv до v и iy до y |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xiv"></a>[`kochergina-lesson:XIV`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L2911) | ✅ wired | 0.97 | [XIV](RU_CONCORDANCE_XIV.md#xref-kochergina-lesson-xiv), [XV](RU_CONCORDANCE_XV.md#xref-kochergina-lesson-xiv), [XVII](RU_CONCORDANCE_XVII.md#xref-kochergina-lesson-xiv) | Склонение корневых основ на -ā, -ī, -ū |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-3"></a>[`knauer-fraza:Nr.3`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L30) | ✅ wired | 0.85 | [II](RU_CONCORDANCE_II.md#xref-knauer-fraza-nr-3), [XIV](RU_CONCORDANCE_XIV.md#xref-knauer-fraza-nr-3), [XVII](RU_CONCORDANCE_XVII.md#xref-knauer-fraza-nr-3), [XXVI](RU_CONCORDANCE_XXVI.md#xref-knauer-fraza-nr-3) | स्तेनाः शरानमुञ्चन् |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -75,7 +79,7 @@ _Заметка:_ Гипотеза МГ на этом локусе: у Бюле�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:354-359` | 🔗 external | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-354-359"></a>[`whitney-sec:354-359`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L107-L121) | 🔗 external | 0.9 |
 
 _Заметка:_ Самый содержательный локус урока: единственный FALSE-верdict урока (HB-133, опечатка в списке исключений — принцип сильных/слабых случаев вместо списка) сидит именно здесь; Кнауэр Nr.3 переиспользует … *(полностью — topics.yml)*
 
@@ -86,11 +90,11 @@ _Заметка:_ Самый содержательный локус урока:
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-146` | ✅ wired | 0.85 | I, XLVI, XLVII, XVII | nam: склонять (ся), сгибать (ся), подчиняться, падать, быть склоненным; nand: радоваться, веселиться |
-| Фриш, Словарь к читанке (1956) | `frish:pc-239` | ✅ wired | 0.85 | XLVI, XLVII, XVII | ram: успокоить, утешить; med. отдыхать, радоваться, быть в половых сношениях |
-| Фриш, Словарь к читанке (1956) | `frish:pc-52` | ✅ wired | 0.85 | III, VIII, XLIII, XLV, XLVIII, XVII | iṣ: приводить в движение, посылать, поощрять; стремиться; iṣ: искать, стремиться, желать, требовать, задумывать; īkṣ: видеть, смотреть, обдумывать |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-146"></a>[`frish:pc-146`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E146%3Ck1%3E) | ✅ wired | 0.85 | [I](RU_CONCORDANCE_I.md#xref-frish-pc-146), [XLVI](RU_CONCORDANCE_XLVI.md#xref-frish-pc-146), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-146), [XVII](RU_CONCORDANCE_XVII.md#xref-frish-pc-146) | nam: склонять (ся), сгибать (ся), подчиняться, падать, быть склоненным; nand: радоваться, веселиться |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-239"></a>[`frish:pc-239`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E239%3Ck1%3E) | ✅ wired | 0.85 | [XLVI](RU_CONCORDANCE_XLVI.md#xref-frish-pc-239), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-239), [XVII](RU_CONCORDANCE_XVII.md#xref-frish-pc-239) | ram: успокоить, утешить; med. отдыхать, радоваться, быть в половых сношениях |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-52"></a>[`frish:pc-52`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E052%3Ck1%3E) | ✅ wired | 0.85 | [III](RU_CONCORDANCE_III.md#xref-frish-pc-52), [VIII](RU_CONCORDANCE_VIII.md#xref-frish-pc-52), [XLIII](RU_CONCORDANCE_XLIII.md#xref-frish-pc-52), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-52), [XLVIII](RU_CONCORDANCE_XLVIII.md#xref-frish-pc-52), [XVII](RU_CONCORDANCE_XVII.md#xref-frish-pc-52) | iṣ: приводить в движение, посылать, поощрять; стремиться; iṣ: искать, стремиться, желать, требовать, задумывать; īkṣ: видеть, смотреть, обдумывать |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

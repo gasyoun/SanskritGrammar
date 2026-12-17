@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XII](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L1526) · [Доказательная часть](RU_CONCORDANCE_XII_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 1526–1651 (заголовок «# УРОК XII.»)  
 **Тем:** 4 · **лемм в лемма-слое:** 3 · **утверждений:** HB-21, HB-122
 
@@ -20,9 +24,9 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:84` | ✅ wired | 0.9 | IV, V, VI, XII | Образцы: agni- (m) *огонь*, mati- (f) *ум* |
-| Кочергина 1998 | `kochergina-lesson:XIII` | ✅ wired | 0.9 | II, IV, V, VI, IX, XII … (+1) | Основы на -i и -u бывают всех трех родов |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.2` | ✅ wired | 0.85 | I, IV, V, VI, VIII, XII | naraḥ kīrtiṁ dhṛtyā 'vindat |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-84"></a>[`zalizniak-1978-sec:84`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1150) | ✅ wired | 0.9 | [IV](RU_CONCORDANCE_IV.md#xref-zalizniak-1978-sec-84), [V](RU_CONCORDANCE_V.md#xref-zalizniak-1978-sec-84), [VI](RU_CONCORDANCE_VI.md#xref-zalizniak-1978-sec-84), [XII](RU_CONCORDANCE_XII.md#xref-zalizniak-1978-sec-84) | Образцы: agni- (m) *огонь*, mati- (f) *ум* |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xiii"></a>[`kochergina-lesson:XIII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L2585) | ✅ wired | 0.9 | [II](RU_CONCORDANCE_II.md#xref-kochergina-lesson-xiii), [IV](RU_CONCORDANCE_IV.md#xref-kochergina-lesson-xiii), [V](RU_CONCORDANCE_V.md#xref-kochergina-lesson-xiii), [VI](RU_CONCORDANCE_VI.md#xref-kochergina-lesson-xiii), [IX](RU_CONCORDANCE_IX.md#xref-kochergina-lesson-xiii), [XII](RU_CONCORDANCE_XII.md#xref-kochergina-lesson-xiii) … [(+1)](BOOK_TO_BUHLER.md#xref-kochergina-lesson-xiii) | Основы на -i и -u бывают всех трех родов |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-2"></a>[`knauer-fraza:Nr.2`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L22) | ✅ wired | 0.85 | [I](RU_CONCORDANCE_I.md#xref-knauer-fraza-nr-2), [IV](RU_CONCORDANCE_IV.md#xref-knauer-fraza-nr-2), [V](RU_CONCORDANCE_V.md#xref-knauer-fraza-nr-2), [VI](RU_CONCORDANCE_VI.md#xref-knauer-fraza-nr-2), [VIII](RU_CONCORDANCE_VIII.md#xref-knauer-fraza-nr-2), [XII](RU_CONCORDANCE_XII.md#xref-knauer-fraza-nr-2) | naraḥ kīrtiṁ dhṛtyā 'vindat |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -31,7 +35,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:335-340` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-335-340"></a>[`whitney-sec:335-340`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L51-L63) (в MDX нет метки: [§339 на Wikisource](https://en.wikisource.org/wiki/Sanskrit_Grammar_%28Whitney%29/Chapter_V#339)) | 🔗 external | 0.97 |
 
 _Заметка:_ Словарь урока — 14 i-основ (kīrti, jāti, dhṛti, buddhi, bhakti, bhūti, bhūmi, mukti, yaṣṭi, śānti, śruti, smṛti, rātri + raśmi м.); маркеры (s) в таблице Бюлера — сандхи-указатель висарги (мост к урок … *(полностью — topics.yml)*
 
@@ -42,9 +46,9 @@ _Заметка:_ Словарь урока — 14 i-основ (kīrti, jāti, 
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:84` | ✅ wired | 0.9 | IV, V, VI, XII | sunu- (m) *сын*, hanu- (f) *челюсть* |
-| Кочергина 1998 | `kochergina-lesson:XIII` | ✅ wired | 0.9 | II, IV, V, VI, IX, XII … (+1) | dhenáve или dhenvái |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.2` | ✅ wired | 0.85 | I, IV, V, VI, VIII, XII | गोपो ऽत्र वने धेनू रक्षति |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:84`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1150) | ✅ wired | 0.9 | [IV](RU_CONCORDANCE_IV.md#xref-zalizniak-1978-sec-84), [V](RU_CONCORDANCE_V.md#xref-zalizniak-1978-sec-84), [VI](RU_CONCORDANCE_VI.md#xref-zalizniak-1978-sec-84), [XII](RU_CONCORDANCE_XII.md#xref-zalizniak-1978-sec-84) | sunu- (m) *сын*, hanu- (f) *челюсть* |
+| Кочергина 1998 | [`kochergina-lesson:XIII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L2585) | ✅ wired | 0.9 | [II](RU_CONCORDANCE_II.md#xref-kochergina-lesson-xiii), [IV](RU_CONCORDANCE_IV.md#xref-kochergina-lesson-xiii), [V](RU_CONCORDANCE_V.md#xref-kochergina-lesson-xiii), [VI](RU_CONCORDANCE_VI.md#xref-kochergina-lesson-xiii), [IX](RU_CONCORDANCE_IX.md#xref-kochergina-lesson-xiii), [XII](RU_CONCORDANCE_XII.md#xref-kochergina-lesson-xiii) … [(+1)](BOOK_TO_BUHLER.md#xref-kochergina-lesson-xiii) | dhenáve или dhenvái |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.2`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L22) | ✅ wired | 0.85 | [I](RU_CONCORDANCE_I.md#xref-knauer-fraza-nr-2), [IV](RU_CONCORDANCE_IV.md#xref-knauer-fraza-nr-2), [V](RU_CONCORDANCE_V.md#xref-knauer-fraza-nr-2), [VI](RU_CONCORDANCE_VI.md#xref-knauer-fraza-nr-2), [VIII](RU_CONCORDANCE_VIII.md#xref-knauer-fraza-nr-2), [XII](RU_CONCORDANCE_XII.md#xref-knauer-fraza-nr-2) | गोपो ऽत्र वने धेनू रक्षति |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -53,7 +57,7 @@ _Заметка:_ Словарь урока — 14 i-основ (kīrti, jāti, 
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:341-342` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-341-342"></a>[`whitney-sec:341-342`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L65-L71) | 🔗 external | 0.97 |
 
 _Заметка:_ Кнауэр Nr.2: dhenū (дв.) в «गोपो ऽत्र वने धेनू रक्षति» и hanvor (G.du. от hanu) в «raçmayo 'çvasya hanvor badhyante» — u-основы словаря урока в переиспользуемом упражнении; второе — частичное совпаден … *(полностью — topics.yml)*
 
@@ -64,8 +68,8 @@ _Заметка:_ Кнауэр Nr.2: dhenū (дв.) в «गोपो ऽत्�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:180` | ✅ wired | 0.9 | XII, XXV | guru- *тяжёлый* --- gurvī- |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.2` | ✅ wired | 0.8 | I, IV, V, VI, VIII, XII | açvāṅl laghvā |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-180"></a>[`zalizniak-1978-sec:180`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2630) | ✅ wired | 0.9 | [XII](RU_CONCORDANCE_XII.md#xref-zalizniak-1978-sec-180), [XXV](RU_CONCORDANCE_XXV.md#xref-zalizniak-1978-sec-180) | guru- *тяжёлый* --- gurvī- |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.2`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L22) | ✅ wired | 0.8 | [I](RU_CONCORDANCE_I.md#xref-knauer-fraza-nr-2), [IV](RU_CONCORDANCE_IV.md#xref-knauer-fraza-nr-2), [V](RU_CONCORDANCE_V.md#xref-knauer-fraza-nr-2), [VI](RU_CONCORDANCE_VI.md#xref-knauer-fraza-nr-2), [VIII](RU_CONCORDANCE_VIII.md#xref-knauer-fraza-nr-2), [XII](RU_CONCORDANCE_XII.md#xref-knauer-fraza-nr-2) | açvāṅl laghvā |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -74,7 +78,7 @@ _Заметка:_ Кнауэр Nr.2: dhenū (дв.) в «गोपो ऽत्�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:344` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-344"></a>[`whitney-sec:344`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L77) | 🔗 external | 0.97 |
 
 _Заметка:_ «Склоняются как nadī» — мост к уроку XI (nadī-парадигма уже там); Кнауэр Nr.2: laghvā (I.sg от laghvī) в «अश्वाँल्लघ्वा» + apparatus-сноска «açvāṅl laghvā отъ açvān» — ī-женский род в действии; v-глид … *(полностью — topics.yml)*
 
@@ -85,10 +89,10 @@ _Заметка:_ «Склоняются как nadī» — мост к урок
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-131` | ✅ wired | 0.85 | III, VI, XII, XLVII, XLVIII, XIV | diś: показывать, свидетельствовать, наделять, устанавливать, приказывать; diś: направление, страна света, место, край, простор; показание, указание, способ; div: сиять, радоваться, играть (в кости); div: горевать, быть удрученным; div: небесный свод, небо, День, свет |
-| Фриш, Словарь к читанке (1956) | `frish:pc-269` | ✅ wired | 0.85 | XLI, XLIII, XII, XVIII, XXIV, XXXIX | vid: знать, понимать, узнавать, считать, полагать; vid: найти, приобрести, получить, открыть, совершить; vid: знающий, находящий; vij: букв. "спешный"; (игральная) кость |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-131"></a>[`frish:pc-131`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E131%3Ck1%3E) | ✅ wired | 0.85 | [III](RU_CONCORDANCE_III.md#xref-frish-pc-131), [VI](RU_CONCORDANCE_VI.md#xref-frish-pc-131), [XII](RU_CONCORDANCE_XII.md#xref-frish-pc-131), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-131), [XLVIII](RU_CONCORDANCE_XLVIII.md#xref-frish-pc-131), [XIV](RU_CONCORDANCE_XIV.md#xref-frish-pc-131) | diś: показывать, свидетельствовать, наделять, устанавливать, приказывать; diś: направление, страна света, место, край, простор; показание, указание, способ; div: сиять, радоваться, играть (в кости); div: горевать, быть удрученным; div: небесный свод, небо, День, свет |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-269"></a>[`frish:pc-269`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E269%3Ck1%3E) | ✅ wired | 0.85 | [XLI](RU_CONCORDANCE_XLI.md#xref-frish-pc-269), [XLIII](RU_CONCORDANCE_XLIII.md#xref-frish-pc-269), [XII](RU_CONCORDANCE_XII.md#xref-frish-pc-269), [XVIII](RU_CONCORDANCE_XVIII.md#xref-frish-pc-269), [XXIV](RU_CONCORDANCE_XXIV.md#xref-frish-pc-269), [XXXIX](RU_CONCORDANCE_XXXIX.md#xref-frish-pc-269) | vid: знать, понимать, узнавать, считать, полагать; vid: найти, приобрести, получить, открыть, совершить; vid: знающий, находящий; vij: букв. "спешный"; (игральная) кость |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

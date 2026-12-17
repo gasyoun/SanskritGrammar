@@ -45,6 +45,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from ru_concordance_data import ABSENT_RU, ANCHOR_FILES, RU_PREFIXES, UNWIRED_RU  # noqa: E402
 from ru_concordance_render import render_lesson, sort_lessons  # noqa: E402
+from buhler_crosslinks import INDEX, reverse_index_md  # noqa: E402
 from build_lesson_concordance import (  # noqa: E402  (reuse, do not duplicate)
     CLAIMS,
     GH,
@@ -332,6 +333,16 @@ def main(argv):
             "matches": {k: v for k, v in d["matches_per_book"].items()},
             "corpus_layer_rows": len(d["corpus_layer"]),
         }
+
+    index_path = os.path.join(OUT_DIR, INDEX)
+    index_md = reverse_index_md(rev, lessons)
+    if check:
+        if not os.path.isfile(index_path) or read(index_path) != index_md:
+            failures.append(os.path.relpath(index_path, ROOT) + " не в синхроне с данными")
+    else:
+        with open(index_path, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(index_md)
+    written.append(os.path.relpath(index_path, ROOT))
 
     elapsed = round(time.time() - t0, 2)
     payload = {

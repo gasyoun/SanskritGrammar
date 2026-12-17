@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XXXIII](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4657) · [Доказательная часть](RU_CONCORDANCE_XXXIII_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 4657–4756 (заголовок «# УРОК XXXIII.» — с точкой)  
 **Тем:** 6 · **лемм в лемма-слое:** 5 · **утверждений:** HB-259, HB-260, HB-261, HB-262, HB-263, HB-264, HB-265, HB-266, HB-267, HB-268
 
@@ -20,9 +24,9 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXXII` | ✅ wired | 0.9 | XXXIII, XXXIV | Род сложного слова определяется родом последней основы. Внутри сложного слова действуют правила внешних saṃdhi. |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:191` | ✅ wired | 0.9 | XXXIII | Основа сложного имени равна последовательности основ соответствующих простых имен |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:107` | ✅ wired | 0.85 | XXXIII | В словосложении (а также перед суффиксами -īya-, -maya-) у ряда местоимений выступает особая основа на d |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxxii"></a>[`kochergina-lesson:XXXII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8403) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-kochergina-lesson-xxxii), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxii) | Род сложного слова определяется родом последней основы. Внутри сложного слова действуют правила внешних saṃdhi. |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-191"></a>[`zalizniak-1978-sec:191`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2696) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-zalizniak-1978-sec-191) | Основа сложного имени равна последовательности основ соответствующих простых имен |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-107"></a>[`zalizniak-1978-sec:107`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1748) | ✅ wired | 0.85 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-zalizniak-1978-sec-107) | В словосложении (а также перед суффиксами -īya-, -maya-) у ряда местоимений выступает особая основа на d |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -31,8 +35,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1246-1253` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:compounds-overview` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-1246-1253"></a>[`whitney-sec:1246-1253`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L13-L37) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-compounds-overview"></a>[`sangram-article:compounds-overview`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/compounds-overview/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Сноска * (mdx 4667) живёт внутри dvandva-блока, но по содержанию — стыковой saṃdhi первого члена, отнесён к общим правилам; HB-262/263 — сносковые клеймы, обе TRUE/JUSTIFIED
 
@@ -43,9 +47,9 @@ _Заметка:_ Сноска * (mdx 4667) живёт внутри dvandva-бл
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXXII` | ✅ wired | 0.9 | XXXIII, XXXIV | в форме двойственного числа или, при собирательном значении слова (samāhāra-dvandva), в форме единственного числа на -am |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:192` | ✅ wired | 0.9 | XXXIII | означает *А и Б* (гораздо реже *А или Б*) |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.11` | ✅ wired | 0.85 | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | अग्नी­षोमावष्टाभिर्ऋग्भिर्ऋषिरस्तौदिन्द्रावरुणौ |
+| Кочергина 1998 | [`kochergina-lesson:XXXII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8403) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-kochergina-lesson-xxxii), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxii) | в форме двойственного числа или, при собирательном значении слова (samāhāra-dvandva), в форме единственного числа на -am |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-192"></a>[`zalizniak-1978-sec:192`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2708) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-zalizniak-1978-sec-192) | означает *А и Б* (гораздо реже *А или Б*) |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-11"></a>[`knauer-fraza:Nr.11`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L94) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-11), [XL](RU_CONCORDANCE_XL.md#xref-knauer-fraza-nr-11), [XLI](RU_CONCORDANCE_XLI.md#xref-knauer-fraza-nr-11), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-11), [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-knauer-fraza-nr-11), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-knauer-fraza-nr-11) … [(+1)](BOOK_TO_BUHLER.md#xref-knauer-fraza-nr-11) | अग्नी­षोमावष्टाभिर्ऋग्भिर्ऋषिरस्तौदिन्द्रावरुणौ |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -54,8 +58,8 @@ _Заметка:_ Сноска * (mdx 4667) живёт внутри dvandva-бл
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1252-1263` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:compounds-overview` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-1252-1263"></a>[`whitney-sec:1252-1263`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L35-L65) | 🔗 external | 0.97 |
+| Sangram | [`sangram-article:compounds-overview`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/compounds-overview/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Knauer Nr.11.2 — devatā-dvandva в живом тексте (agnīṣomau + rāvaruṇau — те же боги, что в примерах Бюлера agnīṣomau/mitrāvaruṇau); sangram compounds-overview: корпусная частота двандвы 5,1 % против та … *(полностью — topics.yml)*
 
@@ -66,9 +70,9 @@ _Заметка:_ Knauer Nr.11.2 — devatā-dvandva в живом тексте 
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXXII` | ✅ wired | 0.9 | XXXIII, XXXIV | первый элемент которых выражен именем существительным или местоимением и уточняет значение второго элемента сложного слова |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:193` | ✅ wired | 0.9 | XXXIII | А выступает как имя в форме какого-нибудь из косвенных падежей |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:196` | ✅ wired | 0.9 | XXXIII | Изредка в качестве первого члена выступает не основа, а словоформа какого-либо падежа |
+| Кочергина 1998 | [`kochergina-lesson:XXXII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8403) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-kochergina-lesson-xxxii), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxii) | первый элемент которых выражен именем существительным или местоимением и уточняет значение второго элемента сложного слова |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-193"></a>[`zalizniak-1978-sec:193`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2714) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-zalizniak-1978-sec-193) | А выступает как имя в форме какого-нибудь из косвенных падежей |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-196"></a>[`zalizniak-1978-sec:196`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2742) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-zalizniak-1978-sec-196) | Изредка в качестве первого члена выступает не основа, а словоформа какого-либо падежа |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -77,8 +81,8 @@ _Заметка:_ Knauer Nr.11.2 — devatā-dvandva в живом тексте 
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1264-1278` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:tatpurusha` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-1264-1278"></a>[`whitney-sec:1264-1278`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L67-L105) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-tatpurusha"></a>[`sangram-article:tatpurusha`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/tatpurusha/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Уитни-дисбаланс кванторов — витрина темы: у Бюлера «большей частью передний» + «иногда удерживает», у Уитни case-form «by no means rare»; witness-сетка (HK-236/250) уже свела это, конкорданс выводит н … *(полностью — topics.yml)*
 
@@ -89,9 +93,9 @@ _Заметка:_ Уитни-дисбаланс кванторов — витр�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXXII` | ✅ wired | 0.9 | XXXIII, XXXIV | первый элемент которых выражен именем прилагательным, причастием или наречием и уточняет значение второго элемента сложного слова |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:193` | ✅ wired | 0.9 | XXXIII | А выступает как согласованное определение или приложение к Б или как примыкающее к Б наречие |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.11` | ✅ wired | 0.85 | VII, XL, XLI, XXIII, XXXIII, XXXVIII … (+1) | puruṣasiṅhaṁ |
+| Кочергина 1998 | [`kochergina-lesson:XXXII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8403) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-kochergina-lesson-xxxii), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxii) | первый элемент которых выражен именем прилагательным, причастием или наречием и уточняет значение второго элемента сложного слова |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:193`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2714) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-zalizniak-1978-sec-193) | А выступает как согласованное определение или приложение к Б или как примыкающее к Б наречие |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.11`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L94) | ✅ wired | 0.85 | [VII](RU_CONCORDANCE_VII.md#xref-knauer-fraza-nr-11), [XL](RU_CONCORDANCE_XL.md#xref-knauer-fraza-nr-11), [XLI](RU_CONCORDANCE_XLI.md#xref-knauer-fraza-nr-11), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-11), [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-knauer-fraza-nr-11), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-knauer-fraza-nr-11) … [(+1)](BOOK_TO_BUHLER.md#xref-knauer-fraza-nr-11) | puruṣasiṅhaṁ |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -100,8 +104,8 @@ _Заметка:_ Уитни-дисбаланс кванторов — витр�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1279-1291` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:compounds-overview` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-1279-1291"></a>[`whitney-sec:1279-1291`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L107-L139) | 🔗 external | 0.97 |
+| Sangram | [`sangram-article:compounds-overview`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/compounds-overview/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Тройное совпадение примеров: puruṣavyāghraḥ (Бюлер) ↔ vīra-puruṣa- (Зализняк §193) ↔ puruśa-vyāghra (Кочергина XXXII) — одна монета «человек-тигр» у трёх свидетелей; Knauer Nr.11.3 puruṣasiṅhaṁ со сно … *(полностью — topics.yml)*
 
@@ -112,8 +116,8 @@ _Заметка:_ Тройное совпадение примеров: puruṣa
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXXII` | ✅ wired | 0.9 | XXXIII, XXXIV | первый элемент которых выражен именем числительным |
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:193` | ✅ wired | 0.9 | XXXIII | сложные слова с количественным числительным (кроме eka-) в первой части |
+| Кочергина 1998 | [`kochergina-lesson:XXXII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8403) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-kochergina-lesson-xxxii), [XXXIV](RU_CONCORDANCE_XXXIV.md#xref-kochergina-lesson-xxxii) | первый элемент которых выражен именем числительным |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:193`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2714) | ✅ wired | 0.9 | [XXXIII](RU_CONCORDANCE_XXXIII.md#xref-zalizniak-1978-sec-193) | сложные слова с количественным числительным (кроме eka-) в первой части |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -122,8 +126,8 @@ _Заметка:_ Тройное совпадение примеров: puruṣa
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:1312` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:compounds-overview` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-1312"></a>[`whitney-sec:1312`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L203) | 🔗 external | 0.97 |
+| Sangram | [`sangram-article:compounds-overview`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/compounds-overview/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Вложенность по sangram/Лейтану: двигу ⊂ кармадхарая ⊂ татпуруша (Уитни §1263a/§1312 подтверждают); граница класса у свидетелей разная: у Зализняка eka исключён, у Бюлера числительное «количественное» … *(полностью — topics.yml)*
 
@@ -134,8 +138,8 @@ _Заметка:_ Вложенность по sangram/Лейтану: двигу
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

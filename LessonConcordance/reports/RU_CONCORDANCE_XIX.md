@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XIX](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2428) · [Доказательная часть](RU_CONCORDANCE_XIX_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 2428–2582 (заголовок «# УРОК XIX.»)  
 **Тем:** 6 · **лемм в лемма-слое:** 10 · **утверждений:** HB-28, HB-29, HB-30, HB-145, HB-146, HB-147, HB-148, HB-149, HB-150
 
@@ -20,9 +24,9 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:104` | ✅ wired | 0.9 | XIX | yuṣmān, vaḥ |
-| Кочергина 1998 | `kochergina-lesson:XVIII` | ✅ wired | 0.9 | XLIV, XIX | tava G.sg. от tvam |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.9` | ✅ wired | 0.85 | XVIII, XIX, XXVII | tvad anyena kenacit saha |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-104"></a>[`zalizniak-1978-sec:104`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1648) | ✅ wired | 0.9 | [XIX](RU_CONCORDANCE_XIX.md#xref-zalizniak-1978-sec-104) | yuṣmān, vaḥ |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xviii"></a>[`kochergina-lesson:XVIII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L4269) | ✅ wired | 0.9 | [XLIV](RU_CONCORDANCE_XLIV.md#xref-kochergina-lesson-xviii), [XIX](RU_CONCORDANCE_XIX.md#xref-kochergina-lesson-xviii) | tava G.sg. от tvam |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-9"></a>[`knauer-fraza:Nr.9`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L78) | ✅ wired | 0.85 | [XVIII](RU_CONCORDANCE_XVIII.md#xref-knauer-fraza-nr-9), [XIX](RU_CONCORDANCE_XIX.md#xref-knauer-fraza-nr-9), [XXVII](RU_CONCORDANCE_XXVII.md#xref-knauer-fraza-nr-9) | tvad anyena kenacit saha |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -31,8 +35,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:491-505` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:pronouns` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-491-505"></a>[`whitney-sec:491-505`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/07_Pronouns.mdx?plain=1#L15-L61) | 🔗 external | 0.97 |
+| Sangram | <a name="xref-sangram-article-pronouns"></a>[`sangram-article:pronouns`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/pronouns/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Кнауэр Nr.9.11: «tvad anyena kenacit saha» — сложная основа tvad- (§107 З-1978) в живой фразе; sangram pronouns (SG-MO-010): местоимения — исключение из EM3-предела, медиана 12,5 клеток на лемму
 
@@ -43,9 +47,9 @@ _Заметка:_ Кнауэр Nr.9.11: «tvad anyena kenacit saha» — сло�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:105-106` | ✅ wired | 0.97 | XIX | Относительное местоимение ya- *который* склоняется как ta- |
-| Кочергина 1998 | `kochergina-lesson:XXV` | ✅ wired | 0.9 | XIX, XX, XXVII, XXVIII, XXX | Местоимения: относительные, вопросительные, неопределенные и притяжательные |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.9` | ✅ wired | 0.85 | XVIII, XIX, XXVII | tad anyasmai kasmaicid dīyatām |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-105-106"></a>[`zalizniak-1978-sec:105-106`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1678-L1734) | ✅ wired | 0.97 | [XIX](RU_CONCORDANCE_XIX.md#xref-zalizniak-1978-sec-105-106) | Относительное местоимение ya- *который* склоняется как ta- |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxv"></a>[`kochergina-lesson:XXV`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L6133) | ✅ wired | 0.9 | [XIX](RU_CONCORDANCE_XIX.md#xref-kochergina-lesson-xxv), [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxv), [XXVII](RU_CONCORDANCE_XXVII.md#xref-kochergina-lesson-xxv), [XXVIII](RU_CONCORDANCE_XXVIII.md#xref-kochergina-lesson-xxv), [XXX](RU_CONCORDANCE_XXX.md#xref-kochergina-lesson-xxv) | Местоимения: относительные, вопросительные, неопределенные и притяжательные |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.9`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L78) | ✅ wired | 0.85 | [XVIII](RU_CONCORDANCE_XVIII.md#xref-knauer-fraza-nr-9), [XIX](RU_CONCORDANCE_XIX.md#xref-knauer-fraza-nr-9), [XXVII](RU_CONCORDANCE_XXVII.md#xref-knauer-fraza-nr-9) | tad anyasmai kasmaicid dīyatām |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -54,8 +58,8 @@ _Заметка:_ Кнауэр Nr.9.11: «tvad anyena kenacit saha» — сло�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:506-521` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:pronouns` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-506-521"></a>[`whitney-sec:506-521`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/07_Pronouns.mdx?plain=1#L65-L101) | 🔗 external | 0.97 |
+| Sangram | [`sangram-article:pronouns`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/pronouns/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Кнауэр Nr.9.4: «tad anyasmai kasmaicid dīyatām» — tad-форма и anya-форма D.sg. в одной фразе; sangram: superheavy-класс (11 из 38 местоимённых лемм DCS) с аттестацией по § 523 — механический мост к wh … *(полностью — topics.yml)*
 
@@ -66,9 +70,9 @@ _Заметка:_ Кнауэр Nr.9.4: «tad anyasmai kasmaicid dīyatām» — 
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:106` | ✅ wired | 0.97 | XIX, XXVII, XXXI | Местоимение sarva- *весь*: N.sg sarvaḥ |
-| Кочергина 1998 | `kochergina-lesson:XIII` | ✅ wired | 0.9 | II, IV, V, VI, IX, XII … (+1) | Местоимение sarva |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.9` | ✅ wired | 0.85 | XVIII, XIX, XXVII | viçve devās tvā rakṣantu |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-106"></a>[`zalizniak-1978-sec:106`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1734) | ✅ wired | 0.97 | [XIX](RU_CONCORDANCE_XIX.md#xref-zalizniak-1978-sec-106), [XXVII](RU_CONCORDANCE_XXVII.md#xref-zalizniak-1978-sec-106), [XXXI](RU_CONCORDANCE_XXXI.md#xref-zalizniak-1978-sec-106) | Местоимение sarva- *весь*: N.sg sarvaḥ |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xiii"></a>[`kochergina-lesson:XIII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L2585) | ✅ wired | 0.9 | [II](RU_CONCORDANCE_II.md#xref-kochergina-lesson-xiii), [IV](RU_CONCORDANCE_IV.md#xref-kochergina-lesson-xiii), [V](RU_CONCORDANCE_V.md#xref-kochergina-lesson-xiii), [VI](RU_CONCORDANCE_VI.md#xref-kochergina-lesson-xiii), [IX](RU_CONCORDANCE_IX.md#xref-kochergina-lesson-xiii), [XII](RU_CONCORDANCE_XII.md#xref-kochergina-lesson-xiii) … [(+1)](BOOK_TO_BUHLER.md#xref-kochergina-lesson-xiii) | Местоимение sarva |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.9`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L78) | ✅ wired | 0.85 | [XVIII](RU_CONCORDANCE_XVIII.md#xref-knauer-fraza-nr-9), [XIX](RU_CONCORDANCE_XIX.md#xref-knauer-fraza-nr-9), [XXVII](RU_CONCORDANCE_XXVII.md#xref-knauer-fraza-nr-9) | viçve devās tvā rakṣantu |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -77,8 +81,8 @@ _Заметка:_ Кнауэр Nr.9.4: «tad anyasmai kasmaicid dīyatām» — 
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:522-526` | 🔗 external | 0.97 |
-| Sangram | `sangram-article:pronouns` | ✅ wired | 0.9 |
+| Уитни 1889 | <a name="xref-whitney-sec-522-526"></a>[`whitney-sec:522-526`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/07_Pronouns.mdx?plain=1#L105-L113) | 🔗 external | 0.97 |
+| Sangram | [`sangram-article:pronouns`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/sangram/articles/pronouns/index.mdx?plain=1#L8) | ✅ wired | 0.9 |
 
 _Заметка:_ Кнауэр Nr.9.5: «viçve devās tvā rakṣantu» — N.pl. viçve (не viçvāḥ) — местоимённое N.pl. sarva-группы в живой фразе; sangram: sarvam с -m (не -at) по Уитни § 524 — та же -m-оговорка, что §4а Бюлера
 
@@ -89,9 +93,9 @@ _Заметка:_ Кнауэр Nr.9.5: «viçve devās tvā rakṣantu» — N.p
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:227` | ✅ wired | 0.97 | XIX | Небольшая группа словоформ выступает только в качестве энклитик |
-| Кочергина 1998 | `kochergina-lesson:XVII` | ✅ wired | 0.75 | XL, XLI, XIX, XXXV, XXXVI, XXXVIII … (+1) | vas encl. A., D., G. pl. от tvam |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.9` | ✅ wired | 0.85 | XVIII, XIX, XXVII | vayam etat pustakaṁ |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-227"></a>[`zalizniak-1978-sec:227`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2918) | ✅ wired | 0.97 | [XIX](RU_CONCORDANCE_XIX.md#xref-zalizniak-1978-sec-227) | Небольшая группа словоформ выступает только в качестве энклитик |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xvii"></a>[`kochergina-lesson:XVII`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L3872) | ✅ wired | 0.75 | [XL](RU_CONCORDANCE_XL.md#xref-kochergina-lesson-xvii), [XLI](RU_CONCORDANCE_XLI.md#xref-kochergina-lesson-xvii), [XIX](RU_CONCORDANCE_XIX.md#xref-kochergina-lesson-xvii), [XXXV](RU_CONCORDANCE_XXXV.md#xref-kochergina-lesson-xvii), [XXXVI](RU_CONCORDANCE_XXXVI.md#xref-kochergina-lesson-xvii), [XXXVIII](RU_CONCORDANCE_XXXVIII.md#xref-kochergina-lesson-xvii) … [(+1)](BOOK_TO_BUHLER.md#xref-kochergina-lesson-xvii) | vas encl. A., D., G. pl. от tvam |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.9`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L78) | ✅ wired | 0.85 | [XVIII](RU_CONCORDANCE_XVIII.md#xref-knauer-fraza-nr-9), [XIX](RU_CONCORDANCE_XIX.md#xref-knauer-fraza-nr-9), [XXVII](RU_CONCORDANCE_XXVII.md#xref-knauer-fraza-nr-9) | vayam etat pustakaṁ |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -100,7 +104,7 @@ _Заметка:_ Кнауэр Nr.9.5: «viçve devās tvā rakṣantu» — N.p
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:491-493` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-491-493"></a>[`whitney-sec:491-493`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/07_Pronouns.mdx?plain=1#L15-L23) | 🔗 external | 0.97 |
 
 _Заметка:_ Кнауэр Nr.9: «vayam etat pustakaṁ ne 'chāmas» — pl. вместо sg. 1-го лица (HB-150) в живой фразе; энклитическое tvā — Nr.9.5 «viçve devās tvā rakṣantu» (фраза посажена в sarva-тему как N.pl. viçve — дв … *(полностью — topics.yml)*
 
@@ -111,9 +115,9 @@ _Заметка:_ Кнауэр Nr.9: «vayam etat pustakaṁ ne 'chāmas» — p
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:44` | ✅ wired | 0.9 | IV, V, XIX | перед гласной a оно также дает o, но само это a исчезает |
-| Кочергина 1998 | `kochergina-lesson:VI` | ✅ wired | 0.75 | I, IV, V, XIX | sa paramadhārmikaḥ (из paramadhārmikas) |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.9` | ✅ wired | 0.85 | XVIII, XIX, XXVII | yo na kiṁcit paçyati |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-44"></a>[`zalizniak-1978-sec:44`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L628) | ✅ wired | 0.9 | [IV](RU_CONCORDANCE_IV.md#xref-zalizniak-1978-sec-44), [V](RU_CONCORDANCE_V.md#xref-zalizniak-1978-sec-44), [XIX](RU_CONCORDANCE_XIX.md#xref-zalizniak-1978-sec-44) | перед гласной a оно также дает o, но само это a исчезает |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-vi"></a>[`kochergina-lesson:VI`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L1187) | ✅ wired | 0.75 | [I](RU_CONCORDANCE_I.md#xref-kochergina-lesson-vi), [IV](RU_CONCORDANCE_IV.md#xref-kochergina-lesson-vi), [V](RU_CONCORDANCE_V.md#xref-kochergina-lesson-vi), [XIX](RU_CONCORDANCE_XIX.md#xref-kochergina-lesson-vi) | sa paramadhārmikaḥ (из paramadhārmikas) |
+| Кнауэр, Frazy 1908 | [`knauer-fraza:Nr.9`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L78) | ✅ wired | 0.85 | [XVIII](RU_CONCORDANCE_XVIII.md#xref-knauer-fraza-nr-9), [XIX](RU_CONCORDANCE_XIX.md#xref-knauer-fraza-nr-9), [XXVII](RU_CONCORDANCE_XXVII.md#xref-knauer-fraza-nr-9) | yo na kiṁcit paçyati |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -122,7 +126,7 @@ _Заметка:_ Кнауэр Nr.9: «vayam etat pustakaṁ ne 'chāmas» — p
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:176` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-176"></a>[`whitney-sec:176`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/03_Rules_of_Euphonic_Combination.mdx?plain=1#L205) | 🔗 external | 0.97 |
 
 _Заметка:_ Упражнение урока работает на правиле: «स पार्थिव उच्यते» — sa перед p; exact-совпадение Nr.9.180 «…यः स मे श्रीहरिर्गतिः» — sa перед m; knauer-спот «yo na kiṁcit paçyati» — yaḥ перед n (та же серия §5 … *(полностью — topics.yml)*
 
@@ -133,15 +137,15 @@ _Заметка:_ Упражнение урока работает на прав
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Гасунс, Dhātu 2014 | `dhatu:glava7-ukazatel-zaliznyaka` | 🔗 external | 0.85 | I, II, III, IV, V, VI … (+41) | Идея Зализняка проста и мощна |
-| Толчельников 2026 (morphoclass) | `talmud:morphoclass-crosswalk-1975-2014-2026` | 🔗 external | 0.8 | I, II, III, IV, V, VI … (+41) | — |
-| Фриш, Словарь к читанке (1956) | `frish:pc-169` | ✅ wired | 0.85 | II, XLIV, XLV, XIX, XXXVII | pā: пить, сосать, глотать, впиваться глазами, наслаждаться видом; pā: охранять, стеречь, защищать, владеть |
-| Фриш, Словарь к читанке (1956) | `frish:pc-191` | ✅ wired | 0.85 | XIX, XXXVII | prī: радовать, успокаивать |
-| Фриш, Словарь к читанке (1956) | `frish:pc-252` | ✅ wired | 0.85 | X, XLV, XLVII, XIX, XXX, XXXIX | vac: сказать, говорить, рассказывать, излагать, называть, декламировать, бранить |
-| Фриш, Словарь к читанке (1956) | `frish:pc-318` | ✅ wired | 0.85 | VIII, XIX | sah: быть сильным, побеждать, по-, ражать, сопротивляться, выдержать, быть способным, терпеть,…; sah: выносящий, преодолевающий |
-| Фриш, Словарь к читанке (1956) | `frish:pc-343` | ✅ wired | 0.85 | XLI, XLIII, XIII, XLVII, XLVIII, XIX … (+1) | han: бить, ударить, попасть, повредить, поранить, уничтожить, подавить, утолить, убить; han: убивающий; убийца, разоритель |
-| Фриш, Словарь к читанке (1956) | `frish:pc-349` | ✅ wired | 0.85 | III, XLI, XLIII, XIX | hvā: звать, призывать, вызывать, взывать; hrī: стыд, робость, боязнь |
-| Фриш, Словарь к читанке (1956) | `frish:pc-47` | ✅ wired | 0.85 | XL, XIX | ās: междометие употребляющееся в гневе или воспоминании; ās: сидеть, быть посаженным, оставаться, неустанно (без перерыва) делать что-нибудь |
+| Гасунс, Dhātu 2014 | <a name="xref-dhatu-glava7-ukazatel-zaliznyaka"></a>[`dhatu:glava7-ukazatel-zaliznyaka`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/GasunsDhatu_2014/07_glava7_ukazatel-zaliznyaka.mdx?plain=1#L8) (глава целиком) | 🔗 external | 0.85 | [I](RU_CONCORDANCE_I.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [II](RU_CONCORDANCE_II.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [III](RU_CONCORDANCE_III.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [IV](RU_CONCORDANCE_IV.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [V](RU_CONCORDANCE_V.md#xref-dhatu-glava7-ukazatel-zaliznyaka), [VI](RU_CONCORDANCE_VI.md#xref-dhatu-glava7-ukazatel-zaliznyaka) … [(+41)](BOOK_TO_BUHLER.md#xref-dhatu-glava7-ukazatel-zaliznyaka) | Идея Зализняка проста и мощна |
+| Толчельников 2026 (morphoclass) | <a name="xref-talmud-morphoclass-crosswalk-1975-2014-2026"></a>[`talmud:morphoclass-crosswalk-1975-2014-2026`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv?plain=1#L1) (таблица целиком) | 🔗 external | 0.8 | [I](RU_CONCORDANCE_I.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [II](RU_CONCORDANCE_II.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [III](RU_CONCORDANCE_III.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [IV](RU_CONCORDANCE_IV.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [V](RU_CONCORDANCE_V.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026), [VI](RU_CONCORDANCE_VI.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) … [(+41)](BOOK_TO_BUHLER.md#xref-talmud-morphoclass-crosswalk-1975-2014-2026) | — |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-169"></a>[`frish:pc-169`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E169%3Ck1%3E) | ✅ wired | 0.85 | [II](RU_CONCORDANCE_II.md#xref-frish-pc-169), [XLIV](RU_CONCORDANCE_XLIV.md#xref-frish-pc-169), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-169), [XIX](RU_CONCORDANCE_XIX.md#xref-frish-pc-169), [XXXVII](RU_CONCORDANCE_XXXVII.md#xref-frish-pc-169) | pā: пить, сосать, глотать, впиваться глазами, наслаждаться видом; pā: охранять, стеречь, защищать, владеть |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-191"></a>[`frish:pc-191`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E191%3Ck1%3E) | ✅ wired | 0.85 | [XIX](RU_CONCORDANCE_XIX.md#xref-frish-pc-191), [XXXVII](RU_CONCORDANCE_XXXVII.md#xref-frish-pc-191) | prī: радовать, успокаивать |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-252"></a>[`frish:pc-252`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E252%3Ck1%3E) | ✅ wired | 0.85 | [X](RU_CONCORDANCE_X.md#xref-frish-pc-252), [XLV](RU_CONCORDANCE_XLV.md#xref-frish-pc-252), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-252), [XIX](RU_CONCORDANCE_XIX.md#xref-frish-pc-252), [XXX](RU_CONCORDANCE_XXX.md#xref-frish-pc-252), [XXXIX](RU_CONCORDANCE_XXXIX.md#xref-frish-pc-252) | vac: сказать, говорить, рассказывать, излагать, называть, декламировать, бранить |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-318"></a>[`frish:pc-318`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E318%3Ck1%3E) | ✅ wired | 0.85 | [VIII](RU_CONCORDANCE_VIII.md#xref-frish-pc-318), [XIX](RU_CONCORDANCE_XIX.md#xref-frish-pc-318) | sah: быть сильным, побеждать, по-, ражать, сопротивляться, выдержать, быть способным, терпеть,…; sah: выносящий, преодолевающий |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-343"></a>[`frish:pc-343`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E343%3Ck1%3E) | ✅ wired | 0.85 | [XLI](RU_CONCORDANCE_XLI.md#xref-frish-pc-343), [XLIII](RU_CONCORDANCE_XLIII.md#xref-frish-pc-343), [XIII](RU_CONCORDANCE_XIII.md#xref-frish-pc-343), [XLVII](RU_CONCORDANCE_XLVII.md#xref-frish-pc-343), [XLVIII](RU_CONCORDANCE_XLVIII.md#xref-frish-pc-343), [XIX](RU_CONCORDANCE_XIX.md#xref-frish-pc-343) … [(+1)](BOOK_TO_BUHLER.md#xref-frish-pc-343) | han: бить, ударить, попасть, повредить, поранить, уничтожить, подавить, утолить, убить; han: убивающий; убийца, разоритель |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-349"></a>[`frish:pc-349`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E349%3Ck1%3E) | ✅ wired | 0.85 | [III](RU_CONCORDANCE_III.md#xref-frish-pc-349), [XLI](RU_CONCORDANCE_XLI.md#xref-frish-pc-349), [XLIII](RU_CONCORDANCE_XLIII.md#xref-frish-pc-349), [XIX](RU_CONCORDANCE_XIX.md#xref-frish-pc-349) | hvā: звать, призывать, вызывать, взывать; hrī: стыд, робость, боязнь |
+| Фриш, Словарь к читанке (1956) | <a name="xref-frish-pc-47"></a>[`frish:pc-47`](https://raw.githubusercontent.com/gasyoun/SanskritGrammar/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BibliothecaSanscritica/FriVocabulary_1956/fri.txt#:~:text=%3Cpc%3E047%3Ck1%3E) | ✅ wired | 0.85 | [XL](RU_CONCORDANCE_XL.md#xref-frish-pc-47), [XIX](RU_CONCORDANCE_XIX.md#xref-frish-pc-47) | ās: междометие употребляющееся в гневе или воспоминании; ās: сидеть, быть посаженным, оставаться, неустанно (без перерыва) делать что-нибудь |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 

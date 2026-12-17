@@ -4,6 +4,10 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 Сгенерировано [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py) из [`topics.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) + [`typed_link_buhler_lessons.tsv`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) + `matches.json` / `sentences.json` / `buhler_provenance.csv` / `corpus_layer.tsv`. **Не править руками.**
 
+[Бюлер, урок XXXII](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4579) · [Доказательная часть](RU_CONCORDANCE_XXXII_EVIDENCE.md) · [От книги к урокам](BOOK_TO_BUHLER.md)
+
+Ссылки открывают строки источника. Статус отражает исходную проверку, а не наличие ссылки. У Фриша `pc` означает страницу словаря. Если переход не сработал, найдите в тексте метку страницы, например `<pc>034`.
+
 **Локус урока:** BuhlerLeitfaden_1923/Buhler_Unicode.mdx, строки 4579–4656 (заголовок «# УРОК XXXII.» — с точкой)  
 **Тем:** 4 · **лемм в лемма-слое:** 0 · **утверждений:** HB-47, HB-252, HB-253, HB-254, HB-255, HB-256, HB-257
 
@@ -20,8 +24,8 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:185` | ✅ wired | 0.9 | XXIII, XXXII | Обычные суффиксы --- -tara- (сравнит.), -tama- (превосходн.) |
-| Кочергина 1998 | `kochergina-lesson:XXIX` | ✅ wired | 0.9 | XX, XXII, XXIII, XXIV, XXXII | образуется путем прибавления к основе прилагательного вторичных суффиксов -tara |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-185"></a>[`zalizniak-1978-sec:185`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2664) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-zalizniak-1978-sec-185), [XXXII](RU_CONCORDANCE_XXXII.md#xref-zalizniak-1978-sec-185) | Обычные суффиксы --- -tara- (сравнит.), -tama- (превосходн.) |
+| Кочергина 1998 | <a name="xref-kochergina-lesson-xxix"></a>[`kochergina-lesson:XXIX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7247) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxix), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxix), [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxix), [XXIV](RU_CONCORDANCE_XXIV.md#xref-kochergina-lesson-xxix), [XXXII](RU_CONCORDANCE_XXXII.md#xref-kochergina-lesson-xxix) | образуется путем прибавления к основе прилагательного вторичных суффиксов -tara |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -30,7 +34,7 @@ _Created: 06-12-2026 · Last updated: 06-12-2026_
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:471-473` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-471-473"></a>[`whitney-sec:471-473`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L425-L431) | 🔗 external | 0.97 |
 
 _Заметка:_ Съёмка слоёв: Бюлер и Уитни расходятся в порядке подачи (Бюлер ведёт продуктивный слой первым, Уитни §466–470 — первичным); З-1978 кладёт элатив в то же §, где Бюлер держит его в §4
 
@@ -41,9 +45,9 @@ _Заметка:_ Съёмка слоёв: Бюлер и Уитни расход
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:185` | ✅ wired | 0.9 | XXIII, XXXII | присоединяются не к основе прилагательного, а к его корню |
-| Кочергина 1998 | `kochergina-lesson:XXIX` | ✅ wired | 0.9 | XX, XXII, XXIII, XXIV, XXXII | Реже употребляется первичный суффикс -(ī)yaṃs |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.8` | ✅ wired | 0.9 | XXXI, XXXII | मोक्षाय ज्ञानं यज्ञेभ्यः साधीय इति पुराणैरुक्तम् |
+| Зализняк, Очерк 1978 | [`zalizniak-1978-sec:185`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2664) | ✅ wired | 0.9 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-zalizniak-1978-sec-185), [XXXII](RU_CONCORDANCE_XXXII.md#xref-zalizniak-1978-sec-185) | присоединяются не к основе прилагательного, а к его корню |
+| Кочергина 1998 | [`kochergina-lesson:XXIX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7247) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxix), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxix), [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxix), [XXIV](RU_CONCORDANCE_XXIV.md#xref-kochergina-lesson-xxix), [XXXII](RU_CONCORDANCE_XXXII.md#xref-kochergina-lesson-xxix) | Реже употребляется первичный суффикс -(ī)yaṃs |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-8"></a>[`knauer-fraza:Nr.8`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L70) | ✅ wired | 0.9 | [XXXI](RU_CONCORDANCE_XXXI.md#xref-knauer-fraza-nr-8), [XXXII](RU_CONCORDANCE_XXXII.md#xref-knauer-fraza-nr-8) | मोक्षाय ज्ञानं यज्ञेभ्यः साधीय इति पुराणैरुक्तम् |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -52,7 +56,7 @@ _Заметка:_ Съёмка слоёв: Бюлер и Уитни расход
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:467-470` | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-467-470"></a>[`whitney-sec:467-470`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L415-L423) | 🔗 external | 0.95 |
 
 _Заметка:_ Редкий случай дословного совпадения тезиса Бюлера и З-1978 («не к основе, а к корню»); reuse-фраза Кнауэра Nr.8 (साधीय = sādhīyas «лучший») — первичный ряд в живом тексте упражнения
 
@@ -63,9 +67,9 @@ _Заметка:_ Редкий случай дословного совпаде�
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Зализняк, Очерк 1978 | `zalizniak-1978-sec:93` | ✅ wired | 0.85 | XXIII, XXXII | Образец: kanīyaṁs- (m, n) |
-| Кочергина 1998 | `kochergina-lesson:XXIX` | ✅ wired | 0.9 | XX, XXII, XXIII, XXIV, XXXII | Ряд прилагательных употребляется только в сравнительной или превосходной степени |
-| Кнауэр, Frazy 1908 | `knauer-fraza:Nr.7` | ✅ wired | 0.9 | XX, XXIII, XXIV, XXV, XXXII | कनीयांसो भ्रातरो रामस्याभवन् |
+| Зализняк, Очерк 1978 | <a name="xref-zalizniak-1978-sec-93"></a>[`zalizniak-1978-sec:93`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L1494) | ✅ wired | 0.85 | [XXIII](RU_CONCORDANCE_XXIII.md#xref-zalizniak-1978-sec-93), [XXXII](RU_CONCORDANCE_XXXII.md#xref-zalizniak-1978-sec-93) | Образец: kanīyaṁs- (m, n) |
+| Кочергина 1998 | [`kochergina-lesson:XXIX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7247) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxix), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxix), [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxix), [XXIV](RU_CONCORDANCE_XXIV.md#xref-kochergina-lesson-xxix), [XXXII](RU_CONCORDANCE_XXXII.md#xref-kochergina-lesson-xxix) | Ряд прилагательных употребляется только в сравнительной или превосходной степени |
+| Кнауэр, Frazy 1908 | <a name="xref-knauer-fraza-nr-7"></a>[`knauer-fraza:Nr.7`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L62) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-knauer-fraza-nr-7), [XXIII](RU_CONCORDANCE_XXIII.md#xref-knauer-fraza-nr-7), [XXIV](RU_CONCORDANCE_XXIV.md#xref-knauer-fraza-nr-7), [XXV](RU_CONCORDANCE_XXV.md#xref-knauer-fraza-nr-7), [XXXII](RU_CONCORDANCE_XXXII.md#xref-knauer-fraza-nr-7) | कनीयांसो भ्रातरो रामस्याभवन् |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -74,7 +78,7 @@ _Заметка:_ Редкий случай дословного совпаде�
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:470` | 🔗 external | 0.97 |
+| Уитни 1889 | <a name="xref-whitney-sec-470"></a>[`whitney-sec:470`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L423) | 🔗 external | 0.97 |
 
 _Заметка:_ Reuse-фраза Кнауэра Nr.7 (कनीयांसो «трое младших братьев Рамы») — супплетив из списка Бюлера в живом тексте; сноска ^20^ Кнауэра разрывает «त्रयः कनीयांसो» — фраза-спот взята без «त्रयः» (прецедент E1 … *(полностью — topics.yml)*
 
@@ -85,7 +89,7 @@ _Заметка:_ Reuse-фраза Кнауэра Nr.7 (कनीयांसो
 
 | Русский свидетель | Локус | Статус | Уверенность | Обратные уроки | Фраза-утверждение |
 |---|---|---|---|---|---|
-| Кочергина 1998 | `kochergina-lesson:XXIX` | ✅ wired | 0.9 | XX, XXII, XXIII, XXIV, XXXII | Прилагательные в сравнительной степени употребляются с существительным в отложительном падеже |
+| Кочергина 1998 | [`kochergina-lesson:XXIX`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L7247) | ✅ wired | 0.9 | [XX](RU_CONCORDANCE_XX.md#xref-kochergina-lesson-xxix), [XXII](RU_CONCORDANCE_XXII.md#xref-kochergina-lesson-xxix), [XXIII](RU_CONCORDANCE_XXIII.md#xref-kochergina-lesson-xxix), [XXIV](RU_CONCORDANCE_XXIV.md#xref-kochergina-lesson-xxix), [XXXII](RU_CONCORDANCE_XXXII.md#xref-kochergina-lesson-xxix) | Прилагательные в сравнительной степени употребляются с существительным в отложительном падеже |
 
 **Что добавляет русский свидетель (цитаты из topics.yml):**
 
@@ -94,7 +98,7 @@ _Заметка:_ Reuse-фраза Кнауэра Nr.7 (कनीयांसो
 
 | Нерусский / внешний свидетель | Локус | Статус | Уверенность |
 |---|---|---|---|
-| Уитни 1889 | `whitney-sec:292` | 🔗 external | 0.95 |
+| Уитни 1889 | <a name="xref-whitney-sec-292"></a>[`whitney-sec:292`](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/04_Declension.mdx?plain=1#L87) | 🔗 external | 0.95 |
 
 _Заметка:_ Кочергина XXIX единственная из свидетелей даёт ОБЕ половины правила с примерами; Уитни — только аблативную (§292b); элативная оговорка Бюлера (garīyān) пересекается с безотносительным значением З-1978 … *(полностью — topics.yml)*
 

@@ -1,6 +1,14 @@
 # LessonConcordance — поурочный конкорданс Бюлера (урок × все источники)
 
-_Created: 01-10-2026 · Last updated: 16-12-2026_
+_Created: 01-10-2026 · Last updated: 17-12-2026_
+
+**[Уроки I–XLVIII и обратный указатель по книгам](reports/BOOK_TO_BUHLER.md)** · [Урок XXX](reports/RU_CONCORDANCE_XXX.md) · [Урок XXXI](reports/RU_CONCORDANCE_XXXI.md)
+
+Нажмите номер урока, затем локус в таблице. Вернуться к другим урокам на ту же тему
+можно по номерам в графе «Обратные уроки» или через указатель. Ссылки закреплены
+за редакцией источников, а не за перемещающейся веткой. В словаре Фриша `pc` обозначает
+печатную страницу словаря. Если браузер не выделил текст, найдите, например, `<pc>111`.
+Наличие ссылки само по себе не подтверждает утверждения и не меняет статус приёмки.
 
 Для каждого урока [Бюлера-1923](https://gasyoun.github.io/SanskritGrammar/grammars/BuhlerLeitfaden_1923/Buhler_Unicode/)
 (48 уроков) и каждой темы внутри него — связи с локусами всех остальных
@@ -56,7 +64,7 @@ _Created: 01-10-2026 · Last updated: 16-12-2026_
   оценка метода: чем русско-первый порядок НЕ является (не иерархия доказательности, не датасет,
   не публикация), где упирается (конвенции локуса, не курирование) и три варианта следующей партии с ценой.
 - Генератор: [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py)
-  (`--check` — побайтовая сверка отчётов и машинной сводки `reports/ru_concordance_coverage.json` с данными; данные свидетелей и рендер — `scripts/ru_concordance_data.py`, `scripts/ru_concordance_render.py`).
+  (`--check` — побайтовая сверка отчётов, обратного указателя и машинной сводки `reports/ru_concordance_coverage.json` с данными; данные свидетелей и рендер — `scripts/ru_concordance_data.py`, `scripts/ru_concordance_render.py`).
 
 ## Указатели на существующие регистры (D3 — индекс, не дубль)
 
@@ -84,5 +92,17 @@ _Created: 01-10-2026 · Last updated: 16-12-2026_
 После любой правки topics.yml — прогон
 `python scripts/export_grammar_concordance.py --check --out <Systema>/resources/data/grammar_concordance.json`
 (байт-сверка; контракт проекции закреплён тестами `tests/test_concordance_export.py`).
+
+### Как обновить координаты ссылок в GitHub
+
+Для текстов новой редакции пересоберите [индекс строк](buhler_source_lines.json) по полному SHA сохранённого коммита. Из корня репозитория:
+
+```sh
+python scripts/buhler_crosslinks.py "$(git rev-parse HEAD)" > LessonConcordance/buhler_source_lines.json
+python scripts/build_russian_concordance.py
+python scripts/build_russian_concordance.py --check
+```
+
+Проверьте изменения индекса перед коммитом. Неразрешённый локус остаётся текстом с пометкой. Ссылки в отдельных авторских руководствах XXX и XXXI фиксируют просмотренную редакцию и не изменяются этой командой.
 
 _Гасунс_
