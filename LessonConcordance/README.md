@@ -20,21 +20,24 @@ _Created: 01-10-2026 · Last updated: 17-12-2026_
 [H5595](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H5595-OxAlpha_SanskritGrammar_buhler-lesson-concordance-pilot_01.10.26.md).
 
 Как читать готовый урок (образец — XXX, все слои сразу):
-[docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md) —
+[docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md](../docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md) —
 маршрут чтения, пять тем, реестр утверждений, опечатки, корпусные числа и команды
 перегенерации. Урок XXXI (числительные) —
-[docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md) — 31 строка-связь и матрица «тема × книга». Метод «урок-первым» (F1–F13) —
+[docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md](../docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md) — матрица «тема × книга».
+13-12-2026 в реестре была 31 связь урока XXXI. 15-12-2026 к теме `lesson-roots` добавили
+страницу 111 словаря Фриша. Теперь в реестре [32 связи](reports/RU_CONCORDANCE_XXXI.md#xref-frish-pc-111).
+Метод «урок-первым» (F1–F13) —
 [DECISIONS_BUHLER_LESSON_FIRST_2026-12-02/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/DECISIONS_BUHLER_LESSON_FIRST_2026-12-02).
 
 ## Слои
 
-- [typed_link_buhler_lessons.tsv](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/typed_link_buhler_lessons.tsv) —
+- [typed_link_buhler_lessons.tsv](typed_link_buhler_lessons.tsv) —
   Type-D датасет (10 колонок по
   [TYPED_LINK_ID_GRAMMAR.md](https://github.com/gasyoun/Uprava/blob/main/TYPED_LINK_ID_GRAMMAR.md) §1;
   anchor `buhler-topic:<урок>.<тема>`, target — локус источника: `whitney-sec`, `kochergina-lesson`,
   `knauer-fraza`, `zalizniak-1978-sec`, `sangram-article`, `dhatu`, `talmud`, …).
   Линт: [kosha typed_link_lint.py](https://github.com/gasyoun/kosha/blob/main/scripts/typed_link_lint.py) — 0 ошибок обязательно.
-- [topics.yml](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/topics.yml) —
+- [topics.yml](topics.yml) —
   контролируемый словарь тем (версионируется, D13), вердикты об исключениях с цитатами локусов,
   лемма-таблица урока (корень × З-1975 × З-1978 × crosswalk-покрытие).
 - [catalog.mdx](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/catalog.mdx) —
@@ -53,17 +56,17 @@ _Created: 01-10-2026 · Last updated: 17-12-2026_
 
 ## Русско-первый слой (H8816)
 
-- [`reports/RU_CONCORDANCE_XVIII.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XVIII.md) +
-  [`..._XVIII_EVIDENCE.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XVIII_EVIDENCE.md) и
-  [`reports/RU_CONCORDANCE_XXX.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XXX.md) +
-  [`..._XXX_EVIDENCE.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XXX_EVIDENCE.md) —
+- [`reports/RU_CONCORDANCE_XVIII.md`](reports/RU_CONCORDANCE_XVIII.md) +
+  [`..._XVIII_EVIDENCE.md`](reports/RU_CONCORDANCE_XVIII_EVIDENCE.md) и
+  [`reports/RU_CONCORDANCE_XXX.md`](reports/RU_CONCORDANCE_XXX.md) +
+  [`..._XXX_EVIDENCE.md`](reports/RU_CONCORDANCE_XXX_EVIDENCE.md) —
   тот же курированный материал в читательском порядке: читательская часть (русские свидетели первыми,
   честные пробелы) и доказательная (нерусский аппарат: Уитни, Apte, Speyer, Sangram, Pāṇini, DCS;
   оба направления упражнений; покрытие, цена, остатки).
-- [`RU_CONCORDANCE_METHODOLOGY_2026.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/RU_CONCORDANCE_METHODOLOGY_2026.md) —
+- [`RU_CONCORDANCE_METHODOLOGY_2026.md`](RU_CONCORDANCE_METHODOLOGY_2026.md) —
   оценка метода: чем русско-первый порядок НЕ является (не иерархия доказательности, не датасет,
   не публикация), где упирается (конвенции локуса, не курирование) и три варианта следующей партии с ценой.
-- Генератор: [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py)
+- Генератор: [`scripts/build_russian_concordance.py`](../scripts/build_russian_concordance.py)
   (`--check` — побайтовая сверка отчётов, обратного указателя и машинной сводки `reports/ru_concordance_coverage.json` с данными; данные свидетелей и рендер — `scripts/ru_concordance_data.py`, `scripts/ru_concordance_render.py`).
 
 ## Указатели на существующие регистры (D3 — индекс, не дубль)
