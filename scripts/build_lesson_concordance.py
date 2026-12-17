@@ -334,6 +334,90 @@ def locus_page(prefix, tail):
     return None
 
 
+# F12: these columns are independent of the historical Whitney/H1242 table.
+BASE_WITNESSES = ("buhler", "whitney", "zalizniak-1978", "kochergina")
+F12_WITNESSES = ("apte", "zalizniak-2004")
+F12_COMPARISONS = {"СОВПАДАЕТ", "ЧАСТИЧНО", "РАСХОДИТСЯ"}
+
+
+def f12_source_lines(who):
+    """Line -> (actual section id, text). A phrase elsewhere is not evidence."""
+    if who == "apte":
+        path = LOCAL_SOURCE_FILES[who]
+        starts = {}
+    else:
+        path = ANCHOR_REGISTRIES[who]["mdx"]
+        starts = {int(rec["line"]): key for key, rec in anchors()[who].items()}
+    section = None
+    lines = {}
+    with open(os.path.join(ROOT, path), encoding="utf-8") as fh:
+        for n, line in enumerate(fh, 1):
+            if who == "apte":
+                match = re.match(r"^\s*(?:\*\*)?§\s*(\d+)(?=\*\*|\.|\s|$)", line)
+                if match:
+                    section = match.group(1)
+            elif n in starts:
+                section = starts[n]
+            lines[n] = (section, line)
+    return lines
+
+
+def validate_f12(lessons, by_anchor):
+    """Validate the two optional columns as a pair for a whole opted-in lesson.
+
+    One compared cell = one (topic, witness), even when it cites several rows.
+    The original four voices and verdict are never recomputed from this set.
+    """
+    sources = {}
+    compared = set()
+    for rn, lesson in lessons.items():
+        topics = lesson["topics"]
+        if not any(w in (t.get("exceptions") or {}) for t in topics for w in F12_WITNESSES):
+            continue
+        for topic in topics:
+            aid = f"buhler-topic:{rn}.{topic['key']}"
+            for who in F12_WITNESSES:
+                error = f"F12-FAIL: {aid} / {who}"
+                value = (topic.get("exceptions") or {}).get(who)
+                if not isinstance(value, str):
+                    raise ValueError(f"{error}: missing cell")
+                head, _, note = value.partition(" — ")
+                if not note.strip():
+                    raise ValueError(f"{error}: missing scope")
+                if head in ("НЕ ПРОВЕРЕНО", "НЕПРИМЕНИМО"):
+                    continue
+                status, _, refs = head.partition(" [")
+                if status not in F12_COMPARISONS | {"КОНТЕКСТ"} or not refs.endswith("]"):
+                    raise ValueError(f"{error}: invalid status or references")
+                if who not in sources:
+                    sources[who] = f12_source_lines(who)
+                cited = set()
+                for ref in refs[:-1].split(", "):
+                    locus, _, n = ref.rpartition("@")
+                    prefix, _, section = locus.partition(":")
+                    rows = [r for r in by_anchor.get(aid, ())
+                            if r["anchor_type"] == "buhler-topic" and r["link_type"] == "thematic"
+                            and r["anchor_id"] == aid and r["target_locus"] == locus]
+                    if prefix != who or len(rows) != 1 or locus in cited:
+                        raise ValueError(f"{error}: expected one typed link for {locus}")
+                    cited.add(locus)
+                    spot = (topic.get("spots") or {}).get(locus)
+                    actual, line = sources[who].get(int(n) if n.isdecimal() else 0, (None, ""))
+                    if actual != section or not spot or spot not in line:
+                        raise ValueError(f"{error}: source drift at {ref}")
+                if status in F12_COMPARISONS:
+                    compared.add((aid, who))
+    return compared
+
+
+def exception_lines(exc):
+    """Keep legacy pages byte-identical. New columns are explicitly curated."""
+    for who in BASE_WITNESSES + F12_WITNESSES:
+        if exc.get(who):
+            label = TARGET_LABELS[who] if who in F12_WITNESSES else who
+            yield f"- **{label}**: {exc[who]}"
+
+
 def main():
     with open(TOPICS, encoding="utf-8") as fh:
         topics_doc = yaml.safe_load(fh)
@@ -344,6 +428,8 @@ def main():
     for row in load_rows():
         by_anchor[row["anchor_id"]].append(row)
 
+    compared = validate_f12(topics_doc["lessons"], by_anchor)
+    print(f"F12: {len(compared)} compared topic/witness pairs (context and gaps excluded)")
     claim_lines = claims_line_index()
 
     def claim_link(hid):
@@ -501,11 +587,11 @@ def main():
                 out.append("**Исключения** (гипотеза: «у Бюлера много, у Зализняка-1978 нет, у Уитни всегда?»):"
                            f" **{exc.get('verdict', '—')}**")
                 out.append("")
-                for who in ("buhler", "whitney", "zalizniak-1978", "kochergina"):
-                    if exc.get(who):
-                        out.append(f"- **{who}**: {exc[who]}")
+                out.extend(exception_lines(exc))
                 out.append("")
-                out.append(f"*Свидетели по теме (4-witness сетка):* [{os.path.basename(WITNESS_DOC)}]({WITNESS_DOC})")
+                title = ("Отдельный реестр Уитни (4 свидетеля, H1242)"
+                         if any(w in exc for w in F12_WITNESSES) else "Свидетели по теме (4-witness сетка)")
+                out.append(f"*{title}:* [{os.path.basename(WITNESS_DOC)}]({WITNESS_DOC})")
                 out.append("")
             if topic.get("lemmas"):
                 out.append(f"*Лемма-слой (ряды — только у Зализняка; у Кочергиной класс при глаголе, МГ 02-10):* "
