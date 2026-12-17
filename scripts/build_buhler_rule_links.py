@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 import yaml
 from build_claims import _SUTRA_RE, validate_sutra_citations
@@ -138,6 +138,7 @@ def build(read, fixture):
         ids.sort(key=lambda k: (int(claims[k]["loc"].split()[-1]), order(k)))
     pilot = yaml.safe_load(fixture)
     rules = pilot["rules"]
+    check(rules.keys() <= claims.keys(), "unknown HB in pilot")
     active = {claims[k]["loc"].split()[1] for k in rules}
     check(set(pilot["lessons"]) == active, "missing lesson in pilot")
     check(set(rules) == {k for name in active for k in by_lesson[name]}, "missing HB in pilot")
@@ -164,6 +165,8 @@ def build(read, fixture):
     p = {k: panini(e["ref"]) for k, e in claims.items()}
     wh = {k: whitney(e["ref"]) for k, e in claims.items()}
     check(all(bool(wh[k]) == ("§" in e["ref"]) for k, e in claims.items()), "unparsed §")
+    two_layer_lessons = set(pilot["two_layer_lessons"])
+    check(two_layer_lessons <= active, "companion requirement for lesson outside pilot")
     targets = {}
     for code, (book, a, b, marker, caption) in pilot["witnesses"].items():
         if book == "whitney-sec":
@@ -172,16 +175,28 @@ def build(read, fixture):
             (single,) = books[book]
             path = single["path"]
         targets[code] = (caption, at(path, a, b, marker))
+    for code, (dest, caption) in pilot.get("external_witnesses", {}).items():
+        u = urlsplit(dest)
+        check((u.scheme, u.netloc) == ("https", "sa.wikisource.org")
+              and u.path.startswith("/wiki/") and u.fragment.startswith(":~:text=")
+              and code not in targets, f"unreviewed external witness: {code}")
+        targets[code] = (caption, dest)
+    extras = {}
+    for hid, numbers in pilot["extra_sutras"].items():
+        check(hid in rules and numbers and len(set(numbers)) == len(numbers)
+              and set(numbers) <= node.keys() and not (set(numbers) & p[hid].keys()),
+              f"bad editorial sūtra manifest: {hid}")
+        extras[hid] = set(numbers)
 
-    def witness(code):
+    def witness(code, hid=None):
         if code in sutra:
-            return f"[{code}](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/{code[0]}/{code}.htm)"
+            separate = "¹" if hid and code in extras.get(hid, ()) else ""
+            return f"[{code}](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/{code[0]}/{code}.htm){separate}"
         title, dest = targets[code]
         return f"[{title}]({dest})"
 
     roles, reverse, sections, shifts = Counter(), defaultdict(list), [], Counter()
     used = set()
-    extras = {("HB-240", "7.2.38"), ("HB-406", "8.4.2")}
     for i, (name, begin) in enumerate(lessons.items()):
         if name not in active:
             continue
@@ -203,9 +218,12 @@ def build(read, fixture):
                     found.add(code)
                     used.add(code)
                     roles[role] += 1
-                    reverse[code].append(f"[{name} · {k}](#{k.lower()}) ({ROLES[role].lower()})")
-                sections.append(f"- **{ROLES[role]}:** " + ", ".join(map(witness, ids)) + ". " + note)
-            check((found & node.keys()) == (set(p[k]) | {n for who, n in extras if who == k}), k + " sutra scope")
+                    separate = "¹" if code in extras.get(k, ()) else ""
+                    reverse[code].append(f"[{name} · {k}](#{k.lower()}){separate} ({ROLES[role].lower()})")
+                sections.append(f"- **{ROLES[role]}:** " + ", ".join(witness(code, k) for code in ids) + ". " + note)
+            check((found & node.keys()) == (set(p[k]) | extras.get(k, set())), k + " sutra scope")
+            if name in two_layer_lessons:
+                check(found & targets.keys() and found & node.keys(), k + " lacks one of the two kinds of witnesses")
             for label in wh[k]:
                 number = re.match(r"\d+", label)[0]
                 check(any(re.fullmatch("W" + number + "[a-z]?", t) for t in found), k + " " + label)
@@ -225,10 +243,13 @@ def build(read, fixture):
         "Как читать: нажмите на вопрос, чтобы открыть точное место учебника, или на HB для записи проверки. "
         "У каждого источника указано, какую часть утверждения с ним можно сопоставлять. "
         "Обратный указатель возвращает к разбору, не просто к началу урока.", "",
-        "Начните с [почему caturthī](#hb-46), [откуда prathame](#hb-250), "
-        "[двух способов счёта](#hb-251) или [падежа при сравнении](#hb-257).", "",
-        "Для редактора: [неверная тема §227](#hb-237), [где искать правило -tavya](#hb-241), "
-        "[обоснование двух корней](#hb-404), [√dṛ или √dṛś](#hb-405), [n или ṇ](#hb-406).", "",
+        "Для XVIII и XXXIV: [ступень в каузативе](#hb-142), [два падежа исполнителя](#hb-144), "
+        "[pathin после отрицания](#hb-269), [pañcagavam и pañcaguḥ](#hb-270), "
+        "[конечные основы bahuvrīhi](#hb-275).", "",
+        "Для XXX–XXXII: [почему caturthī](#hb-46), [откуда prathame](#hb-250), "
+        "[два способа счёта](#hb-251), [падежи при сравнении](#hb-257). "
+        "Редакторские пометы: [§227](#hb-237), [-tavya](#hb-241), [два корня](#hb-404), "
+        "[√dṛ или √dṛś](#hb-405), [n или ṇ](#hb-406).", "",
         f"Записей HB: {len(rules)}. Переходов: {sum(roles.values())}. Разметка: "
         + ", ".join(f"{ROLES[r].lower()} {roles[r]}" for r in ROLES) + ". "
         "Опора касается указанного условия. Параллель сопоставляет материал. Оговорка ограничивает вывод. "
@@ -238,9 +259,18 @@ def build(read, fixture):
         "цифры при выписанной сутре местами расходятся. "
         f"Сдвиг первой строки относительно loc (строк: число HB): {shift_text}. У HB-404–406 смещения нет. "
         "Позиции сверены по тексту, общий сдвиг не применялся.", "",
-        "Два уточнения сверх буквальных номеров ref: 7.2.38 завершает диапазон, 8.4.2 проверяет условие для n. "
-        "В XXXII номера сутр в ref не указаны. Другие грамматики и примеры добавлены по самим текстам. "
+        "Надстрочная метка ¹ обозначает сутру, проверенную отдельно и отсутствующую как буквальный номер в ref. "
+        "Это включает 7.2.38 (конец записанного диапазона) и 8.4.2 (проверка условия для n). "
+        "Диапазоны не раскрываются целиком. В XXXII в ref нет номера сутры, поэтому такой переход не добавлялся. "
         "Это навигация по цифровым изданиям, не сверка с типографским экземпляром и не приёмка H8816.", "",
+        "| Урок | Записи HB | Связи | Пары HB × сутра | Из них ¹ |",
+        "|---|---:|---:|---:|---:|",
+        *[f"| [{lesson}](#{lesson.lower()}) | {len(by_lesson[lesson])} | "
+          f"{sum(len(ids) for k in by_lesson[lesson] for _, ids, _ in rules[k]['links'])} | "
+          f"{sum(len(p[k]) + len(extras.get(k, ())) for k in by_lesson[lesson])} | "
+          f"{sum(len(extras.get(k, ())) for k in by_lesson[lesson])} |"
+          for lesson in lessons if lesson in active],
+        "",
     ]
     tail = ["## Назад", "", "### Сутры Панини", "", "Сутра и комментарий · местный корпус | Назад к разбору", "---|---"]
     for code in nums:
@@ -273,10 +303,11 @@ def build(read, fixture):
             thematic[cells[3].split(":")[0]] += 1
     summary = [
         "# Бюлер. Инвентаризация адресов ref по 48 урокам", "",
-        "[Разборы XXX–XXXII](README.md) · [Сутры → HB](#панини) · [Уитни → HB](#уитни) · [Снимки](#снимки)", "",
+        "[Проверенные разборы](README.md) · [Сутры → HB](#панини) · [Уитни → HB](#уитни) · [Снимки](#снимки)", "",
         f"{len(claims)} записей HB, из них {sum(e['kind'] == 'rule' for e in claims.values())} с типом rule. "
         "Показаны все типы утверждений. HB ведёт к исходному ref. Ссылки ниже находят адреса, "
-        "а не устанавливают истинность и не означают авторского одобрения каждой ссылки.", "",
+        "а не устанавливают истинность и не означают авторского одобрения каждой ссылки. "
+        "Сутры, добавленные редактором в проверенные разборы, в этот подсчёт не входят.", "",
         f"- Панини. В базовом реестре уникальных пар HB × явно напечатанный номер: {sum(len(panini(e['ref'])) for e in base.values())}. "
         f"С учётом F13: {len(pairs)} пар ({len(explicit)} HB, различных сутр: {len({n for _,n,_ in pairs})}, уроков: {n_lessons}). "
         f"Из них точечных пар {len(pairs)-closed-opened}, начал диапазонов {closed}, открытых «и далее» {opened}. "

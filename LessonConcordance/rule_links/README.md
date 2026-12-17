@@ -1,18 +1,137 @@
 # Бюлер. От правила к источнику и обратно
 
-[XXX](#xxx) · [XXXI](#xxxi) · [XXXII](#xxxii) · [Сутра или параграф → правило](#назад) · [Реестр 48 уроков](INVENTORY.md)
+[XVIII](#xviii) · [XXX](#xxx) · [XXXI](#xxxi) · [XXXII](#xxxii) · [XXXIV](#xxxiv) · [Сутра или параграф → правило](#назад) · [Реестр 48 уроков](INVENTORY.md)
 
 Как читать: нажмите на вопрос, чтобы открыть точное место учебника, или на HB для записи проверки. У каждого источника указано, какую часть утверждения с ним можно сопоставлять. Обратный указатель возвращает к разбору, не просто к началу урока.
 
-Начните с [почему caturthī](#hb-46), [откуда prathame](#hb-250), [двух способов счёта](#hb-251) или [падежа при сравнении](#hb-257).
+Для XVIII и XXXIV: [ступень в каузативе](#hb-142), [два падежа исполнителя](#hb-144), [pathin после отрицания](#hb-269), [pañcagavam и pañcaguḥ](#hb-270), [конечные основы bahuvrīhi](#hb-275).
 
-Для редактора: [неверная тема §227](#hb-237), [где искать правило -tavya](#hb-241), [обоснование двух корней](#hb-404), [√dṛ или √dṛś](#hb-405), [n или ṇ](#hb-406).
+Для XXX–XXXII: [почему caturthī](#hb-46), [откуда prathame](#hb-250), [два способа счёта](#hb-251), [падежи при сравнении](#hb-257). Редакторские пометы: [§227](#hb-237), [-tavya](#hb-241), [два корня](#hb-404), [√dṛ или √dṛś](#hb-405), [n или ṇ](#hb-406).
 
-Записей HB: 33. Переходов: 133. Разметка: опора 73, параллель 43, оговорка 10, перепроверить 7. Опора касается указанного условия. Параллель сопоставляет материал. Оговорка ограничивает вывод. «Перепроверить» отмечает расхождение с обоснованием в реестре, не подменяя его вердикт.
+Записей HB: 52. Переходов: 239. Разметка: опора 125, параллель 75, оговорка 28, перепроверить 11. Опора касается указанного условия. Параллель сопоставляет материал. Оговорка ограничивает вывод. «Перепроверить» отмечает расхождение с обоснованием в реестре, не подменяя его вердикт.
 
-Сутры: сопоставлены номера и текст локального корпуса и просмотрены страницы комментариев. В ссылках на Sanskrit Documents ориентиром служат номер страницы и текст комментария: цифры при выписанной сутре местами расходятся. Сдвиг первой строки относительно loc (строк: число HB): +0: 3, +2: 30. У HB-404–406 смещения нет. Позиции сверены по тексту, общий сдвиг не применялся.
+Сутры: сопоставлены номера и текст локального корпуса и просмотрены страницы комментариев. В ссылках на Sanskrit Documents ориентиром служат номер страницы и текст комментария: цифры при выписанной сутре местами расходятся. Сдвиг первой строки относительно loc (строк: число HB): +0: 3, +2: 49. У HB-404–406 смещения нет. Позиции сверены по тексту, общий сдвиг не применялся.
 
-Два уточнения сверх буквальных номеров ref: 7.2.38 завершает диапазон, 8.4.2 проверяет условие для n. В XXXII номера сутр в ref не указаны. Другие грамматики и примеры добавлены по самим текстам. Это навигация по цифровым изданиям, не сверка с типографским экземпляром и не приёмка H8816.
+Надстрочная метка ¹ обозначает сутру, проверенную отдельно и отсутствующую как буквальный номер в ref. Это включает 7.2.38 (конец записанного диапазона) и 8.4.2 (проверка условия для n). Диапазоны не раскрываются целиком. В XXXII в ref нет номера сутры, поэтому такой переход не добавлялся. Это навигация по цифровым изданиям, не сверка с типографским экземпляром и не приёмка H8816.
+
+| Урок | Записи HB | Связи | Пары HB × сутра | Из них ¹ |
+|---|---:|---:|---:|---:|
+| [XVIII](#xviii) | 11 | 54 | 19 | 17 |
+| [XXX](#xxx) | 18 | 65 | 17 | 2 |
+| [XXXI](#xxxi) | 7 | 41 | 17 | 0 |
+| [XXXII](#xxxii) | 8 | 27 | 0 | 0 |
+| [XXXIV](#xxxiv) | 8 | 52 | 32 | 24 |
+
+## XVIII
+
+### HB-26
+
+**[§1. Что делает каузатив каузативом](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2302)** · [HB-26](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L617-L627)
+
+- **Опора:** [3.1.26](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.26.htm)¹. Панини задаёт причинное значение для ṇic. В Кашике, например, «велеть изготовить циновку» и «велеть сварить рис».
+- **Параллель:** [3.1.25](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.25.htm)¹, [Уитни §1043](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L137-L139), [Зализняк §168](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2560-L2562). У каузатива и глаголов X класса сходное образование и спряжение. Один и тот же внешний -aya не делает всякий глагол X класса каузативом.
+- **Оговорка:** [Уитни §§1041–1042](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L129-L135), [Кочергина XXXV, основа](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9021-L9035). Уитни говорит о большинстве корней, Кочергина прямо отмечает смысловые ограничения. «От всех» не следует понимать буквально.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-136
+
+**[§2а. Откуда -p- в dāpayati](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2304)** · [HB-136](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2408-L2417)
+
+- **Опора:** [7.3.36](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.36.htm)¹. Вставка p перед ṇic у названных основ, в том числе на ā; Кашика приводит dāpayati и dhāpayati. Связать с §2а, не со всей таблицей каузатива.
+- **Параллель:** [Уитни §1042i–l](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L135), [Зализняк §167, вставка p](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2552-L2554), [Кочергина XXXV, -paya](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9051-L9067). Параллели sthāpayati и jñāpayati. Pā «пить» даёт pāyayati, хотя исходная форма тоже на ā.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-137
+
+**[§2а. Что происходит с e, ai, au](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2304)** · [HB-137](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2422-L2431)
+
+- **Опора:** [6.1.45](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.45.htm)¹. Речь об ā на промежуточном шаге от корня с e, o, ai, au, если не следует аффикс с меткой ś. Это не правило о каждом конечном результате.
+- **Опора:** [Кочергина XXXV, -paya](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9051-L9067). Кочергина даёт именно gai → gāpaya-. Локальная запись e и дифтонгов не заменяет условие сутры.
+- **Оговорка:** [Уитни §1042i–l](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L135). В таблице употребления есть последующее сокращение, например glā → glapaya-. Это не сохранение дифтонга.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-138
+
+**[Сноска к §2. Почему возможны короткие формы](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2306)** · [HB-138](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2436-L2446)
+
+- **Опора:** [6.4.92](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.92.htm)¹. У корней, отмеченных как mit, перед ṇic сокращается предпоследний гласный; отбирать корни и случаи нужно по списку mit, а не только по этой сутре.
+- **Опора:** [Сиддханта-каумуди, список mit](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E2%80%8C%E0%A5%AA%E0%A5%A7-%E0%A5%AB%E0%A5%A6#:~:text=%E0%A4%97%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%B5%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%AE%E0%A4%BE%E0%A4%82%20%E0%A4%9A). Каумуди различает śrapayati в значении приготовления пищи и śrāpayati в другом значении; без приставки glā/snā могут иметь метку mit или не иметь её.
+- **Параллель:** [Уитни §1042i–l](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L135), [Кочергина XXXV, glai](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9063). Уитни сопоставляет śrapaya-, snapaya- и glapaya-. Пример Кочергиной подтверждает короткий вариант glai без приставки, не все три ряда.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-27
+
+**[§3а. Почему pātayati, но gamayati](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2310)** · [HB-27](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L633-L643)
+
+- **Опора:** [7.2.116](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.116.htm)¹, [6.4.92](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.92.htm)¹. Общее повышение предпоследнего a в vṛddhi, особое сокращение у корней mit. Кашика к 6.4.92 приводит janayati и vyathayati.
+- **Параллель:** [Уитни §1042](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L131-L135), [Зализняк §167, ступень корня](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2546-L2548), [Кочергина XXXV, ступень](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9041-L9049). Сопоставить gamayati, janayati, tvarayati. У Зализняка у √pat даны pātayati и patayati.
+- **Оговорка:** [Сиддханта-каумуди, список mit](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E2%80%8C%E0%A5%AA%E0%A5%A7-%E0%A5%AB%E0%A5%A6#:~:text=%E0%A4%97%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%B5%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%AE%E0%A4%BE%E0%A4%82%20%E0%A4%9A). Для √jval в Каумуди есть оба чтения гласного; обсуждение привязано к отсутствию приставки, а не ко всей группе глаголов на -am.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-139
+
+**[Сноска к §3а. Не все корни на -am одинаковы](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2312)** · [HB-139](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2451-L2461)
+
+- **Опора:** [6.4.92](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.92.htm)¹, [Сиддханта-каумуди, список mit](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E2%80%8C%E0%A5%AA%E0%A5%A7-%E0%A5%AB%E0%A5%A6#:~:text=%E0%A4%97%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%B5%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%AE%E0%A4%BE%E0%A4%82%20%E0%A4%9A). Условие mit, его исключения и варианты ступени основы: для nam и vam важна оговорка о приставке. Короткое a в gamayati не переносится на эти корни автоматически.
+- **Оговорка:** [3.1.30](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.30.htm)¹, [Кочергина, таблица kāmayate](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L11440). Kāmayate у √kam имеет отдельное правило с ṇiṅ, а не служит ещё одним прозрачным примером обычного causative ṇic.
+- **Оговорка:** [Сиддханта-каумуди, примечание о √śam](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E2%80%8C%E0%A5%AA%E0%A5%A7-%E0%A5%AB%E0%A5%A6#:~:text=%E0%A4%B6%E0%A4%AE%E0%A5%8B%20%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A5%87). Niśāmayati: при той же форме Каумуди различает «видеть, замечать» и «слышать / слушать» и обсуждает разные основы. Сопоставление по форме не снимает различия значений.
+- **Параллель:** [Кочергина, таблица √nam](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L11610). У Кочергиной namayati / nāmayati. Этой таблицей нельзя удостоверить все формы с vam и niśam.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-140
+
+**[§3б. Зачем проверять краткость слога](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2314-L2316)** · [HB-140](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2466-L2476)
+
+- **Опора:** [7.3.86](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.86.htm)¹. Правило guṇa различает лёгкую предпоследнюю гласную (upadhā) и специальный случай основы с добавленным p. Оно не говорит просто «каждое i или u усиливается».
+- **Параллель:** [Уитни §1042a–b](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L133), [Конспект-2004, каузатив](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakKonspekt_2004/zalizniak-konspekt-2015-11-X_bd_t.mdx?plain=1#L415). Один точный пример kalpaya- у Уитни, bodhayati в Конспекте. Уитни также приводит формы без повышения и формы с простым удлинением.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-141
+
+**[§3в. Как читать пример с внутренним ṝ](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2318)** · [HB-141](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2481-L2490)
+
+- **Опора:** [7.1.101](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.101.htm)¹. Сутра переносит замену ṝ на i на предпоследнюю позицию. Кашика иллюстрирует это kīrtayati, а не stīrhayati.
+- **Параллель:** [Уитни §242a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/03_Rules_of_Euphonic_Combination.mdx?plain=1#L369). Уитни объясняет условность буквенного ṝ и чередования īr/ūr главным образом для конечного ṛ. Это параллель, не свидетельство конкретного каузатива.
+- **Перепроверить:** [Уитни §916a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/11_The_Aorist_Systems.mdx?plain=1#L237). У Уитни stṛh с кратким ṛ назван среди корней по аористу. Это не доказательство, что stīrhayati употреблялось, и не повод смешивать корень с stṝ «расстилать». Пример оставлен как у Бюлера.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-142
+
+**[§3г. Почему nāyayati и bhāvayati, но не одна схема для всех](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2320-L2322)** · [HB-142](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2495-L2505)
+
+- **Опора:** [3.1.26](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.26.htm), [7.2.115](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.115.htm). Причинное ṇic, затем vṛddhi конечного гласного перед меткой ñ или ṇ; ṇic относится ко второй. Например, nī → nai- перед дальнейшим преобразованием в nāy-.
+- **Опора:** [6.1.78](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.78.htm)¹. Переход ai → āy или au → āv перед гласной. Это отдельный шаг после vṛddhi.
+- **Оговорка:** [Уитни §1042c–e](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L133), [Кочергина XXXV, ступень](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9041-L9049). Различать форму и употребление: у Уитни ведийские ограничения и дублеты с guṇa; школьные śrāvaya- и bhāvaya- не исчерпывают распределения.
+- **Перепроверить:** [7.1.102](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.102.htm)¹, [Кочергина, словарь par](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L13648), [Сиддханта-каумуди, pūr X класса](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E2%80%8C%E0%A5%AB%E0%A5%A7-%E0%A5%AC%E0%A5%A6#:~:text=%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%80%20%E0%A4%86%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A4%A8%E0%A5%87). Кочергина относит pūrayati к par, «Сиддханта-каумуди» также даёт его при отдельном pūr X класса. Кашика к 7.1.102 оговаривает приоритет guṇa/vṛddhi при конфликте. По одному 7.1.102 нельзя решить, каким путём образован конкретный пример pūrayati.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-143
+
+**[§4. Куда исчезает -aya в пассиве](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2324-L2326)** · [HB-143](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2513-L2523)
+
+- **Опора:** [3.1.67](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.67.htm)¹, [6.4.51](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.51.htm)¹. Первое правило даёт yak для пассива при нужных условиях, второе удаляет каузативный ṇi перед ārdhadhātuka без начального iṭ. Кашика показывает kāryate и hāryate.
+- **Опора:** [Зализняк §167, спряжение](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2556), [Кочергина XXXV, пассив](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9077-L9083). Сравнить bodhayati → bodhyate и śrāvayati → śrāvyate. Усиленная основа остаётся, в отличие от -ay-.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
+
+### HB-144
+
+**[§5. Зачем в каузативе два винительных](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L2328)** · [HB-144](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L2528-L2538)
+
+- **Опора:** [1.4.52](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.52.htm)¹, [Апте §44](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ApteSyntax_1885/Apte-unicode.mdx?plain=1#L1160-L1162), [Кочергина XXXV, два Acc. или Acc. и Instr.](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9119-L9125). У ряда групп, в том числе глаголов движения и непереходных, исходный исполнитель получает статус объекта. В примере с gamayati в Acc. и тот, кого посылают, и деревня как цель.
+- **Опора:** [1.4.53](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.53.htm)¹, [Зализняк §167, управление](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2558), [Кочергина XXXV, √kar и √har](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9135-L9139). Для √hṛ и √kṛ предусмотрен выбор. У Зализняка kārayati с bhrātaram или bhrātrā: один и тот же исполнитель в двух конструкциях.
+- **Параллель:** [Апте §43](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ApteSyntax_1885/Apte-unicode.mdx?plain=1#L1140-L1142). Показан другой тип: исходный исполнитель в Instr., объект исходного глагола сохраняется. Не применять одинаковый падеж ко всем корням.
+
+[К уроку](#xviii) · [Обратно от источника](#назад)
 
 ## XXX
 
@@ -87,7 +206,7 @@
 
 **[§5. Долгота в grahītum и tarītum](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4257)** · [HB-240](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L3979-L3989)
 
-- **Опора:** [7.2.37](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.37.htm), [7.2.38](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.38.htm). Вне перфекта для grah удлинение обязательно; у корней на ṝ здесь есть выбор. Второй номер раскрыт по короткой записи диапазона 7.2.37–38.
+- **Опора:** [7.2.37](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.37.htm), [7.2.38](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.38.htm)¹. Вне перфекта для grah удлинение обязательно; у корней на ṝ здесь есть выбор. Второй номер раскрыт по короткой записи диапазона 7.2.37–38.
 - **Параллель:** [Уитни §968c–f](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/13_Verbal_Adjectives_and_Nouns_Participles_Infinitives_Gerunds.mdx?plain=1#L61), [Зализняк §164](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2524). Сопоставить засвидетельствованные варианты и пример grahītum.
 
 [К уроку](#xxx) · [Обратно от источника](#назад)
@@ -123,7 +242,7 @@
 
 - **Параллель:** [3.1.96](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.96.htm), [Уитни §965](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/13_Verbal_Adjectives_and_Nouns_Participles_Infinitives_Gerunds.mdx?plain=1#L51). Суффикс сам по себе не решает вопрос о n или ṇ.
 - **Перепроверить:** [8.4.1](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.1.htm), [8.4.34](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.34.htm). В обосновании HB появляется mārjaṇīya. Одного r недостаточно; 8.4.34 касается условия в приставке.
-- **Оговорка:** [8.4.2](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.2.htm), [Зализняк §38](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L562). Дополнительная проверка, не цитата ref. В mārjanīya между r и n стоит палатальный j. Он не входит в перечень допустимых промежуточных звуков. У Бюлера n, исправлять его на ṇ по этой ссылке нельзя.
+- **Оговорка:** [8.4.2](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.2.htm)¹, [Зализняк §38](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L562). Дополнительная проверка, не цитата ref. В mārjanīya между r и n стоит палатальный j. Он не входит в перечень допустимых промежуточных звуков. У Бюлера n, исправлять его на ṇ по этой ссылке нельзя.
 
 [К уроку](#xxx) · [Обратно от источника](#назад)
 
@@ -311,6 +430,89 @@
 
 [К уроку](#xxxii) · [Обратно от источника](#назад)
 
+## XXXIV
+
+### HB-269
+
+**[§3. Откуда rāja, sakha и -patha](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4759)** · [HB-269](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L4526-L4536)
+
+- **Опора:** [5.4.91](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.91.htm), [Уитни §1279a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L107), [Кочергина XXXIII, -patha, -rāja, -sakha](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8667-L8675). Сначала отличить rājan и sakhi от pathin. 5.4.91 объясняет формы первых двух, но не содержит pathin. У Кочергиной три отдельных примера.
+- **Опора:** [5.4.74](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.74.htm)¹. Для pathin отдельное правило; в Кашике приводится jalapatha.
+- **Оговорка:** [5.4.69](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.69.htm), [5.4.70](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.70.htm)¹, [5.4.71](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.71.htm)¹, [5.4.72](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.72.htm)¹. Условия похвалы, порицательное kiṃ и отрицательное nañ надо различать. В последнем случае у pathin возможны apatham и apanthāḥ; исключение после a- не абсолютное. Не переносить опциональность 5.4.72 на весь список автоматически.
+
+[К уроку](#xxxiv) · [Обратно от источника](#назад)
+
+### HB-270
+
+**[§3. Почему pañcagavam, но pañcaguḥ](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4761)** · [HB-270](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L4544-L4553)
+
+- **Опора:** [5.4.92](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.92.htm), [Кочергина XXXIII, go](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8675). В tatpuruṣa конечное go даёт -gava, если не произошло выпадение taddhita-аффикса (luk). В Кашике pañcagavam и pañcaguḥ, «купленный за пять коров», разбираются отдельно.
+- **Параллель:** [Уитни §1312a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L203). Dvigu и pañcagu у Уитни показывают ценовое значение. Это точнее, чем делить все формы только по тому, есть ли спереди числительное.
+
+[К уроку](#xxxiv) · [Обратно от источника](#назад)
+
+### HB-271
+
+**[§3. Два дня и «относящийся к двум дням»](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4763)** · [HB-271](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L4558-L4567)
+
+- **Опора:** [5.4.91](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.91.htm)¹, [5.4.88](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.88.htm), [5.4.89](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.89.htm)¹. Исходное ahan, добавление ṭac и замена на ahna при ряде первых членов. Для числового собирательного 5.4.89 исключает замену: dvyaha — двухдневный срок, dvyahna — относящийся к двум дням. Не свободные дублеты.
+- **Оговорка:** [5.4.90](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.90.htm)¹, [8.4.7](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.7.htm)¹. Кашика к 5.4.90 отдельно даёт -aha после eka и puṇya; 8.4.7 объясняет ṇ в pūrvāhṇa и aparāhṇa. Из заголовка «и далее» не выводятся все формы подряд.
+- **Параллель:** [Уитни §1300](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L165), [Уитни §1315](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L213-L215), [Кочергина XXXIII, ahan](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8671). Уитни приводит ṣaḍaha, регистрирует основы aha и ahna; Кочергина приводит puṇyāha. Это сопоставимые формы, не замена условия Панини.
+
+[К уроку](#xxxiv) · [Обратно от источника](#назад)
+
+### HB-272
+
+**[§3. Когда rātri даёт rātra](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4765)** · [HB-272](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L4572-L4581)
+
+- **Опора:** [5.4.87](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.87.htm). Один и тот же тип окончания в sarvarātra, puṇyarātra и trirātra. Ahorātra в Кашике дан отдельно как двандва, не как доказательство всего списка tatpuruṣa.
+- **Параллель:** [Уитни §1300](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L165), [Уитни §1315](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L213-L215), [Кочергина XXXIII, rātri](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8673). Уитни показывает ekarātra и саму основу rātra. Цифровой Бюлер печатает ratra: фиксируем разночтение, без изменения оригинала.
+
+[К уроку](#xxxiv) · [Обратно от источника](#назад)
+
+### HB-273
+
+**[§4г. Что сменило род в rūpavadbhāryaḥ](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4777)** · [HB-273](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L4586-L4596)
+
+- **Опора:** [6.3.34](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.34.htm). Лагху-сиддханта-каумуди приводит тот же пример. Условие относится к основе первого члена при женском втором; соответствующая мужская основа и ограничения на некоторые классы существенны.
+- **Параллель:** [Уитни §1298](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L159). Уитни классифицирует bahuvrīhi с прилагательным первым членом и обсуждает ударение; это не проверка всех условий смены основы.
+
+[К уроку](#xxxiv) · [Обратно от источника](#назад)
+
+### HB-274
+
+**[§4д. Два разных явления: -ā → -a и добавление -ka](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4779)** · [HB-274](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L4601-L4611)
+
+- **Опора:** [1.2.48](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.48.htm)¹, [Зализняк §195](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2740), [Кочергина XXXII, конечное ā](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8460). В мужской основе bahuvrīhi возможно сокращение конечного некорневого ā. Сравнить dvijihva- у Зализняка; 1.2.48 действует при подчинённом конечном члене.
+- **Опора:** [5.4.153](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.153.htm). Kap после финали типа nadī и после ṛ. Термин nadī обозначает класс, а не буквально любое слово на ī или ū.
+- **Параллель:** [5.4.154](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.154.htm)¹, [Уитни §1307a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L189). Факультативное -ka относится к остальным подходящим основам; Каумуди приводит mahāyaśaskaḥ / mahāyaśāḥ, практически тот же учебный пример.
+- **Оговорка:** [5.4.155](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.155.htm)¹. Кашика отдельно показывает запрет kap в имени при соответствующих условиях. «Всегда» нельзя расширять до любого типа и имени.
+
+[К уроку](#xxxiv) · [Обратно от источника](#назад)
+
+### HB-275
+
+**[§4д. Как не перепутать девять конечных основ](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4779)** · [HB-275](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L4616-L4626)
+
+- **Опора:** [1.2.48](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.48.htm)¹, [5.4.113](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.113.htm). Для конечного go как подчинённого члена возможен -gu (citragu), не механизм gava из §3. Akṣi → akṣa относится к bahuvrīhi с обозначением собственной части тела; у Кашики есть отрицательный пример другого значения.
+- **Опора:** [5.4.118](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.118.htm)¹, [5.4.119](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.119.htm)¹. Nāsikā → nasa: первое правило о наименованиях с ограничением, второе даёт unnasa после элемента типа приставки. Эти номера не взаимозаменяемы.
+- **Опора:** [5.4.124](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.124.htm)¹, [5.4.132](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.132.htm)¹. Два разных условия для dharman (первый член не группа слов) и dhanvan (dhanus в bahuvrīhi). Кашика даёт śārṅgadhanvā как именительный, основа dhanvan-.
+- **Опора:** [5.4.122](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.122.htm)¹, [5.4.135](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.135.htm)¹. Prajas/medhas: обязательность после отрицания, dus и su; gandhi зависит от заданных первых членов и того, означает ли gandha запах как свойство или ароматическое вещество. Кашика противопоставляет sugandhi и sugandha с этими значениями.
+- **Оговорка:** [5.4.140](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.140.htm)¹, [5.4.141](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.141.htm)¹. Для pāda есть числовые основы; для danta числительное или su сами по себе недостаточны: 5.4.141 требует значения возраста. В Кашике есть sudanta при ином значении.
+- **Параллель:** [Уитни §1300](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L165), [Уитни §1304](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L179), [Уитни §1306](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L187), [Уитни §401](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L241). Сопоставимые случаи: dvipad, aprajas и sugandhi, nānādharman и женские производные на -datī. Не превращать общий диапазон 5.4.113–153 в 41 готовое подтверждение.
+
+[К уроку](#xxxiv) · [Обратно от источника](#назад)
+
+### HB-276
+
+**[§5. Как предлог или частица становятся частью наречия](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L4781)** · [HB-276](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/claims.yml?plain=1#L4631-L4640)
+
+- **Опора:** [2.1.5](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.5.htm)¹, [2.1.6](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.6.htm)¹. Панини задаёт категорию avyayībhāva и условия сложения неизменяемого слова с именным. В Кашике есть начало upa- со значением близости.
+- **Опора:** [2.1.7](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.7.htm)¹, [2.1.8](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.8.htm)¹. Особые условия для yathā со значением не подобия и yāvat со значением предела. Не любое словосочетание с этими частицами подходит.
+- **Параллель:** [Уитни §1313](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L207), [Зализняк §202](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2798). Уитни даёт обе формы у реки и yāvajjīvam; Зализняк тоже приводит yāvaj-jīvam, но описывает тип через употребление именной формы как наречия.
+
+[К уроку](#xxxiv) · [Обратно от источника](#назад)
+
 ## Назад
 
 ### Сутры Панини
@@ -320,6 +522,17 @@
 [1.1.27](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.27.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L13) | [XXXI · HB-250](#hb-250) (опора)
 [1.1.32](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.32.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L523) | [XXXI · HB-250](#hb-250) (опора)
 [1.1.33](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.33.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L800) | [XXXI · HB-250](#hb-250) (опора)
+[1.2.48](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.48.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L112) | [XXXIV · HB-274](#hb-274)¹ (опора); [XXXIV · HB-275](#hb-275)¹ (опора)
+[1.4.52](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.52.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L584) | [XVIII · HB-144](#hb-144)¹ (опора)
+[1.4.53](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.53.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L830) | [XVIII · HB-144](#hb-144)¹ (опора)
+[2.1.5](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.5.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L597) | [XXXIV · HB-276](#hb-276)¹ (опора)
+[2.1.6](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.6.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L840) | [XXXIV · HB-276](#hb-276)¹ (опора)
+[2.1.7](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.7.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L978) | [XXXIV · HB-276](#hb-276)¹ (опора)
+[2.1.8](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.8.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L979) | [XXXIV · HB-276](#hb-276)¹ (опора)
+[3.1.25](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.25.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1172) | [XVIII · HB-26](#hb-26)¹ (параллель)
+[3.1.26](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.26.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1465) | [XVIII · HB-26](#hb-26)¹ (опора); [XVIII · HB-142](#hb-142) (опора)
+[3.1.30](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.30.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1176) | [XVIII · HB-139](#hb-139)¹ (оговорка)
+[3.1.67](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.67.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2338) | [XVIII · HB-143](#hb-143)¹ (опора)
 [3.1.96](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.96.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1472) | [XXX · HB-406](#hb-406) (параллель)
 [3.1.97](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.97.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1473) | [XXX · HB-244](#hb-244) (параллель); [XXX · HB-404](#hb-404) (параллель)
 [3.1.109](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.109.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2340) | [XXX · HB-404](#hb-404) (перепроверить); [XXX · HB-405](#hb-405) (перепроверить)
@@ -334,18 +547,51 @@
 [5.2.55](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.55.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3371) | [XXXI · HB-46](#hb-46) (опора)
 [5.2.56](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.56.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2985) | [XXXI · HB-46](#hb-46) (опора)
 [5.2.58](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.58.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3373) | [XXXI · HB-46](#hb-46) (опора)
+[5.4.69](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.69.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2594) | [XXXIV · HB-269](#hb-269) (оговорка)
+[5.4.70](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.70.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3039) | [XXXIV · HB-269](#hb-269)¹ (оговорка)
+[5.4.71](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.71.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3040) | [XXXIV · HB-269](#hb-269)¹ (оговорка)
+[5.4.72](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.72.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3425) | [XXXIV · HB-269](#hb-269)¹ (оговорка)
+[5.4.74](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.74.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2596) | [XXXIV · HB-269](#hb-269)¹ (опора)
+[5.4.87](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.87.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3426) | [XXXIV · HB-272](#hb-272) (опора)
+[5.4.88](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.88.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3427) | [XXXIV · HB-271](#hb-271) (опора)
+[5.4.89](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.89.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3651) | [XXXIV · HB-271](#hb-271)¹ (опора)
+[5.4.90](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.90.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3652) | [XXXIV · HB-271](#hb-271)¹ (оговорка)
+[5.4.91](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.91.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3428) | [XXXIV · HB-269](#hb-269) (опора); [XXXIV · HB-271](#hb-271)¹ (опора)
+[5.4.92](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.92.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3653) | [XXXIV · HB-270](#hb-270) (опора)
+[5.4.113](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.113.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2598) | [XXXIV · HB-275](#hb-275) (опора)
+[5.4.118](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.118.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3055) | [XXXIV · HB-275](#hb-275)¹ (опора)
+[5.4.119](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.119.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3430) | [XXXIV · HB-275](#hb-275)¹ (опора)
+[5.4.122](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.122.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3664) | [XXXIV · HB-275](#hb-275)¹ (опора)
+[5.4.124](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.124.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3056) | [XXXIV · HB-275](#hb-275)¹ (опора)
+[5.4.132](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.132.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3437) | [XXXIV · HB-275](#hb-275)¹ (опора)
+[5.4.135](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.135.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3061) | [XXXIV · HB-275](#hb-275)¹ (опора)
+[5.4.140](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.140.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3064) | [XXXIV · HB-275](#hb-275)¹ (оговорка)
+[5.4.141](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.141.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3440) | [XXXIV · HB-275](#hb-275)¹ (оговорка)
+[5.4.153](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.153.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3445) | [XXXIV · HB-274](#hb-274) (опора)
+[5.4.154](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.154.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3446) | [XXXIV · HB-274](#hb-274)¹ (параллель)
+[5.4.155](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.155.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3447) | [XXXIV · HB-274](#hb-274)¹ (оговорка)
+[6.1.45](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.45.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L63) | [XVIII · HB-137](#hb-137)¹ (опора)
+[6.1.78](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.78.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L651) | [XVIII · HB-142](#hb-142)¹ (опора)
+[6.3.34](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.34.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L223) | [XXXIV · HB-273](#hb-273) (опора)
+[6.4.51](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.51.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2247) | [XVIII · HB-143](#hb-143)¹ (опора)
+[6.4.92](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.92.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2254) | [XVIII · HB-138](#hb-138)¹ (опора); [XVIII · HB-27](#hb-27)¹ (опора); [XVIII · HB-139](#hb-139)¹ (опора)
 [7.1.14](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.14.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1600) | [XXXI · HB-250](#hb-250) (опора)
 [7.1.15](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.15.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1922) | [XXXI · HB-250](#hb-250) (опора)
 [7.1.17](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.17.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1923) | [XXXI · HB-250](#hb-250) (опора)
+[7.1.101](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.101.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1298) | [XVIII · HB-141](#hb-141)¹ (опора)
+[7.1.102](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.102.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1299) | [XVIII · HB-142](#hb-142)¹ (перепроверить)
 [7.2.37](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.37.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1307) | [XXX · HB-240](#hb-240) (опора)
-[7.2.38](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.38.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1623) | [XXX · HB-240](#hb-240) (опора)
-[7.2.116](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.116.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1647) | [XXX · HB-244](#hb-244) (опора)
+[7.2.38](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.38.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1623) | [XXX · HB-240](#hb-240)¹ (опора)
+[7.2.115](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.115.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1321) | [XVIII · HB-142](#hb-142) (опора)
+[7.2.116](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.116.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1647) | [XVIII · HB-27](#hb-27)¹ (опора); [XXX · HB-244](#hb-244) (опора)
+[7.3.36](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.36.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1063) | [XVIII · HB-136](#hb-136)¹ (опора)
 [7.3.52](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.52.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1066) | [XXX · HB-245](#hb-245) (опора)
-[7.3.86](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.86.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2290) | [XXX · HB-244](#hb-244) (опора)
+[7.3.86](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.86.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2290) | [XVIII · HB-140](#hb-140)¹ (опора); [XXX · HB-244](#hb-244) (опора)
 [7.3.114](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.114.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3981) | [XXXI · HB-250](#hb-250) (опора)
 [7.3.115](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.115.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L3984) | [XXXI · HB-250](#hb-250) (опора)
 [8.4.1](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.1.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L793) | [XXX · HB-406](#hb-406) (перепроверить)
-[8.4.2](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.2.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L949) | [XXX · HB-406](#hb-406) (оговорка)
+[8.4.2](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.2.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L949) | [XXX · HB-406](#hb-406)¹ (оговорка)
+[8.4.7](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.7.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L1113) | [XXXIV · HB-271](#hb-271)¹ (оговорка)
 [8.4.34](https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.34.htm) · [корпус](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/data/panini_sutra_graph/study_order.tsv?plain=1#L2024) | [XXX · HB-406](#hb-406) (перепроверить)
 
 ### Грамматики и примеры
@@ -425,6 +671,52 @@
 [Кнауэр №7, деванагари 6, 8](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L66) | [XXXII · HB-256](#hb-256) (параллель)
 [Кнауэр №8, деванагари 5](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx?plain=1#L74) | [XXXI · HB-251](#hb-251) (параллель)
 [Бюлер XXIII §1](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/BuhlerLeitfaden_1923/Buhler_Unicode.mdx?plain=1#L3028) | [XXXII · HB-48](#hb-48) (перепроверить)
+[Уитни §242a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/03_Rules_of_Euphonic_Combination.mdx?plain=1#L369) | [XVIII · HB-141](#hb-141) (параллель)
+[Уитни §401](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/05_Nouns_and_Adjectives.mdx?plain=1#L241) | [XXXIV · HB-275](#hb-275) (параллель)
+[Уитни §916a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/11_The_Aorist_Systems.mdx?plain=1#L237) | [XVIII · HB-141](#hb-141) (перепроверить)
+[Уитни §§1041–1042](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L129-L135) | [XVIII · HB-26](#hb-26) (оговорка)
+[Уитни §1042](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L131-L135) | [XVIII · HB-27](#hb-27) (параллель)
+[Уитни §1042a–b](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L133) | [XVIII · HB-140](#hb-140) (параллель)
+[Уитни §1042c–e](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L133) | [XVIII · HB-142](#hb-142) (оговорка)
+[Уитни §1042i–l](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L135) | [XVIII · HB-136](#hb-136) (параллель); [XVIII · HB-137](#hb-137) (оговорка); [XVIII · HB-138](#hb-138) (параллель)
+[Уитни §1043](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx?plain=1#L137-L139) | [XVIII · HB-26](#hb-26) (параллель)
+[Уитни §1279a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L107) | [XXXIV · HB-269](#hb-269) (опора)
+[Уитни §1298](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L159) | [XXXIV · HB-273](#hb-273) (параллель)
+[Уитни §1300](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L165) | [XXXIV · HB-271](#hb-271) (параллель); [XXXIV · HB-272](#hb-272) (параллель); [XXXIV · HB-275](#hb-275) (параллель)
+[Уитни §1304](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L179) | [XXXIV · HB-275](#hb-275) (параллель)
+[Уитни §1306](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L187) | [XXXIV · HB-275](#hb-275) (параллель)
+[Уитни §1307a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L189) | [XXXIV · HB-274](#hb-274) (параллель)
+[Уитни §1312a](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L203) | [XXXIV · HB-270](#hb-270) (параллель)
+[Уитни §1313](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L207) | [XXXIV · HB-276](#hb-276) (параллель)
+[Уитни §1315](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/WhitneyGrammar_1889/18_Formation_of_Compound_Stems.mdx?plain=1#L213-L215) | [XXXIV · HB-271](#hb-271) (параллель); [XXXIV · HB-272](#hb-272) (параллель)
+[Зализняк §167, ступень корня](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2546-L2548) | [XVIII · HB-27](#hb-27) (параллель)
+[Зализняк §167, вставка p](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2552-L2554) | [XVIII · HB-136](#hb-136) (параллель)
+[Зализняк §167, спряжение](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2556) | [XVIII · HB-143](#hb-143) (опора)
+[Зализняк §167, управление](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2558) | [XVIII · HB-144](#hb-144) (опора)
+[Зализняк §168](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2560-L2562) | [XVIII · HB-26](#hb-26) (параллель)
+[Зализняк §195](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2740) | [XXXIV · HB-274](#hb-274) (опора)
+[Зализняк §202](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx?plain=1#L2798) | [XXXIV · HB-276](#hb-276) (параллель)
+[Кочергина XXXII, конечное ā](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8460) | [XXXIV · HB-274](#hb-274) (опора)
+[Кочергина XXXIII, -patha, -rāja, -sakha](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8667-L8675) | [XXXIV · HB-269](#hb-269) (опора)
+[Кочергина XXXIII, ahan](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8671) | [XXXIV · HB-271](#hb-271) (параллель)
+[Кочергина XXXIII, rātri](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8673) | [XXXIV · HB-272](#hb-272) (параллель)
+[Кочергина XXXIII, go](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L8675) | [XXXIV · HB-270](#hb-270) (опора)
+[Кочергина XXXV, основа](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9021-L9035) | [XVIII · HB-26](#hb-26) (оговорка)
+[Кочергина XXXV, ступень](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9041-L9049) | [XVIII · HB-27](#hb-27) (параллель); [XVIII · HB-142](#hb-142) (оговорка)
+[Кочергина XXXV, -paya](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9051-L9067) | [XVIII · HB-136](#hb-136) (параллель); [XVIII · HB-137](#hb-137) (опора)
+[Кочергина XXXV, glai](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9063) | [XVIII · HB-138](#hb-138) (параллель)
+[Кочергина XXXV, пассив](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9077-L9083) | [XVIII · HB-143](#hb-143) (опора)
+[Кочергина XXXV, два Acc. или Acc. и Instr.](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9119-L9125) | [XVIII · HB-144](#hb-144) (опора)
+[Кочергина XXXV, √kar и √har](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L9135-L9139) | [XVIII · HB-144](#hb-144) (опора)
+[Кочергина, таблица kāmayate](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L11440) | [XVIII · HB-139](#hb-139) (оговорка)
+[Кочергина, таблица √nam](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L11610) | [XVIII · HB-139](#hb-139) (параллель)
+[Кочергина, словарь par](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/KocherginaUchebnik_1998/Kochergina_unicode.mdx?plain=1#L13648) | [XVIII · HB-142](#hb-142) (перепроверить)
+[Апте §43](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ApteSyntax_1885/Apte-unicode.mdx?plain=1#L1140-L1142) | [XVIII · HB-144](#hb-144) (параллель)
+[Апте §44](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ApteSyntax_1885/Apte-unicode.mdx?plain=1#L1160-L1162) | [XVIII · HB-144](#hb-144) (опора)
+[Конспект-2004, каузатив](https://github.com/gasyoun/SanskritGrammar/blob/2b9c30bd1e20e052ab1b32114b13cce58451c1ac/ZalizniakKonspekt_2004/zalizniak-konspekt-2015-11-X_bd_t.mdx?plain=1#L415) | [XVIII · HB-140](#hb-140) (параллель)
+[Сиддханта-каумуди, список mit](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E2%80%8C%E0%A5%AA%E0%A5%A7-%E0%A5%AB%E0%A5%A6#:~:text=%E0%A4%97%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%B5%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%AE%E0%A4%BE%E0%A4%82%20%E0%A4%9A) | [XVIII · HB-138](#hb-138) (опора); [XVIII · HB-27](#hb-27) (оговорка); [XVIII · HB-139](#hb-139) (опора)
+[Сиддханта-каумуди, примечание о √śam](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E2%80%8C%E0%A5%AA%E0%A5%A7-%E0%A5%AB%E0%A5%A6#:~:text=%E0%A4%B6%E0%A4%AE%E0%A5%8B%20%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A5%87) | [XVIII · HB-139](#hb-139) (оговорка)
+[Сиддханта-каумуди, pūr X класса](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E2%80%8C%E0%A5%AB%E0%A5%A7-%E0%A5%AC%E0%A5%A6#:~:text=%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%80%20%E0%A4%86%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A4%A8%E0%A5%87) | [XVIII · HB-142](#hb-142) (перепроверить)
 
 ### Воспроизведение
 
