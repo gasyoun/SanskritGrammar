@@ -1,5 +1,3 @@
-_Created: 25-08-2026 · Last updated: 30-11-2026_
-
 # Changelog
 
 ## [Unreleased]
