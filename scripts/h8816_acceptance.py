@@ -70,10 +70,10 @@ def inventory(root=ROOT):
     lines=path.read_text(encoding="utf-8").splitlines()
     rows=[]
     for lesson,c in LESSONS.items():
-        def add(suffix,kind,lo,hi,direction="-",ordinal="-",span=None):
-            if not c["bounds"][0]<=lo<=hi<=c["bounds"][1]: fail("out of lesson")
+        def add(suffix,kind,lo,hi,direction="-",ordinal="-",span=None,_lesson=lesson,_c=c):
+            if not _c["bounds"][0]<=lo<=hi<=_c["bounds"][1]: fail("out of lesson")
             text=span if span is not None else "\n".join(lines[lo-1:hi])
-            rows.append(dict(id=lesson+"."+suffix,lesson=lesson,kind=kind,direction=direction,ordinal=ordinal,
+            rows.append(dict(id=_lesson+"."+suffix,lesson=_lesson,kind=kind,direction=direction,ordinal=ordinal,
                              line_start=lo,line_end=hi,span_sha256=sha(text.encode("utf-8"))))
         for i,(lo,hi) in enumerate(c["rules"],1):
             if not re.match(rf"^{i}\\?\.",lines[lo-1]): fail("top-level numbering drift")
