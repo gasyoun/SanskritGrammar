@@ -27,11 +27,8 @@ BANDS = ("L1", "L2", "L3", "glue", "функц.", "имя")
 
 
 def sibling(name):
-    for base in (REPO.parent, Path("C:/Users/user/Documents/GitHub")):
-        p = base / name
-        if p.is_dir():
-            return p
-    return None
+    p = REPO.parent / name
+    return p if p.is_dir() else None
 
 
 def load_pack_nums():

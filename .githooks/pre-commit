@@ -31,12 +31,16 @@ if [ -n "${ALLOW_MAIN_TREE_COMMIT:-}" ]; then
     exit 0
 fi
 
-CANONICAL_MAIN_TREE="C:/Users/user/Documents/GitHub/SanskritGrammar"
 toplevel="$(git rev-parse --show-toplevel 2>/dev/null || true)"
-norm_toplevel="$(printf '%s' "$toplevel" | tr 'A-Z' 'a-z' | tr '\\' '/')"
-norm_canonical="$(printf '%s' "$CANONICAL_MAIN_TREE" | tr 'A-Z' 'a-z' | tr '\\' '/')"
+common_dir="$(git rev-parse --git-common-dir 2>/dev/null || true)"
+case "$common_dir" in
+    /*|[A-Za-z]:/*|[A-Za-z]:\\*) ;;
+    *) common_dir="$toplevel/$common_dir" ;;
+esac
+norm_toplevel="$(printf '%s' "$toplevel" | tr 'A-Z' 'a-z' | tr '\\' '/' | sed 's:/*$::')"
+norm_common="$(printf '%s' "$common_dir" | tr 'A-Z' 'a-z' | tr '\\' '/' | sed 's:/*$::')"
 
-if [ "$norm_toplevel" = "$norm_canonical" ]; then
+if [ -n "$norm_toplevel" ] && [ "$norm_common" = "$norm_toplevel/.git" ]; then
     echo "" >&2
     echo "BLOCKED: direct commit in the shared main tree of this repo." >&2
     echo "" >&2
@@ -44,7 +48,7 @@ if [ "$norm_toplevel" = "$norm_canonical" ]; then
     echo "Codex). Committing here risks the H214 / H685-close tree-intermix." >&2
     echo "Do your work in a git worktree instead:" >&2
     echo "" >&2
-    echo "  git worktree add -b <branch> ../$(basename "$CANONICAL_MAIN_TREE")-<slug> origin/main" >&2
+    echo "  git worktree add -b <branch> ../$(basename "$toplevel")-<slug> origin/main" >&2
     echo "  # ...commit in the worktree, then push:" >&2
     echo "  git push origin HEAD:main" >&2
     echo "" >&2
