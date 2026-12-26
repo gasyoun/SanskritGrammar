@@ -1,0 +1,1 @@
+- **LF-нормализация `static/`:** в `.gitattributes` добавлены правила `text eol=lf` для `static/bibtex/*.bib`, `static/id/*.html` и `static/people/*.html`, чтобы под Windows (`core.autocrlf=true`) сгенерированные файлы не светились ложно-грязными.
