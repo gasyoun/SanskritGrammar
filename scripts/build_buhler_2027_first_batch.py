@@ -1,4 +1,4 @@
-import json, csv, re, yaml
+import csv, json, re, sys, yaml
 from pathlib import Path
 
 root = Path.cwd()
@@ -10,11 +10,13 @@ lessons = [('XVIII',2302,2350,2424,2426,[('kṛ','kf','kārayati',2322),('śru',
 def load_jsonl(p):
     out = []
     if Path(p).exists():
-        for line in Path(p).read_text(encoding='utf8').splitlines():
-            line=line.strip()
+        for lineno, line in enumerate(Path(p).read_text(encoding='utf8').splitlines(), 1):
+            line = line.strip()
             if line:
-                try: out.append(json.loads(line))
-                except Exception: pass
+                try:
+                    out.append(json.loads(line))
+                except json.JSONDecodeError as exc:
+                    print(f"[warn] {p}:{lineno}: skipping invalid JSONL: {exc}", file=sys.stderr)
     return out
 
 def load_md(p):
@@ -30,9 +32,6 @@ def iso_invent(lo,hi):
         if re.fullmatch(r'\|?[\s:\-|]+\|?',st): continue
         items.append((i,st))
     return items
-
-import json, csv, yaml, re
-from pathlib import Path
 
 def exercises(lesson, sa, ru):
     # Load global S
