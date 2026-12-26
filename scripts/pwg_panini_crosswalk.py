@@ -71,6 +71,21 @@ def entries(path):
                 buf.append(ln)
 
 
+# Canonical Aṣṭādhyāyī sūtra count per (adhyāya, pāda) — sums to 3,983 sūtras.
+# Catches PWG OCR/numbering typos inside 1–8 × 1–4 bounds (e.g. P.2.3.12643,
+# P.4.1.790, P.8.4.119) that the coarse adhyāya/pāda check alone passes.
+MAX_SUTRA = {
+    (1, 1): 75,  (1, 2): 73,  (1, 3): 93,  (1, 4): 110,
+    (2, 1): 72,  (2, 2): 38,  (2, 3): 73,  (2, 4): 85,
+    (3, 1): 150, (3, 2): 188, (3, 3): 176, (3, 4): 117,
+    (4, 1): 178, (4, 2): 145, (4, 3): 168, (4, 4): 144,
+    (5, 1): 136, (5, 2): 140, (5, 3): 119, (5, 4): 160,
+    (6, 1): 223, (6, 2): 199, (6, 3): 139, (6, 4): 175,
+    (7, 1): 103, (7, 2): 118, (7, 3): 120, (7, 4): 97,
+    (8, 1): 74,  (8, 2): 108, (8, 3): 119, (8, 4): 68,
+}
+
+
 def sutra_key(a, b, c):
     """Sortable (adhyāya, pāda, sūtra|0) plus a display string."""
     return (int(a), int(b), int(c) if c else 0), (f"{a}.{b}.{c}" if c else f"{a}.{b}")
@@ -104,7 +119,9 @@ def main():
             if not m:
                 continue
             a, b, c = m.groups()
-            if not (1 <= int(a) <= 8 and 1 <= int(b) <= 4):
+            a_i, b_i = int(a), int(b)
+            max_c = MAX_SUTRA.get((a_i, b_i))
+            if max_c is None or (c is not None and not (1 <= int(c) <= max_c)):
                 rejected += 1
                 continue
             n_refs += 1
@@ -141,7 +158,7 @@ def main():
     top = sorted(sutra2word.items(), key=lambda kv: -len(kv[1]))[:25]
     summary = {
         "study": "PWG → Aṣṭādhyāyī (Pāṇini sūtra) crosswalk",
-        "as_of": "2026-07-30",
+        "as_of": "2026-12-26",
         "source": "csl-orig/v02/pwg/pwg.txt (read-only)",
         "total_sutra_refs": n_refs,
         "full_abc_refs": full,
@@ -152,13 +169,16 @@ def main():
         "top_cited_sutras": [{"sutra": "P." + d, "n_words": len(w)} for d, w in top],
     }
     (out / "pwg_panini_summary.json").write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8", newline="\n")
 
     print(f"sūtra refs {n_refs} (full {full} / pāda-only {partial}) · rejected {rejected}")
     print(f"distinct words {len(word2sutra)} · distinct sūtras {len(sutra2word)}")
     print(f"wrote {w2s.name}, {s2w.name}, pwg_panini_summary.json → {out}")
     for disp, (a, b, c) in sortkey.items():
-        assert 1 <= a <= 8 and 1 <= b <= 4, f"structural assertion failed: P.{disp}"
+        max_c = MAX_SUTRA.get((a, b))
+        assert max_c is not None and (c == 0 or 1 <= c <= max_c), \
+            f"structural assertion failed: P.{disp}"
     return 0
 
 

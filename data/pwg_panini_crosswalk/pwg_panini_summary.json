@@ -1,17 +1,17 @@
 {
   "study": "PWG → Aṣṭādhyāyī (Pāṇini sūtra) crosswalk",
-  "as_of": "2026-07-30",
+  "as_of": "2026-12-26",
   "source": "csl-orig/v02/pwg/pwg.txt (read-only)",
-  "total_sutra_refs": 22825,
-  "full_abc_refs": 22821,
+  "total_sutra_refs": 24978,
+  "full_abc_refs": 24974,
   "pada_only_refs": 4,
-  "rejected_non_panini_or_out_of_range": 102,
-  "distinct_words": 12974,
-  "distinct_sutras": 3792,
+  "rejected_non_panini_or_out_of_range": 135,
+  "distinct_words": 14059,
+  "distinct_sutras": 3777,
   "top_cited_sutras": [
     {
       "sutra": "P.4.2.80",
-      "n_words": 496
+      "n_words": 497
     },
     {
       "sutra": "P.2.4.31",
@@ -50,6 +50,10 @@
       "n_words": 111
     },
     {
+      "sutra": "P.5.1.124",
+      "n_words": 95
+    },
+    {
       "sutra": "P.5.2.36",
       "n_words": 95
     },
@@ -59,7 +63,7 @@
     },
     {
       "sutra": "P.1.4.57",
-      "n_words": 90
+      "n_words": 91
     },
     {
       "sutra": "P.3.1.134",
@@ -74,7 +78,7 @@
       "n_words": 79
     },
     {
-      "sutra": "P.5.1.124",
+      "sutra": "P.4.2.60",
       "n_words": 77
     },
     {
@@ -83,7 +87,7 @@
     },
     {
       "sutra": "P.4.1.151",
-      "n_words": 69
+      "n_words": 71
     },
     {
       "sutra": "P.4.2.138",
@@ -104,10 +108,6 @@
     {
       "sutra": "P.4.2.90",
       "n_words": 62
-    },
-    {
-      "sutra": "P.2.1.72",
-      "n_words": 59
     }
   ]
 }
