@@ -47,7 +47,7 @@ GOLD = os.path.join(ROOT, "Concordance", "usha_karaka_gold", "usha_karaka_gold.j
 COV = os.path.join(ROOT, "sangram", "articles", "karaka-case", "data", "coverage_summary.json")
 OUT = os.path.join(ROOT, "sangram", "articles", "karaka-case", "data",
                    "usha_gold_perlemma_agreement.json")
-DB = r"C:/Users/user/Documents/GitHub/VisualDCS/src/DCS-data-2026/dcs_full.sqlite"
+DB = os.path.join(os.path.dirname(ROOT), "VisualDCS", "src", "DCS-data-2026", "dcs_full.sqlite")
 PIN = "04e0778d3dc971030229179e25eea043d06ff397"
 
 # The six core Pāṇinian kārakas (the only roles a deprel proxy can see). Order = article order.

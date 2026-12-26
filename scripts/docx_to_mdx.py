@@ -10,7 +10,7 @@ import mdx_postprocess
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
-DEFAULT_ROOT = r"C:\Users\user\Documents\GitHub\SanskritGrammar"
+DEFAULT_ROOT = str(pathlib.Path(__file__).resolve().parent.parent)
 
 args = sys.argv[1:]
 force = "--force" in args

@@ -12,6 +12,10 @@
 # (e.g. grammar-lab manifest feeds) disagreed between platforms.
 *.yml   text eol=lf
 *.yaml  text eol=lf
+*.toml  text eol=lf
+*.sh    text eol=lf
+.gitattributes text eol=lf
+.githooks/*    text eol=lf
 
 # Binary assets — never touch line endings / never diff
 *.doc   binary

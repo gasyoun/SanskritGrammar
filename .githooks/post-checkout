@@ -34,10 +34,6 @@
 # per-repo by tools/shared_tree_guard_onboard.py (adapt_postcheckout). Keep
 # each literal assignment on ONE line, exactly in this shape.
 
-CANONICAL_MAIN_TREE="C:/Users/user/Documents/GitHub/SanskritGrammar"
-# Crossbox twin (same convention as the pre-commit sibling): the canonical
-# checkout lives at $HOME/Documents/GitHub/<repo> on every box of the estate.
-CANONICAL_MAIN_TREE_HOME="${HOME:-}/Documents/GitHub/SanskritGrammar"
 DEFAULT_BRANCH="main"
 
 if [ -n "${ALLOW_MAIN_TREE_CHECKOUT:-}" ]; then
@@ -52,12 +48,16 @@ fi
 
 toplevel="$(git rev-parse --show-toplevel 2>/dev/null || true)"
 [ -n "$toplevel" ] || exit 0
+common_dir="$(git rev-parse --git-common-dir 2>/dev/null || true)"
+case "$common_dir" in
+    /*|[A-Za-z]:/*|[A-Za-z]:\\*) ;;
+    *) common_dir="$toplevel/$common_dir" ;;
+esac
 
-_norm() { printf '%s' "$1" | tr 'A-Z' 'a-z' | tr '\\' '/'; }
+_norm() { printf '%s' "$1" | tr 'A-Z' 'a-z' | tr '\\' '/' | sed 's:/*$::'; }
 norm_toplevel="$(_norm "$toplevel")"
-norm_canonical="$(_norm "$CANONICAL_MAIN_TREE")"
-norm_canonical_home="$(_norm "$CANONICAL_MAIN_TREE_HOME")"
-if [ "$norm_toplevel" != "$norm_canonical" ] && [ "$norm_toplevel" != "$norm_canonical_home" ]; then
+norm_common="$(_norm "$common_dir")"
+if [ "$norm_common" != "$norm_toplevel/.git" ]; then
     exit 0
 fi
 

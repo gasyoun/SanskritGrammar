@@ -4,7 +4,7 @@ the pinned DCS master (so the canonical SLP1 copy is corpus-faithful, C4)."""
 import sqlite3, sys, json
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
-G = Path("C:/Users/user/Documents/GitHub")
+G = Path(__file__).resolve().parents[2]
 con = sqlite3.connect(G / "VisualDCS/src/DCS-data-2026/dcs_full.sqlite"); cur = con.cursor()
 
 # IAST -> SLP1 (longest digraphs first)
