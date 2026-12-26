@@ -16,6 +16,9 @@
 *.sh    text eol=lf
 .gitattributes text eol=lf
 .githooks/*    text eol=lf
+static/bibtex/*.bib  text eol=lf
+static/id/*.html     text eol=lf
+static/people/*.html text eol=lf
 
 # Binary assets — never touch line endings / never diff
 *.doc   binary
