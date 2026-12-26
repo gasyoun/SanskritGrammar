@@ -15,3 +15,6 @@ scripts/data/frish_vocab_seeds.tsv
 GrammarRelations/grammar-relations-map.mdx
 # гайд урока XXXI — монолитная шпаргалка 20.7 КБ (гейт ×1.0), резать на части — в ущерб читателю
 docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md
+# Сгенерированные TSV-таблицы кроссуока PWG -> Aṣṭādhyāyī (scripts/pwg_panini_crosswalk.py);
+# партиционирование сломало бы потребителей (pwg_derivation_layer.py и др.).
+data/pwg_panini_crosswalk/pwg_panini_*.tsv
