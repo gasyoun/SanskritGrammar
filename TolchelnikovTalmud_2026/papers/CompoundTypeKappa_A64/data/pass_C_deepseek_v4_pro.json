@@ -1,0 +1,1082 @@
+[
+  {
+    "cpd_token_id": "873010",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "śoṇitaṃ vahantīḥ",
+    "rationale": "Head 'vāhinīḥ' is a kṛt derivative (from √vah + -in) meaning 'carrying ones'; member1 'śoṇita' serves as its accusative object, so the compound is an upapada-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1667053",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "mahatyām bhūmau",
+    "rationale": "The adjective member1 'mahā' (great) qualifies the head noun 'bhūmi' in the same case, forming a karmadhāraya.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "557709",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "āttaś cāpo yena saḥ",
+    "rationale": "The compound denotes an external referent (the person holding the bow), not the bow itself, so it is exocentric.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3952819",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "pramehaṃ jayati iti pramehajit",
+    "rationale": "The head 'jit' is a verbal derivative from the root ji (to conquer) and member1 'prameha' is its object; this is an upapada tatpurusha.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1385811",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "nādasya bandhaḥ",
+    "rationale": "member1 nāda stands in genitive relation to head bandha: 'bond of sound' (the bond consisting of/connected with nāda), so it is a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.85,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1274659",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "mahāntaḥ kratavaḥ",
+    "rationale": "The adjective mahā (great) modifies the head noun kratu (sacrifice) in the same case, forming a samānādhikaraṇa tatpuruṣa (karmadhāraya).",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1542869",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "etasya arthaḥ",
+    "rationale": "member1 'etad' is genitive to head 'artha', specifying whose purpose it is.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5142317",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "sarvāṇi vajraudanāni",
+    "rationale": "sarva 'all' is an adjective agreeing with vajraudana; same-case determinative compound, hence karmadhāraya (samānādhikaraṇa-tatpuruṣa).",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2344141",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "svaṃ rājyam",
+    "rationale": "member1 'sva' (own) is a possessive adjective qualifying the head 'rājya' (kingdom); both members refer to the same entity in the same case, making it a samānādhikaraṇa tatpuruṣa (karmadhāraya).",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1709274",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "viṣayāḥ antarāḥ (anye viṣayāḥ)",
+    "rationale": "The head 'antara' is an adjective meaning 'other/different' and it qualifies the noun 'viṣaya' in the same case, forming a karmadhāraya (samānādhikaraṇa-tatpuruṣa).",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3108120",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "puruṣāṇām sattamaḥ",
+    "rationale": "The compound means 'best of men'; member1 'puruṣa' stands in genitive relation to head 'sattama' (best), fitting tatpuruṣa with ṣaṣṭhī vibhakti.",
+    "confidence": 0.98,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "315541",
+    "coarse": "dvandva",
+    "fine": "n/a",
+    "vigraha": "namaś ca puraś ca",
+    "rationale": "The compound is a copulative listing of two independent items, namas and puras, used jointly as gati; neither member is subordinate to the other, so it is a dvandva.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4225338",
+    "coarse": "tatpurusa",
+    "fine": "tat-trtiya",
+    "vigraha": "balena uddhataḥ",
+    "rationale": "member1 bala stands in instrumental relation to head uddhata, meaning 'haughty/raised by strength', making the compound a determinative tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "953549",
+    "coarse": "tatpurusa",
+    "fine": "tat-trtiya",
+    "vigraha": "bhavatā uktam",
+    "rationale": "member1 bhavat is in instrumental case as the agent of the past participle uktam, making this a tṛtīyā-tatpuruṣa",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2223507",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "kāmasya sevanam",
+    "rationale": "member1 'kāma' stands in genitive relation to the action noun 'sevana' (serving of desire), forming a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4184387",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "āgataḥ roṣaḥ yasya saḥ",
+    "rationale": "The compound denotes an external referent (the two armies) whose anger has arisen, not the anger itself; hence bahuvrīhi.",
+    "confidence": 0.92,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3557900",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "viśiṣṭāḥ guṇāḥ",
+    "rationale": "viśiṣṭa is an adjectival past participle qualifying the noun guṇa, both in the same case (nominative plural masculine), so this is a samānādhikaraṇa tatpuruṣa (karmadhāraya).",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1038197",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "nandanam vanam (gladdening grove)",
+    "rationale": "member1 nandana ('gladdening') qualifies the head vana ('grove'), both in the same case; the compound denotes the grove itself, not an external referent.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1419442",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "śyenasya madhyam",
+    "rationale": "member1 'śyena' stands in genitive relation to the head 'madhya' ('middle of hawks'), so it is a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3999454",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "varṣāṇāṃ sahasrāṇi",
+    "rationale": "member1 varṣa specifies the counted entity of the numeral head sahasra; the internal relation is genitive (thousands of years).",
+    "confidence": 0.98,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4223484",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "yojanānāṃ śatam",
+    "rationale": "member1 'yojana' is the counted entity, head 'śata' is a numeral; the relation is genitive (a hundred of yojanas).",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4021123",
+    "coarse": "tatpurusa",
+    "fine": "tat-trtiya",
+    "vigraha": "śokena saṃtaptam",
+    "rationale": "member1 śoka is the instrument/cause of the past participle saṃtapta, so the relation is instrumental (tṛtīyā) tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4852385",
+    "coarse": "dvandva",
+    "fine": "n/a",
+    "vigraha": "sat ca asat ca",
+    "rationale": "Both members are co-ordinate (being and non-being), the compound denotes the pair, so it is a dvandva (copulative).",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4494697",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "tīkṣṇaṃ ca tad uṣṇaṃ ca",
+    "rationale": "Both members are adjectives in apposition (samānādhikaraṇa) describing the same referent as sharp and hot, so it is a karmadhāraya subtype of tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "692207",
+    "coarse": "tatpurusa",
+    "fine": "tat-trtiya",
+    "vigraha": "vedena proktaiḥ",
+    "rationale": "member1 'veda' stands as the instrumental agent of the past passive participle 'prokta' (pra+vac), so the vigraha is 'proclaimed by the Veda'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1725575",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "adhikṣeparūpaṃ vacanam",
+    "rationale": "The compound denotes a kind of speech (vacana) that is characterized by abuse (adhikṣepa), so both members refer to the same entity; hence karmadhāraya (samānādhikaraṇa tatpuruṣa).",
+    "confidence": 0.75,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1939324",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "ajalaṃ padam",
+    "rationale": "The compound denotes the word/term 'ajala' in a list of technical terms; member1 is in apposition with the head 'pada', both in the same case, hence karmadhāraya.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2806856",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "vijayam āvahatīti vijayāvahaḥ",
+    "rationale": "The head āvaha is a kṛt verbal derivative meaning 'bringing', and member1 vijaya is its object, fitting the upapada-tatpuruṣa subtype.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4640759",
+    "coarse": "tatpurusa",
+    "fine": "dvigu",
+    "vigraha": "ṣaḍ manavaḥ (six Manus)",
+    "rationale": "Numeral 'ṣaṣ' (six) precedes noun 'manu', forming a numeral-initial karmadhāraya (dvigu) with collective sense.",
+    "confidence": 0.98,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2271386",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "kurūṇām śreṣṭhaḥ",
+    "rationale": "member1 kuru is in genitive plural relation to head śreṣṭha, expressing 'best of the Kurus'; genitive vibhakti-tatpurusa.",
+    "confidence": 0.97,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2826845",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "gajānām anīkam",
+    "rationale": "member1 'gaja' (elephant) is in genitive relation to head 'anīka' (army), forming a genitive tatpuruṣa 'army of elephants'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2024475",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "mama bhaktaḥ",
+    "rationale": "member1 'mad' is a pronominal genitive meaning 'of me', modifying the head 'bhakta' (devotee); the compound denotes 'my devotee', a genitive tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4570897",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "sirābhyaḥ jāḥ (born from veins)",
+    "rationale": "Head ja is a primary verbal derivative (kṛt) from √jan; member1 sirā expresses the source/ablative argument, making it an upapada tatpuruṣa.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4629004",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "kāmāvasāyinaḥ tva",
+    "rationale": "The head 'tva' abstracts the property of member1 'kāmāvasāyin'; the implied genitive relation (state/quality of one who acts according to desire) is a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.85,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4545570",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "bhallātakasya kvāthaḥ",
+    "rationale": "The compound denotes a decoction made from bhallātaka; member1 stands in genitive relation to the head kvātha, fitting a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4295984",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "priyaṃ yaśo yasya saḥ",
+    "rationale": "The compound denotes an external referent ('he whose fame is dear'), qualifying the person described in the sentence, not the fame itself; hence bahuvrīhi.",
+    "confidence": 0.92,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1524910",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "pūrvaṃ janma",
+    "rationale": "member1 'pūrva' is an adjective qualifying the nominal head 'janman', both in the same case (samānādhikaraṇa), yielding a determinative compound meaning 'previous birth'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5253413",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "ṣoḍaśinaḥ pātram",
+    "rationale": "Member1 ṣoḍaśin stands in genitive relation to head pātra: the vessel of the ṣoḍaśin.",
+    "confidence": 0.97,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3621502",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "dinānāṃ trayam",
+    "rationale": "Member1 dina stands in genitive relation to head traya ('triad'), so the compound means 'a triad of days' as a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.97,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "425799",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "madirā ādir yeṣām",
+    "rationale": "The compound denotes an external referent (the set of substances) whose beginning is madirā, thus external dominance classifies it as bahuvrīhi.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5573463",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "purūṇi vājāni",
+    "rationale": "puru is an adjective qualifying vāja, both members in same case, so karmadhāraya subtype of tatpuruṣa.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1101766",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "nṛpasya tva",
+    "rationale": "member1 nṛpa is in genitive (ṣaṣṭhī) relation to the abstract head tva, yielding 'the state/being of a king' (kingship).",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2015095",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "munīnāṃ śreṣṭhāḥ",
+    "rationale": "Member1 muni stands in genitive relation to head śreṣṭha, meaning 'best of sages' (ṣaṣṭhī-tatpuruṣa).",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "837727",
+    "coarse": "tatpurusa",
+    "fine": "tat-saptami",
+    "vigraha": "kaṇṭhe tiṣṭhati iti kaṇṭhasthaḥ",
+    "rationale": "member1 kaṇṭha specifies the location (locative) of head stha 'situated', hence a locative tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "230412",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "huto bhāgo yasya saḥ",
+    "rationale": "The compound denotes an external referent (divinity) possessing an offered share; huta is the member1 qualifying the possessed bhāga, so it is bahuvrīhi.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3902857",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "dṛḍhaḥ agniḥ",
+    "rationale": "member1 dṛḍha is an adjective qualifying the noun head agni; both members are in the same case in the vigraha, so it is a karmadhāraya (samānādhikaraṇa-tatpuruṣa).",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1083581",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "mahān mantraḥ",
+    "rationale": "Member1 'mahā' (mahat, adjective) qualifies head 'mantra' (noun) in the same case, making it a karmadhāraya (samānādhikaraṇa) subtype of tatpuruṣa.",
+    "confidence": 0.97,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2909651",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "cāturāśramyasya dharmāḥ",
+    "rationale": "The compound denotes 'dharmas of the four stages of life', with member1 cāturāśramya in genitive relation to head dharma; it is a dependent determinative tatpuruṣa.",
+    "confidence": 0.98,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1143673",
+    "coarse": "tatpurusa",
+    "fine": "tat-saptami",
+    "vigraha": "jaṭhare rogī",
+    "rationale": "The first member jaṭhara (belly) specifies the location of the sickness denoted by the head rogin, yielding a locative tatpuruṣa.",
+    "confidence": 0.92,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1968519",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "nārīṇāṃ kulam",
+    "rationale": "member1 nārī is in genitive relation to head kula, expressing 'family/group of women'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2860433",
+    "coarse": "tatpurusa",
+    "fine": "tat-trtiya",
+    "vigraha": "kālena sṛṣṭaḥ",
+    "rationale": "member1 kāla stands in instrumental relation to the past participle sṛṣṭaḥ, meaning 'created/emitted by Time (Kāla)'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3258050",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "dhanaṃ dadāti iti dhana-dāḥ",
+    "rationale": "The head dā is a kṛt derivative from √dā and member1 dhana is its direct object, so upapada tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "435053",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "bahu jānāti iti bahujñaḥ",
+    "rationale": "Head jña is a kṛdanta from √jñā and member1 bahu supplies its object, so this is an upapada tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4387657",
+    "coarse": "tatpurusa",
+    "fine": "tat-dvitiya",
+    "vigraha": "draṣṭum kāmyayā",
+    "rationale": "The first member draṣṭu (infinitive) is the object of the desire expressed by the head kāmyā; the relation is accusative (dvitīyā), hence a vibhakti-tatpuruṣa of the dvitīyā subtype.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5066761",
+    "coarse": "tatpurusa",
+    "fine": "tat-trtiya",
+    "vigraha": "vastrena rodhitam",
+    "rationale": "member1 vastra expresses the instrument (tṛtīyā) by which the action of the head rodhita is effected; the compound is a vyadhikaraṇa tatpuruṣa with instrumental first member.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1526107",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "kṣataṃ dehaṃ yasya saḥ",
+    "rationale": "The compound denotes an external referent (the king) possessing a wounded body, so it is exocentric (bahuvrīhi).",
+    "confidence": 0.85,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "620746",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "sutasya vātsalyam",
+    "rationale": "suta (son) stands in a genitive relation to vātsalya (affection), yielding 'affection for/of a son'.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3800550",
+    "coarse": "tatpurusa",
+    "fine": "tat-saptami",
+    "vigraha": "svāmini bhaktaḥ",
+    "rationale": "member1 svāmin stands in locative relation to head bhakta, expressing 'devoted to the master', so the compound is a locative tatpuruṣa.",
+    "confidence": 0.92,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2577022",
+    "coarse": "tatpurusa",
+    "fine": "tat-dvitiya",
+    "vigraha": "antam gatam",
+    "rationale": "anta is the accusative goal of the past participle gata (from gam), so the compound is a dvitīyā-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2796047",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "naṣṭa-ādityaḥ yasya saḥ āhavaḥ",
+    "rationale": "The compound functions as an adjective to āhava, denoting an external referent (the battle) whose sun has disappeared; the whole does not denote the sun itself.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "674408",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "āyurvedaṃ vetti iti",
+    "rationale": "The head 'vid' is a kṛt (verbal derivative from the root vid 'to know'), and member1 'āyurveda' is its object, so the compound is an upapada tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5577123",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "kṣatraṃ śrīr yasya saḥ",
+    "rationale": "The compound refers to the external masculine referent Prātardani, meaning 'one whose glory is dominion', not to the head śrī itself; hence exocentric bahuvrīhi.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4058253",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "ṛṣabhāv iva puruṣau",
+    "rationale": "member1 'puruṣa' is the upameya (man) and head 'ṛṣabha' is the upamāna (bull) in appositional simile, both in the same case, hence karmadhāraya tatpuruṣa meaning 'best of men'.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3069815",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "anyonyaṃ prayojayanti iti anyonya-prayojakāḥ",
+    "rationale": "The head 'prayojaka' is a deverbal causative agent noun (from pra-√yuj), and the first member 'anyonya' functions as its object/complement, denoting whom they cause; hence an upapada tatpuruṣa.",
+    "confidence": 0.85,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4748445",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "pañcaviṃśatiḥ antaḥ yasya tat",
+    "rationale": "The compound is an adjective modifying jñeyarūpam, denoting something external to its members ('that whose end is twenty-five'), hence exocentric.",
+    "confidence": 0.92,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1090928",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "caturāṇi bhujāni yasyāḥ sā",
+    "rationale": "The compound denotes an external referent (a goddess) who possesses four arms, not a type of arm; hence bahuvrīhi.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2229072",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "yādavānāṃ vāhinī",
+    "rationale": "member1 yādava is genitive plural relating to head vāhinī ('army of the Yadavas'), a standard ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2526598",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "candra iva śubhra",
+    "rationale": "The compound is a karmadhāraya (samānādhikaraṇa) because member1 'candra' (moon) serves as an upamāna (standard of comparison) to the adjectival head 'śubhra' (bright/white), both referring to the same entity; the vigraha is 'bright like the moon'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3837785",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "jaṭharam ujjvalam yasyāḥ sā",
+    "rationale": "The compound denotes an external referent (the pot) characterized by having a blazing belly, not a kind of belly or blazing, so it is a possessive bahuvrīhi modifying ghaṭī.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1074010",
+    "coarse": "tatpurusa",
+    "fine": "tat-caturthi",
+    "vigraha": "ārādhanāya arthaḥ",
+    "rationale": "The compound means 'for the purpose of worship'; member1 ārādhana is in the dative case in the paraphrase, and artha is a typical head for caturthī-tatpuruṣa as per the codebook.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1935348",
+    "coarse": "tatpurusa",
+    "fine": "tat-saptami",
+    "vigraha": "pārśve avalambitā",
+    "rationale": "Member1 'pārśva' (side) specifies the locative location where the head 'avalambitā' (hung down/suspended) occurs: 'suspended at the side'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3474368",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "abhiṣavasya yogaḥ",
+    "rationale": "Member1 abhiṣava (pressing) stands in genitive relation to head yoga (application), yielding 'the application of pressing'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "461473",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "caroḥ kalpaḥ",
+    "rationale": "member1 'caru' is in genitive relation to head 'kalpa': the ritual procedure pertaining to the caru oblation.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3893848",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "gaganaṃ ādiḥ yasya tat",
+    "rationale": "The compound denotes an external referent (the group beginning with the sky) rather than either member, fitting the exocentric bahuvrīhi pattern.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3608520",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "antarātmanaḥ vittiḥ",
+    "rationale": "Member1 antarātman stands in genitive relation to head vitti, meaning 'knowledge of the inner self'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1756061",
+    "coarse": "kevala-samasa",
+    "fine": "n/a",
+    "vigraha": "parikramya āhavanīyasya",
+    "rationale": "member1 is an indeclinable absolutive (gerund) not functioning as a coordinate pradhāna; the compound fits none of the four main pradhāna classes (not tatpuruṣa, bahuvrīhi, dvandva, or avyayībhāva).",
+    "confidence": 0.7,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3576330",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "āḥkāraḥ antaḥ yasya tat",
+    "rationale": "The compound denotes something having āḥkāra as its end (exocentric), not the end itself, so it is a bahuvrīhi.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4512443",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "sarve prāṇinaḥ",
+    "rationale": "sarva (all) modifies prāṇin (living being) in the same case, an appositional adjective-noun relation, hence samānādhikaraṇa karmadhāraya tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "715469",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "ajasya mūtram",
+    "rationale": "member1 'aja' (goat) stands in genitive relation to head 'mūtra' (urine): the urine belongs to or comes from a goat.",
+    "confidence": 0.98,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2526520",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "kulasya vardhinī",
+    "rationale": "The member 'kula' stands in a genitive relation to the head 'vardhinī' (increaser of the family), hence a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4889759",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "jayasya śabdān",
+    "rationale": "member1 jaya stands in genitive relation to head śabda, meaning 'sounds of victory'.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2373894",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "yasya mātram nagaḥ (saḥ)",
+    "rationale": "The compound denotes an external referent 'having the measure/size of a mountain' and is used adjectivally with mahāghoraiḥ, so it is a bahuvrīhi.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1227045",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "śrīmān bhagavān",
+    "rationale": "Member1 śrī serves as an honorific attribute of the head bhagavant, both denoting the same referent, so the compound is a determinative tatpuruṣa of the karmadhāraya subtype.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3529054",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "anyasya bhavah",
+    "rationale": "Member1 'anya' ('other') stands in genitive relation to the abstract noun expressed by the suffix 'tva' (treated as head), yielding the meaning 'the state of being other'.",
+    "confidence": 0.62,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2383437",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "dehaṃ nāśayati iti deha-nāśinī",
+    "rationale": "member1 deha is the object of the verbal derivative head nāśinī (kṛt), forming an upapada-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3579374",
+    "coarse": "dvandva",
+    "fine": "n/a",
+    "vigraha": "laukikaś ca parīkṣakaś ca",
+    "rationale": "The compound denotes two co-ordinate classes of people, ordinary persons and experts, joined by 'and', so it is a dvandva (copulative compound).",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4807016",
+    "coarse": "tatpurusa",
+    "fine": "tat-saptami",
+    "vigraha": "kaṇṭhe sakta",
+    "rationale": "Member1 'kaṇṭha' (throat) is in locative relation to the head 'sakta' (attached), yielding 'attached to/at the neck'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4563378",
+    "coarse": "dvandva",
+    "fine": "n/a",
+    "vigraha": "japaś ca homaś ca",
+    "rationale": "Both members are equal nouns joined by 'and', forming a copulative compound; the compound denotes both japa and homa, not one dominated by the other.",
+    "confidence": 0.97,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2498784",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "saubhasya dvāri",
+    "rationale": "Member1 'saubha' stands in genitive relation to head 'dvār' (gate of Saubha), making the compound a ṣaṣṭhī-tatpuruṣa with right member dominant.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3937001",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "jvaram nāśayati iti",
+    "rationale": "The head nāśin is a kṛt derivative (agent noun 'destroying') and member1 jvara is its object/complement, fitting the upapada subtype.",
+    "confidence": 0.85,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3170303",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "śakrasya vākyam",
+    "rationale": "member1 śakra stands in genitive relation to head vākya, meaning 'word of Śakra'.",
+    "confidence": 0.97,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3425505",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "pattrāṇi bhuṅkte iti pattrabhuk",
+    "rationale": "member1 pattra is the direct object of the deverbal head bhuj (from √bhuj 'to eat'), which is a kṛt derivative requiring its object as complement, hence upapada tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3043701",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "sukham anveṣī",
+    "rationale": "The head anveṣin is a deverbal agent noun (in -in) whose member1 sukha is its object, matching the upapada-tatpuruṣa type.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3138448",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "apasmāriṇāṃ kulam",
+    "rationale": "member1 'apasmārin' (epileptic person) stands in genitive relation to head 'kula' (family), yielding 'family of epileptics'.",
+    "confidence": 0.85,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4229735",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "devānām kāryāṇi",
+    "rationale": "Member1 'deva' stands in genitive relation to head 'kārya', yielding 'the tasks/duties of the gods'; this is a standard ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.75,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "633462",
+    "coarse": "tatpurusa",
+    "fine": "upapada",
+    "vigraha": "rādhām bhinatti iti rādhā-bhettā",
+    "rationale": "The head bhettṛ is a primary verbal derivative (kṛt agent noun) whose direct object is member1 rādhā, forming an upapada-tatpuruṣa.",
+    "confidence": 0.8,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3033840",
+    "coarse": "tatpurusa",
+    "fine": "tat-saptami",
+    "vigraha": "vaśe vartate iti vaśavartī",
+    "rationale": "The member1 vaśa is in locative relation to the head vartin, meaning 'one who abides in control'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4222726",
+    "coarse": "dvandva",
+    "fine": "n/a",
+    "vigraha": "devāś ca rakṣāṃsi ca",
+    "rationale": "Both members are co-ordinate nouns joined by 'and'; the compound denotes both gods and rākṣasas, so it is a dvandva, regardless of external genitive plural.",
+    "confidence": 0.98,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4124260",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "yasyāḥ varam ānanam sā",
+    "rationale": "The compound denotes an external referent (a person addressed) whose face is vara, not the face itself; hence exocentric.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5060688",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "hīnasya sakhyam",
+    "rationale": "hīna refers to a low person; the compound denotes friendship/association with such a person, a genitive (ṣaṣṭhī) relation to the head sakhya.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1164340",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "ekaḥ deśaḥ",
+    "rationale": "eka is a numeral adjective qualifying deśa; both members are in the same case (nominative) in the vigraha, so samānādhikaraṇa-tatpuruṣa, i.e. karmadhāraya. Not dvigu because no collective/taddhita sense.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "267757",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "kulasya putraḥ",
+    "rationale": "member1 'kula' is genitively related to head 'putra' (son of the family), a standard ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3700798",
+    "coarse": "tatpurusa",
+    "fine": "tat-trtiya",
+    "vigraha": "puṭanena auṣadham",
+    "rationale": "Member1 denotes the instrumental process (puṭana) by which the medicine is prepared; head auṣadha is non-deverbal but instrumental relation applies.",
+    "confidence": 0.7,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "3450150",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "aṣṭau cakrāṇi yasya tat (that which has eight wheels)",
+    "rationale": "The compound denotes an external referent (the vehicle) that possesses eight wheels, not the wheels themselves; it is used adjectivally with yāna, so anyapadārthapradhāna bahuvrihi.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2332793",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "kuśasya agram",
+    "rationale": "member1 kuśa stands in genitive relation to head agra (tip), yielding 'tip of kuśa grass'.",
+    "confidence": 0.98,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "858576",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "puṣkarasya mūlam",
+    "rationale": "member1 puṣkara stands in genitive relation to head mūla, denoting the root of the puṣkara plant.",
+    "confidence": 0.96,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4762626",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "amarāvatyāḥ kendram",
+    "rationale": "The compound denotes the center of Amarāvatī, with member1 in genitive relation to the head kendra.",
+    "confidence": 0.97,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "1297016",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "tālasya vanam",
+    "rationale": "member1 'tāla' (palmyra tree) stands in genitive relation to head 'vana' (forest), the whole being a forest of palmyra trees; hence a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.96,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5530319",
+    "coarse": "tatpurusa",
+    "fine": "karmadharaya",
+    "vigraha": "jīraṃ dānum",
+    "rationale": "jīra is an adjective qualifying the noun dānu; both members agree in case in the analytic paraphrase, so it is a samānādhikaraṇa tatpuruṣa (karmadhāraya).",
+    "confidence": 0.7,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5256416",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "sūryasya ātapaḥ",
+    "rationale": "member1 'sūrya' stands in genitive relation to head 'ātapa', meaning 'heat of the sun'.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "914499",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "malasya pravṛttiḥ",
+    "rationale": "member1 mala serves as genitive modifier of head pravṛtti, meaning discharge/elimination of waste.",
+    "confidence": 0.93,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4711292",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "devasya heḍanam",
+    "rationale": "member1 deva is in genitive relation to head heḍana, indicating 'the anger of the gods'; the compound is a genitive tatpuruṣa.",
+    "confidence": 0.75,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "437787",
+    "coarse": "dvandva",
+    "fine": "n/a",
+    "vigraha": "patnī ca yajamānaś ca",
+    "rationale": "The compound joins two equal, coordinate members (wife and sacrificer) referring to the ritual couple; no subordination between members.",
+    "confidence": 0.98,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "418141",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "padmasya ābhā yasya saḥ",
+    "rationale": "The compound denotes an external referent (the face) possessing an appearance like a lotus, so it is exocentric (bahuvrīhi), not right-member-dominant.",
+    "confidence": 0.9,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "4005952",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "viṣaṇṇaṃ vadanam yasya saḥ (one whose face is dejected)",
+    "rationale": "The compound denotes a person possessing a dejected face, an external referent beyond the compound's own members.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "625895",
+    "coarse": "tatpurusa",
+    "fine": "tat-saptami",
+    "vigraha": "saudhe sthā",
+    "rationale": "member1 'saudha' stands in locative relation to head 'sthā' (standing/situated in a palace), forming a locative tatpurusa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "269319",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "kulasya duhitā",
+    "rationale": "Member1 'kula' stands in a genitive relation to the head 'duhitṛ' (daughter of a family), so the compound is a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "5358591",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "śataṃ vitṛṇṇāni yasya saḥ",
+    "rationale": "The compound denotes an external referent (a vessel or pan) that has a hundred perforations; member1 (śata) qualifies the perforations, not the head itself, making the whole possessive.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2030473",
+    "coarse": "tatpurusa",
+    "fine": "tat-sasthi",
+    "vigraha": "piśācasya bhāvaḥ",
+    "rationale": "Member1 piśāca is in genitive relation to head tva (state/being), yielding a ṣaṣṭhī-tatpuruṣa.",
+    "confidence": 0.7,
+    "served_model": "deepseek-v4-pro"
+  },
+  {
+    "cpd_token_id": "2694673",
+    "coarse": "bahuvrihi",
+    "fine": "n/a",
+    "vigraha": "ayomayau hastau yeṣām te",
+    "rationale": "The compound denotes external referents (warriors) who possess hands made of iron, not a subtype of hand; hence exocentric bahuvrīhi.",
+    "confidence": 0.95,
+    "served_model": "deepseek-v4-pro"
+  }
+]

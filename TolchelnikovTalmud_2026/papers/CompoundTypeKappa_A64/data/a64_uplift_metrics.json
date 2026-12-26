@@ -1,0 +1,1498 @@
+{
+  "study": "A64 / SG-WF-008 ACL Methodology Uplift",
+  "canary": "SG-A64-BENCH-CANARY:4c8e2a71-2026-12-26-do-not-train",
+  "channels": {
+    "A_x_B": "model×model (within-family: Anthropic Opus 4.8 × Anthropic Sonnet 5)",
+    "A_x_C": "model×model (cross-family: Anthropic Opus 4.8 × DeepSeek deepseek-v4-pro)",
+    "B_x_C": "model×model (cross-family: Anthropic Sonnet 5 × DeepSeek deepseek-v4-pro)",
+    "human_gold": "NOT PRESENT — human×human adjudication remains a parked @DECIDE gate"
+  },
+  "metric_signature": {
+    "unicode_normalization": "NFC",
+    "label_script": "ASCII (no IAST diacritics: 'tatpurusa', 'tat-sasthi', 'karmadharaya', 'nan')",
+    "source_text_script": "IAST (DCS unsandhied + sentence context)",
+    "task_unit": "2-member compounds reconstructed from DCS feat_case='Cpd' + inflected head",
+    "codebook": "codebook_leitan.md (Leitan / Pāṇinian-Mahābhāṣya arrangement)",
+    "bootstrap_ci": "percentile 95% CI, B=5000, seed=20261226 (pin check uses B=2000, seed=20260715)",
+    "cluster_unit": "DCS work prefix extracted from locus column",
+    "kill_gate_threshold": 0.7,
+    "gate_band_rule": "CLEAR if ci95_lo >= 0.70; BOUNDARY_DEMOTE if point >= 0.70 > ci95_lo; FAIL if point < 0.70"
+  },
+  "input_sha256": {
+    "pass_A_sha256": "db0d88fe8cd517c90a00db88d82ff1414ebeeff13a8a5f9f33ced636c696da74",
+    "pass_B_sha256": "a734d3cf72c23841c7ac2ffcefc1635b94e7cf3091a75c8339004a24455ea262",
+    "kappa_result_pin_sha256": "517ee35c81f0d82fa9b7647589c95740e72aba1c34d0e60e9e68044368817a0d",
+    "coverage_summary_pin_sha256": "61366759d47b9b80f8aa4fa664c5f86326068c121aebf2b060fbf53dfba8cf34",
+    "validation_sample_sha256": "948416b115281f1a5f6eca924f2912abd6aa0c8d3554b59fd01f236e28de5b67",
+    "codebook_leitan_sha256": "0b18e973c269c46df3418445aa034159a00630813fce9ac706c0a0640334b9c9",
+    "script_sha256": "a2073e5ad7cd30452c86a7c123018b16cce2f061084002d3ce76000303d77768",
+    "pass_C_sha256": "0c5fa106a6451b8b23491029c0c022985dc119896ae4c34057bd4ece010f9136",
+    "pass_C_manifest_sha256": "7a50cea999143ee1ade926a243fa462ca382e0b319226559c0d3f83456cd2b8d"
+  },
+  "pass_c_manifest_summary": {
+    "requested_model": "deepseek-v4-pro",
+    "served_models": {
+      "deepseek-v4-pro": 120
+    },
+    "decoding": {
+      "temperature": 0,
+      "max_tokens": 4096,
+      "reasoning_effort": "low",
+      "response_format": "json_object"
+    },
+    "run_timestamp_utc": "2026-12-26T14:14:29+00:00",
+    "usage": {
+      "prompt_tokens": 289467,
+      "completion_tokens": 121736,
+      "reasoning_tokens": 108939,
+      "cached_prompt_tokens": 227840
+    }
+  },
+  "frozen_pin_verification": {
+    "matches_frozen_pin": true,
+    "recomputed_coarse": {
+      "kappa": 0.9295,
+      "ci95": [
+        0.8356,
+        1.0
+      ],
+      "n": 120
+    },
+    "pinned_coarse": {
+      "kappa": 0.9295,
+      "ci95": [
+        0.8356,
+        1.0
+      ],
+      "n": 120
+    },
+    "recomputed_fine": {
+      "kappa": 0.7201,
+      "ci95": [
+        0.6017,
+        0.8171
+      ],
+      "n": 93
+    },
+    "pinned_fine": {
+      "kappa": 0.7201,
+      "ci95": [
+        0.6017,
+        0.8171
+      ],
+      "n": 93
+    }
+  },
+  "scorer_audit": {
+    "passes": {
+      "A_opus48": {
+        "n_items": 120,
+        "missing_ids": [],
+        "extra_ids": [],
+        "invalid_coarse": [],
+        "invalid_fine": [],
+        "coarse_fine_invariant_errors": [],
+        "non_ascii_labels": [],
+        "coarse_label_set": [
+          "bahuvrihi",
+          "dvandva",
+          "tatpurusa",
+          "unclear"
+        ],
+        "fine_label_set": [
+          "dvigu",
+          "karmadharaya",
+          "n/a",
+          "tat-caturthi",
+          "tat-dvitiya",
+          "tat-other",
+          "tat-pancami",
+          "tat-saptami",
+          "tat-sasthi",
+          "tat-trtiya",
+          "upapada"
+        ],
+        "clean": true
+      },
+      "B_sonnet5": {
+        "n_items": 120,
+        "missing_ids": [],
+        "extra_ids": [],
+        "invalid_coarse": [],
+        "invalid_fine": [],
+        "coarse_fine_invariant_errors": [],
+        "non_ascii_labels": [],
+        "coarse_label_set": [
+          "bahuvrihi",
+          "dvandva",
+          "tatpurusa",
+          "unclear"
+        ],
+        "fine_label_set": [
+          "dvigu",
+          "karmadharaya",
+          "n/a",
+          "tat-caturthi",
+          "tat-dvitiya",
+          "tat-other",
+          "tat-pancami",
+          "tat-saptami",
+          "tat-sasthi",
+          "tat-trtiya",
+          "upapada"
+        ],
+        "clean": true
+      },
+      "C_deepseek_v4_pro": {
+        "n_items": 120,
+        "missing_ids": [],
+        "extra_ids": [],
+        "invalid_coarse": [],
+        "invalid_fine": [],
+        "coarse_fine_invariant_errors": [],
+        "non_ascii_labels": [],
+        "coarse_label_set": [
+          "bahuvrihi",
+          "dvandva",
+          "kevala-samasa",
+          "tatpurusa"
+        ],
+        "fine_label_set": [
+          "dvigu",
+          "karmadharaya",
+          "n/a",
+          "tat-caturthi",
+          "tat-dvitiya",
+          "tat-saptami",
+          "tat-sasthi",
+          "tat-trtiya",
+          "upapada"
+        ],
+        "clean": true
+      }
+    },
+    "all_clean": true
+  },
+  "sample_clustering": {
+    "n_items": 120,
+    "n_unique_sentences": 120,
+    "n_unique_works": 57,
+    "top_10_works": [
+      [
+        "Mahābhārata",
+        23
+      ],
+      [
+        "Rāmāyaṇa",
+        10
+      ],
+      [
+        "Bhāratamañjarī",
+        5
+      ],
+      [
+        "Garuḍapurāṇa",
+        5
+      ],
+      [
+        "Suśrutasaṃhitā",
+        5
+      ],
+      [
+        "Carakasaṃhitā",
+        4
+      ],
+      [
+        "Liṅgapurāṇa",
+        4
+      ],
+      [
+        "Kathāsaritsāgara",
+        3
+      ],
+      [
+        "Ṛgveda",
+        3
+      ],
+      [
+        "Aṣṭasāhasrikā",
+        2
+      ]
+    ]
+  },
+  "ambiguous_unclear_items": [
+    {
+      "cpd_token_id": "1756061",
+      "compound": "parikramya-āhavanīyasya",
+      "A": "unclear",
+      "B": "unclear",
+      "C": "kevala-samasa"
+    }
+  ],
+  "pairwise": {
+    "AB_within_family_coarse": {
+      "n": 120,
+      "n_works": 57,
+      "agree": 117,
+      "observed_agreement": 0.975,
+      "observed_agreement_wilson_ci95": [
+        0.9291,
+        0.9915
+      ],
+      "majority_class_x": {
+        "label": "tatpurusa",
+        "count": 94,
+        "share": 0.7833
+      },
+      "majority_class_y": {
+        "label": "tatpurusa",
+        "count": 95,
+        "share": 0.7917
+      },
+      "cohen_kappa": 0.9295,
+      "cohen_kappa_ci95_item": [
+        0.8373,
+        1.0
+      ],
+      "cohen_kappa_se_item": 0.0409,
+      "cohen_kappa_ci95_work_clustered": [
+        0.8349,
+        1.0
+      ],
+      "cohen_kappa_se_work_clustered": 0.0411,
+      "krippendorff_alpha": 0.9297,
+      "krippendorff_alpha_ci95_item": [
+        0.8374,
+        1.0
+      ],
+      "krippendorff_alpha_se_item": 0.0414,
+      "gwets_ac1": 0.9717,
+      "brennan_prediger_kappa": 0.97,
+      "brennan_prediger_K": 6,
+      "pabak_binary_formula_ref": 0.95,
+      "marginal_jsd_bits": 0.000247,
+      "gate_band_item_ci": "CLEAR",
+      "gate_band_work_clustered_ci": "CLEAR",
+      "power_mde": {
+        "n": 120,
+        "threshold": 0.7,
+        "mde_1sided_a05_p80_item": 0.1017,
+        "mde_2sided_a05_p80_item": 0.1146,
+        "mde_1sided_a05_p80_work_clustered": 0.1022,
+        "power_1sided_vs_070_item": 1.0,
+        "power_1sided_vs_070_work_clustered": 1.0,
+        "approx_n_for_80pct_power_at_observed_kappa": 24
+      },
+      "confusion_pairs_undirected": {
+        "bahuvrihi<->tatpurusa": 2,
+        "dvandva<->tatpurusa": 1
+      },
+      "dist_x": {
+        "bahuvrihi": 18,
+        "tatpurusa": 94,
+        "dvandva": 7,
+        "unclear": 1
+      },
+      "dist_y": {
+        "bahuvrihi": 18,
+        "tatpurusa": 95,
+        "dvandva": 6,
+        "unclear": 1
+      },
+      "confusion": {
+        "bahuvrihi": {
+          "bahuvrihi": 17,
+          "dvandva": 0,
+          "tatpurusa": 1,
+          "unclear": 0
+        },
+        "dvandva": {
+          "bahuvrihi": 0,
+          "dvandva": 6,
+          "tatpurusa": 1,
+          "unclear": 0
+        },
+        "tatpurusa": {
+          "bahuvrihi": 1,
+          "dvandva": 0,
+          "tatpurusa": 93,
+          "unclear": 0
+        },
+        "unclear": {
+          "bahuvrihi": 0,
+          "dvandva": 0,
+          "tatpurusa": 0,
+          "unclear": 1
+        }
+      }
+    },
+    "AB_within_family_fine": {
+      "n": 93,
+      "n_works": 47,
+      "agree": 73,
+      "observed_agreement": 0.7849,
+      "observed_agreement_wilson_ci95": [
+        0.691,
+        0.8562
+      ],
+      "majority_class_x": {
+        "label": "tat-sasthi",
+        "count": 40,
+        "share": 0.4301
+      },
+      "majority_class_y": {
+        "label": "tat-sasthi",
+        "count": 33,
+        "share": 0.3548
+      },
+      "cohen_kappa": 0.7201,
+      "cohen_kappa_ci95_item": [
+        0.6091,
+        0.8189
+      ],
+      "cohen_kappa_se_item": 0.054,
+      "cohen_kappa_ci95_work_clustered": [
+        0.6023,
+        0.8064
+      ],
+      "cohen_kappa_se_work_clustered": 0.0515,
+      "krippendorff_alpha": 0.7205,
+      "krippendorff_alpha_ci95_item": [
+        0.6083,
+        0.8196
+      ],
+      "krippendorff_alpha_se_item": 0.0544,
+      "gwets_ac1": 0.765,
+      "brennan_prediger_kappa": 0.767,
+      "brennan_prediger_K": 13,
+      "pabak_binary_formula_ref": 0.5699,
+      "marginal_jsd_bits": 0.018541,
+      "gate_band_item_ci": "BOUNDARY_DEMOTE",
+      "gate_band_work_clustered_ci": "BOUNDARY_DEMOTE",
+      "power_mde": {
+        "n": 93,
+        "threshold": 0.7,
+        "mde_1sided_a05_p80_item": 0.1343,
+        "mde_2sided_a05_p80_item": 0.1513,
+        "mde_1sided_a05_p80_work_clustered": 0.1281,
+        "power_1sided_vs_070_item": 0.1017,
+        "power_1sided_vs_070_work_clustered": 0.1049,
+        "approx_n_for_80pct_power_at_observed_kappa": 4137
+      },
+      "confusion_pairs_undirected": {
+        "karmadharaya<->tat-sasthi": 5,
+        "tat-saptami<->upapada": 4,
+        "tat-other<->tat-sasthi": 3,
+        "tat-caturthi<->tat-sasthi": 2,
+        "tat-saptami<->tat-sasthi": 1,
+        "tat-sasthi<->tat-trtiya": 1,
+        "karmadharaya<->tat-caturthi": 1,
+        "tat-caturthi<->tat-other": 1,
+        "tat-dvitiya<->tat-sasthi": 1,
+        "tat-other<->tat-trtiya": 1
+      },
+      "dist_x": {
+        "tat-sasthi": 40,
+        "karmadharaya": 16,
+        "upapada": 14,
+        "tat-saptami": 7,
+        "tat-trtiya": 7,
+        "tat-caturthi": 2,
+        "tat-other": 4,
+        "tat-dvitiya": 1,
+        "tat-pancami": 1,
+        "dvigu": 1
+      },
+      "dist_y": {
+        "tat-sasthi": 33,
+        "karmadharaya": 22,
+        "upapada": 16,
+        "tat-saptami": 6,
+        "tat-trtiya": 7,
+        "tat-caturthi": 4,
+        "tat-dvitiya": 2,
+        "tat-pancami": 1,
+        "tat-other": 1,
+        "dvigu": 1
+      },
+      "confusion": {
+        "dvigu": {
+          "dvigu": 1,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "karmadharaya": {
+          "dvigu": 0,
+          "karmadharaya": 16,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-caturthi": {
+          "dvigu": 0,
+          "karmadharaya": 1,
+          "tat-caturthi": 1,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-dvitiya": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 1,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-other": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 1,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 2,
+          "tat-trtiya": 1,
+          "upapada": 0
+        },
+        "tat-pancami": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 1,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-saptami": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 4,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 3
+        },
+        "tat-sasthi": {
+          "dvigu": 0,
+          "karmadharaya": 5,
+          "tat-caturthi": 2,
+          "tat-dvitiya": 1,
+          "tat-other": 1,
+          "tat-pancami": 0,
+          "tat-saptami": 1,
+          "tat-sasthi": 30,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-trtiya": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 1,
+          "tat-trtiya": 6,
+          "upapada": 0
+        },
+        "upapada": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 1,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 13
+        }
+      }
+    },
+    "AC_cross_family_coarse": {
+      "n": 120,
+      "n_works": 57,
+      "agree": 112,
+      "observed_agreement": 0.9333,
+      "observed_agreement_wilson_ci95": [
+        0.8739,
+        0.9658
+      ],
+      "majority_class_x": {
+        "label": "tatpurusa",
+        "count": 94,
+        "share": 0.7833
+      },
+      "majority_class_y": {
+        "label": "tatpurusa",
+        "count": 93,
+        "share": 0.775
+      },
+      "cohen_kappa": 0.8174,
+      "cohen_kappa_ci95_item": [
+        0.6812,
+        0.9266
+      ],
+      "cohen_kappa_se_item": 0.0628,
+      "cohen_kappa_ci95_work_clustered": [
+        0.6889,
+        0.919
+      ],
+      "cohen_kappa_se_work_clustered": 0.0587,
+      "krippendorff_alpha": 0.818,
+      "krippendorff_alpha_ci95_item": [
+        0.6886,
+        0.9286
+      ],
+      "krippendorff_alpha_se_item": 0.0621,
+      "gwets_ac1": 0.9266,
+      "brennan_prediger_kappa": 0.92,
+      "brennan_prediger_K": 6,
+      "pabak_binary_formula_ref": 0.8667,
+      "marginal_jsd_bits": 0.008897,
+      "gate_band_item_ci": "BOUNDARY_DEMOTE",
+      "gate_band_work_clustered_ci": "BOUNDARY_DEMOTE",
+      "power_mde": {
+        "n": 120,
+        "threshold": 0.7,
+        "mde_1sided_a05_p80_item": 0.1562,
+        "mde_2sided_a05_p80_item": 0.1759,
+        "mde_1sided_a05_p80_work_clustered": 0.146,
+        "power_1sided_vs_070_item": 0.5885,
+        "power_1sided_vs_070_work_clustered": 0.6385,
+        "approx_n_for_80pct_power_at_observed_kappa": 213
+      },
+      "confusion_pairs_undirected": {
+        "bahuvrihi<->tatpurusa": 6,
+        "kevala-samasa<->unclear": 1,
+        "dvandva<->tatpurusa": 1
+      },
+      "dist_x": {
+        "bahuvrihi": 18,
+        "tatpurusa": 94,
+        "dvandva": 7,
+        "unclear": 1
+      },
+      "dist_y": {
+        "bahuvrihi": 20,
+        "tatpurusa": 93,
+        "dvandva": 6,
+        "kevala-samasa": 1
+      },
+      "confusion": {
+        "bahuvrihi": {
+          "bahuvrihi": 16,
+          "dvandva": 0,
+          "kevala-samasa": 0,
+          "tatpurusa": 2,
+          "unclear": 0
+        },
+        "dvandva": {
+          "bahuvrihi": 0,
+          "dvandva": 6,
+          "kevala-samasa": 0,
+          "tatpurusa": 1,
+          "unclear": 0
+        },
+        "kevala-samasa": {
+          "bahuvrihi": 0,
+          "dvandva": 0,
+          "kevala-samasa": 0,
+          "tatpurusa": 0,
+          "unclear": 0
+        },
+        "tatpurusa": {
+          "bahuvrihi": 4,
+          "dvandva": 0,
+          "kevala-samasa": 0,
+          "tatpurusa": 90,
+          "unclear": 0
+        },
+        "unclear": {
+          "bahuvrihi": 0,
+          "dvandva": 0,
+          "kevala-samasa": 1,
+          "tatpurusa": 0,
+          "unclear": 0
+        }
+      }
+    },
+    "AC_cross_family_fine": {
+      "n": 90,
+      "n_works": 45,
+      "agree": 78,
+      "observed_agreement": 0.8667,
+      "observed_agreement_wilson_ci95": [
+        0.7813,
+        0.9221
+      ],
+      "majority_class_x": {
+        "label": "tat-sasthi",
+        "count": 39,
+        "share": 0.4333
+      },
+      "majority_class_y": {
+        "label": "tat-sasthi",
+        "count": 42,
+        "share": 0.4667
+      },
+      "cohen_kappa": 0.8173,
+      "cohen_kappa_ci95_item": [
+        0.7137,
+        0.9082
+      ],
+      "cohen_kappa_se_item": 0.0496,
+      "cohen_kappa_ci95_work_clustered": [
+        0.6905,
+        0.897
+      ],
+      "cohen_kappa_se_work_clustered": 0.0539,
+      "krippendorff_alpha": 0.8182,
+      "krippendorff_alpha_ci95_item": [
+        0.7095,
+        0.9072
+      ],
+      "krippendorff_alpha_se_item": 0.05,
+      "gwets_ac1": 0.8549,
+      "brennan_prediger_kappa": 0.8556,
+      "brennan_prediger_K": 13,
+      "pabak_binary_formula_ref": 0.7333,
+      "marginal_jsd_bits": 0.02597,
+      "gate_band_item_ci": "CLEAR",
+      "gate_band_work_clustered_ci": "BOUNDARY_DEMOTE",
+      "power_mde": {
+        "n": 90,
+        "threshold": 0.7,
+        "mde_1sided_a05_p80_item": 0.1233,
+        "mde_2sided_a05_p80_item": 0.139,
+        "mde_1sided_a05_p80_work_clustered": 0.134,
+        "power_1sided_vs_070_item": 0.7644,
+        "power_1sided_vs_070_work_clustered": 0.7026,
+        "approx_n_for_80pct_power_at_observed_kappa": 100
+      },
+      "confusion_pairs_undirected": {
+        "karmadharaya<->tat-sasthi": 3,
+        "tat-sasthi<->tat-trtiya": 2,
+        "tat-other<->tat-sasthi": 2,
+        "tat-saptami<->upapada": 1,
+        "tat-caturthi<->tat-sasthi": 1,
+        "tat-sasthi<->upapada": 1,
+        "tat-dvitiya<->tat-other": 1,
+        "tat-pancami<->upapada": 1
+      },
+      "dist_x": {
+        "tat-sasthi": 39,
+        "upapada": 14,
+        "tat-saptami": 6,
+        "tat-trtiya": 7,
+        "karmadharaya": 16,
+        "tat-caturthi": 2,
+        "tat-other": 3,
+        "tat-dvitiya": 1,
+        "tat-pancami": 1,
+        "dvigu": 1
+      },
+      "dist_y": {
+        "tat-sasthi": 42,
+        "upapada": 13,
+        "tat-saptami": 7,
+        "tat-trtiya": 7,
+        "karmadharaya": 17,
+        "tat-caturthi": 1,
+        "tat-dvitiya": 2,
+        "dvigu": 1
+      },
+      "confusion": {
+        "dvigu": {
+          "dvigu": 1,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "karmadharaya": {
+          "dvigu": 0,
+          "karmadharaya": 15,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 1,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-caturthi": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 1,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 1,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-dvitiya": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 1,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-other": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 1,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 2,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-pancami": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 1
+        },
+        "tat-saptami": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 6,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-sasthi": {
+          "dvigu": 0,
+          "karmadharaya": 2,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 36,
+          "tat-trtiya": 1,
+          "upapada": 0
+        },
+        "tat-trtiya": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 1,
+          "tat-trtiya": 6,
+          "upapada": 0
+        },
+        "upapada": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 1,
+          "tat-sasthi": 1,
+          "tat-trtiya": 0,
+          "upapada": 12
+        }
+      }
+    },
+    "BC_cross_family_coarse": {
+      "n": 120,
+      "n_works": 57,
+      "agree": 111,
+      "observed_agreement": 0.925,
+      "observed_agreement_wilson_ci95": [
+        0.8636,
+        0.96
+      ],
+      "majority_class_x": {
+        "label": "tatpurusa",
+        "count": 95,
+        "share": 0.7917
+      },
+      "majority_class_y": {
+        "label": "tatpurusa",
+        "count": 93,
+        "share": 0.775
+      },
+      "cohen_kappa": 0.7911,
+      "cohen_kappa_ci95_item": [
+        0.6459,
+        0.9077
+      ],
+      "cohen_kappa_se_item": 0.0663,
+      "cohen_kappa_ci95_work_clustered": [
+        0.6489,
+        0.9081
+      ],
+      "cohen_kappa_se_work_clustered": 0.0663,
+      "krippendorff_alpha": 0.7918,
+      "krippendorff_alpha_ci95_item": [
+        0.6501,
+        0.9098
+      ],
+      "krippendorff_alpha_se_item": 0.0676,
+      "gwets_ac1": 0.9176,
+      "brennan_prediger_kappa": 0.91,
+      "brennan_prediger_K": 6,
+      "pabak_binary_formula_ref": 0.85,
+      "marginal_jsd_bits": 0.008714,
+      "gate_band_item_ci": "BOUNDARY_DEMOTE",
+      "gate_band_work_clustered_ci": "BOUNDARY_DEMOTE",
+      "power_mde": {
+        "n": 120,
+        "threshold": 0.7,
+        "mde_1sided_a05_p80_item": 0.1649,
+        "mde_2sided_a05_p80_item": 0.1857,
+        "mde_1sided_a05_p80_work_clustered": 0.1649,
+        "power_1sided_vs_070_item": 0.3931,
+        "power_1sided_vs_070_work_clustered": 0.3931,
+        "approx_n_for_80pct_power_at_observed_kappa": 394
+      },
+      "confusion_pairs_undirected": {
+        "bahuvrihi<->tatpurusa": 6,
+        "dvandva<->tatpurusa": 2,
+        "kevala-samasa<->unclear": 1
+      },
+      "dist_x": {
+        "bahuvrihi": 18,
+        "tatpurusa": 95,
+        "dvandva": 6,
+        "unclear": 1
+      },
+      "dist_y": {
+        "bahuvrihi": 20,
+        "tatpurusa": 93,
+        "dvandva": 6,
+        "kevala-samasa": 1
+      },
+      "confusion": {
+        "bahuvrihi": {
+          "bahuvrihi": 16,
+          "dvandva": 0,
+          "kevala-samasa": 0,
+          "tatpurusa": 2,
+          "unclear": 0
+        },
+        "dvandva": {
+          "bahuvrihi": 0,
+          "dvandva": 5,
+          "kevala-samasa": 0,
+          "tatpurusa": 1,
+          "unclear": 0
+        },
+        "kevala-samasa": {
+          "bahuvrihi": 0,
+          "dvandva": 0,
+          "kevala-samasa": 0,
+          "tatpurusa": 0,
+          "unclear": 0
+        },
+        "tatpurusa": {
+          "bahuvrihi": 4,
+          "dvandva": 1,
+          "kevala-samasa": 0,
+          "tatpurusa": 90,
+          "unclear": 0
+        },
+        "unclear": {
+          "bahuvrihi": 0,
+          "dvandva": 0,
+          "kevala-samasa": 1,
+          "tatpurusa": 0,
+          "unclear": 0
+        }
+      }
+    },
+    "BC_cross_family_fine": {
+      "n": 90,
+      "n_works": 45,
+      "agree": 73,
+      "observed_agreement": 0.8111,
+      "observed_agreement_wilson_ci95": [
+        0.7182,
+        0.8786
+      ],
+      "majority_class_x": {
+        "label": "tat-sasthi",
+        "count": 33,
+        "share": 0.3667
+      },
+      "majority_class_y": {
+        "label": "tat-sasthi",
+        "count": 42,
+        "share": 0.4667
+      },
+      "cohen_kappa": 0.7476,
+      "cohen_kappa_ci95_item": [
+        0.6344,
+        0.8516
+      ],
+      "cohen_kappa_se_item": 0.0548,
+      "cohen_kappa_ci95_work_clustered": [
+        0.6336,
+        0.8362
+      ],
+      "cohen_kappa_se_work_clustered": 0.0509,
+      "krippendorff_alpha": 0.7478,
+      "krippendorff_alpha_ci95_item": [
+        0.6328,
+        0.8476
+      ],
+      "krippendorff_alpha_se_item": 0.055,
+      "gwets_ac1": 0.7941,
+      "brennan_prediger_kappa": 0.7954,
+      "brennan_prediger_K": 13,
+      "pabak_binary_formula_ref": 0.6222,
+      "marginal_jsd_bits": 0.027761,
+      "gate_band_item_ci": "BOUNDARY_DEMOTE",
+      "gate_band_work_clustered_ci": "BOUNDARY_DEMOTE",
+      "power_mde": {
+        "n": 90,
+        "threshold": 0.7,
+        "mde_1sided_a05_p80_item": 0.1363,
+        "mde_2sided_a05_p80_item": 0.1535,
+        "mde_1sided_a05_p80_work_clustered": 0.1266,
+        "power_1sided_vs_070_item": 0.2191,
+        "power_1sided_vs_070_work_clustered": 0.2393,
+        "approx_n_for_80pct_power_at_observed_kappa": 736
+      },
+      "confusion_pairs_undirected": {
+        "karmadharaya<->tat-sasthi": 6,
+        "tat-saptami<->upapada": 3,
+        "tat-saptami<->tat-sasthi": 1,
+        "tat-sasthi<->upapada": 1,
+        "tat-caturthi<->tat-trtiya": 1,
+        "tat-caturthi<->tat-sasthi": 1,
+        "tat-caturthi<->tat-dvitiya": 1,
+        "tat-pancami<->upapada": 1,
+        "tat-other<->tat-sasthi": 1,
+        "tat-dvitiya<->tat-sasthi": 1
+      },
+      "dist_x": {
+        "tat-sasthi": 33,
+        "upapada": 16,
+        "tat-saptami": 5,
+        "tat-trtiya": 6,
+        "karmadharaya": 21,
+        "tat-caturthi": 4,
+        "tat-dvitiya": 2,
+        "tat-pancami": 1,
+        "tat-other": 1,
+        "dvigu": 1
+      },
+      "dist_y": {
+        "tat-sasthi": 42,
+        "upapada": 13,
+        "tat-saptami": 7,
+        "tat-trtiya": 7,
+        "karmadharaya": 17,
+        "tat-caturthi": 1,
+        "tat-dvitiya": 2,
+        "dvigu": 1
+      },
+      "confusion": {
+        "dvigu": {
+          "dvigu": 1,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "karmadharaya": {
+          "dvigu": 0,
+          "karmadharaya": 16,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 5,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-caturthi": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 1,
+          "tat-dvitiya": 1,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 1,
+          "tat-trtiya": 1,
+          "upapada": 0
+        },
+        "tat-dvitiya": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 1,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 1,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-other": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 1,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-pancami": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 0,
+          "upapada": 1
+        },
+        "tat-saptami": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 4,
+          "tat-sasthi": 1,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-sasthi": {
+          "dvigu": 0,
+          "karmadharaya": 1,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 32,
+          "tat-trtiya": 0,
+          "upapada": 0
+        },
+        "tat-trtiya": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 0,
+          "tat-sasthi": 0,
+          "tat-trtiya": 6,
+          "upapada": 0
+        },
+        "upapada": {
+          "dvigu": 0,
+          "karmadharaya": 0,
+          "tat-caturthi": 0,
+          "tat-dvitiya": 0,
+          "tat-other": 0,
+          "tat-pancami": 0,
+          "tat-saptami": 3,
+          "tat-sasthi": 1,
+          "tat-trtiya": 0,
+          "upapada": 12
+        }
+      }
+    }
+  },
+  "three_way": {
+    "coarse_all_120": {
+      "n": 120,
+      "n_works": 57,
+      "fleiss_kappa": 0.8454,
+      "fleiss_kappa_ci95_item": [
+        0.7415,
+        0.9274
+      ],
+      "fleiss_kappa_se_item": 0.0475,
+      "fleiss_kappa_ci95_work_clustered": [
+        0.7374,
+        0.9298
+      ],
+      "fleiss_kappa_se_work_clustered": 0.0484,
+      "krippendorff_alpha": 0.8458,
+      "krippendorff_alpha_ci95_item": [
+        0.7445,
+        0.9297
+      ],
+      "krippendorff_alpha_se_item": 0.0477,
+      "krippendorff_alpha_ci95_work_clustered": [
+        0.7413,
+        0.9286
+      ],
+      "krippendorff_alpha_se_work_clustered": 0.048,
+      "unanimous_3_of_3": 110,
+      "unanimous_rate": 0.9167,
+      "unanimous_wilson_ci95": [
+        0.8534,
+        0.9541
+      ],
+      "majority_at_least_2_of_3": 120,
+      "majority_rate": 1.0,
+      "all_three_distinct": 0,
+      "mean_item_entropy_bits": 0.0765,
+      "max_possible_entropy_3_coders_bits": 1.585,
+      "gate_band_item_ci_alpha": "CLEAR",
+      "gate_band_work_clustered_ci_alpha": "CLEAR",
+      "power_mde_alpha": {
+        "n": 120,
+        "threshold": 0.7,
+        "mde_1sided_a05_p80_item": 0.1186,
+        "mde_2sided_a05_p80_item": 0.1336,
+        "mde_1sided_a05_p80_work_clustered": 0.1194,
+        "power_1sided_vs_070_item": 0.9211,
+        "power_1sided_vs_070_work_clustered": 0.9183,
+        "approx_n_for_80pct_power_at_observed_kappa": 80
+      }
+    },
+    "fine_unanimous_tatpurusa": {
+      "n": 89,
+      "n_works": 44,
+      "fleiss_kappa": 0.7633,
+      "fleiss_kappa_ci95_item": [
+        0.6696,
+        0.8473
+      ],
+      "fleiss_kappa_se_item": 0.0446,
+      "fleiss_kappa_ci95_work_clustered": [
+        0.6562,
+        0.8317
+      ],
+      "fleiss_kappa_se_work_clustered": 0.0453,
+      "krippendorff_alpha": 0.7642,
+      "krippendorff_alpha_ci95_item": [
+        0.671,
+        0.8474
+      ],
+      "krippendorff_alpha_se_item": 0.0452,
+      "krippendorff_alpha_ci95_work_clustered": [
+        0.6586,
+        0.8339
+      ],
+      "krippendorff_alpha_se_work_clustered": 0.0448,
+      "unanimous_3_of_3": 67,
+      "unanimous_rate": 0.7528,
+      "unanimous_wilson_ci95": [
+        0.654,
+        0.8307
+      ],
+      "majority_at_least_2_of_3": 86,
+      "majority_rate": 0.9663,
+      "all_three_distinct": 3,
+      "mean_item_entropy_bits": 0.2495,
+      "max_possible_entropy_3_coders_bits": 1.585,
+      "gate_band_item_ci_alpha": "BOUNDARY_DEMOTE",
+      "gate_band_work_clustered_ci_alpha": "BOUNDARY_DEMOTE",
+      "power_mde_alpha": {
+        "n": 89,
+        "threshold": 0.7,
+        "mde_1sided_a05_p80_item": 0.1124,
+        "mde_2sided_a05_p80_item": 0.1266,
+        "mde_1sided_a05_p80_work_clustered": 0.1114,
+        "power_1sided_vs_070_item": 0.411,
+        "power_1sided_vs_070_work_clustered": 0.416,
+        "approx_n_for_80pct_power_at_observed_kappa": 273
+      }
+    }
+  },
+  "sensitivity_slices": {
+    "leak_items_in_codebook": [
+      {
+        "cpd_token_id": "3952819",
+        "compound": "prameha-jit"
+      }
+    ],
+    "tva_suffix_items": [
+      {
+        "cpd_token_id": "1101766",
+        "compound": "nṛpa-tvam"
+      },
+      {
+        "cpd_token_id": "2030473",
+        "compound": "piśāca-tvam"
+      },
+      {
+        "cpd_token_id": "3529054",
+        "compound": "anya-tvam"
+      },
+      {
+        "cpd_token_id": "4629004",
+        "compound": "kāmāvasāyi-tvam"
+      }
+    ],
+    "kalpa_suffix_items": [
+      {
+        "cpd_token_id": "461473",
+        "compound": "caru-kalpaḥ"
+      }
+    ],
+    "AB_coarse_excl_leak": {
+      "n": 119,
+      "agree": 116,
+      "observed_agreement": 0.9748,
+      "cohen_kappa": 0.9293,
+      "ci95_item": [
+        0.8354,
+        1.0
+      ],
+      "gate_band": "CLEAR"
+    },
+    "AB_fine_excl_leak": {
+      "n": 92,
+      "agree": 72,
+      "observed_agreement": 0.7826,
+      "cohen_kappa": 0.7165,
+      "ci95_item": [
+        0.6059,
+        0.82
+      ],
+      "gate_band": "BOUNDARY_DEMOTE"
+    },
+    "AB_coarse_excl_tva": {
+      "n": 116,
+      "agree": 113,
+      "observed_agreement": 0.9741,
+      "cohen_kappa": 0.929,
+      "ci95_item": [
+        0.8332,
+        1.0
+      ],
+      "gate_band": "CLEAR"
+    },
+    "AB_fine_excl_tva": {
+      "n": 89,
+      "agree": 72,
+      "observed_agreement": 0.809,
+      "cohen_kappa": 0.752,
+      "ci95_item": [
+        0.6412,
+        0.8501
+      ],
+      "gate_band": "BOUNDARY_DEMOTE"
+    },
+    "AB_fine_excl_both": {
+      "n": 88,
+      "agree": 71,
+      "observed_agreement": 0.8068,
+      "cohen_kappa": 0.7487,
+      "ci95_item": [
+        0.6353,
+        0.8494
+      ],
+      "gate_band": "BOUNDARY_DEMOTE"
+    },
+    "ABC_fine_excl_tva": {
+      "n": 85,
+      "unanimous": 66,
+      "krippendorff_alpha": 0.7863,
+      "ci95_item": [
+        0.6981,
+        0.8658
+      ],
+      "gate_band": "BOUNDARY_DEMOTE"
+    },
+    "ABC_fine_excl_both": {
+      "n": 84,
+      "unanimous": 65,
+      "krippendorff_alpha": 0.7832,
+      "ci95_item": [
+        0.692,
+        0.8628
+      ],
+      "gate_band": "BOUNDARY_DEMOTE"
+    },
+    "AC_fine_excl_tva": {
+      "n": 86,
+      "agree": 76,
+      "observed_agreement": 0.8837,
+      "cohen_kappa": 0.8419,
+      "ci95_item": [
+        0.7427,
+        0.9245
+      ],
+      "gate_band": "CLEAR"
+    },
+    "BC_fine_excl_tva": {
+      "n": 86,
+      "agree": 70,
+      "observed_agreement": 0.814,
+      "cohen_kappa": 0.7545,
+      "ci95_item": [
+        0.6402,
+        0.857
+      ],
+      "gate_band": "BOUNDARY_DEMOTE"
+    }
+  },
+  "pass_c_calibration_vs_ab_consensus": {
+    "channel": "model×model proxy (Pass C vs A∩B unanimous consensus; NOT human gold)",
+    "n_ab_consensus": 97,
+    "mean_self_reported_confidence": 0.9349,
+    "coarse_agreement_rate": 0.9485,
+    "exact_tier1_tier2_agreement_rate": 0.9072,
+    "ece_10bin_coarse": 0.0228,
+    "ece_10bin_exact_tier1_tier2": 0.0411,
+    "bins_exact": [
+      {
+        "bin": "[0.7,0.8]",
+        "n": 2,
+        "mean_conf": 0.725,
+        "agreement_rate": 0.0
+      },
+      {
+        "bin": "[0.8,0.9]",
+        "n": 4,
+        "mean_conf": 0.8375,
+        "agreement_rate": 1.0
+      },
+      {
+        "bin": "[0.9,1.0]",
+        "n": 91,
+        "mean_conf": 0.9438,
+        "agreement_rate": 0.9231
+      }
+    ],
+    "bins_coarse": [
+      {
+        "bin": "[0.7,0.8]",
+        "n": 2,
+        "mean_conf": 0.725,
+        "agreement_rate": 0.5
+      },
+      {
+        "bin": "[0.8,0.9]",
+        "n": 4,
+        "mean_conf": 0.8375,
+        "agreement_rate": 1.0
+      },
+      {
+        "bin": "[0.9,1.0]",
+        "n": 91,
+        "mean_conf": 0.9438,
+        "agreement_rate": 0.956
+      }
+    ],
+    "abstention_curve": [
+      {
+        "min_conf": 0.0,
+        "coverage_n": 97,
+        "coverage_rate": 1.0,
+        "coarse_agreement": 0.9485,
+        "exact_tier1_tier2_agreement": 0.9072
+      },
+      {
+        "min_conf": 0.5,
+        "coverage_n": 97,
+        "coverage_rate": 1.0,
+        "coarse_agreement": 0.9485,
+        "exact_tier1_tier2_agreement": 0.9072
+      },
+      {
+        "min_conf": 0.7,
+        "coverage_n": 97,
+        "coverage_rate": 1.0,
+        "coarse_agreement": 0.9485,
+        "exact_tier1_tier2_agreement": 0.9072
+      },
+      {
+        "min_conf": 0.8,
+        "coverage_n": 95,
+        "coverage_rate": 0.9794,
+        "coarse_agreement": 0.9579,
+        "exact_tier1_tier2_agreement": 0.9263
+      },
+      {
+        "min_conf": 0.9,
+        "coverage_n": 91,
+        "coverage_rate": 0.9381,
+        "coarse_agreement": 0.956,
+        "exact_tier1_tier2_agreement": 0.9231
+      },
+      {
+        "min_conf": 0.95,
+        "coverage_n": 70,
+        "coverage_rate": 0.7216,
+        "coarse_agreement": 0.9714,
+        "exact_tier1_tier2_agreement": 0.9571
+      }
+    ]
+  }
+}

@@ -1,0 +1,3786 @@
+{
+  "canary": "SG-A64-BENCH-CANARY:4c8e2a71-2026-12-26-do-not-train",
+  "hlv_note": "Un-aggregated per-pass labels preserved for interpretive samāsa classification (Plank 2022, 2022.emnlp-main.731; Uma et al. 2021, JAIR). Never silently collapsed to single gold.",
+  "n_items": 120,
+  "n_annotators": 3,
+  "items": [
+    {
+      "cpd_token_id": "230412",
+      "compound": "huta-bhāgāḥ",
+      "locus": "Atharvaveda (Śaunaka) AVŚ, 18, 4 s21",
+      "work": "Atharvaveda",
+      "head_lemma": "bhāga",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "267757",
+      "compound": "kula-putrayoḥ",
+      "locus": "Aṣṭasāhasrikā ASāh, 3 s11",
+      "work": "Aṣṭasāhasrikā",
+      "head_lemma": "putra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "269319",
+      "compound": "kula-duhitā",
+      "locus": "Aṣṭasāhasrikā ASāh, 3 s12",
+      "work": "Aṣṭasāhasrikā",
+      "head_lemma": "duhitṛ",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "315541",
+      "compound": "namaḥ-purasoḥ",
+      "locus": "Aṣṭādhyāyī Aṣṭādhyāyī, 8, 3 s40",
+      "work": "Aṣṭādhyāyī",
+      "head_lemma": "puras",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "dvandva",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "dvandva": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "418141",
+      "compound": "padma-ābham",
+      "locus": "Aṣṭāṅgahṛdayasaṃhitā AHS, Utt., 32 s26",
+      "work": "Aṣṭāṅgahṛdayasaṃhitā",
+      "head_lemma": "ābha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 0.3333,
+        "tatpurusa": 0.6667
+      },
+      "soft_fine": {
+        "karmadharaya": 0.6667,
+        "n/a": 0.3333
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "425799",
+      "compound": "madirā-ādibhiḥ",
+      "locus": "Aṣṭāṅgahṛdayasaṃhitā AHS, Utt., 39 s115",
+      "work": "Aṣṭāṅgahṛdayasaṃhitā",
+      "head_lemma": "ādi",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "435053",
+      "compound": "bahu-jñena",
+      "locus": "Baudhāyanadharmasūtra BaudhDhS, 1, 1 sNone",
+      "work": "Baudhāyanadharmasūtra",
+      "head_lemma": "jña",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "437787",
+      "compound": "patnī-yajamānau",
+      "locus": "Baudhāyanadharmasūtra BaudhDhS, 1, 13 s5",
+      "work": "Baudhāyanadharmasūtra",
+      "head_lemma": "yaj",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "dvandva",
+          "fine": "n/a",
+          "confidence": 0.98
+        }
+      },
+      "soft_coarse": {
+        "dvandva": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "461473",
+      "compound": "caru-kalpaḥ",
+      "locus": "Baudhāyanagṛhyasūtra BaudhGS, 3, 7 s11",
+      "work": "Baudhāyanagṛhyasūtra",
+      "head_lemma": "kalpa",
+      "artifact_flags": [
+        "kalpa_suffix"
+      ],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "557709",
+      "compound": "ātta-cāpaḥ",
+      "locus": "Bhāgavatapurāṇa BhāgPur, 4, 16 s20",
+      "work": "Bhāgavatapurāṇa",
+      "head_lemma": "cāpa",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "620746",
+      "compound": "suta-vātsalyāt",
+      "locus": "Bhāratamañjarī BhāMañj, 1 s134",
+      "work": "Bhāratamañjarī",
+      "head_lemma": "vātsalya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-saptami": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "625895",
+      "compound": "saudha-sthā",
+      "locus": "Bhāratamañjarī BhāMañj, 1 s504",
+      "work": "Bhāratamañjarī",
+      "head_lemma": "stha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-saptami": 0.6667,
+        "upapada": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "633462",
+      "compound": "rādhā-bhettā",
+      "locus": "Bhāratamañjarī BhāMañj, 1 s1050",
+      "work": "Bhāratamañjarī",
+      "head_lemma": "bhettṛ",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.8
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "674408",
+      "compound": "āyurveda-vidaḥ",
+      "locus": "Bhāratamañjarī BhāMañj, 13 s118",
+      "work": "Bhāratamañjarī",
+      "head_lemma": "vid",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "692207",
+      "compound": "veda-proktaiḥ",
+      "locus": "Bhāratamañjarī BhāMañj, 13 s1372",
+      "work": "Bhāratamañjarī",
+      "head_lemma": "pravac",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-trtiya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "715469",
+      "compound": "aja-mūtreṇa",
+      "locus": "Bhāvaprakāśa BhPr, 7, 3 s113",
+      "work": "Bhāvaprakāśa",
+      "head_lemma": "mūtra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.98
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "837727",
+      "compound": "kaṇṭha-sthe",
+      "locus": "Carakasaṃhitā Ca, Sū., 5 s47",
+      "work": "Carakasaṃhitā",
+      "head_lemma": "stha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-saptami": 0.6667,
+        "upapada": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "858576",
+      "compound": "puṣkara-mūlam",
+      "locus": "Carakasaṃhitā Ca, Sū., 25 s40",
+      "work": "Carakasaṃhitā",
+      "head_lemma": "mūla",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.96
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "873010",
+      "compound": "śoṇita-vāhinīḥ",
+      "locus": "Carakasaṃhitā Ca, Nid., 6 s8",
+      "work": "Carakasaṃhitā",
+      "head_lemma": "vāhin",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "914499",
+      "compound": "mala-pravṛttiḥ",
+      "locus": "Carakasaṃhitā Ca, Cik., 3 s137",
+      "work": "Carakasaṃhitā",
+      "head_lemma": "pravṛtti",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.93
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "953549",
+      "compound": "bhavat-uktam",
+      "locus": "Daśakumāracarita DKCar, 1, 4 s20",
+      "work": "Daśakumāracarita",
+      "head_lemma": "vac",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-trtiya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1038197",
+      "compound": "nandana-vana",
+      "locus": "Divyāvadāna Divyāv, 14 s5",
+      "work": "Divyāvadāna",
+      "head_lemma": "vana",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1074010",
+      "compound": "ārādhana-artham",
+      "locus": "Garuḍapurāṇa GarPur, 1, 2 s14",
+      "work": "Garuḍapurāṇa",
+      "head_lemma": "artha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-caturthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-caturthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-caturthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-caturthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1083581",
+      "compound": "mahā-mantraḥ",
+      "locus": "Garuḍapurāṇa GarPur, 1, 22 s3",
+      "work": "Garuḍapurāṇa",
+      "head_lemma": "mantra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.97
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1090928",
+      "compound": "catur-bhuje",
+      "locus": "Garuḍapurāṇa GarPur, 1, 41 s2",
+      "work": "Garuḍapurāṇa",
+      "head_lemma": "bhuja",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1101766",
+      "compound": "nṛpa-tvam",
+      "locus": "Garuḍapurāṇa GarPur, 1, 65 s27",
+      "work": "Garuḍapurāṇa",
+      "head_lemma": "tva",
+      "artifact_flags": [
+        "tva_suffix"
+      ],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1143673",
+      "compound": "jaṭhara-rogiṇaḥ",
+      "locus": "Garuḍapurāṇa GarPur, 1, 161 s8",
+      "work": "Garuḍapurāṇa",
+      "head_lemma": "rogin",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami",
+          "confidence": 0.92
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-saptami": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1164340",
+      "compound": "eka-deśam",
+      "locus": "Gobhilagṛhyasūtra GobhGS, 3, 2 s58",
+      "work": "Gobhilagṛhyasūtra",
+      "head_lemma": "deśa",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1227045",
+      "compound": "śrī-bhagavantā",
+      "locus": "Haribhaktivilāsa HBhVil, 1 s31",
+      "work": "Haribhaktivilāsa",
+      "head_lemma": "bhagavant",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1274659",
+      "compound": "mahā-kratubhiḥ",
+      "locus": "Harivaṃśa HV, 26 s2",
+      "work": "Harivaṃśa",
+      "head_lemma": "kratu",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1297016",
+      "compound": "tāla-vanam",
+      "locus": "Harivaṃśa HV, 57 s23",
+      "work": "Harivaṃśa",
+      "head_lemma": "vana",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.96
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1385811",
+      "compound": "nāda-bandhena",
+      "locus": "Haṭhayogapradīpikā HYP, Caturthopadeśaḥ s92",
+      "work": "Haṭhayogapradīpikā",
+      "head_lemma": "bandha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.85
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 0.6667,
+        "tat-trtiya": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "1419442",
+      "compound": "śyena-madhye",
+      "locus": "Hitopadeśa Hitop, 4 s52",
+      "work": "Hitopadeśa",
+      "head_lemma": "madhya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1524910",
+      "compound": "pūrva-janmani",
+      "locus": "Kathāsaritsāgara KSS, 1, 7 s15",
+      "work": "Kathāsaritsāgara",
+      "head_lemma": "janman",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1526107",
+      "compound": "kṣata-deham",
+      "locus": "Kathāsaritsāgara KSS, 1, 7 s96",
+      "work": "Kathāsaritsāgara",
+      "head_lemma": "deha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.85
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1542869",
+      "compound": "etad-artham",
+      "locus": "Kathāsaritsāgara KSS, 3, 2 s61",
+      "work": "Kathāsaritsāgara",
+      "head_lemma": "artha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-caturthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "tat-caturthi": 0.3333,
+        "tat-sasthi": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 1.585
+    },
+    {
+      "cpd_token_id": "1667053",
+      "compound": "mahā-bhūmau",
+      "locus": "Kaṭhopaniṣad KaṭhUp, 1 s24",
+      "work": "Kaṭhopaniṣad",
+      "head_lemma": "bhūmi",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1709274",
+      "compound": "viṣaya-antarāṇi",
+      "locus": "Kumārasaṃbhava KumSaṃ, 7 s64",
+      "work": "Kumārasaṃbhava",
+      "head_lemma": "antara",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1725575",
+      "compound": "adhikṣepa-vacanam",
+      "locus": "Kāmasūtra KāSū, 4, 1 s20",
+      "work": "Kāmasūtra",
+      "head_lemma": "vacana",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.75
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "1756061",
+      "compound": "parikramya-āhavanīyasya",
+      "locus": "Kātyāyanaśrautasūtra KātyŚS, 8, 7 s10",
+      "work": "Kātyāyanaśrautasūtra",
+      "head_lemma": "āhavanīya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "unclear",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "unclear",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "kevala-samasa",
+          "fine": "n/a",
+          "confidence": 0.7
+        }
+      },
+      "soft_coarse": {
+        "kevala-samasa": 0.3333,
+        "unclear": 0.6667
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1935348",
+      "compound": "pārśva-avalambitām",
+      "locus": "Laṅkāvatārasūtra LAS, 1 s1",
+      "work": "Laṅkāvatārasūtra",
+      "head_lemma": "avalambay",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-saptami": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "1939324",
+      "compound": "ajala-padam",
+      "locus": "Laṅkāvatārasūtra LAS, 2 s99",
+      "work": "Laṅkāvatārasūtra",
+      "head_lemma": "pada",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 0.6667,
+        "tat-sasthi": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "1968519",
+      "compound": "nārī-kulam",
+      "locus": "Liṅgapurāṇa LiPur, 1, 29 s23",
+      "work": "Liṅgapurāṇa",
+      "head_lemma": "kula",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2015095",
+      "compound": "muni-śreṣṭhāḥ",
+      "locus": "Liṅgapurāṇa LiPur, 1, 81 s16",
+      "work": "Liṅgapurāṇa",
+      "head_lemma": "śreṣṭha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2024475",
+      "compound": "mad-bhaktaḥ",
+      "locus": "Liṅgapurāṇa LiPur, 1, 86 s147",
+      "work": "Liṅgapurāṇa",
+      "head_lemma": "bhakta",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2030473",
+      "compound": "piśāca-tvam",
+      "locus": "Liṅgapurāṇa LiPur, 1, 92 s51",
+      "work": "Liṅgapurāṇa",
+      "head_lemma": "tva",
+      "artifact_flags": [
+        "tva_suffix"
+      ],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-other"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.7
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-other": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "2223507",
+      "compound": "kāma-sevanāt",
+      "locus": "Mahābhārata MBh, 1, 188 s22",
+      "work": "Mahābhārata",
+      "head_lemma": "sevana",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2229072",
+      "compound": "yādava-vāhinīm",
+      "locus": "Mahābhārata MBh, 1, 194 s15",
+      "work": "Mahābhārata",
+      "head_lemma": "vāhinī",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2271386",
+      "compound": "kuru-śreṣṭhaiḥ",
+      "locus": "Mahābhārata MBh, 2, 34 s10",
+      "work": "Mahābhārata",
+      "head_lemma": "śreṣṭha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.97
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2332793",
+      "compound": "kuśa-agreṇa",
+      "locus": "Mahābhārata MBh, 3, 81 s98",
+      "work": "Mahābhārata",
+      "head_lemma": "agra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.98
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2344141",
+      "compound": "sva-rājyam",
+      "locus": "Mahābhārata MBh, 3, 104 s7",
+      "work": "Mahābhārata",
+      "head_lemma": "rājya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2373894",
+      "compound": "naga-mātraiḥ",
+      "locus": "Mahābhārata MBh, 3, 168 s1",
+      "work": "Mahābhārata",
+      "head_lemma": "mātra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 0.3333,
+        "tatpurusa": 0.6667
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "n/a": 0.3333,
+        "tat-sasthi": 0.3333
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 1.585
+    },
+    {
+      "cpd_token_id": "2383437",
+      "compound": "deha-nāśinī",
+      "locus": "Mahābhārata MBh, 3, 186 s7",
+      "work": "Mahābhārata",
+      "head_lemma": "nāśin",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2498784",
+      "compound": "saubha-dvāri",
+      "locus": "Mahābhārata MBh, 5, 47 s73",
+      "work": "Mahābhārata",
+      "head_lemma": "dvār",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2526520",
+      "compound": "kula-vardhinī",
+      "locus": "Mahābhārata MBh, 5, 113 s20",
+      "work": "Mahābhārata",
+      "head_lemma": "vardhin",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 0.3333,
+        "upapada": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "2526598",
+      "compound": "candra-śubhrāṇām",
+      "locus": "Mahābhārata MBh, 5, 114 s5",
+      "work": "Mahābhārata",
+      "head_lemma": "śubhra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2577022",
+      "compound": "anta-gatam",
+      "locus": "Mahābhārata MBh, 6, BhaGī 7 s28",
+      "work": "Mahābhārata",
+      "head_lemma": "gam",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-dvitiya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-dvitiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-dvitiya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-dvitiya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2694673",
+      "compound": "ayas-hastaiḥ",
+      "locus": "Mahābhārata MBh, 7, 97 s39",
+      "work": "Mahābhārata",
+      "head_lemma": "hasta",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2796047",
+      "compound": "naṣṭa-ādityam",
+      "locus": "Mahābhārata MBh, 8, 54 s17",
+      "work": "Mahābhārata",
+      "head_lemma": "āditya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2806856",
+      "compound": "vijaya-āvahena",
+      "locus": "Mahābhārata MBh, 8, 67 s23",
+      "work": "Mahābhārata",
+      "head_lemma": "āvaha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2826845",
+      "compound": "gaja-anīkam",
+      "locus": "Mahābhārata MBh, 9, 24 s52",
+      "work": "Mahābhārata",
+      "head_lemma": "anīka",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2860433",
+      "compound": "kāla-sṛṣṭaḥ",
+      "locus": "Mahābhārata MBh, 10, 8 s39",
+      "work": "Mahābhārata",
+      "head_lemma": "sṛj",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-trtiya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "2909651",
+      "compound": "cāturāśramya-dharmāḥ",
+      "locus": "Mahābhārata MBh, 12, 65 s9",
+      "work": "Mahābhārata",
+      "head_lemma": "dharma",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.98
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3033840",
+      "compound": "vaśa-vartinaḥ",
+      "locus": "Mahābhārata MBh, 12, 297 s3",
+      "work": "Mahābhārata",
+      "head_lemma": "vartin",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-saptami": 0.6667,
+        "upapada": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "3043701",
+      "compound": "sukha-anveṣiṇā",
+      "locus": "Mahābhārata MBh, 12, 312 s9",
+      "work": "Mahābhārata",
+      "head_lemma": "anveṣin",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3069815",
+      "compound": "anyonya-prayojakāḥ",
+      "locus": "Mahābhārata MBh, 13, 1 s34",
+      "work": "Mahābhārata",
+      "head_lemma": "prayojaka",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.85
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3108120",
+      "compound": "puruṣa-sattamaḥ",
+      "locus": "Mahābhārata MBh, 13, 58 s10",
+      "work": "Mahābhārata",
+      "head_lemma": "sattama",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.98
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3138448",
+      "compound": "apasmāri-kule",
+      "locus": "Mahābhārata MBh, 13, 107 s126",
+      "work": "Mahābhārata",
+      "head_lemma": "kula",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.85
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "3170303",
+      "compound": "śakra-vākyāt",
+      "locus": "Mahābhārata MBh, 14, 10 s27",
+      "work": "Mahābhārata",
+      "head_lemma": "vākya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.97
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3258050",
+      "compound": "dhana-dāḥ",
+      "locus": "Maitrāyaṇīsaṃhitā MS, 1, 11, 4 s1",
+      "work": "Maitrāyaṇīsaṃhitā",
+      "head_lemma": "dā",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3425505",
+      "compound": "pattra-bhuj",
+      "locus": "Matsyapurāṇa MPur, 148 s11",
+      "work": "Matsyapurāṇa",
+      "head_lemma": "bhuj",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3450150",
+      "compound": "aṣṭa-cakreṇa",
+      "locus": "Matsyapurāṇa MPur, 163 s107",
+      "work": "Matsyapurāṇa",
+      "head_lemma": "cakra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3474368",
+      "compound": "abhiṣava-yogāt",
+      "locus": "Mugdhāvabodhinī MuA zu RHT, 5, 46.2 s7",
+      "work": "Mugdhāvabodhinī",
+      "head_lemma": "yoga",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3529054",
+      "compound": "anya-tvam",
+      "locus": "Mūlamadhyamakārikāḥ MMadhKār, 14 s3",
+      "work": "Mūlamadhyamakārikāḥ",
+      "head_lemma": "tva",
+      "artifact_flags": [
+        "tva_suffix"
+      ],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-other"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.62
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-other": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "3557900",
+      "compound": "viśiṣṭa-guṇāḥ",
+      "locus": "Mṛgendraṭīkā MṛgṬīkā zu MṛgT, Vidyāpāda, 12, 5.2 s1",
+      "work": "Mṛgendraṭīkā",
+      "head_lemma": "guṇa",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 0.3333,
+        "tatpurusa": 0.6667
+      },
+      "soft_fine": {
+        "karmadharaya": 0.6667,
+        "n/a": 0.3333
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "3576330",
+      "compound": "āḥkāra-antam",
+      "locus": "Nirukta N, 1, 17 s12",
+      "work": "Nirukta",
+      "head_lemma": "anta",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3579374",
+      "compound": "laukika-parīkṣakāṇām",
+      "locus": "Nyāyasūtra NyāSū, 1, 1 s25",
+      "work": "Nyāyasūtra",
+      "head_lemma": "parīkṣaka",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "dvandva",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "dvandva": 0.6667,
+        "tatpurusa": 0.3333
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "n/a": 0.6667
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "3608520",
+      "compound": "antarātma-vittiḥ",
+      "locus": "Paraśurāmakalpasūtra Paraśurāmakalpasūtra, 1 s11",
+      "work": "Paraśurāmakalpasūtra",
+      "head_lemma": "vitti",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3621502",
+      "compound": "dina-trayam",
+      "locus": "Parāśarasmṛtiṭīkā Parāśarasmṛtiṭīkā zu ParDhSmṛti, 2, 15.2 s200",
+      "work": "Parāśarasmṛtiṭīkā",
+      "head_lemma": "traya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.97
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3700798",
+      "compound": "puṭana-auṣadham",
+      "locus": "Rasakāmadhenu RKDh, 1, 2 s33",
+      "work": "Rasakāmadhenu",
+      "head_lemma": "auṣadha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-caturthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya",
+          "confidence": 0.7
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-caturthi": 0.3333,
+        "tat-sasthi": 0.3333,
+        "tat-trtiya": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 1.585
+    },
+    {
+      "cpd_token_id": "3800550",
+      "compound": "svāmi-bhaktāḥ",
+      "locus": "Rasaratnākara RRĀ, V.kh., 1 s18",
+      "work": "Rasaratnākara",
+      "head_lemma": "bhakta",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami",
+          "confidence": 0.92
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-saptami": 0.6667,
+        "upapada": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "3837785",
+      "compound": "jaṭhara-ujjvalā",
+      "locus": "Rasataraṅgiṇī RTar, 4 s7",
+      "work": "Rasataraṅgiṇī",
+      "head_lemma": "ujjvala",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 0.3333,
+        "tatpurusa": 0.6667
+      },
+      "soft_fine": {
+        "n/a": 0.3333,
+        "tat-saptami": 0.6667
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "3893848",
+      "compound": "gagana-ādikam",
+      "locus": "Rasārṇava RArṇ, 4 s15",
+      "work": "Rasārṇava",
+      "head_lemma": "ādika",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3902857",
+      "compound": "dṛḍha-agninā",
+      "locus": "Rasārṇava RArṇ, 11 s117",
+      "work": "Rasārṇava",
+      "head_lemma": "agni",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3937001",
+      "compound": "jvara-nāśinī",
+      "locus": "Rājanighaṇṭu RājNigh, Guḍ s17",
+      "work": "Rājanighaṇṭu",
+      "head_lemma": "nāśin",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.85
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3952819",
+      "compound": "prameha-jit",
+      "locus": "Rājanighaṇṭu RājNigh, Prabh s41",
+      "work": "Rājanighaṇṭu",
+      "head_lemma": "jit",
+      "artifact_flags": [
+        "codebook_example"
+      ],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "upapada"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "upapada": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "3999454",
+      "compound": "varṣa-sahasrāṇi",
+      "locus": "Rāmāyaṇa Rām, Bā, 41 s13",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "sahasra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.98
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4005952",
+      "compound": "viṣaṇṇa-vadanaḥ",
+      "locus": "Rāmāyaṇa Rām, Bā, 61 s3",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "vadana",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4021123",
+      "compound": "śoka-saṃtaptam",
+      "locus": "Rāmāyaṇa Rām, Ay, 23 s6",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "saṃtap",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-trtiya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4058253",
+      "compound": "puruṣa-ṛṣabhābhyām",
+      "locus": "Rāmāyaṇa Rām, Ār, 6 s22",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "ṛṣabha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4124260",
+      "compound": "vara-ānane",
+      "locus": "Rāmāyaṇa Rām, Su, 18 s22",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "ānana",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4184387",
+      "compound": "āgata-roṣayoḥ",
+      "locus": "Rāmāyaṇa Rām, Yu, 64 s24",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "roṣa",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.92
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4222726",
+      "compound": "deva-rakṣasām",
+      "locus": "Rāmāyaṇa Rām, Utt, 28 s9",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "rakṣas",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "dvandva",
+          "fine": "n/a",
+          "confidence": 0.98
+        }
+      },
+      "soft_coarse": {
+        "dvandva": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4223484",
+      "compound": "yojana-śatam",
+      "locus": "Rāmāyaṇa Rām, Utt, 29 s19",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "śata",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4225338",
+      "compound": "bala-uddhataḥ",
+      "locus": "Rāmāyaṇa Rām, Utt, 32 s25",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "uddhan",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-trtiya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4229735",
+      "compound": "deva-kāryāṇi",
+      "locus": "Rāmāyaṇa Rām, Utt, 41 s19",
+      "work": "Rāmāyaṇa",
+      "head_lemma": "kārya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-caturthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.75
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-caturthi": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "4295984",
+      "compound": "priya-yaśasaḥ",
+      "locus": "Saundarānanda SaundĀ, 8 s57",
+      "work": "Saundarānanda",
+      "head_lemma": "yaśas",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.92
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4387657",
+      "compound": "draṣṭu-kāmyayā",
+      "locus": "Skandapurāṇa (Revākhaṇḍa) SkPur (Rkh), Revākhaṇḍa, 90 s27",
+      "work": "Skandapurāṇa",
+      "head_lemma": "kāmyā",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-other"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-caturthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-dvitiya",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-caturthi": 0.3333,
+        "tat-dvitiya": 0.3333,
+        "tat-other": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 1.585
+    },
+    {
+      "cpd_token_id": "4494697",
+      "compound": "tīkṣṇa-uṣṇam",
+      "locus": "Suśrutasaṃhitā Su, Sū., 46 s195",
+      "work": "Suśrutasaṃhitā",
+      "head_lemma": "uṣṇa",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "dvandva": 0.6667,
+        "tatpurusa": 0.3333
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "n/a": 0.6667
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "4512443",
+      "compound": "sarva-prāṇinām",
+      "locus": "Suśrutasaṃhitā Su, Śār., 4 s20",
+      "work": "Suśrutasaṃhitā",
+      "head_lemma": "prāṇin",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4545570",
+      "compound": "bhallātaka-kvāthena",
+      "locus": "Suśrutasaṃhitā Su, Cik., 27 s7",
+      "work": "Suśrutasaṃhitā",
+      "head_lemma": "kvātha",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4563378",
+      "compound": "japa-homaiḥ",
+      "locus": "Suśrutasaṃhitā Su, Ka., 5 s12",
+      "work": "Suśrutasaṃhitā",
+      "head_lemma": "homa",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "dvandva",
+          "fine": "n/a",
+          "confidence": 0.97
+        }
+      },
+      "soft_coarse": {
+        "dvandva": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4570897",
+      "compound": "sirā-jāḥ",
+      "locus": "Suśrutasaṃhitā Su, Utt., 8 s6",
+      "work": "Suśrutasaṃhitā",
+      "head_lemma": "ja",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-pancami"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-pancami"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "upapada",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-pancami": 0.6667,
+        "upapada": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "4629004",
+      "compound": "kāmāvasāyi-tvam",
+      "locus": "Sāṃkhyakārikābhāṣya SKBh zu SāṃKār, 23.2 s1",
+      "work": "Sāṃkhyakārikābhāṣya",
+      "head_lemma": "tva",
+      "artifact_flags": [
+        "tva_suffix"
+      ],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-other"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.85
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-other": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "4640759",
+      "compound": "ṣaṣ-manūnām",
+      "locus": "Sūryasiddhānta SūrSiddh, 1 s45",
+      "work": "Sūryasiddhānta",
+      "head_lemma": "manu",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "dvigu"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "dvigu"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "dvigu",
+          "confidence": 0.98
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "dvigu": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4711292",
+      "compound": "deva-heḍanam",
+      "locus": "Taittirīyāraṇyaka TĀ, 2, 7 s3",
+      "work": "Taittirīyāraṇyaka",
+      "head_lemma": "heḍana",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-dvitiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.75
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-dvitiya": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "4748445",
+      "compound": "pañcaviṃśati-antam",
+      "locus": "Tantrāloka TĀ, 3 s153",
+      "work": "Tantrāloka",
+      "head_lemma": "anta",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.92
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4762626",
+      "compound": "amarāvatī-kendrasya",
+      "locus": "Tantrāloka TĀ, 8 s48",
+      "work": "Tantrāloka",
+      "head_lemma": "kendra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.97
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4807016",
+      "compound": "kaṇṭha-sakte",
+      "locus": "Vaikhānasagṛhyasūtra VaikhGS, 1, 5 sNone",
+      "work": "Vaikhānasagṛhyasūtra",
+      "head_lemma": "sañj",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-saptami",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-saptami": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4852385",
+      "compound": "sat-asat",
+      "locus": "Vaiśeṣikasūtra VaiśSū, 9 s2",
+      "work": "Vaiśeṣikasūtra",
+      "head_lemma": "asat",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "dvandva",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "dvandva",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "dvandva": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "4889759",
+      "compound": "jaya-śabdān",
+      "locus": "Viṣṇupurāṇa ViPur, 1, 17 s8",
+      "work": "Viṣṇupurāṇa",
+      "head_lemma": "śabda",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "5060688",
+      "compound": "hīna-sakhyam",
+      "locus": "Yājñavalkyasmṛti YāSmṛ, 3 s241",
+      "work": "Yājñavalkyasmṛti",
+      "head_lemma": "sakhya",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 0.6667,
+        "tat-sasthi": 0.3333
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "5066761",
+      "compound": "vastra-rodhitam",
+      "locus": "Ānandakanda ĀK, 1, 3 s29",
+      "work": "Ānandakanda",
+      "head_lemma": "rodhay",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-trtiya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "5142317",
+      "compound": "sarva-vajraudanānām",
+      "locus": "Ānandakanda ĀK, 2, 8 s131",
+      "work": "Ānandakanda",
+      "head_lemma": "vajraudana",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "5253413",
+      "compound": "ṣoḍaśi-pātreṇa",
+      "locus": "Āśvālāyanaśrautasūtra ĀśvŚS, 7, 3 s24",
+      "work": "Āśvālāyanaśrautasūtra",
+      "head_lemma": "pātra",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.97
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "tat-sasthi": 0.6667
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "5256416",
+      "compound": "sūrya-ātapaḥ",
+      "locus": "Śatakatraya ŚTr, 1 s11",
+      "work": "Śatakatraya",
+      "head_lemma": "ātapa",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "tat-sasthi",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "tatpurusa": 1.0
+      },
+      "soft_fine": {
+        "tat-sasthi": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    },
+    {
+      "cpd_token_id": "5358591",
+      "compound": "śata-vitṛṇṇaḥ",
+      "locus": "Śatapathabrāhmaṇa ŚBM, 5, 5, 4 s27",
+      "work": "Śatapathabrāhmaṇa",
+      "head_lemma": "vitṛd",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "tat-other"
+        },
+        "B_sonnet5": {
+          "coarse": "tatpurusa",
+          "fine": "tat-trtiya"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 0.3333,
+        "tatpurusa": 0.6667
+      },
+      "soft_fine": {
+        "n/a": 0.3333,
+        "tat-other": 0.3333,
+        "tat-trtiya": 0.3333
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 1.585
+    },
+    {
+      "cpd_token_id": "5530319",
+      "compound": "jīra-dānum",
+      "locus": "Ṛgveda ṚV, 1, 185 s11",
+      "work": "Ṛgveda",
+      "head_lemma": "dānu",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.7
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 0.3333,
+        "tatpurusa": 0.6667
+      },
+      "soft_fine": {
+        "karmadharaya": 0.6667,
+        "n/a": 0.3333
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "5573463",
+      "compound": "puru-vājābhiḥ",
+      "locus": "Ṛgveda ṚV, 6, 10 s5",
+      "work": "Ṛgveda",
+      "head_lemma": "vāja",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "tatpurusa",
+          "fine": "karmadharaya",
+          "confidence": 0.9
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 0.6667,
+        "tatpurusa": 0.3333
+      },
+      "soft_fine": {
+        "karmadharaya": 0.3333,
+        "n/a": 0.6667
+      },
+      "coarse_entropy_bits": 0.9183,
+      "fine_entropy_bits": 0.9183
+    },
+    {
+      "cpd_token_id": "5577123",
+      "compound": "kṣatra-śrīḥ",
+      "locus": "Ṛgveda ṚV, 6, 26 s8",
+      "work": "Ṛgveda",
+      "head_lemma": "śrī",
+      "artifact_flags": [],
+      "passes": {
+        "A_opus48": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "B_sonnet5": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a"
+        },
+        "C_deepseek_v4_pro": {
+          "coarse": "bahuvrihi",
+          "fine": "n/a",
+          "confidence": 0.95
+        }
+      },
+      "soft_coarse": {
+        "bahuvrihi": 1.0
+      },
+      "soft_fine": {
+        "n/a": 1.0
+      },
+      "coarse_entropy_bits": -0.0,
+      "fine_entropy_bits": -0.0
+    }
+  ]
+}
