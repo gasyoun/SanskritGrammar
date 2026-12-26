@@ -29,7 +29,10 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-DB = r"C:/Users/user/Documents/GitHub/VisualDCS/src/DCS-data-2026/dcs_full.sqlite"
+DB = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+    "VisualDCS", "src", "DCS-data-2026", "dcs_full.sqlite",
+)
 PIN = "04e0778d3dc971030229179e25eea043d06ff397"
 
 ROOT_PADA = re.compile(r"\d+\s*\.\s*(P|Ā)\.")

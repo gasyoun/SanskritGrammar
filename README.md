@@ -26,10 +26,11 @@ back to a stable source instead of maintaining its own copy.
 
 ## Structure
 
-One directory per source work, named `<Author><ShortTitle>_<year>`. Twelve source
-directories are currently present — sixteen works in all, counting the five
+One directory per source work, named `<Author><ShortTitle>_<year>`. Thirteen source
+directories are currently present — seventeen works in all, counting the five
 reader/chrestomathy works inside the BibliothecaSanscritica series folder
-(plus the generated cross-reference folders
+(plus `MonierWilliams_1899/`, which holds a DCS-validated grammar-claims audit
+layer with no `.mdx` extraction yet, and the generated cross-reference folders
 [Concordance](#concordance-shared-exercise-sentences-bühler-knauer-kochergina)
 and [SubjectConcordance](#subject-concordance-what-each-grammar-covers-whitneys-spine),
 covered below, and the three newer catalog folders
@@ -46,6 +47,7 @@ described after the table):
 | [GasunsDhatu_2014](https://gasyoun.github.io/SanskritGrammar/grammars/GasunsDhatu_2014/02_gasuns-dhatu-PhD-text2) | Gasūns, *Морфонологическая запись глагольных корней санскрита* (dissertation, 2014) — under editorial revision for a 2026 print edition (see [`revision-2026/`](https://github.com/gasyoun/SanskritGrammar/tree/main/GasunsDhatu_2014/revision-2026)) | `.docx`, `.mdx` | 5 |
 | [KnauerFrazy_1908](https://gasyoun.github.io/SanskritGrammar/grammars/KnauerFrazy_1908/Frazy-Knauer-03.05.2023) | Knauer, Sanskrit phrase collection (`Frazy-Knauer`, reprint reference 1908) | `.doc`, `.docx`, `.mdx` | 0 (prose) |
 | [KocherginaUchebnik_1998](https://gasyoun.github.io/SanskritGrammar/grammars/KocherginaUchebnik_1998/Kochergina_unicode) | Kochergina, Sanskrit textbook (*Учебник санскрита*, 1998) | `.docx`, `.mdx` | 124 |
+| [MonierWilliams_1899](https://github.com/gasyoun/SanskritGrammar/tree/main/MonierWilliams_1899) | Monier-Williams, *A Sanskrit-English Dictionary* (1899) — grammar-claims audit layer (`claims.yml`, 655 validated entries, DCS probes) | `claims.yml` + reports (no `.mdx`) | — |
 | [SpeyerSyntax_1886](https://github.com/gasyoun/SanskritGrammar/tree/main/SpeyerSyntax_1886) | Speyer, *Sanskrit Syntax* (Leiden, 1886) — claims-harvest backlog only (H4483); no `.doc`/`.docx`/`.mdx` conversion yet | `claims_harvest.yml` + README | — |
 | [TolchelnikovTalmud_2026](https://gasyoun.github.io/SanskritGrammar/grammars/TolchelnikovTalmud_2026/talmud-00-vvedenie) | Tolchelnikov, *Талмуд санскрита* — a modern Sanskrit course (lessons + apparatus), 2026 | `.docx`, `.mdx` | 60 |
 | [WhitneyGrammar_1889](https://gasyoun.github.io/SanskritGrammar/grammars/WhitneyGrammar_1889/00_index) | Whitney, *A Sanskrit Grammar* (2nd ed., 1889; 7th issue 1950) — 18 chapters + an appendix, 1316 §, generated from [WhitneyRoots](https://github.com/gasyoun/WhitneyRoots) | `.mdx` (generated) | 0 (§-linked to Wikisource) |
@@ -173,25 +175,25 @@ books have an `errata.yml`
 ([ApteSyntax_1885](https://github.com/gasyoun/SanskritGrammar/blob/main/ApteSyntax_1885/errata.yml),
 BuhlerLeitfaden_1923, GasunsDhatu_2014, KnauerFrazy_1908, KocherginaUchebnik_1998,
 TolchelnikovTalmud_2026, ZalizniakKonspekt_2004, ZalizniakOcherk_1978); six
-lists are populated:
+lists are populated (for live open/fixed counts see the generated
+[`ERRATA.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/ERRATA.md) index):
 [`GasunsDhatu_2014`](https://github.com/gasyoun/SanskritGrammar/blob/main/GasunsDhatu_2014/ERRATA.mdx)
-(93 errata — 64 open, 29 fixed — accrued from the 2026 revision passes),
+(accrued from the 2026 revision passes),
 [`KnauerFrazy_1908`](https://github.com/gasyoun/SanskritGrammar/blob/main/KnauerFrazy_1908/ERRATA.mdx)
-(30 errata from the 1908 print and the 2011/2015/2023 errata sheets),
+(from the 1908 print and the 2011/2015/2023 errata sheets),
 [`BuhlerLeitfaden_1923`](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/ERRATA.mdx)
-(9, from H797 claims-verification),
+(from H797 claims-verification and later passes),
 [`KocherginaUchebnik_1998`](https://github.com/gasyoun/SanskritGrammar/blob/main/KocherginaUchebnik_1998/ERRATA.mdx)
-(4 edition-diff `digitization` fixes, all already corrected in the digital
-edition),
+(edition-diff `digitization` fixes and later additions),
 [`ZalizniakOcherk_1978`](https://github.com/gasyoun/SanskritGrammar/blob/main/ZalizniakOcherk_1978/ERRATA.mdx)
-(2, from the H978 crosswalk encoding pass), plus
+(from the H978 crosswalk encoding pass), plus
 [`TolchelnikovTalmud_2026`](https://github.com/gasyoun/SanskritGrammar/blob/main/TolchelnikovTalmud_2026/ERRATA.mdx)
-(3 — a labelled schema demonstration, not real corrections: no book in this
+(a labelled schema demonstration, not real corrections: no book in this
 corpus has yet had a genuine revision or retraction, so H1514 parked one
 worked example of each tier there so all three render on the site). The other
 two (`ApteSyntax_1885`, `ZalizniakKonspekt_2004`)
 are seeded empty and ready to fill. `ZalizniakMorphology_1975`,
-`SpeyerSyntax_1886`, `BibliothecaSanscritica`, `Concordance`,
+`SpeyerSyntax_1886`, `MonierWilliams_1899`, `BibliothecaSanscritica`, `Concordance`,
 `SubjectConcordance`, `LessonConcordance`, `GrammarRelations`, and
 `GrammarIndexes` are not yet wired into the errata side of the system
 (no `errata.yml`; BibliothecaSanscritica carries its own series
@@ -244,8 +246,8 @@ Keep all three copies in sync by hand — there is no shared npm package yet.
 
 ## Live pages
 
-The works as Docusaurus pages, deployed to GitHub Pages by
-[`deploy-pages.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/.github/workflows/deploy-pages.yml)
+The works as Docusaurus pages, deployed to GitHub Pages by the `deploy` job in
+[`ci.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/.github/workflows/ci.yml)
 on every push to `main`. One representative entry page per work is listed below;
 regenerate the full per-`.mdx` list any time with `python scripts/site_tools.py links`:
 
@@ -294,9 +296,10 @@ G2–G4 stay in Systema.
 
 [`Concordance/catalog.mdx`](https://github.com/gasyoun/SanskritGrammar/blob/main/Concordance/catalog.mdx)
 is a **generated** cross-reference of exercise sentences that recur across
-Bühler (1878/1923), Knauer (1908), and Kochergina (1998) — 124 shared-sentence
-clusters found in a first automated pass, ordered chronologically by earliest
-attestation, including 7 sentences attested in all three books. Source data
+Bühler (1878/1923), Knauer (1908), and Kochergina (1998) — 182 shared-sentence
+clusters (16 attested in all three books, 136 Bühler–Knauer, 23 Bühler–Kochergina,
+7 Knauer–Kochergina), ordered chronologically by earliest
+attestation. Source data
 and the extraction/matching/rendering pipeline:
 
 | File | Role |

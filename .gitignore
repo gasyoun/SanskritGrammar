@@ -195,3 +195,10 @@ review/
 !.env.example
 # H4479: dissertation PDF sources stay local; only derived text/indexes commit.
 corpus/gasuns-dissertation/src/
+
+# Local git-guard telemetry and main-line witness (pre-push / post-checkout)
+/logs/
+
+# Accidental scratch/session artifacts (removed from tracking 26-12-2026)
+/CLAIMED
+/.playwright-mcp/

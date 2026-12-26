@@ -8,6 +8,13 @@ updates:
       time: "08:00"
       timezone: Europe/Moscow
     open-pull-requests-limit: 5
+    groups:
+      # All codeql-action steps must move together: mixed pins across init/
+      # analyze make the analyze step refuse ("config file for version 4.39.7,
+      # but running version 4.39.6") — nightly repair 23-12-2026, run 51159605320.
+      codeql-action:
+        patterns:
+          - "github/codeql-action/*"
 
   - package-ecosystem: npm
     directory: /

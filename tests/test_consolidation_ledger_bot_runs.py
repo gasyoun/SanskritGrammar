@@ -323,3 +323,87 @@ def test_workflow_grants_the_approval_permission():
     assert "actions: write" in text, \
         "without `actions: write` the GITHUB_TOKEN cannot approve the parked runs"
     assert "pull-requests: write" in text, "auto-merge needs it"
+
+
+def test_waits_for_pr_head_to_match_expected_pushed_sha():
+    sleeper = _Sleeper()
+    stale_view = json.dumps({"headRefOid": STALE,
+                             "autoMergeRequest": {"mergeMethod": "SQUASH"}})
+    fresh_view = json.dumps({"headRefOid": HEAD,
+                             "autoMergeRequest": {"mergeMethod": "SQUASH"}})
+    views = iter([stale_view, fresh_view])
+    r = FakeRunner({})
+
+    def run(tool, *args):
+        key = (tool,) + args
+        if key == PR_VIEW:
+            r.calls.append((tool, args))
+            return (0, next(views, fresh_view), "")
+        if key == LISTING:
+            r.calls.append((tool, args))
+            return (0, _listing(_run("1"), _run("2"),
+                                _run("9", sha=STALE, conclusion="success")), "")
+        if tool == "gh" and args[:3] == ("api", "-X", "POST"):
+            r.calls.append((tool, args))
+            return (0, "", "")
+        return (0, "", "")
+
+    r.run = run
+    res = bot.approve_pending(r, PR, REPO, sleep=sleeper, polls=3, interval=1,
+                              expected_head=HEAD)
+    assert res.error == "" and res.head_sha == HEAD
+    assert res.parked == ("1", "2") and res.approved == ("1", "2")
+    assert sleeper.sleeps[0] == 1
+    assert bot.report_approval(res) == 0
+
+
+def test_stale_pr_head_past_wait_window_fails_closed(capsys, monkeypatch):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    sleeper = _Sleeper()
+    stale_view = json.dumps({"headRefOid": STALE,
+                             "autoMergeRequest": {"mergeMethod": "SQUASH"}})
+    r = FakeRunner({PR_VIEW: (0, stale_view, "")})
+    res = bot.approve_pending(r, PR, REPO, sleep=sleeper, polls=3, interval=1,
+                              expected_head=HEAD)
+    assert "stayed at" in res.error and HEAD[:12] in res.error
+    assert res.parked == () and _approve_calls(r) == []
+    assert sleeper.sleeps == [1, 1]
+    assert bot.report_approval(res) == 1
+    assert "::error::" in capsys.readouterr().out
+
+
+def test_orchestrate_passes_pushed_head_to_approval(monkeypatch):
+    monkeypatch.setenv("GITHUB_REPOSITORY", REPO)
+    monkeypatch.setattr(bot.time, "sleep", lambda seconds: None)
+    stale_view = json.dumps({"headRefOid": STALE,
+                             "autoMergeRequest": {"mergeMethod": "SQUASH"}})
+    fresh_view = json.dumps({"headRefOid": HEAD,
+                             "autoMergeRequest": {"mergeMethod": "SQUASH"}})
+    views = iter([stale_view, fresh_view])
+    r = FakeRunner({
+        ("git", "diff", "--name-only"): (0, orch.LEDGER_REL + "\n", ""),
+        ("git", "ls-remote", "--heads", "origin", ROLLING):
+            (0, f"{STALE}\trefs/heads/{ROLLING}\n", ""),
+        ("git", "log", "-1", "--format=%B", STALE): (0, orch.OWNER_MARKER + "\n", ""),
+        _pr_list()[0]: _pr_list()[1],
+        ("git", "rev-parse", "HEAD"): (0, HEAD + "\n", ""),
+    })
+    real_run = r.run
+
+    def run(tool, *args):
+        key = (tool,) + args
+        if key == PR_VIEW:
+            r.calls.append((tool, args))
+            return (0, next(views, fresh_view), "")
+        if key == LISTING:
+            r.calls.append((tool, args))
+            return (0, _listing(_run("7")), "")
+        if tool == "gh" and args[:3] == ("api", "-X", "POST"):
+            r.calls.append((tool, args))
+            return (0, "", "")
+        return real_run(tool, *args)
+
+    r.run = run
+    assert orch.main([], r) == 0
+    assert [c[1][3] for c in _approve_calls(r)] == [
+        f"repos/{REPO}/actions/runs/7/approve"]

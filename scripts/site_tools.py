@@ -11,7 +11,7 @@ import sys, os, re, glob, subprocess, pathlib
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
-DEFAULT_ROOT = r"C:\Users\user\Documents\GitHub\SanskritGrammar"
+DEFAULT_ROOT = str(pathlib.Path(__file__).resolve().parent.parent)
 GRID = re.compile(r"^\+[-=+]+\+\s*$", re.M)
 PIPE_SEP = re.compile(r"^\|[\s:|-]+\|\s*$", re.M)
 # Pandoc simple-table underline = 2+ dash-groups separated by spaces ("----- -----"),
@@ -21,7 +21,13 @@ SIMPLE = re.compile(r"^-+( +-+)+\s*$", re.M)
 
 # ---------------------------------------------------------------- fidelity ---
 def fidelity(root):
+    if not os.path.isdir(root):
+        print(f"FIDELITY REPORT\nRESULT: ERROR — target dir not found: {root}")
+        return False
     files = sorted(glob.glob(os.path.join(root, "*", "*.mdx")))
+    if not files:
+        print(f"FIDELITY REPORT\nRESULT: ERROR — no .mdx files found under: {root}")
+        return False
     print("FIDELITY REPORT")
     print(f"{'file':44} {'repl':>4} {'grid':>5} {'pipe':>5} {'simple':>6} {'rel-img':>7}")
     ok = True
@@ -145,4 +151,6 @@ def links(root, fmt="md"):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "fidelity"
     root = sys.argv[2] if len(sys.argv) > 2 else DEFAULT_ROOT
-    {"fidelity": fidelity, "images": optimize_images, "site": site, "links": links}[cmd](root)
+    res = {"fidelity": fidelity, "images": optimize_images, "site": site, "links": links}[cmd](root)
+    if res is False:
+        sys.exit(1)

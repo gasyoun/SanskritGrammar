@@ -100,8 +100,8 @@ def load_frequency(path):
     rows = []
     with open(path, encoding="utf-8") as f:
         for row in csv.DictReader(f, delimiter="\t"):
-            def num(k):
-                v = (row.get(k) or "").strip()
+            def num(k, _row=row):
+                v = (_row.get(k) or "").strip()
                 return float(v) if v else None
             rows.append({
                 "lemma": row["lemma_slp1"],
