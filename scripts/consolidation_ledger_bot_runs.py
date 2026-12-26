@@ -185,8 +185,14 @@ def _approve_round(runner, repo, head_sha, skip=()):
 
 
 def approve_pending(runner, pr_number, repo, sleep=None,
-                    polls=APPROVE_POLLS, interval=APPROVE_INTERVAL_S):
+                    polls=APPROVE_POLLS, interval=APPROVE_INTERVAL_S,
+                    expected_head=""):
     """Approve the parked bot runs of ONE open PR and make sure auto-merge is on.
+
+    When ``expected_head`` is given (right after a push or force-with-lease),
+    first waits until GitHub reports that exact ``headRefOid`` on the PR so a
+    lagging PR read cannot inspect yesterday's completed runs and declare the
+    new head clear. Fails closed if the PR never catches up in the wait window.
 
     Bounded: polls until runs show up on the PR head (GitHub creates them a
     few seconds after the push), keeps polling while nothing is there, and
@@ -195,24 +201,37 @@ def approve_pending(runner, pr_number, repo, sleep=None,
     """
     if sleep is None:  # resolved per call so a fixture can replace time.sleep
         sleep = time.sleep
-    pr_view = ("gh", "pr", "view", pr_number, "--json", "headRefOid,autoMergeRequest")
-    rc, out, err = runner.run(*pr_view)
-    if rc != 0:
-        return ApprovalResult(pr_number, "", 0, (), (), (), "skipped",
-                              f"cannot read PR #{pr_number} (runs unchecked): "
-                              f"{err.strip() or out.strip()}")
-    try:
-        pr = json.loads(out or "{}")
-        head_sha = str(pr.get("headRefOid") or "")
-        auto_on = bool(pr.get("autoMergeRequest"))
-    except (json.JSONDecodeError, AttributeError):
-        return ApprovalResult(pr_number, "", 0, (), (), (), "skipped",
-                              f"unparseable gh pr view output: {out!r}")
-    if not head_sha:
-        return ApprovalResult(pr_number, "", 0, (), (), (), "skipped",
-                              f"PR #{pr_number} reports no headRefOid")
-
     rounds = max(1, polls)
+    pr_view = ("gh", "pr", "view", pr_number, "--json", "headRefOid,autoMergeRequest")
+    head_sha = ""
+    auto_on = False
+    for i in range(rounds):
+        rc, out, err = runner.run(*pr_view)
+        if rc != 0:
+            return ApprovalResult(pr_number, "", 0, (), (), (), "skipped",
+                                  f"cannot read PR #{pr_number} (runs unchecked): "
+                                  f"{err.strip() or out.strip()}")
+        try:
+            pr = json.loads(out or "{}")
+            head_sha = str(pr.get("headRefOid") or "")
+            auto_on = bool(pr.get("autoMergeRequest"))
+        except (json.JSONDecodeError, AttributeError):
+            return ApprovalResult(pr_number, "", 0, (), (), (), "skipped",
+                                  f"unparseable gh pr view output: {out!r}")
+        if not head_sha:
+            return ApprovalResult(pr_number, "", 0, (), (), (), "skipped",
+                                  f"PR #{pr_number} reports no headRefOid")
+        if not expected_head or head_sha == expected_head:
+            break
+        if i + 1 < rounds:
+            sleep(interval)
+    else:
+        return ApprovalResult(
+            pr_number, head_sha, 0, (), (), (), "skipped",
+            f"PR #{pr_number} headRefOid stayed at {head_sha[:12]} instead of "
+            f"pushed {expected_head[:12]} after wait window",
+        )
+
     seen, parked_all, approved_all, failed_all, error = 0, [], [], [], ""
     parked_seen = False
     for i in range(rounds):
