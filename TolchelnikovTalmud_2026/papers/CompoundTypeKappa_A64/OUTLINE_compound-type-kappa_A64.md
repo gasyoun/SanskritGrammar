@@ -47,6 +47,8 @@ in its abstract, not buried in a limitations footnote.
 | blind cross-family Pass C (DeepSeek V4 Pro) | `data/pass_C_deepseek_v4_pro.json`, `data/pass_C_manifest.json`, `scripts/run_a64_pass_c.py` |
 | ACL-uplift metrics, soft labels & tables | `data/a64_uplift_metrics.json`, `data/soft_labels_A64.json`, `data/a64_uplift_tables.md`, `scripts/a64_acl_uplift.py` |
 | blinded human adjudication packet (32 contested items) | `data/human_adjudication_queue_32.tsv` (zero model labels; `@DECIDE` gate) |
+| offline blinded adjudication HTML sheet (32 items) | `human_adjudication_sheet_32.html` (`scripts/build_a64_review_sheet.py --check`) |
+| FAIR / Croissant 1.0 JSON-LD metadata | `data/croissant_a64.jsonld` (`scripts/build_a64_croissant.py --check`) |
 | reproducibility & ARR Section E card | `ReproEvalCard_A64.md` |
 | citation verification dossier | `sweeps/2026-12-26-a64-citation-dossier.md` |
 
