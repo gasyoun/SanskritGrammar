@@ -1,0 +1,1 @@
+- **Политика приватности рукописей (`#1010`):** удалены оставшиеся на `main` файлы `TolchelnikovTalmud_2026/papers/CompoundTypeKappa_A64/SIGNOFF_A64_author_pass.md` и `TolchelnikovTalmud_2026/papers/DigitalPedagogyAgenda_A62/SIGNOFF_A62_author_pass.md` (`SIGNOFF_A65_author_pass.md` уже отсутствовал); копии сохраняются в git-истории.
