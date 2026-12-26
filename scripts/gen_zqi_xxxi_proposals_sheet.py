@@ -13,7 +13,6 @@ import argparse
 import html
 import json
 import pathlib
-import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SRC = ROOT / "reports/buhler-2027-first-batch/acceptance-proposals-XXXI-unreviewed.json"
@@ -25,7 +24,6 @@ SOURCE_RU = {
 
 
 def build(out: pathlib.Path) -> int:
-    sys.path.insert(0, r"C:\Users\COMPUTER\AppData\Local\Programs\Python\Python312\Lib\site-packages")
     from csl_pyutil.review_sheet import render_review_sheet
 
     d = json.loads(SRC.read_text(encoding="utf-8"))
