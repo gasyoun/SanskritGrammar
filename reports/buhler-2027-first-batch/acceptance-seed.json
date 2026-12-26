@@ -1,0 +1,392 @@
+[
+  {
+    "evidence": [
+      {
+        "excerpt": "A final vowel has the",
+        "line": 133,
+        "path": "WhitneyGrammar_1889/14_Derivative_or_Secondary_Conjugation.mdx",
+        "relation": "whitney"
+      }
+    ],
+    "item_id": "XVIII.R3d",
+    "reason": "Scope includes final-vowel strengthening; Vedic period and optional guṇa variants qualify the universal.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "whitney"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "Medial i-, u-, and ṛ-vowels",
+        "line": 47,
+        "path": "WhitneyGrammar_1889/13_Verbal_Adjectives_and_Nouns_Participles_Infinitives_Gerunds.mdx",
+        "relation": "whitney"
+      }
+    ],
+    "item_id": "XXX.R6c",
+    "reason": "Whitney 963b.3–4 describes variation, not universal strengthening; descriptive and derivational scopes differ.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "whitney"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "कालिदासेन रचितं नाटकं",
+        "line": 163,
+        "path": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
+        "relation": "textbook_parallel"
+      },
+      {
+        "excerpt": "कालिदासेन रचितं नाटकं",
+        "line": 5747,
+        "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXX.SA-RU.1",
+    "reason": "C0105: Knauer spelling variant, Kochergina exact",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "तीव्रं तपस्तप्तुं यतिर्वनाय प्रस्थितः",
+        "line": 163,
+        "path": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXX.SA-RU.4",
+    "reason": "C0045: exact Knauer parallel, not DCS",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "स्वर्गं लब्धुं भूयसो यज्ञान्यष्टुमर्हसि",
+        "line": 163,
+        "path": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXX.SA-RU.7",
+    "reason": "C0112: exact Knauer parallel",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "मोक्तव्य",
+        "line": 155,
+        "path": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXX.SA-RU.8",
+    "reason": "C0104: variant, malformed vowel sign in Bühler",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "स्वयंभुवा जगत्स्रष्टुं",
+        "line": 163,
+        "path": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXX.SA-RU.11",
+    "reason": "C0111: exact Knauer parallel",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "возможна конструкция с G.",
+        "line": 1788,
+        "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+        "relation": "russian_grammar"
+      }
+    ],
+    "item_id": "XXXI.R5",
+    "reason": "Zalizniak supports adjective-like vs genitive constructions, with both possibilities for higher numerals.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "russian_grammar"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "construed usually as nouns",
+        "line": 45,
+        "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+        "relation": "whitney"
+      }
+    ],
+    "item_id": "XXXI.R5",
+    "reason": "Scope qualification: usually noun construction above 19, mostly adjectival below 20; exceptions documented, not universal.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "whitney"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "вариант aṣṭā-",
+        "line": 1782,
+        "path": "ZalizniakOcherk_1978/Zalizniak-Ocherk_29-11-20-aligned.mdx",
+        "relation": "russian_grammar"
+      }
+    ],
+    "item_id": "XXXI.R3z",
+    "reason": "Equivalent alternative aṣṭa/aṣṭā paradigms; compare named case forms.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "russian_grammar"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "alternative fuller form",
+        "line": 37,
+        "path": "WhitneyGrammar_1889/06_Numerals.mdx",
+        "relation": "whitney"
+      }
+    ],
+    "item_id": "XXXI.R3z",
+    "reason": "Alternative stem and both inflections; Whitney adds chronological preference and Vedic aṣṭā.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "whitney"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "7.2.84",
+        "line": 2,
+        "path": "reports/buhler-2027-first-batch/panini-evidence/XXXI.md",
+        "relation": "panini"
+      },
+      {
+        "excerpt": "7.1.21",
+        "line": 3,
+        "path": "reports/buhler-2027-first-batch/panini-evidence/XXXI.md",
+        "relation": "panini"
+      }
+    ],
+    "item_id": "XXXI.R3z",
+    "reason": "Core applicability verified, full optionality, markers and dependency chain still need adjudication.",
+    "reviewed": false,
+    "status": "proposed",
+    "stream": "panini"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "चत्वारो वेदा",
+        "line": 8347,
+        "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+        "relation": "textbook_parallel"
+      },
+      {
+        "excerpt": "विद्यन्ते",
+        "line": 8349,
+        "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXXI.SA-RU.2",
+    "reason": "C0036: Exact across line wrapping. Parallel only, no DCS or borrowing-direction claim.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "चतुर्णां",
+        "line": 8349,
+        "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+        "relation": "textbook_parallel"
+      },
+      {
+        "excerpt": "वेदानां तु बहवः शाखा वर्तन्ते",
+        "line": 8351,
+        "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXXI.SA-RU.3",
+    "reason": "C0035: Exact across line wrapping. Parallel only, no DCS or borrowing-direction claim.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "तद्यथा ऋग्वेदस्य",
+        "line": 8351,
+        "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+        "relation": "textbook_parallel"
+      },
+      {
+        "excerpt": "शाखानां श्रूयते",
+        "line": 8353,
+        "path": "KocherginaUchebnik_1998/Kochergina_unicode.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXXI.SA-RU.4",
+    "reason": "C0044: Exact across line wrapping. Parallel only, no DCS or borrowing-direction claim.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "श्रीविक्रमादित्यादनन्तरं",
+        "line": 74,
+        "path": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXXI.SA-RU.6",
+    "reason": "C0099: Exact after removing note markers. Parallel only, no DCS or borrowing-direction claim.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "शकानां रज्ञो वर्षाणि गतानि",
+        "line": 74,
+        "path": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXXI.SA-RU.7",
+    "reason": "C0004: Variant: Bühler राज्ञो vs Knauer रज्ञो; no silent conflation. Parallel only, no DCS or borrowing-direction claim.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "त्रीणि लक्षाणि गवां",
+        "line": 74,
+        "path": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx",
+        "relation": "textbook_parallel"
+      }
+    ],
+    "item_id": "XXXI.SA-RU.8",
+    "reason": "C0047: Full witness exact after stripping note markers and soft hyphen; prior fuzzy/truncated report corrected. Parallel only, no DCS or borrowing-direction claim.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "textbook_parallel"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "kārayati",
+        "line": 9,
+        "path": "reports/buhler-2027-first-batch/akshara-review-ru.md",
+        "relation": "russian_lexical"
+      }
+    ],
+    "item_id": "XVIII.lex.1",
+    "reason": "Inherited reviewed lexical evidence; isolated senses remain provisional.",
+    "reviewed": false,
+    "status": "unresolved",
+    "stream": "russian_lexical"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "śrāvayati",
+        "line": 12,
+        "path": "reports/buhler-2027-first-batch/akshara-review-ru.md",
+        "relation": "russian_lexical"
+      }
+    ],
+    "item_id": "XVIII.lex.2",
+    "reason": "Inherited reviewed lexical evidence; isolated senses remain provisional.",
+    "reviewed": false,
+    "status": "unresolved",
+    "stream": "russian_lexical"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "taptum",
+        "line": 15,
+        "path": "reports/buhler-2027-first-batch/akshara-review-ru.md",
+        "relation": "russian_lexical"
+      }
+    ],
+    "item_id": "XXX.lex.1",
+    "reason": "Inherited reviewed dictionary reading; immutable source checks passed; context and textbook parallel checked; nominal PWG dṛś excluded.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "russian_lexical"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "draṣṭum",
+        "line": 18,
+        "path": "reports/buhler-2027-first-batch/akshara-review-ru.md",
+        "relation": "russian_lexical"
+      }
+    ],
+    "item_id": "XXX.lex.2",
+    "reason": "Inherited reviewed dictionary reading; immutable source checks passed; context and textbook parallel checked; nominal PWG dṛś excluded.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "russian_lexical"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "kochergina:e27724",
+        "line": 3,
+        "path": "reports/buhler-2027-first-batch/lexical-receipts/XXXI.md",
+        "relation": "russian_lexical"
+      }
+    ],
+    "item_id": "XXXI.lex.1",
+    "reason": "Meaning twenty; orthographic normalization, not exact key; source-local sandhi.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "russian_lexical"
+  },
+  {
+    "evidence": [
+      {
+        "excerpt": "kochergina:e2860",
+        "line": 4,
+        "path": "reports/buhler-2027-first-batch/lexical-receipts/XXXI.md",
+        "relation": "russian_lexical"
+      }
+    ],
+    "item_id": "XXXI.lex.2",
+    "reason": "Eight; aṣṭau is inflected aṣṭan, not a lemma.",
+    "reviewed": true,
+    "status": "supported",
+    "stream": "russian_lexical"
+  }
+]

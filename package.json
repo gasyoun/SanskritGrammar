@@ -24,7 +24,8 @@
     "test:discovery": "node --test tests/site/discovery.test.mjs",
     "test:site": "node --test tests/site/*.test.mjs",
     "typecheck": "tsc --noEmit",
-    "verify": "npm run test:site && npm run typecheck && npm run build"
+    "verify": "npm run test:site && npm run typecheck && npm run build",
+    "postbuild": "python3 scripts/inject_book_anchors.py --build-dir build"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",
@@ -42,7 +43,7 @@
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
     "patch-package": "^8.0.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "overrides": {
     "webpack": "5.97.1"

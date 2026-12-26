@@ -1,4 +1,4 @@
-# BUHLER_LESSON_CONCORDANCE_PLAN_2026.md — метадок
+# BUHLER_LESSON_CONCORDANCE_PLAN_2026/ — метадок
 
 _Created: 01-10-2026 · Last updated: 01-10-2026_
 

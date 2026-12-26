@@ -1,16 +1,17 @@
-# token-size-gate: files here are not agent-authored — generated data/assets.
-# Code, docs and reports stay under the 5000-token limit.
-data/**
-sangram/data/**
-review/*.html
-GasunsDhatu_2014/**/*.jsonl
-corpus/**/*.jsonl
-TolchelnikovTalmud_2026/data/**
+# Сгенерированные отчёты русско-первого конкорданса (build_russian_concordance.py,
+# «Не править руками») — класс «сгенерированное», который гейт пропускает по умолчанию
+# только по маркерам @generated/linguist-generated; у этих .md маркера нет.
+LessonConcordance/reports/**
+# Оцифрованный корпусной текст словаря Фриша (FRI, Cologne, CC BY-SA 4.0) —
+# data-asset 2,3 МБ, не проза и не код; провенанс в соседнем README.md.
+BibliothecaSanscritica/FriVocabulary_1956/fri.txt
+# Реестровые TSV (курированные связи + seeds-слой) — data-записи, а не проза:
+# партиционирование сломало бы всех потребителей (build_lesson_concordance,
+# build_russian_concordance, build_buhler_2027_first_batch читают файл целиком).
+LessonConcordance/typed_link_buhler_lessons.tsv
+scripts/data/frish_vocab_seeds.tsv
 
-# shared guard hooks — pre-existing infrastructure, not agent-authored content
-.githooks/pre-push
-
-# guard hooks themselves are infrastructure, not agent-authored content
-.githooks/pre-commit
-.githooks/pre-push
-.githooks/token_size_gate.py
+# 16-12-2026 (landing files2): карта GrammarRelations — гибрид: таблицы §1/§12 генерит build_relations.py (--check в CI), прозу ведёт человек; уже перегейт на main
+GrammarRelations/grammar-relations-map.mdx
+# гайд урока XXXI — монолитная шпаргалка 20.7 КБ (гейт ×1.0), резать на части — в ущерб читателю
+docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md

@@ -1,0 +1,41 @@
+{
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2000,
+    "completion_tokens": 937,
+    "total_tokens": 2937,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 2000
+  },
+  "decisions": {
+    "kf": "**kṛ**. Фриш [F1815] даёт karoti. Это указывает на कृ [K10498] → कर् I [K9917] «делать», а не на kirati «сыпать» [K10499] [K9918] или kṛṇoti «повреждать» [K10500] [K9919]. Для kārayati возможен перевод «велит сделать». Без дополнения выбор значения предварителен.",
+    "Sru": "**śru**. Основа сравнения — «слышать» [K22927] [F6963]. Каузатив śrāvayati значит «даёт услышать». Без дополнения нельзя уверенно выбрать более узкий перевод «возвещает».",
+    "tap": "**tap**. Для taptum ср. [K24400] и [F2696]. В сочетании tīvraṃ tapas taptuṃ существительное tapas [K24411] отсылает к tapa [K24401], где 2.4 означает «аскетизм». Отсюда перевод цели «чтобы предаться суровой аскезе». Это перевод сочетания, отдельный номер значения глагола остаётся открытым.",
+    "dfS": "**dṛś**. Инфинитив draṣṭum прямо указан в статье दर्श् [K5598], к которой ведёт दृश् I [K6792]. Ср. глагол у Фриша [F2950]. Именные формы [K6793] [F3173] исключает инфинитив. В nāṭakaṃ draṣṭum цель ясна — «чтобы посмотреть пьесу» (значение 1)."
+  },
+  "revision_usage": {
+    "prompt_tokens": 1175,
+    "completion_tokens": 863,
+    "total_tokens": 2038,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1175
+  },
+  "failed_tokens": 321,
+  "integration_usage": {
+    "prompt_tokens": 153,
+    "completion_tokens": 142,
+    "total_tokens": 295,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 153
+  },
+  "recovery": "Akshara · 11 точных заголовков и одна перекрёстная ссылка kṛ → kar (PWG). Современные переводы проверены 12.12.2026. Тождество с августовскими ответами не установлено."
+}

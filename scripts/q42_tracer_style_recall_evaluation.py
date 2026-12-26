@@ -148,7 +148,19 @@ def load_sentences():
 
 def load_gold():
     with open(GOLD_TSV, encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f, delimiter="\t"))
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    # H9050: skip rows with a vanished side — see q41_difflib_gold_evaluation.load_gold.
+    skipped = 0
+    live = []
+    for row in rows:
+        if row.get("a_status") == "vanished" or row.get("b_status") == "vanished":
+            skipped += 1
+            continue
+        live.append(row)
+    if skipped:
+        print(f"gold: skipping {skipped} row(s) with a vanished side (H9050 migration)",
+              file=sys.stderr)
+    return live
 
 
 def seed_candidates(sents_a, sents_b):

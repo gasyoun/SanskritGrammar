@@ -111,3 +111,35 @@ def test_full_rebuild_is_deterministic_given_same_date(tmp_path):
     _assert_build_ok_or_skip_live_drift(build_a)
     _assert_build_ok_or_skip_live_drift(build_b)
     assert out_a.read_text(encoding="utf-8") == out_b.read_text(encoding="utf-8")
+
+
+def test_committed_bundle_is_fresh():
+    """--check gate: committed bundle/unmatched/MDX must match a fresh build.
+
+    Writes nothing; on drift it names the added/removed/changed node and edge
+    ids so the regeneration is a one-command fix. Runs only where the private
+    hub exists (module skip), exactly like the rebuild tests above.
+    """
+    result = subprocess.run(
+        [sys.executable, str(SCRIPTS / "atlas_build_bundle.py"),
+         "--uprava", str(UPRAVA), "--check"],
+        cwd=REPO_ROOT, capture_output=True, encoding="utf-8",
+    )
+    _assert_build_ok_or_skip_live_drift(result)
+    assert result.returncode == 0, result.stdout + result.stderr
+
+
+def test_check_mode_writes_nothing(tmp_path):
+    """--check is read-only: no bundle, no features_unmatched.json, no MDX edit."""
+    before = (REPO_ROOT / "sangram" / "atlas" / "dependencies.mdx").read_text(encoding="utf-8")
+    result = subprocess.run(
+        [sys.executable, str(SCRIPTS / "atlas_build_bundle.py"),
+         "--uprava", str(UPRAVA), "--check", "--out", str(tmp_path / "out.json")],
+        cwd=REPO_ROOT, capture_output=True, encoding="utf-8",
+    )
+    # --out points at a missing file: the check must refuse without creating it.
+    assert result.returncode == 1
+    assert not (tmp_path / "out.json").exists()
+    assert not (tmp_path / "features_unmatched.json").exists()
+    after = (REPO_ROOT / "sangram" / "atlas" / "dependencies.mdx").read_text(encoding="utf-8")
+    assert before == after

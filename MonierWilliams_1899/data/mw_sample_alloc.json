@@ -1,0 +1,15 @@
+{
+  "_comment": "Stratified allocation for the H6058 verdict sample (hand-authored, pre-registered before any corpus probe ran). Disproportional on purpose: GEN is 80 % of the frame, a proportional sample would say nothing about the other eleven families. Overall shares are reported with frame weights N_h/n_h, per-family shares raw. Seed 6058.",
+  "GEN": 150,
+  "VOICE": 90,
+  "CLASS": 45,
+  "DERIV": 55,
+  "GOV": 80,
+  "POSITION": 65,
+  "PERIOD": 30,
+  "NUMBER": 35,
+  "FEM": 35,
+  "MORPH": 20,
+  "CITE": 25,
+  "RESTRICT": 25
+}

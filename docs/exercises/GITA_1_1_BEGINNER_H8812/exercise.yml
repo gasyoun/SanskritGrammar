@@ -1,0 +1,50 @@
+exercise_id: ex:gita-beginner:1-1-locative
+schema_version: h8812.1
+exercise_revision: h8812.1
+rubric_version: h8812.rubric.v1
+status: prepared
+level: beginner
+risk_class: deterministic
+topic: "имя среднего рода на -a: локатив единственного числа"
+passage_locus: Bhagavadgītā 1.1
+passage_deva: "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।"
+passage_iast: "dharmakṣetre kurukṣetre samavetā yuyutsavaḥ |"
+gloss_ru: "dharma- «дхарма, закон, долг» · kṣetra- n «поле» · kuru- «Куру (род)» · samavetāḥ «собравшиеся» · yuyutsavaḥ «жаждущие битвы»"
+prompt_ru: |
+  Перед вами начало «Бхагавадгиты» (1.1). Ответьте коротко, одним абзацем (3–5 предложений):
+  1. В каком падеже и числе стоит слово dharmakṣetre?
+  2. К какому типу основы оно относится и какого оно рода? Откуда вы это узнали?
+  3. Почему у kurukṣetre точно такое же окончание? Дайте словарную форму обоих слов с переводом.
+  4. Укажите источник, по которому вы работали: версию данных и страницу (или словарную статью учебника).
+prompt_iast: "dharmakṣetre kurukṣetre samavetā yuyutsavaḥ — разберите dharmakṣetre и kurukṣetre."
+answer_short: "Локатив (местный падеж), единственное число; средний род, основа на -a; dharmakṣetra n «поле дхармы», kurukṣetra n «поле Куру» — окончание -e одно и то же, потому что основа и падеж те же."
+answer_key:
+  case_number: "локатив (местный падеж), единственное число"
+  stem_class: "средний род, основа на -a (kṣetra-)"
+  lemma_dharmaksetra: "dharmakṣetra n «поле дхармы»"
+  lemma_kurukzetra: "kurukṣetra n «поле Куру»"
+  why_same_ending: "одна и та же основа на -a среднего рода + тот же локатив ед. ч. (-e)"
+  textbook_authority: "Кочергина, глоссарий: `kṣetra *n* - поле`; склонение основ на -a — Занятие IX"
+accepted_alternatives:
+  - "«местный падеж» и «локатив» равнозначны"
+  - "перевод dharmakṣetra: «поле дхармы», «поле закона», «поле долга» — все принимаются"
+  - "SLP1/латинская запись без диакритики (dharmaksetre) принимается, если разбор верен"
+  - "указание на словарную форму «kṣetra- (в составе dharmakṣetra)» принимается, если назван род n"
+not_accepted:
+  - "номинатив ед. ч. (dharmakṣetram) или инструментал"
+  - "множественное число / локатив на -eṣu"
+  - "род мужской без оговорки об омонимии"
+  - "цитата без версии данных или без указанного источника"
+citation_required: true
+citation_rule: "достаточно одной из двух форм: (а) версия данных `0.1.0-dev` + открытая страница слова, либо (б) словарная статья/глоссарий учебника с номером занятия; при недоступности брендированного хоста цитата не считается неверной, если указан ярлык резервного просмотра"
+source_ids:
+  - kosha-data-version:0.1.0-dev
+  - kosha-word-page:_44armakzetra
+  - kosha-word-page:kurukzetra
+  - kochergina-glossary:L1130
+teacher_approval: null
+notes: |
+  Почему не grammar_lab-схема (`data/grammar_lab/schemas/topic.schema.json`): словарь `cluster`
+  того каталога покрывает только глагольные/морфонологические темы (alternation, root-type, grade,
+  attestation, homonymy, tense-stem) — именного склонения в нём нет. Пакет поэтому несет собственный
+  минимальный контракт (этот файл + rubric_v1.yml), а не ломает существующий каталог.

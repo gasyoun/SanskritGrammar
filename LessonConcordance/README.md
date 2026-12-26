@@ -1,15 +1,22 @@
 # LessonConcordance — поурочный конкорданс Бюлера (урок × все источники)
 
-_Created: 01-10-2026 · Last updated: 01-10-2026_
+_Created: 01-10-2026 · Last updated: 16-12-2026_
 
 Для каждого урока [Бюлера-1923](https://gasyoun.github.io/SanskritGrammar/grammars/BuhlerLeitfaden_1923/Buhler_Unicode/)
 (48 уроков) и каждой темы внутри него — связи с локусами всех остальных
 оцифрованных источников сайта. Зерно связи «урок+тема» (голос MG D2),
 лемма-слой для проверки полноты грамматик, per-topic вердикты по гипотезе
 об исключениях. План и решения D1–D16:
-[BUHLER_LESSON_CONCORDANCE_PLAN_2026.md](https://github.com/gasyoun/SanskritGrammar/blob/main/BUHLER_LESSON_CONCORDANCE_PLAN_2026.md);
+[docs/BUHLER_LESSON_CONCORDANCE_PLAN_2026/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/BUHLER_LESSON_CONCORDANCE_PLAN_2026);
 пилот — хендофф
 [H5595](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H5595-OxAlpha_SanskritGrammar_buhler-lesson-concordance-pilot_01.10.26.md).
+
+Как читать готовый урок (образец — XXX, все слои сразу):
+[docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/BUHLER_LESSON_XXX_GUIDE_2026-12-07.md) —
+маршрут чтения, пять тем, реестр утверждений, опечатки, корпусные числа и команды
+перегенерации. Урок XXXI (числительные) —
+[docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md) — 31 строка-связь и матрица «тема × книга». Метод «урок-первым» (F1–F13) —
+[DECISIONS_BUHLER_LESSON_FIRST_2026-12-02/](https://github.com/gasyoun/SanskritGrammar/tree/main/docs/DECISIONS_BUHLER_LESSON_FIRST_2026-12-02).
 
 ## Слои
 
@@ -24,6 +31,32 @@ _Created: 01-10-2026 · Last updated: 01-10-2026_
   лемма-таблица урока (корень × З-1975 × З-1978 × crosswalk-покрытие).
 - [catalog.mdx](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/catalog.mdx) —
   сгенерированная студенческая страница (генератор, не руки).
+- [occurrence_roundtrip.mdx](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/occurrence_roundtrip.mdx) —
+  пилот «вхождение → статья MW → источник»: `kāraya` (корпус, Hitop 3.102.5, урок XVIII) и
+  `taptum` (учебник, C0045, урок XXX); индекс статей ключуется нативным MW L
+  ([mw_entries.tsv](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/occurrence_roundtrip/mw_entries.tsv)).
+  Проверка round-trip и якорей — [check_occurrence_roundtrip.py](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/check_occurrence_roundtrip.py).
+- [COMPARISON_METHOD.md](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/COMPARISON_METHOD.md) —
+  методика четырёхуровневого сравнения (дословно · орфографический вариант ·
+  адаптация · неразрешимо), разобранное сравнение 30-1 ↔ Кнауэр 19.5 и три контроля
+  (положительный, отрицательный, опровергающий); отделяет измеренные величины от
+  неизмеренной точности переводов. Проверка — [check_comparison_method.py](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/check_comparison_method.py).
+
+
+## Русско-первый слой (H8816)
+
+- [`reports/RU_CONCORDANCE_XVIII.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XVIII.md) +
+  [`..._XVIII_EVIDENCE.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XVIII_EVIDENCE.md) и
+  [`reports/RU_CONCORDANCE_XXX.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XXX.md) +
+  [`..._XXX_EVIDENCE.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/reports/RU_CONCORDANCE_XXX_EVIDENCE.md) —
+  тот же курированный материал в читательском порядке: читательская часть (русские свидетели первыми,
+  честные пробелы) и доказательная (нерусский аппарат: Уитни, Apte, Speyer, Sangram, Pāṇini, DCS;
+  оба направления упражнений; покрытие, цена, остатки).
+- [`RU_CONCORDANCE_METHODOLOGY_2026.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/LessonConcordance/RU_CONCORDANCE_METHODOLOGY_2026.md) —
+  оценка метода: чем русско-первый порядок НЕ является (не иерархия доказательности, не датасет,
+  не публикация), где упирается (конвенции локуса, не курирование) и три варианта следующей партии с ценой.
+- Генератор: [`scripts/build_russian_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/build_russian_concordance.py)
+  (`--check` — побайтовая сверка отчётов и машинной сводки `reports/ru_concordance_coverage.json` с данными; данные свидетелей и рендер — `scripts/ru_concordance_data.py`, `scripts/ru_concordance_render.py`).
 
 ## Указатели на существующие регистры (D3 — индекс, не дубль)
 
@@ -37,5 +70,19 @@ _Created: 01-10-2026 · Last updated: 01-10-2026_
 
 Один урок = один дренажный проход (хендофф); DoD — план-док § «Definition of Done».
 Автопроверка гипотезы об исключениях: вердикт по каждой теме копится в topics.yml.
+
+Экспорт гид-слоёв (route:/gaps:) в клубный сервис Systema:
+[`scripts/export_lesson_first_guides.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/export_lesson_first_guides.py)
+пишет `resources/data/lesson_first_guides.json` дословно из topics.yml; после любой правки route:/gaps: — прогон
+`python scripts/export_lesson_first_guides.py --check --out <Systema>/resources/data/lesson_first_guides.json`
+(байт-сверка, Z9V фаза 2).
+
+Канонический генератор клубного конкорданса (H9062):
+[`scripts/export_grammar_concordance.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/scripts/export_grammar_concordance.py)
+проектирует topics.yml (все 48 уроков, включая лемма-слой root/gloss/z1975/z1978/crosswalk) в
+`resources/data/grammar_concordance.json`; topics.yml — единственный источник правды, править клубный JSON руками запрещено.
+После любой правки topics.yml — прогон
+`python scripts/export_grammar_concordance.py --check --out <Systema>/resources/data/grammar_concordance.json`
+(байт-сверка; контракт проекции закреплён тестами `tests/test_concordance_export.py`).
 
 _Гасунс_

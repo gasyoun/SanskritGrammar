@@ -16,6 +16,10 @@ or a repo:
 
 Also wires ``.github/workflows/consolidation-ledger-nightly.yml`` to the
 orchestrator (same assertion style as ``test_same_sha_workflow.py``).
+
+The bot-run approval pass this module ends with (H8622) has its own module and
+its own fixtures: ``scripts/consolidation_ledger_bot_runs.py`` and
+``tests/test_consolidation_ledger_bot_runs.py``.
 """
 from __future__ import annotations
 
@@ -30,13 +34,16 @@ FOREIGN_PR_BRANCH = "chore/someone-elses-fix"
 
 # Read-only probes vs mutations (the fail-closed guarantees are about mutation).
 _PROBE_GIT = {"diff", "ls-remote", "fetch", "log"}
-_PROBE_GH = {("pr", "list")}
+_PROBE_GH = {("pr", "list"), ("pr", "view")}
 
 
 def _is_mutation(tool, args):
     if tool == "git":
         return args[0] not in _PROBE_GIT
     if tool == "gh":
+        if args[0] == "api":
+            # A GET listing is a probe; an explicit method flag is a mutation.
+            return len(args) > 1 and args[1] == "-X"
         return tuple(args[:2]) not in _PROBE_GH
     return True
 
@@ -158,6 +165,7 @@ def test_collect_state_parses_probes_and_ownership():
     assert state.changed_files == (LEDGER,)
     assert state.branch_exists and state.branch_tip_sha == SHA1
     assert state.branch_tip_owned and state.open_pr
+    assert state.pr_number == "7"
 
     responses[("git", "log", "-1", "--format=%B", SHA1)] = (0, "not ours\n", "")
     state, err = orch.collect_state(FakeRunner(responses))
@@ -166,6 +174,7 @@ def test_collect_state_parses_probes_and_ownership():
     responses[("git", "ls-remote", "--heads", "origin", ROLLING)] = (0, "", "")
     state, err = orch.collect_state(FakeRunner(responses))
     assert err is None and not state.branch_exists and not state.open_pr
+    assert state.pr_number == ""
 
 
 def test_probe_failure_is_not_silently_skipped():
@@ -193,3 +202,4 @@ def test_workflow_calls_orchestrator_and_drops_dated_branch_pattern():
     assert "consolidation_ledger_refresh.py --check" in text, \
         "the required ledger check stays in the workflow"
     assert "fetch-depth: 0" in text
+

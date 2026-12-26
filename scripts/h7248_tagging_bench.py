@@ -170,11 +170,19 @@ def render_tables(result: dict) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
-    ap.add_argument("--predictions", default=None, help="Arm B predictions jsonl")
+    ap.add_argument("--predictions", default=None, help="Arm B zero-shot predictions jsonl")
+    ap.add_argument("--predictions-3shot", default=None, dest="predictions_3shot",
+                    help="Arm B 3-shot predictions jsonl")
+    ap.add_argument("--cost-zeroshot", default=None, dest="cost_zeroshot",
+                    help="Arm B zero-shot inference-cost JSON (committed data)")
+    ap.add_argument("--cost-3shot", default=None, dest="cost_3shot",
+                    help="Arm B 3-shot inference-cost JSON (committed data)")
     args = ap.parse_args()
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    gold_bytes = GOLD.read_bytes()
+    # canonical artifact is the LF git blob; hash LF-normalised bytes so a
+    # CRLF-smudged checkout (Windows autocrlf) verifies identically (H7248 29-11-2026)
+    gold_bytes = GOLD.read_bytes().replace(b"\r\n", b"\n")
     gold_sha = hashlib.sha256(gold_bytes).hexdigest()
     if gold_sha != manifest["gold_sample"]["sha256"]:
         print(f"FAIL gold sha256 {gold_sha} != manifest {manifest['gold_sample']['sha256']}")
@@ -217,8 +225,12 @@ def main() -> int:
             sub = [r for r in gold if strata[r["sent"]] == stratum]
             b_all[stratum] = corpus_metrics(sub, preds)
             b_all[stratum]["denominator"] = "tokens"
-        arm_b = {"arm": "B-llm", "measured_here": True, "predictions": str(pred_path.relative_to(ROOT)),
+        arm_b = {"arm": "B-llm-zeroshot", "measured_here": True, "predictions": str(pred_path.relative_to(ROOT)),
                  "per_stratum": b_all, "overall": corpus_metrics(gold, preds)}
+        if args.cost_zeroshot:
+            cost_p = Path(args.cost_zeroshot)
+            if cost_p.exists():
+                arm_b["inference_cost"] = json.loads(cost_p.read_text(encoding="utf-8"))
         result["arm_b"] = arm_b
     else:
         result["arm_b"] = {
@@ -226,12 +238,38 @@ def main() -> int:
             "measured_here": False,
             "status": "NOT MEASURED",
             "blocker": (
-                "no Qwen3.5-9B weights reachable from this box: no local Ollama endpoint "
-                "(127.0.0.1:11434 refused) and no sanctioned API lane for this model; "
-                "Arm B therefore has no numbers and the comparison stays open."
+                "no Qwen3.5-9B weights reachable from this box: no local inference "
+                "endpoint (probed again 29-11-2026: ports 11434/1234/8080/8000/5000/4891 "
+                "all dead) and the OpenRouter lane is closed by policy — this box's key "
+                "is pinned at a $0.00 monthly limit (probe receipt: "
+                "data/h7248/armb_lane_probe_29-11-2026.json; the model itself, "
+                "qwen/qwen3.5-9b, IS listed on OpenRouter). Arm B therefore has no "
+                "numbers and the comparison stays open. The runner is ready to fire: "
+                "python scripts/h7248_qwen_runner.py (both arms, checkpoint/resume, "
+                "cost ledger) once a funded key is sanctioned."
             ),
-            "runner": "python scripts/h7248_tagging_bench.py --predictions data/h7248/predictions/<arm>.jsonl",
+            "runner": "python scripts/h7248_qwen_runner.py  # then this bench with "
+                      "--predictions data/h7248/predictions/armB-zeroshot.jsonl "
+                      "--predictions-3shot data/h7248/predictions/armB-3shot.jsonl "
+                      "--cost-zeroshot ... --cost-3shot ...",
         }
+
+    pred3_path = Path(args.predictions_3shot) if args.predictions_3shot else None
+    if pred3_path and pred3_path.exists():
+        preds3 = {(p["sent"], p["i"]): p for p in load_jsonl(pred3_path)}
+        b3_all: dict[str, dict] = {}
+        for stratum in sorted(set(strata.values())):
+            sub = [r for r in gold if strata[r["sent"]] == stratum]
+            b3_all[stratum] = corpus_metrics(sub, preds3)
+            b3_all[stratum]["denominator"] = "tokens"
+        arm_b3 = {"arm": "B-llm-3shot", "measured_here": True,
+                  "predictions": str(pred3_path.relative_to(ROOT)),
+                  "per_stratum": b3_all, "overall": corpus_metrics(gold, preds3)}
+        if args.cost_3shot:
+            cost3_p = Path(args.cost_3shot)
+            if cost3_p.exists():
+                arm_b3["inference_cost"] = json.loads(cost3_p.read_text(encoding="utf-8"))
+        result["arm_b_3shot"] = arm_b3
 
     result["arm_c"] = arm_c(gold, strata)
     result["arm_c"]["per_stratum"] = {

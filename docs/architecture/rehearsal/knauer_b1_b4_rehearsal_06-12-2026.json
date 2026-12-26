@@ -1,0 +1,324 @@
+{
+  "handoff": "H8797",
+  "work": "work:knauer-frazy-1908",
+  "slice": "B1–B4 (staging rehearsal)",
+  "generated_at": "2026-12-06T08:30:36Z",
+  "verdict": "INCONCLUSIVE",
+  "gates": {
+    "B1": "PASS",
+    "B2": "INCONCLUSIVE",
+    "B3": "PASS",
+    "B4": "PASS"
+  },
+  "pins": {
+    "head": "80a7fc35371e12c3dfa3037e4d76d25792dfd8b5",
+    "origin_main": "80a7fc35371e12c3dfa3037e4d76d25792dfd8b5",
+    "b0_frozen_at": "acc37412c16d3500425726af67b03d5f0862c113",
+    "routes": [
+      "/SanskritGrammar/KnauerFrazy_1908/Frazy-Knauer-03.05.2023",
+      "/SanskritGrammar/KnauerFrazy_1908/ERRATA"
+    ],
+    "anchors": {
+      "Frazy-Knauer-03.05.2023.mdx": [
+        {
+          "level": 1,
+          "text": "Nr. 1 (§§ 45---47)"
+        },
+        {
+          "level": 1,
+          "text": "Nr. 2 (§§ 48---51)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 3 (§§ 52---56)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 4 (§§ 57---61)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 5 (§§ 62---68)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 6 (§§ 69---73)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 7 (§§ 74---79)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 8 (§§ 85---98)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 9 (§§ 99---109)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 10 (§§ 119---126)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 11 (§§ 127---143)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 12 (§§ 144---151)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 13 (§§ 152---154)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 14 (§§ 155---164)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 15 (§§ 165---178)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 16 (§§ 179---182)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 17 (§§ 183---195)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 18 (§§ 200---202)."
+        },
+        {
+          "level": 1,
+          "text": "Nr. 19 (§§ 203---205)."
+        }
+      ],
+      "ERRATA.mdx": [
+        {
+          "level": 1,
+          "text": "Errata — Knauer, Sanskrit phrase collection (Frazy-Knauer, reprint reference 1908)"
+        }
+      ]
+    },
+    "errata": {
+      "source": "KnauerFrazy_1908/errata.yml",
+      "raw_yml_rows": 30,
+      "generated_merged_entries": 25
+    },
+    "parse_audit": {
+      "source": "KnauerFrazy_1908/parse_audit.yml",
+      "ids": 214,
+      "first_id": "KN-1",
+      "last_id": "KN-214",
+      "verdicts": {
+        "CONFIRMED": 210,
+        "QUESTIONABLE": 4
+      }
+    },
+    "consumers": [
+      "scripts/build_errata.py",
+      "scripts/build_errata_print_sheet.py",
+      "scripts/build_subject_concordance.py",
+      "scripts/extract_sentences.py",
+      "scripts/mdx_postprocess.py",
+      "scripts/render_catalog_mdx.py",
+      "src/pages/index.js"
+    ],
+    "file_sha": {
+      "CHANGELOG.md": "bbbdc7bfe91f8e725bd52b61dbeed2cd6a71bba271b4d5036bbad4222b54ec10",
+      "ERRATA.mdx": "af3c58f61ff82503a7eb0873de1197cd550593b8cda8522fe45e19ccfe0b28cf",
+      "ERRATA_PRINT_SHEET.html": "ec6e091c9156d42cb47301d4dea9876913246684fbdbfb00f262ac20305c9bf7",
+      "Frazy-Knauer-03.05.2023.doc": "d76c4df99bd9913188be223fcd9159ebe6b346fbd726ff4914f8704463b6336b",
+      "Frazy-Knauer-03.05.2023.docx": "31287a387cf094485ef8ffc92f6fe0f7c5f4147d5c0954a53418b5ffd3553430",
+      "Frazy-Knauer-03.05.2023.mdx": "d03e9b910105a4a111d57edbba47aa5bb5318642b80b3dec58e9a11cf6dbd13f",
+      "PARSE_AUDIT.md": "99712f84f14402e92c84f3cec3fc3e65054d7f19e39b5e5c0a631d90185b412f",
+      "README.md": "fb67f3ffe8aa09fb7fdab1adbd49848555ee2424d8351b7c79a9afa59bd38376",
+      "build_parse_audit.py": "a9b940cea128dd2c2dac24ed6b06d3f9090f96e6043474900adc221ac7894bf4",
+      "errata.yml": "ed50983a769b95b5313f29da35ff6e091534e1ef646862cec945adecd0588adc",
+      "parse_audit.yml": "8a6f5bfe417885821c1e819dd0cc061fdef7e1411d576d6b66566de274e10bfd"
+    },
+    "file_sha_lf": {
+      "CHANGELOG.md": "bbbdc7bfe91f8e725bd52b61dbeed2cd6a71bba271b4d5036bbad4222b54ec10",
+      "ERRATA.mdx": "af3c58f61ff82503a7eb0873de1197cd550593b8cda8522fe45e19ccfe0b28cf",
+      "ERRATA_PRINT_SHEET.html": "b87d1f060c1b83cb3b599c96af8f1dc7f31ccf1a6f185a1ce1c87442c5747ed5",
+      "Frazy-Knauer-03.05.2023.mdx": "d03e9b910105a4a111d57edbba47aa5bb5318642b80b3dec58e9a11cf6dbd13f",
+      "PARSE_AUDIT.md": "99712f84f14402e92c84f3cec3fc3e65054d7f19e39b5e5c0a631d90185b412f",
+      "README.md": "fb67f3ffe8aa09fb7fdab1adbd49848555ee2424d8351b7c79a9afa59bd38376",
+      "errata.yml": "bb58ddee152db8149198d94c8f8e5474be5c20b65a1e068ebcef9d4967128e19",
+      "parse_audit.yml": "a1a51937483b807848d0f42ff752a7f48c2f41b70126806d63a265c640865cec"
+    }
+  },
+  "commands": [
+    "knauer.errata",
+    "knauer.errata_print_sheet",
+    "knauer.parse_audit"
+  ],
+  "checks": [
+    {
+      "gate": "B1",
+      "check": "content/works/knauer-frazy-1908/work.yml exists",
+      "verdict": "PASS",
+      "detail": "content/works/knauer-frazy-1908/work.yml"
+    },
+    {
+      "gate": "B1",
+      "check": "pipelines/knauer-frazy-1908.yml exists",
+      "verdict": "PASS",
+      "detail": "pipelines/knauer-frazy-1908.yml"
+    },
+    {
+      "gate": "B1",
+      "check": "work contract validates",
+      "verdict": "PASS",
+      "detail": "work.schema.json + source/output disjointness"
+    },
+    {
+      "gate": "B1",
+      "check": "pipeline contract validates",
+      "verdict": "PASS",
+      "detail": "pipeline.schema.json + graph invariants"
+    },
+    {
+      "gate": "B1",
+      "check": "sg pipeline check knauer-frazy-1908",
+      "verdict": "PASS",
+      "detail": "exit=0 :: pipeline: pipelines/knauer-frazy-1908.yml: OK"
+    },
+    {
+      "gate": "B2",
+      "check": "generator module present",
+      "verdict": "PASS",
+      "detail": "packages/sg_tooling/src/sg_tooling/generators/knauer.py"
+    },
+    {
+      "gate": "B2",
+      "check": "manifest commands == pilot commands",
+      "verdict": "PASS",
+      "detail": "manifest=['knauer.errata', 'knauer.errata_print_sheet', 'knauer.parse_audit'] pilot=['knauer.errata', 'knauer.errata_print_sheet', 'knauer.parse_audit']"
+    },
+    {
+      "gate": "B2",
+      "check": "every step command registered",
+      "verdict": "PASS",
+      "detail": "registry: knauer.errata, knauer.errata_print_sheet, knauer.parse_audit"
+    },
+    {
+      "gate": "B2",
+      "check": "declared outputs cover the generated set",
+      "verdict": "PASS",
+      "detail": "manifest=['KnauerFrazy_1908/ERRATA.mdx', 'KnauerFrazy_1908/ERRATA_PRINT_SHEET.html', 'KnauerFrazy_1908/PARSE_AUDIT.md']"
+    },
+    {
+      "gate": "B2",
+      "check": "no two steps claim one output",
+      "verdict": "PASS",
+      "detail": "3 output(s)"
+    },
+    {
+      "gate": "B2",
+      "check": "legacy renderer entry points retired (hard-cutover clause)",
+      "verdict": "INCONCLUSIVE",
+      "detail": "renderers still live in scripts/build_errata.py, scripts/build_errata_print_sheet.py, KnauerFrazy_1908/build_parse_audit.py; the pilot module re-uses them by path, so byte identity holds by construction and full extraction is the remaining B2 unit"
+    },
+    {
+      "gate": "B3",
+      "check": "B0 invariants unchanged (frozen_at_commit excluded)",
+      "verdict": "PASS",
+      "detail": "files:KnauerFrazy_1908/CHANGELOG.md: repo-bookkeeping; files:KnauerFrazy_1908/ERRATA.mdx: generated-date-token; files:KnauerFrazy_1908/ERRATA_PRINT_SHEET.html: b0-record-stale-hash; files:KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx: site-integration-only; files:KnauerFrazy_1908/errata.yml: b0-record-stale-hash; files:KnauerFrazy_1908/parse_audit.yml: b0-record-stale-hash; site.anchors:Frazy-Knauer-03.05.2023.mdx: heading-level-only; consumers.code_level: new-consumers-observed; release_provenance: repo-bookkeeping :: all drift adjudicated"
+    },
+    {
+      "gate": "B3",
+      "check": "route /SanskritGrammar/KnauerFrazy_1908/Frazy-Knauer-03.05.2023 resolves",
+      "verdict": "PASS",
+      "detail": "KnauerFrazy_1908/Frazy-Knauer-03.05.2023.mdx"
+    },
+    {
+      "gate": "B3",
+      "check": "route /SanskritGrammar/KnauerFrazy_1908/ERRATA resolves",
+      "verdict": "PASS",
+      "detail": "KnauerFrazy_1908/ERRATA.mdx"
+    },
+    {
+      "gate": "B3",
+      "check": "19 anchors in Frazy-Knauer-03.05.2023.mdx",
+      "verdict": "PASS",
+      "detail": "all present; heading levels drifted h[1] -> h[2] (Docusaurus slugs on text, so the URLs hold; the B0 anchor record needs re-freezing)"
+    },
+    {
+      "gate": "B3",
+      "check": "1 anchors in ERRATA.mdx",
+      "verdict": "PASS",
+      "detail": "all present"
+    },
+    {
+      "gate": "B3",
+      "check": "7 B0 consumers present",
+      "verdict": "PASS",
+      "detail": "all present"
+    },
+    {
+      "gate": "B3",
+      "check": "register count: errata.yml raw rows",
+      "verdict": "PASS",
+      "detail": "frozen value = 30"
+    },
+    {
+      "gate": "B3",
+      "check": "register count: parse_audit ids",
+      "verdict": "PASS",
+      "detail": "frozen value = 214"
+    },
+    {
+      "gate": "B4",
+      "check": "pre-cutover bytes pinned",
+      "verdict": "PASS",
+      "detail": "ERRATA.mdx=B0-date-token-only, ERRATA_PRINT_SHEET.html=B0-date-token-only, PARSE_AUDIT.md=B0-exact"
+    },
+    {
+      "gate": "B4",
+      "check": "sg pipeline run knauer-frazy-1908",
+      "verdict": "PASS",
+      "detail": "exit=0 :: [pipeline:knauer-frazy-1908] errata: knauer.errata\n[pipeline:knauer-frazy-1908] parse-audit: knauer.parse_audit\nPARSE_AUDIT.md: 214 entries, tally {'CONFIRMED': 210, 'QUESTIONABLE': 4}\n[pipeline:knauer-frazy-1908] errata-print-sheet: knauer.errata_print_sheet"
+    },
+    {
+      "gate": "B4",
+      "check": "determinism: same-day double run byte identical",
+      "verdict": "PASS",
+      "detail": "exit=0; ERRATA.mdx=same, ERRATA_PRINT_SHEET.html=same, PARSE_AUDIT.md=same"
+    },
+    {
+      "gate": "B4",
+      "check": "determinism: cross-day drift confined to the date token",
+      "verdict": "PASS",
+      "detail": "ERRATA.mdx=date-only, ERRATA_PRINT_SHEET.html=date-only, PARSE_AUDIT.md=date-only"
+    },
+    {
+      "gate": "B4",
+      "check": "consumer smoke: repo-level errata index agrees",
+      "verdict": "PASS",
+      "detail": "exit=0; index_unchanged=True; errata_matches_pipeline=True"
+    },
+    {
+      "gate": "B4",
+      "check": "rollback: pre-cutover bytes restored exactly",
+      "verdict": "PASS",
+      "detail": "git show HEAD:<path> restored all outputs; sha256 == B0 pins"
+    },
+    {
+      "gate": "B4",
+      "check": "rollback: work tree clean for the bounded context",
+      "verdict": "PASS",
+      "detail": "no modified generated outputs remain"
+    },
+    {
+      "gate": "B4",
+      "check": "timed cutover+rollback window",
+      "verdict": "PASS",
+      "detail": "elapsed 2.1s (whole rehearsal)"
+    }
+  ]
+}

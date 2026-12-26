@@ -4,6 +4,10 @@
     "earliest_year": 1878,
     "text": "अग्नीषोमावष्टाभिरृग्भिरृषिरस्तौदिन्द्रावरुणौ च तिसृभिः",
     "script": "deva",
+    "member_texts": [
+      "अग्नीषोमावष्टाभिरृग्भिरृषिरस्तौदिन्द्रावरुणौ च तिसृभिः",
+      "षोमावष्टाभिर्ऋग्भिर्ऋषिरस्तौदिन्द्रावरुणौ च तिसृ"
+    ],
     "books": {
       "buhler": [
         "XXXVIII"
@@ -19,6 +23,10 @@
     "earliest_year": 1878,
     "text": "अतिथिं पृच्छतु रात्रौ कुत्र न्यवस इति",
     "script": "deva",
+    "member_texts": [
+      "अतिथिं पृच्छतु रात्रौ कुत्र न्यवस इति",
+      "अतिथिं पृछतु रात्रौ कुत्र न्यवस इति"
+    ],
     "books": {
       "buhler": [
         "XIV"
@@ -34,6 +42,10 @@
     "earliest_year": 1878,
     "text": "अद्भिः पादौ क्षालयत्येष परिव्राट्",
     "script": "deva",
+    "member_texts": [
+      "अद्भिः पादौ क्षालयति परिव्राट्",
+      "अद्भिः पादौ क्षालयत्येष परिव्राट्"
+    ],
     "books": {
       "buhler": [
         "XXVI"
@@ -49,6 +61,10 @@
     "earliest_year": 1878,
     "text": "अधुना त्वष्टादश शतानि चत्वारि च शकानां राज्ञो वर्षाणि गतानि",
     "script": "deva",
+    "member_texts": [
+      "अधुना त्वष्टादश शतानि चत्वारि च शकानां रज्ञो वर्षाणि गतानि",
+      "अधुना त्वष्टादश शतानि चत्वारि च शकानां राज्ञो वर्षाणि गतानि"
+    ],
     "books": {
       "buhler": [
         "XXXI"
@@ -64,6 +80,9 @@
     "earliest_year": 1878,
     "text": "अन्येषां काव्यैरेष कविः कीर्तिमसाधयत्",
     "script": "deva",
+    "member_texts": [
+      "अन्येषां काव्यैरेष कविः कीर्तिमसाधयत्"
+    ],
     "books": {
       "buhler": [
         "XIX"
@@ -77,8 +96,30 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
+    "text": "अयं नः पिता रथादवतीर्णः सख्या सह संभाषमाणस्तिष्ठति",
+    "script": "deva",
+    "member_texts": [
+      "ayaṁ naḥ pitā rathād avatīrṇaḥ sakhyā saha saṁbhāṣamāṇas tiṣṭhati",
+      "अयं नः पिता रथादवतीर्णः सख्या सह संभाषमाणस्तिष्ठति"
+    ],
+    "books": {
+      "buhler": [
+        "XXVII"
+      ],
+      "knauer": [
+        "18"
+      ]
+    },
+    "catalog_id": "C0152"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
     "text": "अरयो जनानां धनं लुम्पन्ति",
     "script": "deva",
+    "member_texts": [
+      "अरयो जनानां धनं लुम्पन्ति"
+    ],
     "books": {
       "buhler": [
         "IV"
@@ -94,12 +135,19 @@
     "earliest_year": 1878,
     "text": "अरयो जनानां वसूनि हरन्ति",
     "script": "deva",
+    "member_texts": [
+      "arayo janānāṁ vasūni haranti",
+      "अरयो जनानां वसूनि हरन्ति"
+    ],
     "books": {
       "buhler": [
         "VI"
       ],
       "kochergina": [
         "XIII"
+      ],
+      "knauer": [
+        "2"
       ]
     },
     "catalog_id": "C0007"
@@ -107,8 +155,31 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
+    "text": "अश्वमारोढुमधुना मे पथि श्रान्तस्य मतिर्जाता",
+    "script": "deva",
+    "member_texts": [
+      "açvam āroḍhum adhunā me pathi çrāntasya matir jātā",
+      "अश्वमारोढुमधुना मे पथि श्रान्तस्य मतिर्जाता"
+    ],
+    "books": {
+      "buhler": [
+        "XXX"
+      ],
+      "knauer": [
+        "19"
+      ]
+    },
+    "catalog_id": "C0008"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
     "text": "अश्वा अश्राम्यन्भूमावपतंश्च",
     "script": "deva",
+    "member_texts": [
+      "अश्वा अश्राम्यन्भूमावपतँश्च",
+      "अश्वा अश्राम्यन्भूमावपतंश्च"
+    ],
     "books": {
       "buhler": [
         "XII"
@@ -117,13 +188,16 @@
         "X"
       ]
     },
-    "catalog_id": "C0008"
+    "catalog_id": "C0009"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "अश्वेन जलं पीयते",
     "script": "deva",
+    "member_texts": [
+      "अश्वेन जलं पीयते"
+    ],
     "books": {
       "buhler": [
         "X"
@@ -135,13 +209,17 @@
         "XXIV"
       ]
     },
-    "catalog_id": "C0009"
+    "catalog_id": "C0010"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "अस्मद्यशांसि दिक्षु प्रतनुयुरिति मत्वा भूयसीं श्रियं भूभुजः कविभ्यो विभजन्ति",
     "script": "deva",
+    "member_texts": [
+      "अस्मद्यशांसि दिक्षु प्रतनुयुरिति मत्वा भूयसीं श्रियं भूभुजः कविभ्यो विभजन्ति",
+      "अस्मद्यशांसि दिक्षु प्रतनुयुरिति मत्वा भूयसीं श्रियं राजानः कविभ्यो विभजन्ति"
+    ],
     "books": {
       "buhler": [
         "XXXVI"
@@ -150,13 +228,35 @@
         "12"
       ]
     },
-    "catalog_id": "C0010"
+    "catalog_id": "C0011"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "अहं प्रयागे निवसामि रामः काश्यां तिष्ठति",
+    "script": "deva",
+    "member_texts": [
+      "ahaṁ prayāge nivasāmi rāmaḥ kāçyāṁ tiṣṭhati",
+      "अहं प्रयागे निवसामि रामः काश्यां तिष्ठति"
+    ],
+    "books": {
+      "buhler": [
+        "XVIII"
+      ],
+      "knauer": [
+        "9"
+      ]
+    },
+    "catalog_id": "C0153"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "अहनी एव क्षत्रियावयुध्येताम्",
     "script": "deva",
+    "member_texts": [
+      "अहनी एव क्षत्रियावयुध्येताम्"
+    ],
     "books": {
       "buhler": [
         "XXV"
@@ -165,13 +265,35 @@
         "6"
       ]
     },
-    "catalog_id": "C0011"
+    "catalog_id": "C0012"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "आचार्यं लभस्व प्रायश्चित्तं समाचरेति पापं द्विजातय आदिशन्ति",
+    "script": "deva",
+    "member_texts": [
+      "ācāryaṁ labhasva prāyaçcittaṁ samācare 'ti pāpaṁ dvijātaya ādiçanti",
+      "आचार्यं लभस्व प्रायश्चित्तं समाचरेति पापं द्विजातय आदिशन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "XV"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0154"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "आचार्याः शिष्यान्धर्मं प्रब्रुवते",
     "script": "deva",
+    "member_texts": [
+      "आचार्याः शिष्यान्धर्मं प्रब्रुवते"
+    ],
     "books": {
       "buhler": [
         "XXXVIII"
@@ -180,13 +302,16 @@
         "11"
       ]
     },
-    "catalog_id": "C0012"
+    "catalog_id": "C0013"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "आपदि सुहृदो ऽस्मान्पालयेयुः",
     "script": "deva",
+    "member_texts": [
+      "आपदि सुहृदो ऽस्मान्पालयेयुः"
+    ],
     "books": {
       "buhler": [
         "XX"
@@ -195,13 +320,16 @@
         "XXX"
       ]
     },
-    "catalog_id": "C0013"
+    "catalog_id": "C0014"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "आभिरद्भिः पाणी प्रक्षालय",
     "script": "deva",
+    "member_texts": [
+      "आभिरद्भिः पाणी प्रक्षालय"
+    ],
     "books": {
       "buhler": [
         "XXVII"
@@ -210,13 +338,35 @@
         "9"
       ]
     },
-    "catalog_id": "C0014"
+    "catalog_id": "C0015"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "इदमासनमिमा आपः स्नानायायं मधुपर्क इदं भोजनमिमानि वस्त्राणीयं शय्येति गृहस्थो ऽतिथिं गृहमागच्छन्तं वदेत्",
+    "script": "deva",
+    "member_texts": [
+      "idam āsanam imā āpaḥ snānāyā 'yaṁ madhuparka idaṁ bhojanam imāni vastrāṇī 'yaṁ çayye 'ti gṛhastho 'tithiṁ gṛham āgachantaṁ vadet",
+      "इदमासनमिमा आपः स्नानायायं मधुपर्क इदं भोजनमिमानि वस्त्राणीयं शय्येति गृहस्थो ऽतिथिं गृहमागच्छन्तं वदेत्"
+    ],
+    "books": {
+      "buhler": [
+        "XXVII"
+      ],
+      "knauer": [
+        "9"
+      ]
+    },
+    "catalog_id": "C0155"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "इषुभी रणे ऽरयो नृपतिना जीयन्ते",
     "script": "deva",
+    "member_texts": [
+      "इषुभी रणे ऽरयो नृपतिना जीयन्ते"
+    ],
     "books": {
       "buhler": [
         "X"
@@ -225,34 +375,23 @@
         "16"
       ]
     },
-    "catalog_id": "C0015"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "ई ईक्ष्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XLVIII"
-      ],
-      "kochergina": [
-        "XXXIV"
-      ]
-    },
     "catalog_id": "C0016"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "ऋषिः सूक्तानि पश्यति",
+    "text": "उदीच्या दिशो यवनेष्वागच्छत्सु पृथ्वीराज इन्द्रप्रस्थात्सैन्येन सह निष्क्रान्तः",
     "script": "deva",
+    "member_texts": [
+      "udīcyā diço yavaneṣv āgateṣu pṛthvīrāja indraprasthāt sainyena saha niṣkrāntaḥ",
+      "उदीच्या दिशो यवनेष्वागच्छत्सु पृथ्वीराज इन्द्रप्रस्थात्सैन्येन सह निष्क्रान्तः"
+    ],
     "books": {
       "buhler": [
-        "IV"
+        "XXVIII"
       ],
       "knauer": [
-        "10"
+        "18"
       ]
     },
     "catalog_id": "C0017"
@@ -260,14 +399,56 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "ऋषिरधुना पाणिना जलमाचामति",
+    "text": "उद्याने पतद्भ्यो विहगेभ्यो धान्यं किरतीः कन्या अपश्यम्",
     "script": "deva",
+    "member_texts": [
+      "udyāne patadbhyo vihagebhyo dhānyaṁ kiratīḥ kanyā apaçyan",
+      "उद्याने पतद्भ्यो विहगेभ्यो धान्यं किरतीः कन्या अपश्यम्"
+    ],
     "books": {
       "buhler": [
-        "VI"
+        "XXIII"
       ],
-      "kochergina": [
-        "XIII"
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0156"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "उद्योगिनं पुरुषसिंहं स्वयमुपैति लक्ष्मीः",
+    "script": "deva",
+    "member_texts": [
+      "udyoginaṁ puruṣasiṅhaṁ svayam upaiti lakṣmīḥ",
+      "उद्योगिनं पुरुषसिंहं स्वयमुपैति लक्ष्मीः"
+    ],
+    "books": {
+      "buhler": [
+        "XXXVIII"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0157"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "उपनयने बालान्नवीनानि वस्त्राणि परिधापयेयुः",
+    "script": "deva",
+    "member_texts": [
+      "upanayane bālān navīnāni vastrāṇi paridhāpayeyuḥ",
+      "उपनयने बालान्नवीनानि वस्त्राणि परिधापयेयुः"
+    ],
+    "books": {
+      "buhler": [
+        "XVIII"
+      ],
+      "knauer": [
+        "17"
       ]
     },
     "catalog_id": "C0018"
@@ -275,14 +456,17 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "कन्याभ्यां गीतं गीयते",
+    "text": "ऋषिः सूक्तानि पश्यति",
     "script": "deva",
+    "member_texts": [
+      "ऋषिः सूक्तानि पश्यति"
+    ],
     "books": {
       "buhler": [
-        "X"
+        "V"
       ],
-      "kochergina": [
-        "XXIV"
+      "knauer": [
+        "10"
       ]
     },
     "catalog_id": "C0019"
@@ -290,11 +474,14 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "कवयो हरिं शंसन्ति",
+    "text": "ऋषिरधुना पाणिना जलमाचामति",
     "script": "deva",
+    "member_texts": [
+      "ऋषिरधुना पाणिना जलमाचामति"
+    ],
     "books": {
       "buhler": [
-        "IV"
+        "VI"
       ],
       "kochergina": [
         "XIII"
@@ -305,14 +492,18 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "कविभिर्नृपाः सदा स्तूयन्ते",
+    "text": "ऋषेः पुत्रौ तत्र मार्गे तिष्ठतः",
     "script": "deva",
+    "member_texts": [
+      "ऋषेः पुत्रौ तत्र मार्गे तिष्ठतः",
+      "ṛṣyoḥ putrau tatra mārge tiṣṭhataḥ"
+    ],
     "books": {
       "buhler": [
-        "X"
+        "IV"
       ],
       "knauer": [
-        "16"
+        "2"
       ]
     },
     "catalog_id": "C0021"
@@ -320,11 +511,53 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "कस्यै देव्यै स्तोत्रं रचयेम",
+    "text": "एकेनाक्ष्णा यो न किंचित्पश्यति तं काणं वदन्ति",
     "script": "deva",
+    "member_texts": [
+      "ekenā 'kṣṇā yo na kiṁcit paçyati taṁ kāṇaṁ vadanti",
+      "एकेनाक्ष्णा यो न किंचित्पश्यति तं काणं वदन्ति"
+    ],
     "books": {
       "buhler": [
-        "XIX"
+        "XXVI"
+      ],
+      "knauer": [
+        "9"
+      ]
+    },
+    "catalog_id": "C0158"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "एते पुमांसो हृदयेषु पापं गूहयन्ति",
+    "script": "deva",
+    "member_texts": [
+      "ete pumāṅso hṛdayeṣu pāpaṁ gūhayanti",
+      "एते पुमांसो हृदयेषु पापं गूहयन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "XXVI"
+      ],
+      "knauer": [
+        "9"
+      ]
+    },
+    "catalog_id": "C0159"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "एभ्यः क्षुधा सीदद्भ्यो भिक्षुभ्यो ऽन्नं प्रयच्छ",
+    "script": "deva",
+    "member_texts": [
+      "ebhyaḥ kṣudhā sīdadbhyo bhikṣubhyo 'nnaṁ prayacha",
+      "एभ्यः क्षुधा सीदद्भ्यो भिक्षुभ्यो ऽन्नं प्रयच्छ"
+    ],
+    "books": {
+      "buhler": [
+        "XXVII"
       ],
       "knauer": [
         "9"
@@ -335,8 +568,83 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
+    "text": "कन्याभ्यां गीतं गीयते",
+    "script": "deva",
+    "member_texts": [
+      "कन्याभ्यां गीतं गीयते"
+    ],
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "kochergina": [
+        "XXIV"
+      ]
+    },
+    "catalog_id": "C0023"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "कवयो हरिं शंसन्ति",
+    "script": "deva",
+    "member_texts": [
+      "कवयो हरिं शंसन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "IV"
+      ],
+      "kochergina": [
+        "XIII"
+      ]
+    },
+    "catalog_id": "C0024"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "कविभिर्नृपाः सदा स्तूयन्ते",
+    "script": "deva",
+    "member_texts": [
+      "कविभिर्नृपाः सदा स्तूयन्ते"
+    ],
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "knauer": [
+        "16"
+      ]
+    },
+    "catalog_id": "C0025"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "कस्यै देव्यै स्तोत्रं रचयेम",
+    "script": "deva",
+    "member_texts": [
+      "कस्यै देव्यै स्तोत्रं रचयेम"
+    ],
+    "books": {
+      "buhler": [
+        "XIX"
+      ],
+      "knauer": [
+        "9"
+      ]
+    },
+    "catalog_id": "C0026"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
     "text": "कानि शास्त्राणि काश्यां त्वमध्यैथाः",
     "script": "deva",
+    "member_texts": [
+      "कानि शास्त्राणि काश्यां त्वमध्यैथाः"
+    ],
     "books": {
       "buhler": [
         "XXXVIII"
@@ -345,28 +653,38 @@
         "11"
       ]
     },
-    "catalog_id": "C0023"
+    "catalog_id": "C0027"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "कालिदासस्य काव्यं मां श्रावयेः",
     "script": "deva",
+    "member_texts": [
+      "kālidāsasya kāvyaṁ māṁ çrāvayeḥ",
+      "कालिदासस्य काव्यं मां श्रावयेः"
+    ],
     "books": {
       "buhler": [
         "XVIII"
       ],
       "kochergina": [
         "XXXV"
+      ],
+      "knauer": [
+        "17"
       ]
     },
-    "catalog_id": "C0024"
+    "catalog_id": "C0028"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "काश्चित्सरितः समुद्रेण काश्चिदन्याभिः सरिद्भिः संगच्छन्ते",
     "script": "deva",
+    "member_texts": [
+      "काश्चित्सरितः समुद्रेण काश्चिदन्याभिः सरिद्भिः संगच्छन्ते"
+    ],
     "books": {
       "buhler": [
         "XX"
@@ -375,79 +693,19 @@
         "XXX"
       ]
     },
-    "catalog_id": "C0025"
+    "catalog_id": "C0029"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "काश्या आजग्मुषो भ्रातॄनपश्याम",
     "script": "deva",
+    "member_texts": [
+      "काश्या आजग्मुषो भ्रातॄनपश्याम"
+    ],
     "books": {
       "buhler": [
         "XXV"
-      ],
-      "knauer": [
-        "7"
-      ]
-    },
-    "catalog_id": "C0026"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "कुप्यते मा कुप्यत",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXIII"
-      ],
-      "knauer": [
-        "7"
-      ]
-    },
-    "catalog_id": "C0027"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "क्षत्रिया युद्धे ऽरीन्मारयन्ति",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XVIII"
-      ],
-      "knauer": [
-        "17"
-      ],
-      "kochergina": [
-        "XXXV"
-      ]
-    },
-    "catalog_id": "C0028"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "क्षेत्रेषु सिक्ताभिर्मेघानामद्भिर्धान्यं प्ररूढम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXVIII"
-      ],
-      "knauer": [
-        "18"
-      ]
-    },
-    "catalog_id": "C0029"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "गुरुषु पिताचार्यो माता च गरीयांसः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXIII"
       ],
       "knauer": [
         "7"
@@ -458,14 +716,18 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "गोः क्षीरेण शिशवो मोदन्ताम्",
+    "text": "कुतो भवानागत इति द्वारि स्थितः परिव्राड्गृहस्य पत्या पृष्टः",
     "script": "deva",
+    "member_texts": [
+      "kuto bhavān āgata iti dvāri sthitaḥ parivrāḍ gṛhasya patyā pṛṣṭaḥ",
+      "कुतो भवानागत इति द्वारि स्थितः परिव्राड्गृहस्य पत्या पृष्टः"
+    ],
     "books": {
       "buhler": [
-        "XVI"
+        "XXVIII"
       ],
       "knauer": [
-        "4"
+        "18"
       ]
     },
     "catalog_id": "C0031"
@@ -473,143 +735,11 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "ग्रामण्यां स्तेनाः शरानमुञ्चन्",
+    "text": "कुप्यते मा कुप्यत",
     "script": "deva",
-    "books": {
-      "buhler": [
-        "XVII"
-      ],
-      "knauer": [
-        "3"
-      ]
-    },
-    "catalog_id": "C0032"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "ग्राममद्य गच्छेतमिति मातरौ पुत्रावभाषेताम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XVI"
-      ],
-      "kochergina": [
-        "XIX"
-      ]
-    },
-    "catalog_id": "C0033"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "घटौ घृतेन पूर्येते",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "X"
-      ],
-      "knauer": [
-        "16"
-      ]
-    },
-    "catalog_id": "C0034"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "चतुर्णां वेदानां तु बहवः शाखा वर्तन्ते",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXXI"
-      ],
-      "kochergina": [
-        "XXXI"
-      ]
-    },
-    "catalog_id": "C0035"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "चत्वारो वेदा विद्यन्ते ऽष्टादश पुराणानि षट्त्रिंशत्स्मृतयः षड् दर्शनानीति विदुषां मतम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXXI"
-      ],
-      "kochergina": [
-        "XXXI"
-      ]
-    },
-    "catalog_id": "C0036"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "जनैर्नगरं गम्यते",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "X"
-      ],
-      "kochergina": [
-        "XXIV"
-      ]
-    },
-    "catalog_id": "C0037"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "जलं गिरेः पतति",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "IV"
-      ],
-      "kochergina": [
-        "XIII"
-      ]
-    },
-    "catalog_id": "C0038"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "जलेनाग्निः शाम्यति",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "VI"
-      ],
-      "knauer": [
-        "10"
-      ]
-    },
-    "catalog_id": "C0039"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "जामातरः श्वशुरान्स्नुषाः श्वश्रूर्दुहितरश्च पुत्राश्च पितरौ सेवेरन्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XVII"
-      ],
-      "knauer": [
-        "10"
-      ]
-    },
-    "catalog_id": "C0040"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "जीवतः पुत्रस्य मुखं पश्यन्तौ पितरौ तुष्यतः",
-    "script": "deva",
+    "member_texts": [
+      "कुप्यते मा कुप्यत"
+    ],
     "books": {
       "buhler": [
         "XXIII"
@@ -618,302 +748,94 @@
         "7"
       ]
     },
-    "catalog_id": "C0041"
+    "catalog_id": "C0032"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "जुह्वां घृतं तिष्ठति",
+    "text": "क्षत्रिया युद्धे ऽरीन्मारयन्ति",
     "script": "deva",
+    "member_texts": [
+      "क्षत्रिया युद्धे ऽरीन्मारयन्ति"
+    ],
     "books": {
       "buhler": [
-        "XIV"
+        "XVIII"
       ],
       "knauer": [
-        "3"
-      ]
-    },
-    "catalog_id": "C0042"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "जुह्वाग्नौ घृतं प्रास्यानि",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XIV"
-      ],
-      "knauer": [
-        "10"
-      ]
-    },
-    "catalog_id": "C0043"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "तद्यथा ऋग्वेदस्य पञ्च शाखा यजुर्वेदस्य षडशीतिः सामवेदस्य सप्ताथर्ववेदस्य नवेति सर्वाः संकलय्य सप्तोत्तरं शतं शाखानां श्रूयते",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXXI"
+        "17"
       ],
       "kochergina": [
-        "XXXI"
+        "XXXV"
       ]
     },
-    "catalog_id": "C0044"
+    "catalog_id": "C0033"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "तीव्रं तपस्तप्तुं यतिर्वनाय प्रस्थितः",
+    "text": "क्षेत्रेषु सिक्ताभिर्मेघानामद्भिर्धान्यं प्ररूढम्",
     "script": "deva",
+    "member_texts": [
+      "क्षेत्रेषु सिक्ताभिर्मेघानामद्भिर्धान्यं प्ररूढम्"
+    ],
     "books": {
       "buhler": [
-        "XXX"
+        "XXVIII"
       ],
       "knauer": [
-        "19"
+        "18"
       ]
     },
-    "catalog_id": "C0045"
+    "catalog_id": "C0034"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "त्रयः कनीयांसो भ्रातरो रामस्याभवन्",
+    "text": "गा रक्षेद्गवां रक्षणेन पुण्यं भवतीति द्विजातयो मन्यन्ते",
     "script": "deva",
-    "books": {
-      "buhler": [
-        "XXXII"
-      ],
-      "knauer": [
-        "7"
-      ]
-    },
-    "catalog_id": "C0046"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "त्रीणि लक्षाणि गवां षोडश ग्रामाश्चर्षभदत्तेन ब्राह्मणेभ्यो दत्तानि",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXXI"
-      ],
-      "knauer": [
-        "8"
-      ]
-    },
-    "catalog_id": "C0047"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "त्वं जीव शरदः शतम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XX"
-      ],
-      "kochergina": [
-        "XXX"
-      ]
-    },
-    "catalog_id": "C0048"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "दरिद्रान्भर कौन्तेय मा प्रयच्छेश्वरे धनम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXI"
-      ],
-      "kochergina": [
-        "XIV"
-      ]
-    },
-    "catalog_id": "C0049"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "दीर्घं पश्यत मा ह्रस्वं परं पश्यत मापरम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XIV"
-      ],
-      "kochergina": [
-        "XXXVII"
-      ]
-    },
-    "catalog_id": "C0050"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "दुहितरं पितरौ रक्षेतां स्वसारं भ्रातरो मातॄः पुत्राश्च रक्षेयुः",
-    "script": "deva",
+    "member_texts": [
+      "gā rakṣed gavāṁ rakṣaṇena puṇyaṁ bhavatī 'ti dvijātayo manyante",
+      "गा रक्षेद्गवां रक्षणेन पुण्यं भवतीति द्विजातयो मन्यन्ते"
+    ],
     "books": {
       "buhler": [
         "XVI"
-      ],
-      "kochergina": [
-        "XIX"
-      ]
-    },
-    "catalog_id": "C0051"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "धर्मं चरत माधर्मं सत्यं वदत मानृतम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XIV"
-      ],
-      "kochergina": [
-        "XXXVII"
-      ]
-    },
-    "catalog_id": "C0052"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "धर्माय देवान्यजावहा अर्थाय कीर्तये च सभासु पण्डितैः सह विवदावहा इति ब्राह्मणस्य पुत्रयोर्निश्चयः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XV"
-      ],
-      "knauer": [
-        "10"
-      ]
-    },
-    "catalog_id": "C0053"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "नरैः कटाः क्रियन्ते",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "X"
-      ],
-      "knauer": [
-        "16"
-      ]
-    },
-    "catalog_id": "C0054"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "नीचाः कलहमिच्छन्ति शान्तिमिच्छन्ति साधवः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XII"
-      ],
-      "kochergina": [
-        "VI"
-      ]
-    },
-    "catalog_id": "C0055"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "नौषु नृणां युद्धमभवत्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XVII"
       ],
       "knauer": [
         "4"
       ]
     },
-    "catalog_id": "C0056"
+    "catalog_id": "C0160"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "पथ्यस्माकं रथो भग्नः",
+    "text": "गुरव आसने निषीदन्तु भुवि शिष्याः",
     "script": "deva",
+    "member_texts": [
+      "gurava āsane niṣīdantu bhuvi çiṣyāḥ",
+      "गुरव आसने निषीदन्तु भुवि शिष्याः"
+    ],
     "books": {
       "buhler": [
-        "XXVII"
-      ],
-      "knauer": [
-        "18",
-        "9"
-      ]
-    },
-    "catalog_id": "C0057"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "पद्मं श्रिया वसतिः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XIII"
+        "XIV"
       ],
       "knauer": [
         "3"
-      ],
-      "kochergina": [
-        "XIV"
       ]
     },
-    "catalog_id": "C0058"
+    "catalog_id": "C0035"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "पापाः कर्मणां विपाकेन द्वितीये जन्मनि तिर्यक्षु जायन्त इति स्मृतिः",
+    "text": "गुरुमभिवाद्य शिष्यस्तं ब्रूयादधीष्व भो इति",
     "script": "deva",
-    "books": {
-      "buhler": [
-        "XXV"
-      ],
-      "knauer": [
-        "5"
-      ]
-    },
-    "catalog_id": "C0059"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "पुरि वास्तडागान्नाल्या पार्थिवो ऽनाययत्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXII"
-      ],
-      "knauer": [
-        "5"
-      ]
-    },
-    "catalog_id": "C0060"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "प्रद्विषतीं भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः",
-    "script": "deva",
+    "member_texts": [
+      "gurum abhivādya çiṣyas taṁ brūyād adhīhi bho iti",
+      "गुरुमभिवाद्य शिष्यस्तं ब्रूयादधीष्व भो इति"
+    ],
     "books": {
       "buhler": [
         "XXXVIII"
@@ -922,73 +844,94 @@
         "11"
       ]
     },
-    "catalog_id": "C0061"
+    "catalog_id": "C0161"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "प्रभूतः काष्ठानां भारो नरेणोह्यते",
+    "text": "गुरुषु पिताचार्यो माता च गरीयांसः",
     "script": "deva",
+    "member_texts": [
+      "गुरुषु पिताचार्यो माता च गरीयांसः"
+    ],
     "books": {
       "buhler": [
-        "X"
+        "XXIII"
       ],
       "knauer": [
-        "16"
+        "7"
       ]
     },
-    "catalog_id": "C0062"
+    "catalog_id": "C0036"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "प्रयागं गच्छतं सुखेन च तत्र निवसतम्",
+    "text": "गोः क्षीरेण शिशवो मोदन्ताम्",
     "script": "deva",
+    "member_texts": [
+      "गोः क्षीरेण शिशवो मोदन्ताम्"
+    ],
     "books": {
       "buhler": [
-        "XIV"
-      ],
-      "kochergina": [
-        "XIV"
-      ]
-    },
-    "catalog_id": "C0063"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "प्राचां देशे पाटलिपुत्रं नाम महन्नगरं विद्यत उदीचां तक्षशिला प्रतीचां भृगुकच्छम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXV"
+        "XVI"
       ],
       "knauer": [
-        "5"
+        "4"
       ]
     },
-    "catalog_id": "C0064"
+    "catalog_id": "C0037"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "बालो गुरवे पत्त्रं लिखति",
+    "text": "ग्रामण्यां स्तेनाः शरानमुञ्चन्",
     "script": "deva",
+    "member_texts": [
+      "ग्रामण्यां स्तेनाः शरानमुञ्चन्"
+    ],
     "books": {
       "buhler": [
-        "IV"
+        "XVII"
       ],
-      "kochergina": [
-        "XIII"
+      "knauer": [
+        "3"
       ]
     },
-    "catalog_id": "C0065"
+    "catalog_id": "C0038"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "ब्रह्मा जगतः स्रष्टा वेदेषु श्रूयते",
+    "text": "ग्राममद्य गच्छेतमिति मातरौ पुत्रावभाषेताम्",
     "script": "deva",
+    "member_texts": [
+      "grāmam adya gachetam iti mātarau putrāv abhāṣetām",
+      "ग्राममद्य गच्छतमिति मातरौ पुत्रावभाषेताम्",
+      "ग्राममद्य गच्छेतमिति मातरौ पुत्रावभाषेताम्"
+    ],
+    "books": {
+      "buhler": [
+        "XVI"
+      ],
+      "knauer": [
+        "10"
+      ],
+      "kochergina": [
+        "XIX"
+      ]
+    },
+    "catalog_id": "C0039"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "ग्रामे परिव्राण्न तिष्ठेद्वने परिभ्रमन्ब्रह्म ध्यायेत्",
+    "script": "deva",
+    "member_texts": [
+      "grāme parivrāṇ na tiṣṭhed vane paribhraman brahma dhyāyet",
+      "ग्रामे परिव्राण्न तिष्ठेद्वने परिभ्रमन्ब्रह्म ध्यायेत्"
+    ],
     "books": {
       "buhler": [
         "XXIV"
@@ -997,19 +940,545 @@
         "6"
       ]
     },
-    "catalog_id": "C0066"
+    "catalog_id": "C0040"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव पूजयेत्",
+    "text": "घटौ घृतेन पूर्येते",
     "script": "deva",
+    "member_texts": [
+      "घटौ घृतेन पूर्येते"
+    ],
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "knauer": [
+        "16"
+      ]
+    },
+    "catalog_id": "C0041"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "चतुर्णां वेदानां तु बहवः शाखा वर्तन्ते",
+    "script": "deva",
+    "member_texts": [
+      "caturṇāṁ vedānāṁ tu bahavaḥ çākhā vartante",
+      "चतुर्णां वेदानां तु बहवः शाखा वर्तन्ते"
+    ],
+    "books": {
+      "buhler": [
+        "XXXI"
+      ],
+      "kochergina": [
+        "XXXI"
+      ],
+      "knauer": [
+        "8"
+      ]
+    },
+    "catalog_id": "C0042"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "चत्वारो वेदा विद्यन्ते ऽष्टादश पुराणानि षट्त्रिंशत्स्मृतयः षड् दर्शनानीति विदुषां मतम्",
+    "script": "deva",
+    "member_texts": [
+      "catvāro vedā vidyante 'ṣṭādaça purāṇāni ṣaṭtriṅçat smṛtayaḥ ṣaḍ darçanānī 'ti viduṣāṁ mataṁ",
+      "चत्वारो वेदा विद्यन्ते ऽष्टादश पुराणानि षट्त्रिंशत्स्मृतयः षड् दर्शनानीति विदुषां मतम्"
+    ],
+    "books": {
+      "buhler": [
+        "XXXI"
+      ],
+      "kochergina": [
+        "XXXI"
+      ],
+      "knauer": [
+        "8"
+      ]
+    },
+    "catalog_id": "C0043"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "जनैर्नगरं गम्यते",
+    "script": "deva",
+    "member_texts": [
+      "जनैर्नगरं गम्यते"
+    ],
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "kochergina": [
+        "XXIV"
+      ]
+    },
+    "catalog_id": "C0044"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "जयतु महाराजश्चिरं च कृत्स्नां भुवमधितिष्ठतु",
+    "script": "deva",
+    "member_texts": [
+      "jayatu mahārājaç ciraṁ ca kṛtsnāṁ bhuvam adhitiṣṭhatu",
+      "जयतु महाराजश्चिरं च कृत्स्नां भुवमधितिष्ठतु"
+    ],
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "knauer": [
+        "3"
+      ]
+    },
+    "catalog_id": "C0162"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "जलं गिरेः पतति",
+    "script": "deva",
+    "member_texts": [
+      "जलं गिरेः पतति"
+    ],
+    "books": {
+      "buhler": [
+        "IV"
+      ],
+      "kochergina": [
+        "XIII"
+      ]
+    },
+    "catalog_id": "C0045"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "जलेनाग्निः शाम्यति",
+    "script": "deva",
+    "member_texts": [
+      "जलेनाग्निः शाम्यति"
+    ],
+    "books": {
+      "buhler": [
+        "VI"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0046"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "जामातरः श्वशुरान्स्नुषाः श्वश्रूर्दुहितरश्च पुत्राश्च पितरौ सेवेरन्",
+    "script": "deva",
+    "member_texts": [
+      "जामातरः श्वशुरान्स्नुषाः श्वश्रूर्दुहितरश्च पुत्राश्च पितरौ सेवेरन्"
+    ],
+    "books": {
+      "buhler": [
+        "XVII"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0047"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "जीवतः पुत्रस्य मुखं पश्यन्तौ पितरौ तुष्यतः",
+    "script": "deva",
+    "member_texts": [
+      "जीवतः पुत्रस्य मुखं पश्यन्तौ पितरौ तुष्यतः"
+    ],
+    "books": {
+      "buhler": [
+        "XXIII"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0048"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "जुह्वां घृतं तिष्ठति",
+    "script": "deva",
+    "member_texts": [
+      "जुह्वां घृतं तिष्ठति"
+    ],
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "knauer": [
+        "3"
+      ]
+    },
+    "catalog_id": "C0049"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "जुह्वाग्नौ घृतं प्रास्यानि",
+    "script": "deva",
+    "member_texts": [
+      "जुह्वाग्नौ घृतं प्रास्यानि"
+    ],
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0050"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "तद्यथा ऋग्वेदस्य पञ्च शाखा यजुर्वेदस्य षडशीतिः सामवेदस्य सप्ताथर्ववेदस्य नवेति सर्वाः संकलय्य सप्तोत्तरं शतं शाखानां श्रूयते",
+    "script": "deva",
+    "member_texts": [
+      "तद्यथा ऋग्वेदस्य पञ्च शाखा यजुर्वेदस्य षडशीतिः सामवेदस्य सप्ताथर्ववेदस्य नवेति सर्वाः संकलय्य सप्तोत्तरं शतं शाखानां श्रूयते"
+    ],
+    "books": {
+      "buhler": [
+        "XXXI"
+      ],
+      "kochergina": [
+        "XXXI"
+      ]
+    },
+    "catalog_id": "C0051"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "तीव्रं तपस्तप्तुं यतिर्वनाय प्रस्थितः",
+    "script": "deva",
+    "member_texts": [
+      "तीव्रं तपस्तप्तुं यतिर्वनाय प्रस्थितः"
+    ],
+    "books": {
+      "buhler": [
+        "XXX"
+      ],
+      "knauer": [
+        "19"
+      ]
+    },
+    "catalog_id": "C0052"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "त्रयः कनीयांसो भ्रातरो रामस्याभवन्",
+    "script": "deva",
+    "member_texts": [
+      "त्रयः कनीयांसो भ्रातरो रामस्याभवन्"
+    ],
+    "books": {
+      "buhler": [
+        "XXXII"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0053"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "त्रीणि लक्षाणि गवां षोडश ग्रामाश्चर्षभदत्तेन ब्राह्मणेभ्यो दत्तानि",
+    "script": "deva",
+    "member_texts": [
+      "त्रीणि लक्षाणि गवां षोडश ग्रामाश्चर्षभदत्तेन ब्राह्म",
+      "त्रीणि लक्षाणि गवां षोडश ग्रामाश्चर्षभदत्तेन ब्राह्मणेभ्यो दत्तानि"
+    ],
+    "books": {
+      "buhler": [
+        "XXXI"
+      ],
+      "knauer": [
+        "8"
+      ]
+    },
+    "catalog_id": "C0054"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "त्वं जीव शरदः शतम्",
+    "script": "deva",
+    "member_texts": [
+      "त्वं जीव शरदः शतम्"
+    ],
+    "books": {
+      "buhler": [
+        "XX"
+      ],
+      "kochergina": [
+        "XXX"
+      ]
+    },
+    "catalog_id": "C0055"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "दरिद्रान्भर कौन्तेय मा प्रयच्छेश्वरे धनम्",
+    "script": "deva",
+    "member_texts": [
+      "दरिद्रान् भर कौन्तेय मा प्रयच्छेश्वरे धनम्",
+      "दरिद्रान्भर कौन्तेय मा प्रयच्छेश्वरे धनम्"
+    ],
+    "books": {
+      "buhler": [
+        "XXI"
+      ],
+      "kochergina": [
+        "XIV"
+      ]
+    },
+    "catalog_id": "C0056"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "दीर्घं पश्यत मा ह्रस्वं परं पश्यत मापरम्",
+    "script": "deva",
+    "member_texts": [
+      "दीर्घं पश्यत मा ह्रस्वं परं पश्यत मापरम्"
+    ],
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "kochergina": [
+        "XXXVII"
+      ]
+    },
+    "catalog_id": "C0057"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "दुहितरं पितरौ रक्षेतां स्वसारं भ्रातरो मातॄः पुत्राश्च रक्षेयुः",
+    "script": "deva",
+    "member_texts": [
+      "duhitaraṁ pitarau rakṣetāṁ svasāraṁ bhrātaro mātṝç ca putrā rakṣeyuḥ",
+      "दुहितरं पितरौ रक्षेतां स्वसारं भ्रातरो मातॄः पुत्राश्च रक्षेयुः"
+    ],
     "books": {
       "buhler": [
         "XVI"
       ],
       "kochergina": [
         "XIX"
+      ],
+      "knauer": [
+        "4"
+      ]
+    },
+    "catalog_id": "C0058"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "द्यौः पिता पृथिवी च माता वो रक्षताम्",
+    "script": "deva",
+    "member_texts": [
+      "dyauḥ pitā pṛthivī ca mātā vo rakṣatām",
+      "द्यौः पिता पृथिवी च माता वो रक्षताम्"
+    ],
+    "books": {
+      "buhler": [
+        "XXVI"
+      ],
+      "knauer": [
+        "4"
+      ]
+    },
+    "catalog_id": "C0059"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "धनी वणिग्द्वारि स्थितेभ्यस्तपस्विभ्यो वसु दापयेत्",
+    "script": "deva",
+    "member_texts": [
+      "dhanī vaṇig dvāri sthitebhyas tapasvibhyo vasu dadāti",
+      "धनी वणिग्द्वारि स्थितेभ्यस्तपस्विभ्यो वसु दापयेत्"
+    ],
+    "books": {
+      "buhler": [
+        "XXII"
+      ],
+      "knauer": [
+        "6"
+      ]
+    },
+    "catalog_id": "C0060"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "धर्मं चरत माधर्मं सत्यं वदत मानृतम्",
+    "script": "deva",
+    "member_texts": [
+      "धर्मं चरत माधर्मं सत्यं वदत मानृतम्"
+    ],
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "kochergina": [
+        "XXXVII"
+      ]
+    },
+    "catalog_id": "C0061"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "धर्माय देवान्यजावहा अर्थाय कीर्तये च सभासु पण्डितैः सह विवदावहा इति ब्राह्मणस्य पुत्रयोर्निश्चयः",
+    "script": "deva",
+    "member_texts": [
+      "धर्माय देवान्यजावहा अर्थाय कीर्तये च सभासु पण्डितैः सह विवदावहा इति ब्राह्मणस्य पुत्र",
+      "धर्माय देवान्यजावहा अर्थाय कीर्तये च सभासु पण्डितैः सह विवदावहा इति ब्राह्मणस्य पुत्रयोर्निश्चयः"
+    ],
+    "books": {
+      "buhler": [
+        "XV"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0062"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "धीरं पुरुषं श्रियः सदा निषेवन्ते",
+    "script": "deva",
+    "member_texts": [
+      "dhīmantaṁ puruṣaṁ çriyaḥ sadā niṣevante",
+      "धीरं पुरुषं श्रियः सदा निषेवन्ते"
+    ],
+    "books": {
+      "buhler": [
+        "XIII"
+      ],
+      "knauer": [
+        "3"
+      ]
+    },
+    "catalog_id": "C0163"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "नरैः कटाः क्रियन्ते",
+    "script": "deva",
+    "member_texts": [
+      "नरैः कटाः क्रियन्ते"
+    ],
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "knauer": [
+        "16"
+      ]
+    },
+    "catalog_id": "C0063"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "नीचाः कलहमिच्छन्ति शान्तिमिच्छन्ति साधवः",
+    "script": "deva",
+    "member_texts": [
+      "nīcāḥ kalahamicchanti śāntimicchanti sādhavaḥ",
+      "नीचाः कलहमिच्छन्ति शान्तिमिच्छन्ति साधवः"
+    ],
+    "books": {
+      "buhler": [
+        "XII"
+      ],
+      "kochergina": [
+        "VI"
+      ]
+    },
+    "catalog_id": "C0064"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "नृपे रक्षितरि सुखेन प्रजा वसन्ति",
+    "script": "deva",
+    "member_texts": [
+      "nṛpe rakṣitari sukhena prajā vasanti",
+      "नृपे रक्षितरि सुखेन प्रजा वसन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "XV"
+      ],
+      "knauer": [
+        "4"
+      ]
+    },
+    "catalog_id": "C0065"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "नृपो ऽसिना ऽरेः पाणी कृन्तति",
+    "script": "deva",
+    "member_texts": [
+      "nṛpo 'sinā 'reḥ pāṇī kṛntati",
+      "नृपो ऽसिना ऽरेः पाणी कृन्तति"
+    ],
+    "books": {
+      "buhler": [
+        "IV"
+      ],
+      "knauer": [
+        "2"
+      ]
+    },
+    "catalog_id": "C0066"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "नौषु नृणां युद्धमभवत्",
+    "script": "deva",
+    "member_texts": [
+      "नौषु नृणां युद्धमभवत्"
+    ],
+    "books": {
+      "buhler": [
+        "XVII"
       ],
       "knauer": [
         "4"
@@ -1020,8 +1489,450 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
+    "text": "न्यायादीनि षड् दर्शनानि श्रीनीलकण्ठपण्डितस्य गृहे ऽहमध्यैयि",
+    "script": "deva",
+    "member_texts": [
+      "nyāyādīni ṣaḍ darçanāni çrīnīlakaṇṭhapaṇḍitasya gṛhe 'ham adhyaiyi",
+      "न्यायादीनि षड् दर्शनानि श्रीनीलकण्ठपण्डितस्य गृहे ऽहमध्यैयि"
+    ],
+    "books": {
+      "buhler": [
+        "XXXVIII"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0068"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पण्डितः शिष्येभ्यः शब्दशास्त्रं व्यवृणोत्",
+    "script": "deva",
+    "member_texts": [
+      "paṇḍitaḥ çiṣyebhyaḥ çabdaçāstraṁ vyavṛṇot",
+      "पण्डितः शिष्येभ्यः शब्दशास्त्रं व्यवृणोत्"
+    ],
+    "books": {
+      "buhler": [
+        "XXXV"
+      ],
+      "knauer": [
+        "12"
+      ]
+    },
+    "catalog_id": "C0164"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पथि संगच्छमानैर्द्विड्भिः सह महद्युद्धं संजातम्",
+    "script": "deva",
+    "member_texts": [
+      "pathi saṁgachamānair dviḍbhiḥ saha mahad yuddhaṁ saṁjātam",
+      "पथि संगच्छमानैर्द्विड्भिः सह महद्युद्धं संजातम्"
+    ],
+    "books": {
+      "buhler": [
+        "XXVIII"
+      ],
+      "knauer": [
+        "18"
+      ]
+    },
+    "catalog_id": "C0165"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पथ्यस्माकं रथो भग्नः",
+    "script": "deva",
+    "member_texts": [
+      "पथ्यस्माकं रथो भग्नः"
+    ],
+    "books": {
+      "buhler": [
+        "XXVII"
+      ],
+      "knauer": [
+        "18",
+        "9"
+      ]
+    },
+    "catalog_id": "C0069"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पद्मं श्रिया वसतिः",
+    "script": "deva",
+    "member_texts": [
+      "पद्मं श्रिया वसतिः"
+    ],
+    "books": {
+      "buhler": [
+        "XIII"
+      ],
+      "knauer": [
+        "3"
+      ],
+      "kochergina": [
+        "XIV"
+      ]
+    },
+    "catalog_id": "C0070"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पापाः कर्मणां विपाकेन द्वितीये जन्मनि तिर्यक्षु जायन्त इति स्मृतिः",
+    "script": "deva",
+    "member_texts": [
+      "पापाः कर्मणां विपाकेन द्वितीये जन्मनि तिर्यक्षु जायन्त इति स्मृतिः"
+    ],
+    "books": {
+      "buhler": [
+        "XXV"
+      ],
+      "knauer": [
+        "5"
+      ]
+    },
+    "catalog_id": "C0071"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पितृभ्यो दातव्यमृणमपाकर्तंु ब्राह्मणः पुत्रं जनयेत्",
+    "script": "deva",
+    "member_texts": [
+      "pitṛbhyo dātavyam ṛṇam apākartuṁ brāhmaṇaḥ putraṁ janayet",
+      "पितृभ्यो दातव्यमृणमपाकर्तंु ब्राह्मणः पुत्रं जनयेत्"
+    ],
+    "books": {
+      "buhler": [
+        "XXX"
+      ],
+      "knauer": [
+        "18"
+      ]
+    },
+    "catalog_id": "C0166"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पित्रोर्जीवतोर्भ्रातरः स्वसारश्च तयोर्धनस्य स्वामिनो न भवेयुः",
+    "script": "deva",
+    "member_texts": [
+      "pitror jīvator bhrātaraḥ svasāraç ca tayor dhanasya svāmino na bhaveyuḥ",
+      "पित्रोर्जीवतोर्भ्रातरः स्वसारश्च तयोर्धनस्य स्वामिनो न भवेयुः"
+    ],
+    "books": {
+      "buhler": [
+        "XXIII"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0072"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "पुरि वास्तडागान्नाल्या पार्थिवो ऽनाययत्",
+    "script": "deva",
+    "member_texts": [
+      "पुरि वास्तडागान्नाल्या पार्थिव आनयत्",
+      "पुरि वास्तडागान्नाल्या पार्थिवो ऽनाययत्"
+    ],
+    "books": {
+      "buhler": [
+        "XXII"
+      ],
+      "knauer": [
+        "5"
+      ]
+    },
+    "catalog_id": "C0073"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "प्रद्विषतीं भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः",
+    "script": "deva",
+    "member_texts": [
+      "प्रद्विषतीं भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः",
+      "षतीं भार्यां किं मां द्वेक्षीत्यब्रवीत्पतिः"
+    ],
+    "books": {
+      "buhler": [
+        "XXXIX"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0074"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "प्रभूतः काष्ठानां भारो नरेणोह्यते",
+    "script": "deva",
+    "member_texts": [
+      "प्रभूतः काष्ठानां भारो नरेणोह्यते"
+    ],
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "knauer": [
+        "16"
+      ]
+    },
+    "catalog_id": "C0075"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "प्रभूता भिक्षा गृहस्थस्य भार्यया भिक्षुभ्यो दीयते",
+    "script": "deva",
+    "member_texts": [
+      "prabhūtā bhikṣā gṛhasthasya bhāryayā bhikṣubhyo dīyate",
+      "प्रभूता भिक्षा गृहस्थस्य भार्यया भिक्षुभ्यो दीयते"
+    ],
+    "books": {
+      "buhler": [
+        "X"
+      ],
+      "knauer": [
+        "16"
+      ]
+    },
+    "catalog_id": "C0076"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "प्रयागं गच्छतं सुखेन च तत्र निवसतम्",
+    "script": "deva",
+    "member_texts": [
+      "प्रयागं गच्छतं सुखेन च तत्र",
+      "प्रयागं गच्छतं सुखेन च तत्र निवसतम्"
+    ],
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "kochergina": [
+        "XIV"
+      ]
+    },
+    "catalog_id": "C0077"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "प्रसन्ना वयं वरं वृणीष्वेति तैरुक्तो राजा धार्मिकत्वमवृणीत",
+    "script": "deva",
+    "member_texts": [
+      "prasannā vayaṁ varaṁ vṛṇīṣve 'ti tair ukto rājā dhārmikatvam avṛṇīta",
+      "प्रसन्ना वयं वरं वृणीष्वेति तैरुक्तो राजा धार्मिकत्वमवृणीत"
+    ],
+    "books": {
+      "buhler": [
+        "XXXVII"
+      ],
+      "knauer": [
+        "12"
+      ]
+    },
+    "catalog_id": "C0167"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "प्राचां देशे पाटलिपुत्रं नाम महन्नगरं विद्यत उदीचां तक्षशिला प्रतीचां भृगुकच्छम्",
+    "script": "deva",
+    "member_texts": [
+      "प्राचां देशे पाटलिपुत्रं नाम नगरं विद्यत उदीचां तक्षशिला प्रतीचां भृगुकछम्",
+      "प्राचां देशे पाटलिपुत्रं नाम महन्नगरं विद्यत उदीचां तक्षशिला प्रतीचां भृगुकच्छम्"
+    ],
+    "books": {
+      "buhler": [
+        "XXV"
+      ],
+      "knauer": [
+        "5"
+      ]
+    },
+    "catalog_id": "C0078"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "प्राच्यां दिशि ज्योतींष्युद्गच्छन्ति प्रतीच्यामस्तंगच्छन्ति",
+    "script": "deva",
+    "member_texts": [
+      "prācyāṁ diçi jyotīṅṣy udgachanti pratīcyām astaṁ gachanti",
+      "प्राच्यां दिशि ज्योतींष्युद्गच्छन्ति प्रतीच्यामस्तंगच्छन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "XXV"
+      ],
+      "knauer": [
+        "5"
+      ]
+    },
+    "catalog_id": "C0168"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "बालो गुरवे पत्त्रं लिखति",
+    "script": "deva",
+    "member_texts": [
+      "बालो गुरवे पत्त्रं लिखति",
+      "बालो गुरवे पत्रं लिखति"
+    ],
+    "books": {
+      "buhler": [
+        "V"
+      ],
+      "kochergina": [
+        "XIII"
+      ]
+    },
+    "catalog_id": "C0079"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "ब्रह्मा जगतः स्रष्टा वेदेषु श्रूयते",
+    "script": "deva",
+    "member_texts": [
+      "ब्रह्मा जगतः स्रष्टा वेदेषु श्रूयते"
+    ],
+    "books": {
+      "buhler": [
+        "XXIV"
+      ],
+      "knauer": [
+        "6"
+      ]
+    },
+    "catalog_id": "C0080"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव पूजयेत्",
+    "script": "deva",
+    "member_texts": [
+      "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव निषेवेत",
+      "भर्तारं भर्तुश्च पितरं मातरं च पत्नी देवानिव पूजयेत्"
+    ],
+    "books": {
+      "buhler": [
+        "XVI"
+      ],
+      "kochergina": [
+        "XIX"
+      ],
+      "knauer": [
+        "4"
+      ]
+    },
+    "catalog_id": "C0081"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "भवतां भाषां नावगन्तुं शक्यते",
+    "script": "deva",
+    "member_texts": [
+      "bhavatāṁ bhāṣā nā 'vagantuṁ çakyate",
+      "भवतां भाषां नावगन्तुं शक्यते"
+    ],
+    "books": {
+      "buhler": [
+        "XXX"
+      ],
+      "knauer": [
+        "19"
+      ]
+    },
+    "catalog_id": "C0169"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "भवतां विकीर्णं धान्यमिमे विहगा भक्षयन्ति",
+    "script": "deva",
+    "member_texts": [
+      "bhavatā vikīrṇaṁ dhānyam ime vihagā bhakṣayanti",
+      "भवतां विकीर्णं धान्यमिमे विहगा भक्षयन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "XXVII"
+      ],
+      "knauer": [
+        "9"
+      ]
+    },
+    "catalog_id": "C0170"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "भिक्षां भवति देहीति क्षत्रियो भिक्षां चरन्ब्रूयात्",
+    "script": "deva",
+    "member_texts": [
+      "bhikṣāṁ bhavati dehī 'ti kṣatriyo bhikṣāṁ caran brūyāt",
+      "भिक्षां भवति देहीति क्षत्रियो भिक्षां चरन्ब्रूयात्"
+    ],
+    "books": {
+      "buhler": [
+        "XLI"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0171"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "भृत्या बलवन्तं राजानमायुष्मन्निति वदन्तु",
+    "script": "deva",
+    "member_texts": [
+      "bhṛtyā balavantaṁ rājānam āyuṣmann iti vadantu",
+      "भृत्या बलवन्तं राजानमायुष्मन्निति वदन्तु"
+    ],
+    "books": {
+      "buhler": [
+        "XXIV"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0172"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
     "text": "भ्रातरो ऽस्मान्नगरं प्रास्थापयन्",
     "script": "deva",
+    "member_texts": [
+      "भ्रातरो ऽस्मान्नगरं प्रास्थापयन्"
+    ],
     "books": {
       "buhler": [
         "XVIII"
@@ -1031,13 +1942,36 @@
         "9"
       ]
     },
-    "catalog_id": "C0068"
+    "catalog_id": "C0082"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "भ्रात्रो रामो यशसा गरीयान्",
+    "script": "deva",
+    "member_texts": [
+      "bhrātro rāmo yaçasā garīyān",
+      "भ्रात्रो रामो यशसा गरीयान्"
+    ],
+    "books": {
+      "buhler": [
+        "XXIII"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0083"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "मक्षिका व्रणमिच्छन्ति धनमिच्छन्ति पार्थिवाः",
     "script": "deva",
+    "member_texts": [
+      "makṣikā vraṇamicchanti dhanamicchanti pārthivāḥ",
+      "मक्षिका व्रणमिच्छन्ति धनमिच्छन्ति पार्थिवाः"
+    ],
     "books": {
       "buhler": [
         "XII"
@@ -1046,13 +1980,16 @@
         "VI"
       ]
     },
-    "catalog_id": "C0069"
+    "catalog_id": "C0084"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "मधुना क्षीरेण च तुष्यन्ति बालाः",
     "script": "deva",
+    "member_texts": [
+      "मधुना क्षीरेण च तुष्यन्ति बालाः"
+    ],
     "books": {
       "buhler": [
         "VI"
@@ -1064,13 +2001,16 @@
         "XIII"
       ]
     },
-    "catalog_id": "C0070"
+    "catalog_id": "C0085"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "मन्त्रिणः स्वामिने कदापि न द्रुह्येयुः",
     "script": "deva",
+    "member_texts": [
+      "मन्त्रिणः स्वामिने कदापि न द्रुह्येयुः"
+    ],
     "books": {
       "buhler": [
         "XXII"
@@ -1079,13 +2019,16 @@
         "6"
       ]
     },
-    "catalog_id": "C0071"
+    "catalog_id": "C0086"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "मयि त्वयि च पितरौ स्निह्यतः",
     "script": "deva",
+    "member_texts": [
+      "मयि त्वयि च पितरौ स्निह्यतः"
+    ],
     "books": {
       "buhler": [
         "XIX"
@@ -1094,13 +2037,17 @@
         "9"
       ]
     },
-    "catalog_id": "C0072"
+    "catalog_id": "C0087"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "महोदधिमध्ये शेषनागमधिशयानो विष्णुः सुखं स्वपिति",
     "script": "deva",
+    "member_texts": [
+      "उदधौ शेषनागमधिशयानो विष्णुः सुखं स्वपिति",
+      "महोदधिमध्ये शेषनागमधिशयानो विष्णुः सुखं स्वपिति"
+    ],
     "books": {
       "buhler": [
         "XL"
@@ -1109,13 +2056,36 @@
         "11"
       ]
     },
-    "catalog_id": "C0073"
+    "catalog_id": "C0088"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "मित्रध्नुक्षु पापेषु न विश्वसिति बुद्धिमान्",
+    "script": "deva",
+    "member_texts": [
+      "mitradhrukṣu pāpeṣu na viçvasiti buddhimān",
+      "मित्रध्नुक्षु पापेषु न विश्वसिति बुद्धिमान्"
+    ],
+    "books": {
+      "buhler": [
+        "XL"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0089"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "मुक्तय ईश्वरः सृष्टेः कर्ता मनुष्यैर्भक्त्या सेव्यताम्",
     "script": "deva",
+    "member_texts": [
+      "मुक्तय ईश्वरः सृष्टेः कर्ता मनुष्यैर्भक्त्या सेव्यताम्",
+      "मुक्तय ईश्वरः सृष्टेः कर्ता मनुष्यैर्भक्त्या सेव्यते"
+    ],
     "books": {
       "buhler": [
         "XV"
@@ -1124,13 +2094,35 @@
         "4"
       ]
     },
-    "catalog_id": "C0074"
+    "catalog_id": "C0090"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "मूढः खरः क्रोष्टोः स्निग्धाभिर्वाग्भिः प्रतारितः सिंहस्य गुहायामागतस्तेन हतः",
+    "script": "deva",
+    "member_texts": [
+      "mūḍhaḥ kharaḥ kroṣṭoḥ snigdhābhir vāgbhiḥ pratāritaḥ siṅhena hataḥ",
+      "मूढः खरः क्रोष्टोः स्निग्धाभिर्वाग्भिः प्रतारितः सिंहस्य गुहायामागतस्तेन हतः"
+    ],
+    "books": {
+      "buhler": [
+        "XXVIII"
+      ],
+      "knauer": [
+        "18"
+      ]
+    },
+    "catalog_id": "C0091"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "मोक्षाय ज्ञानं यज्ञेभ्यः साधीय इति पुराणैरुक्तम्",
     "script": "deva",
+    "member_texts": [
+      "मोक्षाय ज्ञानं यज्ञेभ्यः साधीय इति पुराणैरुक्तम्"
+    ],
     "books": {
       "buhler": [
         "XXXII"
@@ -1139,13 +2131,36 @@
         "8"
       ]
     },
-    "catalog_id": "C0075"
+    "catalog_id": "C0092"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "यज्ञेषु पशून्स्वलंकृतेषु यूपेषु रज्जुभिर्बध्नन्ति",
+    "script": "deva",
+    "member_texts": [
+      "yajñeṣu paçūn alaṁkṛteṣu yūpeṣu rajjubhir badhnanti",
+      "यज्ञेषु पशून्स्वलंकृतेषु यूपेषु रज्जुभिर्बध्नन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "XXXVII"
+      ],
+      "knauer": [
+        "12"
+      ]
+    },
+    "catalog_id": "C0173"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "यथा वातो बलेन वृक्षान्भनक्त्येवं त्वं मे द्विषो भङ्ग्धि",
     "script": "deva",
+    "member_texts": [
+      "यथा वातो बलेन वृक्षान्भनक्त्येवं त्वं मे द्विषो भङ्ग्धि",
+      "यथा वातो बलेन वृक्षान्भनत्त्येवं त्वं मे द्विषो भङ्ग्धि"
+    ],
     "books": {
       "buhler": [
         "XLII"
@@ -1154,13 +2169,36 @@
         "12"
       ]
     },
-    "catalog_id": "C0076"
+    "catalog_id": "C0093"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "यदि ज्येष्ठायां भार्यायां कनिष्ठः पुत्रो जायेत तदा स एव श्रेष्ठं धनस्य भागं लभेतेत्येके",
+    "script": "deva",
+    "member_texts": [
+      "yadi jyeṣṭhāyāṁ bhāryāyāṁ kaniṣṭhaḥ putro jāyeta tadā sa eva çreṣṭhaṁ dhanasya bhāgaṁ labhete 'ti smṛtiḥ",
+      "यदि ज्येष्ठायां भार्यायां कनिष्ठः पुत्रो जायेत तदा स एव श्रेष्ठं धनस्य भागं लभेतेत्येके"
+    ],
+    "books": {
+      "buhler": [
+        "XXXII"
+      ],
+      "knauer": [
+        "8"
+      ]
+    },
+    "catalog_id": "C0174"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "यदि शास्त्रमभ्यस्येयं तदा गुरवस्तुष्येयुः",
     "script": "deva",
+    "member_texts": [
+      "yadi śāstramabhyasyeyaṃ tadā guravastuṣyeyuḥ",
+      "यदि शास्त्रमभ्यस्येयं तदा गुरवस्तुष्येयुः"
+    ],
     "books": {
       "buhler": [
         "XVI"
@@ -1169,13 +2207,17 @@
         "XVII"
       ]
     },
-    "catalog_id": "C0077"
+    "catalog_id": "C0094"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "यस्मान्महिषासुरात्सर्वे ऽपि देवा अबिभयुस्तं शिवस्य पत्नी पर्वती न्यहन्",
     "script": "deva",
+    "member_texts": [
+      "यस्मान्महिषासुरात्सर्वे ऽपि देवा अबिभयुस्तं शिवस्य पत्नी पर्वती न्यहन्",
+      "रात्सर्वे ऽपि देवा अबिभयुस्तं शिवस्य पत्नी पार्वती न्यहन्"
+    ],
     "books": {
       "buhler": [
         "XLI"
@@ -1184,13 +2226,16 @@
         "11"
       ]
     },
-    "catalog_id": "C0078"
+    "catalog_id": "C0095"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "या देवकी वसुदेवस्य पत्न्यभवत्तस्यां कृष्णो ऽजायत",
     "script": "deva",
+    "member_texts": [
+      "या देवकी वसुदेवस्य पत्न्यभवत्तस्यां कृष्णो ऽजायत"
+    ],
     "books": {
       "buhler": [
         "XIX"
@@ -1199,13 +2244,17 @@
         "9"
       ]
     },
-    "catalog_id": "C0079"
+    "catalog_id": "C0096"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "यानि कर्माण्यस्मिँल्लोके क्रियन्ते तेषां फलं कर्त्रामुष्मिँल्लोक उपभुज्यन्ते",
     "script": "deva",
+    "member_texts": [
+      "यानि कर्माण्यस्मिँल्लोके क्रियन्ते तेषां फलं कर्त्रामुष्मिँल्लोक उपभुज्यते",
+      "यानि कर्माण्यस्मिँल्लोके क्रियन्ते तेषां फलं कर्त्रामुष्मिँल्लोक उपभुज्यन्ते"
+    ],
     "books": {
       "buhler": [
         "XXVII"
@@ -1214,13 +2263,16 @@
         "9"
       ]
     },
-    "catalog_id": "C0080"
+    "catalog_id": "C0097"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "यावन्ति हतस्य पशोश्चर्मणि लोमानि विद्यन्ते तावन्ति वर्षाणि हन्ता नरके वसेत्",
     "script": "deva",
+    "member_texts": [
+      "यावन्ति हतस्य पशोश्चर्मणि लोमानि विद्यन्ते तावन्ति वर्षाणि हन्ता नरके वसेत्"
+    ],
     "books": {
       "buhler": [
         "XXIV"
@@ -1229,13 +2281,16 @@
         "7"
       ]
     },
-    "catalog_id": "C0081"
+    "catalog_id": "C0098"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "युष्मन्मम दुःखं भवति",
     "script": "deva",
+    "member_texts": [
+      "युष्मन्मम दुःखं भवति"
+    ],
     "books": {
       "buhler": [
         "XIX"
@@ -1244,13 +2299,73 @@
         "9"
       ]
     },
-    "catalog_id": "C0082"
+    "catalog_id": "C0099"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "ये द्वे कालं विधत्तस्ते महती ज्योतिषी स्तवीमि",
+    "script": "deva",
+    "member_texts": [
+      "ye dve kālaṁ vidhattas te mahatī jyotiṣī stavīmi",
+      "ये द्वे कालं विधत्तस्ते महती ज्योतिषी स्तवीमि"
+    ],
+    "books": {
+      "buhler": [
+        "XLI"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0100"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "यो ऽस्मान्द्वेष्टि यं च वयं द्विष्मस्तमेभिर्मन्त्रैर्हनाम",
+    "script": "deva",
+    "member_texts": [
+      "yo 'smān dveṣṭi yaṁ ca vayaṁ dviṣmas tam ebhir mantrair hanāma",
+      "यो ऽस्मान्द्वेष्टि यं च वयं द्विष्मस्तमेभिर्मन्त्रैर्हनाम"
+    ],
+    "books": {
+      "buhler": [
+        "XXXIX"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0175"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "रात्र्यां स्वप्नं न लभामहे",
+    "script": "deva",
+    "member_texts": [
+      "rātryāṁ svapnaṁ na labhāmahe",
+      "रात्र्यां स्वप्नं न लभामहे"
+    ],
+    "books": {
+      "buhler": [
+        "XII"
+      ],
+      "knauer": [
+        "2"
+      ]
+    },
+    "catalog_id": "C0176"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "रामः क्षत्रियान्परशुनाक्राम्यति",
     "script": "deva",
+    "member_texts": [
+      "रामः क्षत्रियान्परशुनाक्राम्यति"
+    ],
     "books": {
       "buhler": [
         "VI"
@@ -1259,289 +2374,23 @@
         "10"
       ]
     },
-    "catalog_id": "C0083"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "लोकस्य स्रष्टृभ्यो वसूनां दातृभ्यो देवेभ्यो नमो नमः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XV"
-      ],
-      "knauer": [
-        "4"
-      ]
-    },
-    "catalog_id": "C0084"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "लोभात्क्रोधः प्रभवति लोभात्कामः प्रजायते",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XIII"
-      ],
-      "kochergina": [
-        "IX"
-      ]
-    },
-    "catalog_id": "C0085"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "लोभान्मोहश्च नाशश्च लोभः पापस्य कारणम्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XIII"
-      ],
-      "kochergina": [
-        "IX"
-      ]
-    },
-    "catalog_id": "C0086"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "वध्वाः स्निह्यत्यृषिः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XIV"
-      ],
-      "knauer": [
-        "3"
-      ]
-    },
-    "catalog_id": "C0087"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "वनवृक्षान्धुन्वानस्य वायोः शब्दं पथा गच्छन्तावशृणुव",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXXV"
-      ],
-      "knauer": [
-        "12"
-      ]
-    },
-    "catalog_id": "C0088"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "वायोर्बलेन तरवो ऽपात्यन्त",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XVIII"
-      ],
-      "knauer": [
-        "17"
-      ]
-    },
-    "catalog_id": "C0089"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "विद्वांसो विद्वद्भिः सह समागमाय स्पृहयन्ति",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXV"
-      ],
-      "kochergina": [
-        "XXVIII"
-      ]
-    },
-    "catalog_id": "C0090"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "विष्णुमृषिर्यजति नृपाय",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "IV"
-      ],
-      "knauer": [
-        "2"
-      ]
-    },
-    "catalog_id": "C0091"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "वैश्याः कृष्या वाणिज्येन पाशुपाल्येन वा वर्तेरन्",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XVII"
-      ],
-      "kochergina": [
-        "XII"
-      ]
-    },
-    "catalog_id": "C0092"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "व्याधितस्यौषधं पथ्यं नीरुजस्तु किमौषधैः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXI"
-      ],
-      "kochergina": [
-        "XIV"
-      ]
-    },
-    "catalog_id": "C0093"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "शरदि कासुचित्सरित्सु पद्मानि दृश्यन्ते",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XX"
-      ],
-      "kochergina": [
-        "XXX"
-      ]
-    },
-    "catalog_id": "C0094"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "शान्त्यर्षय इह शोभन्ते",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XII"
-      ],
-      "knauer": [
-        "2"
-      ]
-    },
-    "catalog_id": "C0095"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "शास्त्रस्य कर्त्रे पाणिनये नमः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XV"
-      ],
-      "kochergina": [
-        "XIX"
-      ]
-    },
-    "catalog_id": "C0096"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "शास्त्रे अधुना शिक्षामह इति पत्त्रे हरिर्लिखति",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "VIII"
-      ],
-      "knauer": [
-        "10"
-      ]
-    },
-    "catalog_id": "C0097"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "श्रीमतो राज्ञः संमतैरेभिः कविभिरिष्टानि वसूनि लब्धानि",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXVIII"
-      ],
-      "knauer": [
-        "18"
-      ]
-    },
-    "catalog_id": "C0098"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "श्रीविक्रमादित्यादनन्तरं पञ्चपञ्चाशोत्तरे शततमे संवत्सरे शकानां राजाभिषिक्तः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXXI"
-      ],
-      "knauer": [
-        "8"
-      ]
-    },
-    "catalog_id": "C0099"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "श्वभिर्गृहीतो हरिणो व्याधैर्व्यापादितः",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XXVIII"
-      ],
-      "knauer": [
-        "18"
-      ]
-    },
-    "catalog_id": "C0100"
-  },
-  {
-    "earliest_book": "buhler",
-    "earliest_year": 1878,
-    "text": "श्वश्र्वाः कोपाच्छोचतः स्नुषे",
-    "script": "deva",
-    "books": {
-      "buhler": [
-        "XIV"
-      ],
-      "knauer": [
-        "3"
-      ]
-    },
     "catalog_id": "C0101"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "ष षट्त्रिंशत्",
+    "text": "रामेण पुत्रावद्योपनीयेते इति श्रूयते",
     "script": "deva",
+    "member_texts": [
+      "rāmeṇa putrāv adyo 'panīyete iti çrūyate",
+      "रामेण पुत्रावद्योपनीयेते इति श्रूयते"
+    ],
     "books": {
       "buhler": [
-        "XLVIII"
+        "X"
       ],
-      "kochergina": [
-        "XXXIV"
+      "knauer": [
+        "16"
       ]
     },
     "catalog_id": "C0102"
@@ -1549,11 +2398,14 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
-    "text": "संदिग्धां नावं नारोहेत्",
+    "text": "लोकस्य स्रष्टृभ्यो वसूनां दातृभ्यो देवेभ्यो नमो नमः",
     "script": "deva",
+    "member_texts": [
+      "लोकस्य स्रष्टृभ्यो वसूनां दातृभ्यो देवेभ्यो नमो नमः"
+    ],
     "books": {
       "buhler": [
-        "XVII"
+        "XV"
       ],
       "knauer": [
         "4"
@@ -1564,8 +2416,544 @@
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
+    "text": "लोभात्क्रोधः प्रभवति लोभात्कामः प्रजायते",
+    "script": "deva",
+    "member_texts": [
+      "लोभात्क्रोधः प्रभवति लोभात्कामः प्रजायते"
+    ],
+    "books": {
+      "buhler": [
+        "XIII"
+      ],
+      "kochergina": [
+        "IX"
+      ]
+    },
+    "catalog_id": "C0104"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "लोभान्मोहश्च नाशश्च लोभः पापस्य कारणम्",
+    "script": "deva",
+    "member_texts": [
+      "लोभान्मोहश्च नाशश्च लोभः पापस्य कारणम्"
+    ],
+    "books": {
+      "buhler": [
+        "XIII"
+      ],
+      "kochergina": [
+        "IX"
+      ]
+    },
+    "catalog_id": "C0105"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "वध्वाः स्निह्यत्यृषिः",
+    "script": "deva",
+    "member_texts": [
+      "वध्वा स्निह्यत्यृषिः",
+      "वध्वाः स्निह्यत्यृषिः"
+    ],
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "knauer": [
+        "3"
+      ]
+    },
+    "catalog_id": "C0106"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "वनवृक्षान्धुन्वानस्य वायोः शब्दं पथा गच्छन्तावशृणुव",
+    "script": "deva",
+    "member_texts": [
+      "वनवृक्षान्धुन्वानस्य वायोः शब्दं पथा गच्छन्तावशृणुव",
+      "वृक्षान्धुन्वानस्य वायोः शब्दं पथा गछन्तावशृणुव"
+    ],
+    "books": {
+      "buhler": [
+        "XXXV"
+      ],
+      "knauer": [
+        "12"
+      ]
+    },
+    "catalog_id": "C0107"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "वायोर्बलेन तरवो ऽपात्यन्त",
+    "script": "deva",
+    "member_texts": [
+      "वायोर्बलेन तरवो ऽपात्यन्त"
+    ],
+    "books": {
+      "buhler": [
+        "XVIII"
+      ],
+      "knauer": [
+        "17"
+      ]
+    },
+    "catalog_id": "C0108"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "विद्वद्भिरेव विदुषां श्रमो ज्ञायते",
+    "script": "deva",
+    "member_texts": [
+      "vidvadbhir eva viduṣāṁ çramo jñāyate",
+      "विद्वद्भिरेव विदुषां श्रमो ज्ञायते"
+    ],
+    "books": {
+      "buhler": [
+        "XXV"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0177"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "विद्वांसो विद्वद्भिः सह समागमाय स्पृहयन्ति",
+    "script": "deva",
+    "member_texts": [
+      "vidvāṅso vidvadbhiḥ saha samāgamāya spṛhayanti",
+      "विद्वांसो विद्वद्भिः सह समागमाय स्पृहयन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "XXV"
+      ],
+      "kochergina": [
+        "XXVIII"
+      ],
+      "knauer": [
+        "7"
+      ]
+    },
+    "catalog_id": "C0109"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "विष्णुमृषिर्यजति नृपाय",
+    "script": "deva",
+    "member_texts": [
+      "विष्णुमृषिर्यजति नृपाय"
+    ],
+    "books": {
+      "buhler": [
+        "V"
+      ],
+      "knauer": [
+        "2"
+      ]
+    },
+    "catalog_id": "C0110"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "वैश्याः कृष्या वाणिज्येन पाशुपाल्येन वा वर्तेरन्",
+    "script": "deva",
+    "member_texts": [
+      "vaiçyāḥ kṛṣyā vāṇijyena paçupālyena vā varteran",
+      "वैश्याः कृष्या वाणिज्येन पाशुपाल्येन वा वर्तेरन्",
+      "वैश्याः वाणिज्येन पाशुपाल्येन वा वर्तेरन्"
+    ],
+    "books": {
+      "buhler": [
+        "XVII"
+      ],
+      "kochergina": [
+        "XII"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0111"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "व्याधितस्यौषधं पथ्यं नीरुजस्तु किमौषधैः",
+    "script": "deva",
+    "member_texts": [
+      "व्याधितस्यौषधं पथ्यं नीरुजस्तु किमौषधैः",
+      "व्याधितस्यौषधं पथ्यं नीरुजस्य किमौषधैः"
+    ],
+    "books": {
+      "buhler": [
+        "XXI"
+      ],
+      "kochergina": [
+        "XIV"
+      ]
+    },
+    "catalog_id": "C0112"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "शत्रून्पराजयेथा इति नृपतिं प्रजा वदन्ति",
+    "script": "deva",
+    "member_texts": [
+      "çatrūn parājayethā iti nṛpatiṁ prajā vadanti",
+      "शत्रून्पराजयेथा इति नृपतिं प्रजा वदन्ति"
+    ],
+    "books": {
+      "buhler": [
+        "XVII"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0178"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "शरदि कासुचित्सरित्सु पद्मानि दृश्यन्ते",
+    "script": "deva",
+    "member_texts": [
+      "शरदि कासुचित्सरित्सु पद्मानि दृश्यन्ते"
+    ],
+    "books": {
+      "buhler": [
+        "XX"
+      ],
+      "kochergina": [
+        "XXX"
+      ]
+    },
+    "catalog_id": "C0113"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "शान्त्यर्षय इह शोभन्ते",
+    "script": "deva",
+    "member_texts": [
+      "शान्त्यर्षय इह शोभन्ते"
+    ],
+    "books": {
+      "buhler": [
+        "XII"
+      ],
+      "knauer": [
+        "2"
+      ]
+    },
+    "catalog_id": "C0114"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "शास्त्रस्य कर्त्रे पाणिनये नमः",
+    "script": "deva",
+    "member_texts": [
+      "çāstrasya kartre pāṇinaye namaḥ",
+      "शास्त्रस्य कर्त्रे पाणिनये नमः"
+    ],
+    "books": {
+      "buhler": [
+        "XV"
+      ],
+      "kochergina": [
+        "XIX"
+      ],
+      "knauer": [
+        "4"
+      ]
+    },
+    "catalog_id": "C0115"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "शास्त्रे अधुना शिक्षामह इति पत्त्रे हरिर्लिखति",
+    "script": "deva",
+    "member_texts": [
+      "शास्त्रे अधुना शिक्षामह इति पत्त्रे बालः पित्रे लिखति",
+      "शास्त्रे अधुना शिक्षामह इति पत्त्रे हरिर्लिखति"
+    ],
+    "books": {
+      "buhler": [
+        "VIII"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0116"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "शुना दष्टो द्विजातिः स्नानमाचरेत्",
+    "script": "deva",
+    "member_texts": [
+      "çunā daṣṭo dvijātiḥ snānam ācaret",
+      "शुना दष्टो द्विजातिः स्नानमाचरेत्"
+    ],
+    "books": {
+      "buhler": [
+        "XXV"
+      ],
+      "knauer": [
+        "6"
+      ]
+    },
+    "catalog_id": "C0117"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "श्रीमतो राज्ञः संमतैरेभिः कविभिरिष्टानि वसूनि लब्धानि",
+    "script": "deva",
+    "member_texts": [
+      "श्रीमतो राक्षः संमतैरेभिः कविभिरिष्टानि वसूनि लब्धा",
+      "श्रीमतो राज्ञः संमतैरेभिः कविभिरिष्टानि वसूनि लब्धानि"
+    ],
+    "books": {
+      "buhler": [
+        "XXVIII"
+      ],
+      "knauer": [
+        "18"
+      ]
+    },
+    "catalog_id": "C0118"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "श्रीमद्भी राजभिराहूताः पण्डिताः सभां यन्ति धर्मप्रश्नांश्च विब्रुवते",
+    "script": "deva",
+    "member_texts": [
+      "çrīmadbhī rājabhir āhūtāḥ paṇḍitāḥ sabhāṁ yanti dharmapraçnāṅç ca vibruvate",
+      "श्रीमद्भी राजभिराहूताः पण्डिताः सभां यन्ति धर्मप्रश्नांश्च विब्रुवते"
+    ],
+    "books": {
+      "buhler": [
+        "XXXVIII"
+      ],
+      "knauer": [
+        "11"
+      ]
+    },
+    "catalog_id": "C0179"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "श्रीविक्रमादित्यादनन्तरं पञ्चपञ्चाशोत्तरे शततमे संवत्सरे शकानां राजाभिषिक्तः",
+    "script": "deva",
+    "member_texts": [
+      "श्रीविक्रमादित्यादनन्तरं पञ्चपञ्चाशोत्तरे शततमे संवत्सरे शकानां राजाभिषिक्तः"
+    ],
+    "books": {
+      "buhler": [
+        "XXXI"
+      ],
+      "knauer": [
+        "8"
+      ]
+    },
+    "catalog_id": "C0119"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "श्वभिर्गृहीतो हरिणो व्याधैर्व्यापादितः",
+    "script": "deva",
+    "member_texts": [
+      "श्वभिर्गृहीतो हरिणो व्याधैर्व्यापादितः"
+    ],
+    "books": {
+      "buhler": [
+        "XXVIII"
+      ],
+      "knauer": [
+        "18"
+      ]
+    },
+    "catalog_id": "C0120"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "श्वश्र्वाः कोपाच्छोचतः स्नुषे",
+    "script": "deva",
+    "member_texts": [
+      "श्वश्र्वाः कोपाच्छोचतः स्नुषे"
+    ],
+    "books": {
+      "buhler": [
+        "XIV"
+      ],
+      "knauer": [
+        "3"
+      ]
+    },
+    "catalog_id": "C0121"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "ष षट्त्रिंशत्",
+    "script": "deva",
+    "member_texts": [
+      "ध् षट्त्रिंशत्",
+      "ष षट्त्रिंशत्"
+    ],
+    "books": {
+      "buhler": [
+        "XLVIII"
+      ],
+      "kochergina": [
+        "XXXX"
+      ]
+    },
+    "catalog_id": "C0122"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "संदिग्धां नावं नारोहेत्",
+    "script": "deva",
+    "member_texts": [
+      "संदिग्धां नावं नारोहेत्"
+    ],
+    "books": {
+      "buhler": [
+        "XVII"
+      ],
+      "knauer": [
+        "4"
+      ]
+    },
+    "catalog_id": "C0123"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सदा देवा जनान्मुञ्चन्ति पापात्",
+    "script": "deva",
+    "member_texts": [
+      "sadā devā janān muñcanti pāpāt",
+      "सदा देवा जनान्मुञ्चन्ति पापात्"
+    ],
+    "books": {
+      "buhler": [
+        "IV"
+      ],
+      "knauer": [
+        "10"
+      ]
+    },
+    "catalog_id": "C0124"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सप्तानामृषीणां शरीराणि दिवि राजमानानि दृश्यन्ते",
+    "script": "deva",
+    "member_texts": [
+      "saptānām ṛṣīṇāṁ çarīrāṇi divi rājamānāni dṛçyante",
+      "सप्तानामृषीणां शरीराणि दिवि राजमानानि दृश्यन्ते"
+    ],
+    "books": {
+      "buhler": [
+        "XXXI"
+      ],
+      "knauer": [
+        "8"
+      ]
+    },
+    "catalog_id": "C0180"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सम्राजो ऽपि राज्यं द्विड्भिर्व्यनाश्यत",
+    "script": "deva",
+    "member_texts": [
+      "samrājo 'pi rājyaṁ dviḍbhir vyanāçyata",
+      "सम्राजो ऽपि राज्यं द्विड्भिर्व्यनाश्यत"
+    ],
+    "books": {
+      "buhler": [
+        "XXI"
+      ],
+      "knauer": [
+        "5"
+      ]
+    },
+    "catalog_id": "C0181"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सर्वत्र दानानि वर्षन्ति नृपाः",
+    "script": "deva",
+    "member_texts": [
+      "sarvatra dānāni varṣanti devāḥ",
+      "सर्वत्र दानानि वर्षन्ति नृपाः"
+    ],
+    "books": {
+      "buhler": [
+        "II"
+      ],
+      "knauer": [
+        "1"
+      ]
+    },
+    "catalog_id": "C0125"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सर्वासु दिक्षु द्विषो ऽदृश्यन्त",
+    "script": "deva",
+    "member_texts": [
+      "sarvāsu dikṣu dviṣo 'dṛçyanta",
+      "सर्वासु दिक्षु द्विषो ऽदृश्यन्त"
+    ],
+    "books": {
+      "buhler": [
+        "XXI"
+      ],
+      "knauer": [
+        "5"
+      ]
+    },
+    "catalog_id": "C0126"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
     "text": "सर्वासु दिक्षु स्वैरं चरितुं यज्ञियो ऽश्वो भवद्भिर्माेक्तव्य इति राज्ञादिश्यत",
     "script": "deva",
+    "member_texts": [
+      "सर्वासु दिक्षु स्वैरं चरितुं यज्ञियो ऽश्वो भवद्भिर्माेक्तव्य इति राज्ञादिश्यत",
+      "सर्वासु दिक्षु स्वैरं चरितुं यज्ञियो ऽश्वो भवद्भिर्मोक्तव्य इति राज्ञा"
+    ],
     "books": {
       "buhler": [
         "XXX"
@@ -1574,13 +2962,17 @@
         "18"
       ]
     },
-    "catalog_id": "C0104"
+    "catalog_id": "C0127"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "सर्वे पौराः कालिदासेन रचितं नाटकं द्रष्टुमागच्छन्",
     "script": "deva",
+    "member_texts": [
+      "सर्वे पौराः कालिदासेन रचितं नाटकं द्रष्टुमागच्छन्",
+      "सर्वे पौराः कालिदासेन रचितं नाटकं द्रष्टुमागछन्"
+    ],
     "books": {
       "buhler": [
         "XXX"
@@ -1592,13 +2984,36 @@
         "19"
       ]
     },
-    "catalog_id": "C0105"
+    "catalog_id": "C0128"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "साधोः पत्न्या भिक्षवे रूपकाणि दीयन्ते",
+    "script": "deva",
+    "member_texts": [
+      "sādhoḥ patnyā bhikṣave rūpakāṇi dīyante",
+      "साधोः पत्न्या भिक्षवे रूपकाणि दीयन्ते"
+    ],
+    "books": {
+      "buhler": [
+        "XI"
+      ],
+      "knauer": [
+        "3"
+      ]
+    },
+    "catalog_id": "C0129"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "सुन्दरि समाश्वसिहि समाश्वसिहीति भयनिमीलिताक्षीमुर्वशीं पुरूरवा अब्रवीत्",
     "script": "deva",
+    "member_texts": [
+      "सुन्दरि समाश्वसिहि समाश्वसिहीति भयनिमीलिताक्षीमुर्वशीं पुरूरवा अब्रवीत्",
+      "सुन्दरि समाश्वसिहि समाश्वसिहीति भीतामुर्वशीं पुरूरवा अब्रवीत्"
+    ],
     "books": {
       "buhler": [
         "XL"
@@ -1607,13 +3022,17 @@
         "11"
       ]
     },
-    "catalog_id": "C0106"
+    "catalog_id": "C0130"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "सूत अधुना स्थापय रथम्",
     "script": "deva",
+    "member_texts": [
+      "सूत अधुना स्थापय रथम्",
+      "सूताधुना स्थापय रथम्"
+    ],
     "books": {
       "buhler": [
         "XVIII"
@@ -1622,13 +3041,36 @@
         "17"
       ]
     },
-    "catalog_id": "C0107"
+    "catalog_id": "C0131"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "सूर्यश्च चन्द्रमाश्च जगतो ज्योतिषी",
+    "script": "deva",
+    "member_texts": [
+      "sūryaç ca candramāç ca jagato jyotiṣī",
+      "सूर्यश्च चन्द्रमाश्च जगतो ज्योतिषी"
+    ],
+    "books": {
+      "buhler": [
+        "XXII"
+      ],
+      "knauer": [
+        "6"
+      ]
+    },
+    "catalog_id": "C0132"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "स्त्री पत्ये रूपकाण्यर्पयति",
     "script": "deva",
+    "member_texts": [
+      "स्त्री पत्ये रूपकाणि यछति",
+      "स्त्री पत्ये रूपकाण्यर्पयति"
+    ],
     "books": {
       "buhler": [
         "XXVI"
@@ -1637,13 +3079,16 @@
         "3"
       ]
     },
-    "catalog_id": "C0108"
+    "catalog_id": "C0134"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "स्नुषाभिः सह श्वश्रूणां कलहः प्रावर्तत",
     "script": "deva",
+    "member_texts": [
+      "स्नुषाभिः सह श्वश्रूणां कलहः प्रावर्तत"
+    ],
     "books": {
       "buhler": [
         "XIV"
@@ -1652,13 +3097,16 @@
         "3"
       ]
     },
-    "catalog_id": "C0109"
+    "catalog_id": "C0135"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "स्रग्भिरुपानद्भ्यां समेताः शिष्या गुरुं नोपतिष्ठेरन्",
     "script": "deva",
+    "member_texts": [
+      "स्रग्भिरुपानद्भ्यां समेताः शिष्या गुरुं नोपतिष्ठेरन्"
+    ],
     "books": {
       "buhler": [
         "XXI"
@@ -1667,13 +3115,16 @@
         "5"
       ]
     },
-    "catalog_id": "C0110"
+    "catalog_id": "C0136"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "स्वयंभुवा जगत्स्रष्टुं मनः कृतम्",
     "script": "deva",
+    "member_texts": [
+      "स्वयंभुवा जगत्स्रष्टुं मनः कृतम्"
+    ],
     "books": {
       "buhler": [
         "XXX"
@@ -1682,13 +3133,16 @@
         "19"
       ]
     },
-    "catalog_id": "C0111"
+    "catalog_id": "C0137"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "स्वर्गं लब्धुं भूयसो यज्ञान्यष्टुमर्हसि",
     "script": "deva",
+    "member_texts": [
+      "स्वर्गं लब्धुं भूयसो यज्ञान्यष्टुमर्हसि"
+    ],
     "books": {
       "buhler": [
         "XXX"
@@ -1697,13 +3151,36 @@
         "19"
       ]
     },
-    "catalog_id": "C0112"
+    "catalog_id": "C0138"
+  },
+  {
+    "earliest_book": "buhler",
+    "earliest_year": 1878,
+    "text": "स्वसार आगच्छन्तीति मह्यं न्यवेद्यत",
+    "script": "deva",
+    "member_texts": [
+      "svasāra āgachantī 'ti mahyaṁ nyavedyata",
+      "स्वसार आगच्छन्तीति मह्यं न्यवेद्यत"
+    ],
+    "books": {
+      "buhler": [
+        "XVIII"
+      ],
+      "knauer": [
+        "17"
+      ]
+    },
+    "catalog_id": "C0182"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "हन्वामश्वाल्लँँघ्वा यष्ट्याताडयम्",
     "script": "deva",
+    "member_texts": [
+      "श्वाँल्लघ्वा यष्ट्याताडयम्",
+      "हन्वामश्वाल्लँँघ्वा यष्ट्याताडयम्"
+    ],
     "books": {
       "buhler": [
         "XII"
@@ -1712,13 +3189,17 @@
         "2"
       ]
     },
-    "catalog_id": "C0113"
+    "catalog_id": "C0139"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "हृद्येष पुमान्परं ब्रह्म ध्यायति",
     "script": "deva",
+    "member_texts": [
+      "हृदि साधुः पुमान्परं ब्रह्म ध्यायति",
+      "हृद्येष पुमान्परं ब्रह्म ध्यायति"
+    ],
     "books": {
       "buhler": [
         "XXVI"
@@ -1727,13 +3208,16 @@
         "5"
       ]
     },
-    "catalog_id": "C0114"
+    "catalog_id": "C0140"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "हे वधु वाप्या जलमानय",
     "script": "deva",
+    "member_texts": [
+      "हे वधु वाप्या जलमानय"
+    ],
     "books": {
       "buhler": [
         "XIV"
@@ -1742,13 +3226,16 @@
         "3"
       ]
     },
-    "catalog_id": "C0115"
+    "catalog_id": "C0141"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "हे शिशवः पितॄन्सेवध्वं भ्रातॄणां स्निह्यत",
     "script": "deva",
+    "member_texts": [
+      "हे शिशवः पितॄन्सेवध्वं भ्रातॄणां स्निह्यत"
+    ],
     "books": {
       "buhler": [
         "XVI"
@@ -1757,13 +3244,17 @@
         "10"
       ]
     },
-    "catalog_id": "C0116"
+    "catalog_id": "C0142"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "हे शिष्या गुरुणाहूयध्वे",
     "script": "deva",
+    "member_texts": [
+      "हे शिष्या गुरुणाहूयध्वे",
+      "हे शिष्या गुरुणाह्वयध्वे"
+    ],
     "books": {
       "buhler": [
         "X"
@@ -1772,13 +3263,16 @@
         "16"
       ]
     },
-    "catalog_id": "C0117"
+    "catalog_id": "C0143"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "हे स्वसः पित्रोर्गृहे तिष्ठेः",
     "script": "deva",
+    "member_texts": [
+      "हे स्वसः पित्रोर्गृहे तिष्ठेः"
+    ],
     "books": {
       "buhler": [
         "XVI"
@@ -1790,13 +3284,17 @@
         "XIX"
       ]
     },
-    "catalog_id": "C0118"
+    "catalog_id": "C0144"
   },
   {
     "earliest_book": "buhler",
     "earliest_year": 1878,
     "text": "ा पीत्वा चैते नरः सुप्ताः",
     "script": "deva",
+    "member_texts": [
+      "भुक्त्वा पीत्वा चैते नराः सुप्ताः",
+      "ा पीत्वा चैते नरः सुप्ताः"
+    ],
     "books": {
       "buhler": [
         "XXIX"
@@ -1805,28 +3303,36 @@
         "19"
       ]
     },
-    "catalog_id": "C0119"
+    "catalog_id": "C0145"
   },
   {
     "earliest_book": "knauer",
     "earliest_year": 1908,
     "text": "gāraḥ çītaḥ kṛṣṇāyate karam",
     "script": "iast",
+    "member_texts": [
+      "gāraḥ çītaḥ kṛṣṇāyate karam",
+      "gāraḥ śītaḥ kṛṣṇāyate karam"
+    ],
     "books": {
       "knauer": [
         "17"
       ],
       "kochergina": [
-        "XXXIV"
+        "XXXV"
       ]
     },
-    "catalog_id": "C0120"
+    "catalog_id": "C0146"
   },
   {
     "earliest_book": "knauer",
     "earliest_year": 1908,
-    "text": "नानुज्ञातो जगाम स्वनगरं तत्र च रेमे सह पत्न्या",
+    "text": "गतेषु पार्थिवेषु भीमो विवाहं कारयामास दमयन्त्या नलस्य च",
     "script": "deva",
+    "member_texts": [
+      "गतेषु पार्थिवेषु भीमो विवाहं कारयामास दमयन्त्या नलस्य च",
+      "भीमो विवाहं कारयामास दमयन्त्या नलस्य च"
+    ],
     "books": {
       "knauer": [
         "15"
@@ -1835,13 +3341,55 @@
         "XXII"
       ]
     },
-    "catalog_id": "C0121"
+    "catalog_id": "C0147"
+  },
+  {
+    "earliest_book": "knauer",
+    "earliest_year": 1908,
+    "text": "देवतानां यथा वाच्यो न भवेयं तथा कुरु",
+    "script": "deva",
+    "member_texts": [
+      "devatānāṁ yathā vācyo na bhaveyaṁ tathā kuru",
+      "देवतानां यथा वाच्यो न भवेयं तथा कुरु"
+    ],
+    "books": {
+      "knauer": [
+        "12"
+      ],
+      "kochergina": [
+        "XVII",
+        "XXIII"
+      ]
+    },
+    "catalog_id": "C0183"
+  },
+  {
+    "earliest_book": "knauer",
+    "earliest_year": 1908,
+    "text": "नानुज्ञातो जगाम स्वनगरं तत्र च रेमे सह पत्न्या",
+    "script": "deva",
+    "member_texts": [
+      "नानुज्ञातो जगाम स्वनगरं तत्र च रेमे सह पत्न्या",
+      "स जगाम स्वनगरं तत्र च रेमे सह पत्न्या"
+    ],
+    "books": {
+      "knauer": [
+        "15"
+      ],
+      "kochergina": [
+        "XXII"
+      ]
+    },
+    "catalog_id": "C0148"
   },
   {
     "earliest_book": "knauer",
     "earliest_year": 1908,
     "text": "पतिं द्रक्ष्यसि कल्याणि क्षिप्रम्",
     "script": "deva",
+    "member_texts": [
+      "पतिं द्रक्ष्यसि कल्याणि क्षिप्रम्"
+    ],
     "books": {
       "knauer": [
         "13"
@@ -1850,13 +3398,16 @@
         "XVIII"
       ]
     },
-    "catalog_id": "C0122"
+    "catalog_id": "C0149"
   },
   {
     "earliest_book": "knauer",
     "earliest_year": 1908,
     "text": "प्रयागे गङ्गा यमुनया संगछते",
     "script": "deva",
+    "member_texts": [
+      "प्रयागे गङ्गा यमुनया संगछते"
+    ],
     "books": {
       "knauer": [
         "1"
@@ -1865,13 +3416,17 @@
         "X"
       ]
     },
-    "catalog_id": "C0123"
+    "catalog_id": "C0150"
   },
   {
     "earliest_book": "knauer",
     "earliest_year": 1908,
     "text": "मस्य रथ्यासु गजा भ्राम्यन्ति",
     "script": "deva",
+    "member_texts": [
+      "ग्रामस्य रथ्यासु गजा भ्राम्यन्ति",
+      "मस्य रथ्यासु गजा भ्राम्यन्ति"
+    ],
     "books": {
       "knauer": [
         "1"
@@ -1880,6 +3435,6 @@
         "X"
       ]
     },
-    "catalog_id": "C0124"
+    "catalog_id": "C0151"
   }
 ]

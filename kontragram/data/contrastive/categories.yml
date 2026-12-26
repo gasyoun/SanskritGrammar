@@ -1,0 +1,374 @@
+# Shared categories for the Russian–Sanskrit contrastive grammar (axis of the skeleton).
+# Source of truth; the site and Grammar Lab export are generated from this and the other files here.
+- cat_id: SANDHI.visarga
+  block: sandhi
+  label_ru: "Висарга и конечные -s/-r в сандхи"
+  label_en: "Visarga and final -s/-r in sandhi"
+- cat_id: SANDHI.visarga.origin_pause
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "Висарга на конце слова и перед паузой (из -s, -r)"
+  label_en: "Visarga from final -s/-r, before a pause"
+- cat_id: SANDHI.visarga.before_voiceless
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "Конечные -s/-r перед глухими согласными"
+  label_en: "Final -s/-r before voiceless consonants"
+  tags: regressive_assimilation
+- cat_id: SANDHI.visarga.before_voiceless.t_th
+  block: sandhi
+  parent: SANDHI.visarga.before_voiceless
+  label_ru: "…перед t, th (s сохраняется)"
+  label_en: "…before t, th (s retained)"
+- cat_id: SANDHI.visarga.before_voiceless.palatal_lingual
+  block: sandhi
+  parent: SANDHI.visarga.before_voiceless
+  label_ru: "…перед c, ch, ṭ, ṭh (ç, ṣ)"
+  label_en: "…before c, ch, ṭ, ṭh (ç, ṣ)"
+- cat_id: SANDHI.visarga.before_voiceless.guttural_labial
+  block: sandhi
+  parent: SANDHI.visarga.before_voiceless
+  label_ru: "…перед k, kh, p, ph (ḥ; jihvāmūlīya, upadhmānīya)"
+  label_en: "…before k, kh, p, ph (ḥ; jihvāmūlīya, upadhmānīya)"
+- cat_id: SANDHI.visarga.before_voiceless.sibilant
+  block: sandhi
+  parent: SANDHI.visarga.before_voiceless
+  label_ru: "…перед ç, ṣ, s"
+  label_en: "…before ç, ṣ, s"
+- cat_id: SANDHI.visarga.before_voiceless.sibilant_plus_mute
+  block: sandhi
+  parent: SANDHI.visarga.before_voiceless
+  label_ru: "…перед сибилянтом + смычным (ts, st…)"
+  label_en: "…before sibilant + stop (ts, st…)"
+- cat_id: SANDHI.visarga.before_voiceless.exceptions_retention
+  block: sandhi
+  parent: SANDHI.visarga.before_voiceless
+  label_ru: "Сохранение сибилянта: составные слова, ведийские случаи"
+  label_en: "Retention of the sibilant: compounds, Vedic cases"
+- cat_id: SANDHI.visarga.before_voiced_r
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "Конечные -s/-r перед звонкими и гласными → r"
+  label_en: "Final -s/-r before voiced sounds and vowels → r"
+- cat_id: SANDHI.visarga.bho_s_loss
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "bhos → bho: утрата s"
+  label_en: "bhos → bho: loss of s"
+- cat_id: SANDHI.visarga.r_loss_lengthening
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "Выпадение r перед r с удлинением гласного"
+  label_en: "Loss of r before r with compensatory lengthening"
+- cat_id: SANDHI.visarga.as_to_o
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "-as → o перед звонкими и a- (с утратой a)"
+  label_en: "-as → o before voiced sounds and a- (a lost)"
+- cat_id: SANDHI.visarga.as_to_a_hiatus
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "-as → a перед прочими гласными (зияние)"
+  label_en: "-as → a before other vowels (hiatus)"
+- cat_id: SANDHI.visarga.aas_to_aa
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "-ās → ā перед звонкими и гласными"
+  label_en: "-ās → ā before voiced sounds and vowels"
+- cat_id: SANDHI.visarga.sa_esa_loss
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "sas, eṣas теряют s перед согласными"
+  label_en: "sas, eṣas lose s before consonants"
+- cat_id: SANDHI.visarga.as_exceptions
+  block: sandhi
+  parent: SANDHI.visarga
+  label_ru: "Исключения и нерегулярности для -as/-ās"
+  label_en: "Exceptions and irregularities for -as/-ās"
+- cat_id: SANDHI.nasal
+  block: sandhi
+  label_ru: "Конечные носовые n, ṇ, ṅ, m в сандхи"
+  label_en: "Final nasals n, ṇ, ṅ, m in sandhi"
+- cat_id: SANDHI.nasal.n_to_palatal_nasal
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "n перед j и ç → ñ (ç→ch)"
+  label_en: "n before j and ç → ñ (ç→ch)"
+  tags: regressive_assimilation
+- cat_id: SANDHI.nasal.n_sibilant_insertion
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "n перед глухим смычным: вставка сибилянта (ṁs, ṁç, ṁṣ)"
+  label_en: "n before a voiceless stop: sibilant insertion (ṁs, ṁç, ṁṣ)"
+- cat_id: SANDHI.nasal.n_t_insertion_before_sibilant
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "n перед ṣ, s: n сохраняется, возможна вставка t"
+  label_en: "n before ṣ, s: n kept, t may be inserted"
+- cat_id: SANDHI.nasal.n_to_nasal_l
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "n перед l → носовое l"
+  label_en: "n before l → nasal l"
+- cat_id: SANDHI.nasal.n_doubling
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "Удвоение n, ṇ, ṅ после краткой гласной перед гласной"
+  label_en: "Doubling of n, ṇ, ṅ after a short vowel before a vowel"
+- cat_id: SANDHI.nasal.nasal_kt_insertion
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "ñ, ṇ перед сибилянтом: вставка k, ṭ"
+  label_en: "ñ, ṇ before a sibilant: k, ṭ inserted"
+- cat_id: SANDHI.nasal.n_vedic_an
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "Ведийские ān → āṅ, īn/ūn → īṅ/ūṅ (из -ns)"
+  label_en: "Vedic ān → āṅ, īn/ūn → īṅ/ūṅ (from -ns)"
+- cat_id: SANDHI.nasal.m_retained
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "m сохраняется перед гласными и губными"
+  label_en: "m kept before vowels and labials"
+- cat_id: SANDHI.nasal.m_anusvara
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "m перед r, сибилянтом, h → анусвара"
+  label_en: "m before r, sibilant, h → anusvāra"
+- cat_id: SANDHI.nasal.m_class_nasal
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "m перед смычным другого ряда → носовой этого ряда"
+  label_en: "m before a stop of another class → nasal of that class"
+  tags: regressive_assimilation
+- cat_id: SANDHI.nasal.m_semivowel_nasal
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "m перед y, l, v → носовой полугласный"
+  label_en: "m before y, l, v → nasal semivowel"
+- cat_id: SANDHI.nasal.m_exceptions
+  block: sandhi
+  parent: SANDHI.nasal
+  label_ru: "Исключения для m (samrāj, h + носовой, ведийская утрата)"
+  label_en: "Exceptions for m (samrāj, h + nasal, Vedic loss)"
+- cat_id: SANDHI.stop
+  block: sandhi
+  label_ru: "Конечные k, ṭ, t, p и согласные на стыке в сандхи"
+  label_en: "Final k, ṭ, t, p and consonant junctions in sandhi"
+- cat_id: SANDHI.stop.permitted_finals
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Допустимые конечные: сведение к k, ṭ, t, p"
+  label_en: "Permitted finals: reduction to k, ṭ, t, p"
+- cat_id: SANDHI.stop.palatal_reversion
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Палатальные и h на конце: возврат к k или ṭ"
+  label_en: "Palatals and h at the end: reversion to k or ṭ"
+- cat_id: SANDHI.stop.cluster_reduction
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Не более одного согласного на конце слова"
+  label_en: "Only one consonant at the end of a word"
+- cat_id: SANDHI.stop.anomalous_finals
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Нерегулярные переходы конечных смычных"
+  label_en: "Anomalous conversions of final stops"
+- cat_id: SANDHI.stop.aspirate_loss
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Утрата придыхания перед смычным или сибилянтом"
+  label_en: "Loss of aspiration before a stop or sibilant"
+- cat_id: SANDHI.stop.initial_aspirate_restoration
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Возврат придыхания в начале корня (dagh → dhak)"
+  label_en: "Restoration of the initial aspirate (dagh → dhak)"
+- cat_id: SANDHI.stop.progressive_aspirate_transfer
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Перенос придыхания на t, th окончания (bh + t → bdh)"
+  label_en: "Transfer of aspiration to the ending t, th (bh + t → bdh)"
+- cat_id: SANDHI.stop.internal_vs_external
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Различие внутренних и внешних сандхи"
+  label_en: "Difference between internal and external sandhi"
+- cat_id: SANDHI.stop.voicing_before_sonant
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Озвончение конечных глухих перед звонким"
+  label_en: "Voicing of final surds before a sonant"
+  tags: regressive_assimilation
+- cat_id: SANDHI.stop.devoicing_before_surd
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Оглушение звонких перед глухим"
+  label_en: "Devoicing of sonants before a surd"
+  tags: regressive_assimilation
+- cat_id: SANDHI.stop.nasal_before_nasal
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Конечный смычный перед носовым → носовой того же ряда"
+  label_en: "Final stop before a nasal → nasal of its class"
+  tags: regressive_assimilation
+- cat_id: SANDHI.stop.t_to_l
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "t перед l → l"
+  label_en: "t before l → l"
+  tags: regressive_assimilation
+- cat_id: SANDHI.stop.t_assimilation
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Уподобление t последующим палатальным и церебральным"
+  label_en: "Assimilation of t to following palatals and linguals"
+  tags: regressive_assimilation
+- cat_id: SANDHI.stop.t_assimilation.t_before_palatal
+  block: sandhi
+  parent: SANDHI.stop.t_assimilation
+  label_ru: "t перед c, ch, j, ç"
+  label_en: "t before c, ch, j, ç"
+  tags: regressive_assimilation
+- cat_id: SANDHI.stop.t_assimilation.t_before_lingual
+  block: sandhi
+  parent: SANDHI.stop.t_assimilation
+  label_ru: "t перед ṭ, ṭh, ḍ, ḍh"
+  label_en: "t before ṭ, ṭh, ḍ, ḍh"
+  tags: regressive_assimilation
+- cat_id: SANDHI.stop.h_after_stop
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "h после смычного → придыхательный"
+  label_en: "h after a stop → aspirate"
+- cat_id: SANDHI.stop.root_final_classes
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Классы корней на j и h (j₁/j₂, h₁/h₂ у Зализняка; классы yuj/mṛj и duh/ruh у Уитни)"
+  label_en: "Root-final j and h classes (Zalizniak j1/j2, h1/h2; Whitney yuj/mṛj and duh/ruh classes)"
+- cat_id: SANDHI.stop.root_final_classes.j1_yuj_class
+  block: sandhi
+  parent: SANDHI.stop.root_final_classes
+  label_ru: "Корни на j: класс yuj (j₁), как c → k, g"
+  label_en: "j-roots: yuj class (j1), like c → k, g"
+- cat_id: SANDHI.stop.root_final_classes.j2_mrj_class
+  block: sandhi
+  parent: SANDHI.stop.root_final_classes
+  label_ru: "Корни на j: класс mṛj (j₂), как ç → ṣ, ṭ"
+  label_en: "j-roots: mṛj class (j2), like ç → ṣ, ṭ"
+- cat_id: SANDHI.stop.root_final_classes.h1_duh_class
+  block: sandhi
+  parent: SANDHI.stop.root_final_classes
+  label_ru: "Корни на h: класс duh (h₁), как gh"
+  label_en: "h-roots: duh class (h1), like gh"
+- cat_id: SANDHI.stop.root_final_classes.h2_ruh_class
+  block: sandhi
+  parent: SANDHI.stop.root_final_classes
+  label_ru: "Корни на h: класс ruh (h₂), как ç/ḍh"
+  label_en: "h-roots: ruh class (h2), like ç/ḍh"
+- cat_id: SANDHI.stop.root_final_classes.h2_vowel_change
+  block: sandhi
+  parent: SANDHI.stop.root_final_classes
+  label_ru: "Гласная перед утраченным ḍh в классе h₂ (удлинение, a → o)"
+  label_en: "Vowel before the lost ḍh in class h2 (lengthening, a → o)"
+- cat_id: SANDHI.stop.root_final_classes.special_roots
+  block: sandhi
+  parent: SANDHI.stop.root_final_classes
+  label_ru: "Особые корни и сочетания (muh, nah, diç, kṣ, çc)"
+  label_en: "Special roots and clusters (muh, nah, diç, kṣ, çc)"
+- cat_id: SANDHI.vowel
+  block: sandhi
+  label_ru: "Сандхи гласных (внешние и внутренние)"
+  label_en: "Vowel sandhi (external and internal)"
+- cat_id: SANDHI.vowel.savarna_dirgha
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "Две однородные гласные сливаются в долгую"
+  label_en: "Two homogeneous vowels coalesce into the long one"
+- cat_id: SANDHI.vowel.a_plus_i_u_guna
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "a, ā + i, u → e, o (гуна)"
+  label_en: "a, ā + i, u → e, o (guṇa)"
+- cat_id: SANDHI.vowel.a_plus_r
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "a, ā + ṛ → ar"
+  label_en: "a, ā + ṛ → ar"
+- cat_id: SANDHI.vowel.a_plus_diphthong_vrddhi
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "a, ā + e, o, ai, au → ai, au (вриддхи)"
+  label_en: "a, ā + e, o, ai, au → ai, au (vṛddhi)"
+- cat_id: SANDHI.vowel.semivowel_substitution
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "i, u, ṛ перед неоднородной гласной → y, v, r"
+  label_en: "i, u, ṛ before a dissimilar vowel → y, v, r"
+- cat_id: SANDHI.vowel.diphthong_ay_av
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "e, o, ai, au перед гласной → ay, av, āy, āv"
+  label_en: "e, o, ai, au before a vowel → ay, av, āy, āv"
+- cat_id: SANDHI.vowel.y_v_loss_external
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "Во внешних сандхи y и v из дифтонга выпадают, зияние остаётся"
+  label_en: "External sandhi: the y or v from a diphthong is dropped, hiatus remains"
+- cat_id: SANDHI.vowel.e_ai_to_a_aa
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "e → a, ai → ā перед гласной (кроме a)"
+  label_en: "e → a, ai → ā before a vowel (except a)"
+- cat_id: SANDHI.vowel.o_au_treatment
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "o → a, au → āv перед гласной"
+  label_en: "o → a, au → āv before a vowel"
+- cat_id: SANDHI.vowel.avagraha_elision
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "e, o + a → e’, o’ (элизия a, авагraha)"
+  label_en: "e, o + a → e’, o’ (elision of a, avagraha)"
+- cat_id: SANDHI.vowel.upasarga_a_plus_r
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "a, ā приставки + ṛ корня → ār"
+  label_en: "a, ā of a prefix + ṛ of a root → ār"
+- cat_id: SANDHI.vowel.upasarga_a_plus_e_o
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "a, ā приставки + e, o корня: утрата a"
+  label_en: "a, ā of a prefix + e, o of a root: loss of a"
+- cat_id: SANDHI.vowel.vrddhi_before_ut_eti_edh
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "a + ūḍh, eti, edh → вриддхи (prāuḍha, upaiti)"
+  label_en: "a + ūḍh, eti, edh → vṛddhi (prāuḍha, upaiti)"
+- cat_id: SANDHI.vowel.pragrhya
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "Не вступающие в сандхи гласные (pragṛhya)"
+  label_en: "Uncombinable final vowels (pragṛhya)"
+- cat_id: SANDHI.vowel.hiatus_general
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "Запрет зияния и его ведийское допущение"
+  label_en: "Prohibition of hiatus and its Vedic admission"
+- cat_id: SANDHI.stop.sonorant_devoicing_ru
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Оглушение сонорных (в конце слова и перед глухими) — только в русском"
+  label_en: "Devoicing of sonorants (word-final and before voiceless) — Russian only"
+- cat_id: SANDHI.stop.palatalization_assimilation_ru
+  block: sandhi
+  parent: SANDHI.stop
+  label_ru: "Уподобление по мягкости (смягчение перед мягкими) — только в русском"
+  label_en: "Assimilation by softness (palatalization) — Russian only"
+  tags: regressive_assimilation
+- cat_id: SANDHI.vowel.positional_reduction_ru
+  block: sandhi
+  parent: SANDHI.vowel
+  label_ru: "Позиционные изменения гласных (редукция, разновидности под ударением) — только в русском"
+  label_en: "Positional vowel changes (reduction, variants under stress) — Russian only"

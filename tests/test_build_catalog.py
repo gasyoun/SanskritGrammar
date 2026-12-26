@@ -64,6 +64,17 @@ def test_cluster_keeps_long_iast_and_deva_prefers_deva_exemplar():
     assert r["books"]["buhler"] == ["1"]
 
 
+def test_cluster_skips_books_outside_the_catalog_contract():
+    # extract_sentences.py pools five books; a cross-script match touching
+    # apte/whitney must be skipped, not crash on a missing BOOK_YEAR key.
+    long = "sa gacchati grāmam iti vadati smarah"
+    a = _sent("a", "kochergina", "1", long, script="iast")
+    b = _sent("b", "apte", "2", "स गच्छति ग्रामम् इति वदति स्मरः", script="deva")
+    assert not bc.in_catalog_scope(_match(a, b, script="cross"))
+    rows = bc.cluster_matches([_match(a, b, script="cross")])
+    assert rows == []
+
+
 def test_write_catalog_tmp(tmp_path):
     rows = bc.cluster_matches([
         _match(

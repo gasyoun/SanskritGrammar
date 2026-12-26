@@ -1,15 +1,22 @@
 {
   "gold_set": "scripts/data/matches_review.tsv",
-  "n_pairs": 128,
+  "n_pairs": 123,
   "operating_threshold": 0.82,
   "verdict_counts": {
-    "spelling_variant": 58,
+    "spelling_variant": 56,
     "length_mismatch": 20,
-    "low_similarity": 50
+    "low_similarity": 47
   },
   "score_stats_by_verdict": {
+    "spelling_variant": {
+      "n": 56,
+      "min": 0.851,
+      "median": 0.923,
+      "mean": 0.9139,
+      "max": 0.99
+    },
     "low_similarity": {
-      "n": 50,
+      "n": 47,
       "min": 0.833,
       "median": 0.833,
       "mean": 0.8337,
@@ -21,42 +28,35 @@
       "median": 0.923,
       "mean": 0.8956,
       "max": 0.947
-    },
-    "spelling_variant": {
-      "n": 58,
-      "min": 0.851,
-      "median": 0.921,
-      "mean": 0.9123,
-      "max": 0.99
     }
   },
   "precision_at_operating_threshold": {
     "cutoff": 0.82,
-    "n_retained": 128,
-    "tp_spelling_variant": 58,
+    "n_retained": 123,
+    "tp_spelling_variant": 56,
     "boundary_length_mismatch": 20,
-    "fp_low_similarity": 50,
-    "precision_strict": 0.4531,
-    "precision_lenient": 0.6094
+    "fp_low_similarity": 47,
+    "precision_strict": 0.4553,
+    "precision_lenient": 0.6179
   },
   "precision_sweep": [
     {
       "cutoff": 0.82,
-      "n_retained": 128,
-      "tp_spelling_variant": 58,
+      "n_retained": 123,
+      "tp_spelling_variant": 56,
       "boundary_length_mismatch": 20,
-      "fp_low_similarity": 50,
-      "precision_strict": 0.4531,
-      "precision_lenient": 0.6094
+      "fp_low_similarity": 47,
+      "precision_strict": 0.4553,
+      "precision_lenient": 0.6179
     },
     {
       "cutoff": 0.85,
-      "n_retained": 75,
-      "tp_spelling_variant": 58,
+      "n_retained": 73,
+      "tp_spelling_variant": 56,
       "boundary_length_mismatch": 16,
       "fp_low_similarity": 1,
-      "precision_strict": 0.7733,
-      "precision_lenient": 0.9867
+      "precision_strict": 0.7671,
+      "precision_lenient": 0.9863
     },
     {
       "cutoff": 0.9,

@@ -60,7 +60,15 @@ def parse_lesson(cell):
     for tok in re.split(r"[;,\s]+", cell):
         if not tok:
             continue
-        values.append(int(tok) if tok.isdigit() else roman_to_int(tok))
+        if tok.isdigit():
+            values.append(int(tok))
+            continue
+        try:
+            values.append(roman_to_int(tok))
+        except KeyError:
+            # Non-Roman lesson tokens — Whitney's appendix sections "A"/"B"
+            # in sentences.json are not lesson numbers; skip them (H9050).
+            continue
     return min(values) if values else None
 
 

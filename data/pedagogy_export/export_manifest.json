@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-09-06T11:39:18Z",
+  "generated_at": "2026-12-15T16:29:19Z",
   "generator": "scripts/build_pedagogy_export.py",
   "feeds": [
     {
@@ -13,7 +13,7 @@
     {
       "id": "difficulty_ordering_stats",
       "path": "data/pedagogy_export/difficulty_ordering_stats.json",
-      "sha256": "4100010f8e09158f2dcd34ec2c0c5138c6eb99ff8c2b0335102effe41ca4e5c5",
+      "sha256": "4fd678d216bf035e0defafcdceecbe3483eb555dc8685a5a463aafe0603c590d",
       "rights": "aggregate-public-safe",
       "consumer_hint": "advisory sequencing metadata (Hop C)"
     },
@@ -34,7 +34,7 @@
     {
       "id": "difficulty_ordering_textbook_join",
       "path": "data/pedagogy_export/difficulty_ordering_textbook_frequency_join.tsv",
-      "sha256": "1e8c747b12741ce083ccb380adb64646c8c18854e673ea5dd5775ac63810470e",
+      "sha256": "bd7083e8ac0ea6e2e74c2ba9c3c7c87baff61429cf8dd68c598d1356fd469032",
       "rights": "aggregate-public-safe",
       "consumer_hint": "textbook lesson vs frequency join"
     },

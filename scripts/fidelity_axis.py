@@ -100,6 +100,12 @@ def main():
     uf = UnionFind()
     nodes = {}
     for m in matches:
+        # Same three-book contract as build_catalog.in_catalog_scope: apte /
+        # whitney pairs are outside the fidelity axis (H9050 — the enlarged
+        # match pool now produces apte-earliest clusters, which BOOK_YEAR
+        # never carried).
+        if m["a"]["book"] not in BOOK_YEAR or m["b"]["book"] not in BOOK_YEAR:
+            continue
         a, b = m["a"], m["b"]
         nodes[a["id"]] = a
         nodes[b["id"]] = b

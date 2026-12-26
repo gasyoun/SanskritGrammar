@@ -1,0 +1,27 @@
+---
+title: "Бюлер 1923 — проверка утверждений"
+sidebar_label: "Бюлер: проверка утверждений"
+---
+
+import BuhlerClaims from '@site/src/components/BuhlerClaims';
+
+# Бюлер, «Руководство к элементарному курсу санскритского языка» (рус. изд. Стокгольм, 1923): проверка утверждений
+
+Первый кросс-грамматический порт двухосевого реестра Кочергиной
+([H797 Phase 2](https://github.com/gasyoun/Uprava/blob/main/FINDINGS.md)): каждое проверяемое
+утверждение упражнений оценивается по **двум осям** — **фактическая истинность** (верно ли оно
+относительно корпуса DCS-2021 и грамматики Уитни 1889, с конкретным числом) и
+**методологическая оправданность подачи** (уместны ли порядок изложения, выдвижение редкой
+формы как центральной, сокрытие корпусной частотности). Вердикты воспроизводимы скриптом
+[`verify_claims_dcs.py`](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/verify_claims_dcs.py);
+полный разбор с синтезом — [`CLAIMS_VERIFIED.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/CLAIMS_VERIFIED.md).
+
+Реестр — [`claims.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/BuhlerLeitfaden_1923/claims.yml).
+
+<BuhlerClaims/>
+
+> **Права.** Оверлей размещает поверх читательского сайта только *нашу* верификационную
+> метадату (числа, вердикты и минимальную формулировку комментируемого утверждения) — это
+> не переиздание текста.
+
+_Dr. Mārcis Gasūns_

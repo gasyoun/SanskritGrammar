@@ -1,6 +1,6 @@
 # H7248 — Sanskrit morphological tagging: Qwen3.5-9B against ByT5-Sanskrit on DCS gold
 
-_Created: 24-10-2026 · Executed: 25-10-2026 · Executor: DeepSeek v4.1 Flash (`deepseek/deepseek-flash`)_
+_Created: 24-10-2026 · Executed: 25-10-2026 · Executor: DeepSeek v4.1 Flash (`deepseek/deepseek-flash`) · Addendum: 29-11-2026 (`glm-5.3-flash`): §8_
 
 **Status: PARTIAL.** The frozen, reproducible measurement harness and Arm A's pinned
 published figures are done. Arm B (Qwen3.5-9B) is **not measured**: no Qwen3.5-9B weights
@@ -89,6 +89,9 @@ labelled **not comparable at token level** in the results JSON
 
 ### Arm B — Qwen3.5-9B: NOT MEASURED
 
+> **29-11-2026 addendum:** lane re-probed and pinned (`qwen/qwen3.5-9b` exists on OpenRouter;
+> this box's key is spend-free by policy); the runner is now ready to fire — see [§8](#8-addendum--29-11-2026-executor-glm-535-flash-opencode-lane-triple-probed-runner-ready-to-fire).
+
 Blocker, recorded verbatim in [`reports/h7248_results.json`](h7248_results.json):
 no Qwen3.5-9B weights reachable — no local Ollama endpoint (`127.0.0.1:11434` refused
 connection) and no sanctioned API lane for this model on this executor. Zero-shot and
@@ -170,3 +173,72 @@ git diff --exit-code reports/h7248_results.json reports/h7248_tables.md   # iden
 ```
 
 No network, no sampling, no clock in the payload: re-derivation is byte-identical.
+
+## 8. Addendum — 29-11-2026 (executor `GLM-5.3-Flash`, opencode): lane triple-probed, runner ready to fire
+
+Arm B is still **NOT MEASURED** — and the blocker is now pinned to a precise, dated,
+human-only decision, with everything around it already built.
+
+**The probe** ([`data/h7248/armb_lane_probe_29-11-2026.json`](../data/h7248/armb_lane_probe_29-11-2026.json)):
+
+1. Local inference runtimes: all dead (ports 11434/1234/8080/8000/5000/4891, no Ollama).
+2. The OpenRouter catalog **contains `qwen/qwen3.5-9b`** — the exact model this handoff names
+   is one funded key away.
+3. A real completion call is refused: this box's `OPENROUTER_API_KEY` is pinned at a
+   **$0.00 monthly limit** ("$0.21 of $0.00 used; resets 2026-12-01"). The reset changes
+   nothing — the limit itself is zero, i.e. the lane was configured spend-free. No alternate
+   sanctioned lane exists on the box (the harness's own keys are GLM-family, not a
+   benchmark-spend lane).
+
+Spending money on ~2,000 inference calls is a **budget-sanction decision, human-only** —
+an agent does not take it. That is why this addendum lands preparation, not numbers, and
+every Arm B claim remains unwritten.
+
+**Landed so Arm B is one decision + one command away:**
+
+- [`scripts/h7248_armb_fewshot.py`](../scripts/h7248_armb_fewshot.py) →
+  [`data/h7248/armb_fewshot.json`](../data/h7248/armb_fewshot.json): the protocol's training-side
+  in-context examples, pinned — one usable sentence per stratum, chapters disjoint from the frozen
+  sample, ids disjoint from all 1,000 gold ids, chapter sha256s recorded. It also pins the **full
+  tag inventory** the prompt carries: 12 UPOS tags, 9 FEATS keys, **38 FEATS pairs** — small enough
+  that the inventory requirement is satisfiable verbatim, not by schema description.
+- [`scripts/h7248_qwen_runner.py`](../scripts/h7248_qwen_runner.py): the pre-registered protocol as
+  code — temperature 0, reasoning disabled, full inventory + one worked example (zero-shot) or all
+  four training-side examples (3-shot), CoNLL-U-column JSON output with `_`→empty normalisation,
+  checkpoint/resume (a killed run loses only in-flight sentences), retries with backoff, and the
+  per-arm **inference-cost ledger** (wall time, prompt/completion tokens, request/retry/parse
+  counts) the handoff's step 5 requires. `--selftest` and offline `--dry-run` PASS; no network
+  call is made without an explicit run.
+- [`scripts/h7248_tagging_bench.py`](../scripts/h7248_tagging_bench.py) extended additively:
+  `--predictions-3shot`, `--cost-zeroshot`, `--cost-3shot`; default output unchanged apart from the
+  sharpened Arm B blocker text (regenerated JSON committed; rerun stays byte-identical).
+- Both `--check` paths now hash **LF-normalised bytes**: the git blob is LF, but a Windows
+  checkout with `core.autocrlf=true` smudged `gold_sample.jsonl` to CRLF and broke verification on
+  this box (red on Windows, green on the original box — now green on both).
+
+**Unlock (the only remaining human act):** raise the OpenRouter key's monthly limit (order of
+magnitude: 2–3 M tokens, a few dollars at 9B pricing — see the probe receipt), then
+
+```
+python scripts/h7248_qwen_runner.py            # both arms, checkpointed
+python scripts/h7248_tagging_bench.py --predictions data/h7248/predictions/armB-zeroshot.jsonl \
+    --predictions-3shot data/h7248/predictions/armB-3shot.jsonl \
+    --cost-zeroshot data/h7248/predictions/armB-zeroshot.cost.json \
+    --cost-3shot data/h7248/predictions/armB-3shot.cost.json
+```
+
+The refutation condition (§5), the comparability statement (§4) and the no-cross-arm-claim rule
+are unchanged until those numbers exist.
+
+## 9. Verifier recipe (updated 29-11-2026)
+
+```
+python scripts/h7248_freeze_dcs_sample.py --check   # gold sha256 vs manifest: PASS (CRLF-tolerant)
+python scripts/h7248_armb_fewshot.py --check        # 4 training-side ids disjoint from gold: PASS
+python scripts/h7248_qwen_runner.py --selftest      # parse/normalise/prompt-build: PASS
+python scripts/h7248_tagging_bench.py --check       # frozen-sample integrity: PASS
+python scripts/h7248_tagging_bench.py               # rewrites reports/h7248_results.json + tables
+git diff --exit-code reports/h7248_results.json reports/h7248_tables.md   # identical bytes
+```
+
+All offline; the runner makes no network call without an explicit (non-`--dry-run`) invocation.
