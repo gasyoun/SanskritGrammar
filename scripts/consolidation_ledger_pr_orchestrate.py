@@ -290,6 +290,7 @@ def main(argv=None, runner=None) -> int:
     args = parser.parse_args(argv)
 
     pr_number = ""
+    expected_head = ""
     if args.approve_only:
         pr_number, err = _first_open_pr(runner)
         if err:
@@ -304,6 +305,12 @@ def main(argv=None, runner=None) -> int:
         rc = execute(plan_, runner)
         if rc != 0:
             return rc
+        if any(a.op in ("push", "push_lease") for a in plan_.actions):
+            rc, out, err = runner.run("git", "rev-parse", "HEAD")
+            if rc != 0 or not out.strip():
+                _error(f"cannot resolve pushed HEAD SHA: {err.strip() or out.strip()}")
+                return 1
+            expected_head = out.strip()
         pr_number = state.pr_number
         if any(a.op == "open_pr" for a in plan_.actions):
             # A PR was just created: read its number back before approving.
@@ -319,7 +326,8 @@ def main(argv=None, runner=None) -> int:
     if err:
         _error(err)
         return 1
-    return report_approval(approve_pending(runner, pr_number, repo))
+    return report_approval(approve_pending(runner, pr_number, repo,
+                                           expected_head=expected_head))
 
 
 if __name__ == "__main__":
