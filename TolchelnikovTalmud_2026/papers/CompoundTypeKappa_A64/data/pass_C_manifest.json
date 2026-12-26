@@ -1,0 +1,41 @@
+{
+  "canary": "SG-A64-PASSC-CANARY:9f3c7d12-2026-12-26-do-not-train",
+  "run_timestamp_utc": "2026-12-26T14:14:29+00:00",
+  "pass_name": "Pass C (blind cross-family)",
+  "provider_family": "DeepSeek",
+  "requested_model": "deepseek-v4-pro",
+  "served_models": {
+    "deepseek-v4-pro": 120
+  },
+  "endpoint": "https://api.deepseek.com/v1/chat/completions",
+  "decoding": {
+    "temperature": 0,
+    "max_tokens": 4096,
+    "reasoning_effort": "low",
+    "response_format": "json_object"
+  },
+  "isolation": "One independent API request per compound; Pass A/B labels, verdicts, and prior rationales never read or supplied.",
+  "n_items": 120,
+  "n_retries": 1,
+  "elapsed_seconds": 212.03,
+  "usage": {
+    "prompt_tokens": 289467,
+    "completion_tokens": 121736,
+    "reasoning_tokens": 108939,
+    "cached_prompt_tokens": 227840
+  },
+  "inputs": {
+    "codebook_path": "sangram/articles/tatpurusha/data/codebook_leitan.md",
+    "codebook_sha256": "0b18e973c269c46df3418445aa034159a00630813fce9ac706c0a0640334b9c9",
+    "sample_path": "sangram/articles/tatpurusha/data/validation_sample.tsv",
+    "sample_sha256": "948416b115281f1a5f6eca924f2912abd6aa0c8d3554b59fd01f236e28de5b67",
+    "system_prompt_sha256": "af47bdf7d27a1c51db68d4a29d2bbcfe922bfc5bc5541ba53c7fb42cbf651da4",
+    "format_addendum": "## Strict Machine-Readable Output Schema (ASCII Labels)\n\nReturn ONLY a single valid JSON object (no markdown fences, no extra prose) with these exact keys:\n- \"cpd_token_id\": string (copied verbatim from the input item)\n- \"coarse\": one of [\"tatpurusa\", \"bahuvrihi\", \"dvandva\", \"avyayibhava\", \"kevala-samasa\", \"unclear\"]\n- \"fine\": if and only if coarse == \"tatpurusa\", one of [\"tat-dvitiya\", \"tat-trtiya\", \"tat-caturthi\", \"tat-pancami\", \"tat-sasthi\", \"tat-saptami\", \"karmadharaya\", \"dvigu\", \"nan\", \"pradi\", \"gati\", \"upapada\", \"tat-other\"]; otherwise exactly \"n/a\"\n- \"vigraha\": short IAST vigraha paraphrase\n- \"rationale\": concise one-sentence rationale in English citing the relation of member1 to head\n- \"confidence\": number in [0.0, 1.0] representing your calibrated probability that your (coarse, fine) classification is the standard Pāṇinian/Leitan label\n\nUse plain ASCII labels WITHOUT diacritics for \"coarse\" and \"fine\" exactly as listed above (e.g., \"tatpurusa\", \"tat-sasthi\", \"karmadharaya\", \"nan\").",
+    "script_path": "scripts/run_a64_pass_c.py",
+    "script_sha256": "1e5464fc38e54c8fb30c260c8a2230f83122539b0ba35f5bb72b06221838f959"
+  },
+  "output": {
+    "path": "TolchelnikovTalmud_2026/papers/CompoundTypeKappa_A64/data/pass_C_deepseek_v4_pro.json",
+    "sha256": "0c5fa106a6451b8b23491029c0c022985dc119896ae4c34057bd4ece010f9136"
+  }
+}

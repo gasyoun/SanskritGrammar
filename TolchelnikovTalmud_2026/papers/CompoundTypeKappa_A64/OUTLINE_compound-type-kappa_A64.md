@@ -1,8 +1,8 @@
 # A64 — Can Pāṇinian compound type be recovered from an unannotated corpus? A two-pass κ study (outline)
 
-_Created: 22-07-2026 · Last updated: 22-07-2026_
+_Created: 22-07-2026 · Last updated: 26-12-2026_
 
-**ID:** A64 · **Readiness:** 2/5 → 3/5 (this handoff) · **Home:** SanskritGrammar ·
+**ID:** A64 · **Readiness:** 3/5 → 4/5 (ACL uplift 26-12-2026: blind cross-family Pass C + full ACL metrics + ReproEvalCard + Section E) · **Home:** SanskritGrammar ·
 **Venue candidates:** ISCLS / WSC-2027-computational / NLP4DH / LREC-COLING (a human `@DECIDE`s;
 see § "Venue" below — not chosen here).
 Paper layer of the [Sangram morphology programme](https://github.com/gasyoun/SanskritGrammar/blob/main/ROADMAP_GRAMMAR_CORPUS_ACL_2026_2027.md),
@@ -44,6 +44,11 @@ in its abstract, not buried in a limitations footnote.
 | published RU pilot (source study) | [`sangram/articles/tatpurusha/index.mdx`](https://github.com/gasyoun/SanskritGrammar/blob/main/sangram/articles/tatpurusha/index.mdx), [v0.25.0](https://github.com/gasyoun/SanskritGrammar/releases/tag/v0.25.0) |
 | method-design rationale (Path A/B/C) | [`SANGRAM_P4_TATPURUSA_PILOT_DESIGN_PATHS_2026.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/docs/SANGRAM_P4_TATPURUSA_PILOT_DESIGN_PATHS_2026.md) |
 | same-model-family contamination caveat | [`GOLD_PROVENANCE_AUDIT_2026H2.md`](https://github.com/gasyoun/SanskritGrammar/blob/main/GOLD_PROVENANCE_AUDIT_2026H2.md) (H1272) |
+| blind cross-family Pass C (DeepSeek V4 Pro) | `data/pass_C_deepseek_v4_pro.json`, `data/pass_C_manifest.json`, `scripts/run_a64_pass_c.py` |
+| ACL-uplift metrics, soft labels & tables | `data/a64_uplift_metrics.json`, `data/soft_labels_A64.json`, `data/a64_uplift_tables.md`, `scripts/a64_acl_uplift.py` |
+| blinded human adjudication packet (32 contested items) | `data/human_adjudication_queue_32.tsv` (zero model labels; `@DECIDE` gate) |
+| reproducibility & ARR Section E card | `ReproEvalCard_A64.md` |
+| citation verification dossier | `sweeps/2026-12-26-a64-citation-dossier.md` |
 
 ## Section outline
 
@@ -65,8 +70,9 @@ in its abstract, not buried in a limitations footnote.
 
 ## To 3/5 → 5/5
 
-- **3/5 (this handoff):** English DRAFT with live-verified related work (≥6 citations fetched this session), numbers audited against the frozen JSONs, same-model-family caveat in abstract + limitations, venue proposed not chosen.
-- **5/5:** a true cross-vendor or human second annotator (replacing/supplementing the Sonnet-5 pass) to measure genuine inter-annotator reliability rather than within-family reproducibility; venue `@DECIDE` + submission; author pass; ORCID/byline finalized.
+- **3/5 (H1466):** English DRAFT with live-verified related work (6 citations), frozen JSON numbers audited, same-model-family caveat in abstract + limitations.
+- **4/5 (26-12-2026 `/acl-uplift`):** Blind cross-family Pass C (`deepseek-v4-pro`, `n = 120`), Fleiss κ / Krippendorff α / Gwet AC1 / BP-κ / Wilson 95% CIs / work-clustered bootstrap CIs / MDE & power / HLV soft labels / DCS `-tva` & `prameha-jit` sensitivity slices / Pass C calibration diagnostic, `ReproEvalCard_A64.md`, ARR Section E disclosure, canary string, 13-citation verification dossier, blinded 32-item human adjudication queue.
+- **5/5:** Blinded human adjudication of `data/human_adjudication_queue_32.tsv` (and ideally a second human Sanskritist for `human×human` κ); venue `@DECIDE` + submission; author final sign-off.
 
 ---
 

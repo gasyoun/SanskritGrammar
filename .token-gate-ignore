@@ -18,3 +18,8 @@ docs/BUHLER_LESSON_XXXI_GUIDE_2026-12-13.md
 # Сгенерированные TSV-таблицы кроссуока PWG -> Aṣṭādhyāyī (scripts/pwg_panini_crosswalk.py);
 # партиционирование сломало бы потребителей (pwg_derivation_layer.py и др.).
 data/pwg_panini_crosswalk/pwg_panini_*.tsv
+
+# A64 ACL-uplift data JSONs (generated/model-output data, not prose or code)
+# and the monolithic paper manuscript draft (kept intact for review & citations).
+TolchelnikovTalmud_2026/papers/CompoundTypeKappa_A64/data/*.json
+TolchelnikovTalmud_2026/papers/CompoundTypeKappa_A64/DRAFT_compound-type-kappa_A64.md
