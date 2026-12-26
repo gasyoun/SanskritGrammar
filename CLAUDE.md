@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-_Created: 20-07-2026 · Last updated: 30-11-2026 — H8659 claims pass: 9/9 CI validators + 10/10 npm scripts still match; ERRATA.mdx, tracked-MDX discovery, rolling nightly ledger PR, pre-push/token gates, rugram + llms.txt brought in; 30-11 close pass: commands-table errata row aligned with `ERRATA.mdx`_
+_Created: 20-07-2026 · Last updated: 26-12-2026 — audit truth sync: 11/11 CI validators, #1313 pre-push gates landed, MonierWilliams_1899 claims directory noted_
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in
 this repository.
@@ -93,7 +93,9 @@ Python, contract, frontend, and site gates"; step "Pipeline validators") is a **
 6. `python scripts/article_validate.py --all`
 7. `python scripts/consolidation_ledger_refresh.py --check`
 8. `python scripts/build_grammar_lab.py --check`
-9. `python scripts/build_bibtex.py --check`
+9. `python scripts/build_relations.py --check`
+10. `python scripts/build_bibtex.py --check`
+11. `python scripts/check_comparison_method.py`
 
 If `--check` fails with "stale", refresh and commit: `python scripts/consolidation_ledger_refresh.py` (no `--check`) — a nightly
 ([`.github/workflows/consolidation-ledger-nightly.yml`](https://github.com/gasyoun/SanskritGrammar/blob/main/.github/workflows/consolidation-ledger-nightly.yml),
@@ -187,8 +189,9 @@ silent-revert block (`scripts/pre_push_stale_base_check.py`; escape
 `ALLOW_STALE_BASE_PUSH=1` for a deliberate revert only), the CRLF-in-blob gate and the
 CHANGELOG `[Unreleased]` queue gate. Work in a session-unique worktree;
 `core.hooksPath=.githooks`.
-Two of that hook's gates are dormant here: `scripts/changelog_unreleased_gate.py` and
-`scripts/pushed_conflict_markers.py` are absent, so pre-push prints `SKIPPED` for the
-CHANGELOG-queue and conflict-marker gates.
+`scripts/changelog_unreleased_gate.py` and `scripts/pushed_conflict_markers.py` landed
+in PR #1313, and `scripts/pre_push_main_line_gate.py` + `scripts/guard_firing_log.py`
+landed in PR #1316 (no longer dormant). Only `scripts/guard_escape_gate.py` remains
+absent here (falls back to `~/.claude/hooks/`).
 
 _Dr. Mārcis Gasūns_
