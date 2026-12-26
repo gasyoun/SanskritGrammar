@@ -10,7 +10,7 @@ kosha `sandhi-drills` (data-v0.2.0, `data/sandhi/sandhi_drills.tsv`) columns:
 id  type  rule  category  lesson  difficulty  question  answer  choices  context
 ```
 
-Emeneo drills keep the exact column set; `--check` mode asserts ≥50 rows.
+The [editorial crosswalk](editorial/README.md) links these IDs to Russian and English exercise numbers. `--check` compares all three generated files with a fresh build.
 
 ## Field mapping
 
@@ -22,16 +22,16 @@ Emeneo drills keep the exact column set; `--check` mode asserts ≥50 rows.
 | `category` | rule class | kosha corpus-sandhi taxonomy: `vowel coalescence` (41–49), `visarga` (50–59), `anusvāra / nasal` (60–65), `consonant` (66–71), `unchanged junction` |
 | `lesson` | «После X занятия» anchor | first MG-course lesson number of the exercise: Ex11→7, Ex12→6, Ex13→7, Ex14→5 (full hint preserved in `context`) |
 | `difficulty` | junction type | `identify`=easy, sentence `join`=medium, compound=medium |
-| `question`/`answer` | derived | answer computed by the committed rules-41–71 junction engine, never hand-recited |
+| `question`/`answer` | derived | junction engine applied after [scoped readings](editorial/readings.tsv), with the exceptions below |
 | `choices` | — | answer + 3 deterministic auto-generated distractors (unchanged surface, vowel-cycle mutation, hyphenated/misending variant) — documented as mechanical, not philological |
 | `context` | provenance | `Emeneau&vanNooten 2nd ed. Ex.N item L; rule EXX (Whitney ch.III); После … занятия` |
 
 ## Interpretation decisions (rule-faithful, documented)
 
-1. **Engine over recitation.** All answers come from `junction()` in
-   `scripts/build_emeneo_sandhi_drills.py` implementing pamphlet rules 41–71.
-   The gate: every worked example the pamphlet prints for those rules must be
-   reproduced exactly (37/37).
+1. **Scope.** The regression set covers 37 selected worked examples. ESD-0067
+   is a full-stop control. ESD-0089 takes the missing item number from group
+   241. For ESD-0012, §47 preserves the second vowel without applying §43
+   again. For ESD-0042 and ESD-0028, §§52 and 55 take precedence over §56.
 2. **Pamphlet typos, engine follows Whitney:** the pamphlet prints `vāñ mama`
    (rule 69) — Whitney 161a, cited by that rule, gives `vāṅ`; excluded from
    parity, engine gives `vāṅmadhura` for `vāk+madhura`.
@@ -55,7 +55,7 @@ Emeneo drills keep the exact column set; `--check` mode asserts ≥50 rows.
 
 - The junction/rule layer DUPLICATES kosha corpus-sandhi coverage (the same
   Whitney rules induce kosha's 13k-rule table).
-- The ITEM layer ENRICHES: 94 human-authored practice instances keyed to MG's
+- The ITEM layer ENRICHES: 94 derived practice items keyed to MG's
   own course lessons (Kochergina/Zaliznyak/Elizarenkova anchors), a corpus the
   kosha drills (auto-induced from DCS) do not contain. Verdict: **gold
   enrichment**.

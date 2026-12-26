@@ -1,5 +1,7 @@
 """H4486 — Emeneo sandhi-exercises → sandhi-drills gold enrich (offline)."""
 import csv
+import re
+from collections import Counter
 import subprocess
 import sys
 from pathlib import Path
@@ -20,7 +22,7 @@ def test_parity_gate_passes():
     """The engine reproduces every pamphlet worked example (rules 41-71)."""
     out = subprocess.run([sys.executable, str(BUILDER), "--check"],
                          capture_output=True, text=True)
-    assert "PARITY FAIL" not in out.stdout + out.stderr, out.stdout + out.stderr
+    assert out.returncode == 0, out.stdout + out.stderr
 
 
 def test_at_least_50_drills():
@@ -50,7 +52,7 @@ def test_types_and_categories_valid():
 def test_choices_are_4way_mcq():
     for r in _rows():
         choices = r["choices"].split(" | ")
-        assert len(choices) == 4, r["id"]
+        assert len(choices) == len(set(choices)) == 4, r["id"]
         assert choices[0] == r["answer"], r["id"]
 
 
@@ -70,19 +72,24 @@ def test_engine_s_final_and_e_final_paths():
     never exercise (all printed rule-59 examples are visarga-final, so the
     -s-final branch shipped broken and parity stayed 37/37). Derivations:
     rules 57+59 (s -> homorganic sibilant), 57+58 (-is/-us + vowel -> -ir/-ur),
-    47+43 (-e -> -a, then guṇa a+ṛ -> ar)."""
+    47 (-e -> -a before a non-a vowel, without a second coalescence)."""
     import importlib.util
 
     spec = importlib.util.spec_from_file_location("build_emeneo", BUILDER)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     cases = [
-        (("purusas", "ca"), "purusaś ca"),
+        (("puruṣas", "ca"), "puruṣaś ca"),
         (("tatas", "ca"), "tataś ca"),
         (("pṛṣṭas", "ca"), "pṛṣṭaś ca"),
         (("itas", "tatas"), "itas tatas"),  # s before dental t stays s
         (("paraśubhis", "akṛntan"), "paraśubhir akṛntan"),
-        (("araṇye", "ṛṣiḥ"), "araṇyarṣiḥ"),
+        (("araṇye", "ṛṣiḥ"), "araṇya ṛṣiḥ"),
+        (("vane", "iha"), "vana iha"),
+        (("tasmāi", "atra"), "tasmā atra"),
+        (("sas", "rājā"), "sa rājā"),
+        (("eṣas", "rājā"), "eṣa rājā"),
+        (("śiśus", "roditi"), "śiśū roditi"),
     ]
     for (w1, w2), expected in cases:
         joined, _rule, _changed = mod.junction(w1, w2)
@@ -92,3 +99,113 @@ def test_engine_s_final_and_e_final_paths():
 def test_context_carries_provenance():
     for r in _rows():
         assert "Emeneau&vanNooten 2nd ed." in r["context"], r["id"]
+
+
+EDITORIAL = TSV.parent / "editorial"
+
+
+def _read_table(path):
+    with path.open(encoding="utf-8", newline="") as fh:
+        rows = list(csv.DictReader(fh, delimiter="\t"))
+    assert rows and all(None not in row and None not in row.values() for row in rows), path
+    return rows
+
+
+def _groups():
+    return [row for path in sorted(EDITORIAL.glob("groups-*.tsv"))
+            for row in _read_table(path)]
+
+
+def _numbers(label):
+    numbers = []
+    for part in label.replace("–", "-").split(","):
+        ends = list(map(int, part.split("-")))
+        numbers.extend(range(ends[0], ends[-1] + 1))
+    return numbers
+
+
+def test_editorial_inventory():
+    groups = _groups()
+    assert [int(r["group_id"]) for r in groups] == list(range(1, 537))
+    assert {int(r["exercise"]) for r in groups} == set(range(1, 30))
+    assert all(r["prompt"] and r["ru_key"] for r in groups)
+    rules = _read_table(EDITORIAL / "rules.tsv")
+    assert [int(r["rule"]) for r in rules] == list(range(1, 72))
+    assert Counter(r["role"] for r in rules) == {
+        "самостоятельное": 39, "вспомогательное": 21, "не найдено": 10, "контроль": 1,
+    }
+    for name, size in [("findings", 38), ("cards", 7)]:
+        records = _read_table(EDITORIAL / (name + ".tsv"))
+        assert len(records) == len({r["id"] for r in records}) == size
+
+
+def test_crosswalk_covers_each_drill_once():
+    groups = {r["group_id"]: r for r in _groups() if 11 <= int(r["exercise"]) <= 14}
+    links = _read_table(EDITORIAL / "crosswalk.tsv")
+    assert len(links) == len(groups) == 57
+    assert {r["group_id"] for r in links} == set(groups)
+    drills = {r["id"]: r for r in _rows()}
+    source = (TSV.parent / "extracted" / "emeneo-sandhi-exercises-2019.txt").read_text(
+        encoding="utf-8").splitlines()
+    seen = []
+    basis = Counter()
+    for row in links:
+        group = groups[row["group_id"]]
+        for key in ("exercise", "ru_items", "items_1968"):
+            assert row[key] == group[key], row
+        line = source[int(row["line_2019"]) - 1]
+        label = row["label_2019"]
+        if label == "?":
+            assert row["group_id"] == "241" and row["basis"] == "stems"
+            assert line.startswith(". tat- + chāyā") and group["ru_items"] == "1"
+        else:
+            assert line.split(".", 1)[0].replace(" ", "") == label, row
+            assert _numbers(label) == _numbers(group["items_1968"]), row
+            same = _numbers(label) == _numbers(group["ru_items"])
+            assert row["basis"] == ("same" if same else "renumbered")
+        if not row["drill_ids"]:
+            assert row["note"]
+            continue
+        for did in row["drill_ids"].split(","):
+            ctx = drills[did]["context"]
+            m = re.search(r"Ex\.(\d+) item ([\d,-]+)", ctx)
+            assert m and m.groups() == (row["exercise"], "1" if label == "?" else label), did
+            seen.append(did)
+            basis[row["basis"]] += 1
+    assert len(seen) == len(set(seen)) == len(drills) == 94
+    assert set(seen) == set(drills)
+    assert basis == {"same": 49, "renumbered": 44, "stems": 1}
+
+
+def test_readings_are_scoped_to_source_and_group():
+    groups = {r["group_id"]: r for r in _groups()}
+    links = {r["group_id"]: r for r in _read_table(EDITORIAL / "crosswalk.tsv")}
+    readings = _read_table(EDITORIAL / "readings.tsv")
+    assert {r["group_id"] for r in readings} == {"219", "230", "238", "251", "253"}
+    source = (TSV.parent / "extracted" / "emeneo-sandhi-exercises-2019.txt").read_text(
+        encoding="utf-8").splitlines()
+    drills = {r["id"]: r for r in _rows()}
+    for r in readings:
+        group = r["group_id"]
+        link = links[group]
+        assert all(r[k] == link[k] for k in ("exercise", "label_2019"))
+        assert r["extracted"] in source[int(link["line_2019"]) - 1]
+        assert r["editorial"] in groups[group]["prompt"].split()
+        changed = [drills[did] for did in link["drill_ids"].split(",")
+                   if r["editorial"] in drills[did]["question"]]
+        assert changed and all("editorial group " + group in d["context"] for d in changed)
+
+
+def test_editorial_regressions():
+    drills = {r["id"]: r for r in _rows()}
+    for number, rule, answer in [
+        (12, "E47", "araṇya ṛṣiḥ"), (21, "E57+E59", "puruṣaś ca"),
+        (28, "E55", "devā rocante"), (29, "E56", "śiśū roditi"),
+        (34, "E57+E58", "cakṣur nyamiṣat"), (42, "E52", "sa rājā"),
+        (51, "E45", "bravīmy upāyam"), (52, "E60", "upāyaṃ cintayet"),
+        (67, "E-none", "iti. sas"), (70, "E67", "sthānāc caliṣyati"),
+        (75, "E-none", "kadā cit"), (89, "E67", "tacchāyā"),
+    ]:
+        row = drills[f"ESD-{number:04d}"]
+        assert (row["rule"], row["answer"]) == (rule, answer), row
+    assert "editorial group 241" in drills["ESD-0089"]["context"]

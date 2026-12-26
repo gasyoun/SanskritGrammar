@@ -12,11 +12,14 @@ stdlib HTMLParser — no poppler, no LibreOffice/pandoc on this box).
 
 | file | paragraphs | exercise headings | numbered item marks |
 |---|---|---|---|
-| emeneo-sandhi-exercises-2016.txt | 362 | ~24 (heading-glued) | ~260 |
-| emeneo-sandhi-exercises-2017.txt | 387 | 26 | ~280 |
-| emeneo-sandhi-exercises-2019.txt | 462 | 26 (all detected) | ~330 |
+| emeneo-sandhi-exercises-2016.txt | 362 | 26 | 202 |
+| emeneo-sandhi-exercises-2017.txt | 387 | 26 | 207 |
+| emeneo-sandhi-exercises-2019.txt | 462 | 26 | 238 |
 
 Machine-readable: `emeneo_items_census.tsv`, `emeneo_build_summary.json`.
+
+See the [editorial concordance](editorial/README.md) for the 536 groups, rule index,
+reading variants and mapping of exercises 11–14 to individual drill IDs.
 
 ## Verdict per source
 
@@ -38,13 +41,11 @@ Machine-readable: `emeneo_items_census.tsv`, `emeneo_build_summary.json`.
   kept, the dropped twin logged in `excluded`). Final split: 76 join + 18
   identify (see summary JSON); categories sum to 94.
 - Format: kosha `sandhi-drills` gold columns (see EMENEO_FORMAT_MAPPING.md).
-- Every answer is derived by the committed junction engine (rules 41–71) and
-  parity-gated against **37 worked examples printed in the pamphlet itself**
-  (`parity: 37/37` in the build output; also enforced by
-  `tests/test_emeneo_sandhi_drills.py`).
-- Documented exclusions (5 junctions/compounds + 1 phrase-context rule):
-  ambiguous or morphology-dependent junctions are excluded, never guessed —
-  full list in `emeneo_build_summary.json` (`excluded`) and in
-  EMENEO_FORMAT_MAPPING.md.
+- The engine passes 37 selected examples. The editorial regression tests
+  also cover §§47, 52, 55–56 and the scoped teaching readings.
+  ESD-0067 is a punctuation control. ESD-0093 retains the compound override.
+- The build summary records five excluded compounds and one dropped
+  duplicate. The unparsed Ex. 11 item 13 is tracked separately in the
+  [crosswalk](editorial/crosswalk.tsv) as group 208.
 
 _Dr. Mārcis Gasūns_

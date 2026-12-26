@@ -8,13 +8,12 @@ Pipeline
        via stdlib HTMLParser; conversion done off-repo, .doc files stay local).
     2. Census all three vintages (2016/2017/2019 = same pamphlet, 2nd rev. ed.);
        2019 is the primary (cleanest, all 26+ exercise headings intact).
-    3. Split Exercises 11–14 (the external-sandhi exercises) into items, then
-       split sentence items into per-junction drills.
+    3. Split Exercises 11–14 into items, apply five scoped editorial readings
+       to the 2019 exercise layer, then derive per-junction drills.
     4. Derive every answer mechanically with a junction engine implementing the
        pamphlet's own rules 41–71 (Whitney refs included) — nothing is
        hand-recited. Ambiguous/optional-rule junctions are EXCLUDED, not guessed.
-    5. Parity gate: the engine must reproduce every worked example the pamphlet
-       itself gives for rules 41–71; any mismatch fails the build.
+    5. Check the selected worked examples in PARITY before emitting any files.
     6. Emit kosha sandhi-drills-format TSV (id,type,rule,category,lesson,
        difficulty,question,answer,choices,context) + census TSV + numbers JSON.
 
@@ -23,6 +22,7 @@ Usage:  python3 scripts/build_emeneo_sandhi_drills.py [--check]
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 import sys
@@ -145,11 +145,9 @@ def junction(w1: str, w2: str) -> tuple[str, str, bool]:
         if i == "a":  # 46: after short diphthong initial a- drops
             return (w1 + " '" + w2[1:], "E46", True)
         if i in VOWEL:  # 47: -e before other vowel -> -a
-            # then the ordinary a-junction resolves the surface form
-            # (e.g. e + ṛ -> a + ṛ -> ar, araṇye + ṛṣiḥ -> araṇyarṣiḥ);
-            # w2's initial vowel is never dropped (H4486 verifier fix).
-            joined, _sub, _ch = junction(w1[:-1] + "a", w2)
-            return (joined, "E47", True)
+            # §47 leaves the following vowel intact (group 203). Reapplying
+            # §43 here incorrectly turns araṇya ṛṣiḥ into araṇyarṣiḥ.
+            return (w1[:-1] + "a " + w2, "E47", True)
         return (f"{w1} {w2}", "E-none", False)
     if fcls == "o":
         if i == "a":  # 48-excluded case: o + a- -> av + a -> ā
@@ -160,7 +158,7 @@ def junction(w1: str, w2: str) -> tuple[str, str, bool]:
     if fcls == "ai":
         if i in VOWEL:  # 47: -āi -> -ā ; plain -ai not attested before vowels
             if w1.endswith("āi"):
-                return (w1[:-2] + "ā" + w2[1:], "E47", True)
+                return (w1[:-2] + "ā " + w2, "E47", True)
             raise ValueError(f"unimplemented ai-junction: {w1}+{w2}")
         return (f"{w1} {w2}", "E-none", False)
     if fcls == "au":  # 48: -au -> -āv ; -āu -> -āv
@@ -170,6 +168,11 @@ def junction(w1: str, w2: str) -> tuple[str, str, bool]:
 
     # --- visarga-line finals: s / r / ḥ -----------------------------------
     if f in "srḥ":
+        # Apply the special -s deletions before the general r-initial case.
+        if w1 in ("sas", "eṣas") and i not in VOWEL:
+            return (w1[:-1] + " " + w2, "E52", True)
+        if i == "r" and w1.endswith("ās"):
+            return (w1[:-1] + " " + w2, "E55", True)
         if i == "r":  # 56: before r- drop, lengthen preceding short simple v
             if f == "ḥ":
                 pass  # fall through to visarga logic below
@@ -185,8 +188,6 @@ def junction(w1: str, w2: str) -> tuple[str, str, bool]:
                 if w1.endswith(("is", "us")):  # 57+58: -is/-us + vowel -> -ir/-ur
                     return (w1[:-1] + "r " + w2, "E57+E58", True)
                 return (w1[:-1] + " " + w2, "E51", True)  # 51: -as + other vowel -> a
-            if w1 in ("sas", "eṣas"):  # 52: sas/eṣas + consonant
-                return (w1[:-1] + " " + w2, "E52", True)
             if w1.endswith(("ās", "ais")) and _voiced_cons(i):  # 55: -ās/-ais + voiced
                 return (w1[:-1] + " " + w2, "E55", True)
             if w1.endswith("ās") and i in VOWEL:  # 55 before vowel too
@@ -562,6 +563,18 @@ LESSON_HINT = {
 }
 
 
+def editorial_readings() -> dict[tuple[int, str], tuple[str, str, str]]:
+    """Treat extraction and teaching text as distinct witnesses."""
+    result = {}
+    with (DATA / "editorial" / "readings.tsv").open(encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f, delimiter="\t"):
+            key = int(row["exercise"]), row["label_2019"]
+            if key in result:
+                raise ValueError(f"Duplicate editorial locus {key}")
+            result[key] = row["extracted"], row["editorial"], row["group_id"]
+    return result
+
+
 def build(vintage: str = "2019") -> dict:
     src = SRC / f"emeneo-sandhi-exercises-{vintage}.txt"
     census = [census_file(SRC / f"emeneo-sandhi-exercises-{y}.txt") for y in (2016, 2017, 2019)]
@@ -570,11 +583,19 @@ def build(vintage: str = "2019") -> dict:
     excluded: list[str] = []
     sid = 0
 
+    pending = editorial_readings() if vintage == "2019" else {}
+
     # sentence items → per-junction drills
     for blk in extract_sentences_2019(src):
         ex_no = blk["exercise"]
         for item in parse_sentence_items(blk["block"], ex_no):
-            words = item["words"]
+            words = item["words"].copy()
+            reading = pending.pop((ex_no, item["label"]), None)
+            if reading:
+                original, replacement, group = reading
+                if words.count(original) != 1:
+                    raise ValueError(f"Check editorial group {group}: expected one {original!r}")
+                words[words.index(original)] = replacement
             if len(words) < 2:
                 continue
             try:
@@ -600,6 +621,13 @@ def build(vintage: str = "2019") -> dict:
                 )
                 ctx = (f"Emeneau&vanNooten 2nd ed. Ex.{ex_no} item {item['label']}; "
                        f"rule {rule} (Whitney ch.III); {LESSON_HINT[ex_no]}")
+                if reading and replacement in (w1, w2):
+                    ctx += f"; editorial group {group}: {original} → {replacement}"
+                if (ex_no, item["label"], w1, w2) == (13, "22-25", "iti", "sas"):
+                    # Keep the historical ID but make the full stop explicit.
+                    question = "Retain the sentence boundary between iti and sas. Choose the punctuated reading."
+                    answer = "iti. sas"
+                    ctx += "; punctuation control, not an intra-sentence junction"
                 drills.append({
                     "id": did, "type": typ, "rule": rule, "category": CATEGORY[rule],
                     "lesson": LESSON_OF_EX[ex_no], "difficulty": "easy" if not changed else "medium",
@@ -607,6 +635,9 @@ def build(vintage: str = "2019") -> dict:
                     "choices": " | ".join([answer] + _distractors(answer, plain)),
                     "context": ctx,
                 })
+
+    if pending:
+        raise ValueError(f"Unmatched editorial loci: {sorted(pending)}")
 
     # compounds
     for comp in parse_compounds_2019(src):
@@ -636,6 +667,8 @@ def build(vintage: str = "2019") -> dict:
         did = f"ESD-{sid:04d}"
         ctx = (f"Emeneau&vanNooten 2nd ed. Ex.{comp['exercise']} item {comp['num'] or '?'} "
                f"(compound '{comp['meaning']}'); {LESSON_HINT[comp['exercise']]}")
+        if comp["exercise"] == 14 and not comp["num"] and key == ("tat", "chāyā"):
+            ctx = ctx.replace("Ex.14 item ?", "Ex.14 item 1") + "; number from editorial group 241"
         first_rule = junction(stems[0], stems[1])[1] if len(stems) > 1 else "E-none"
         drills.append({
             "id": did, "type": "join", "rule": first_rule, "category": CATEGORY.get(first_rule, "vowel coalescence"),
@@ -672,12 +705,12 @@ TSV_COLS = ["id", "type", "rule", "category", "lesson", "difficulty",
             "question", "answer", "choices", "context"]
 
 
-def write_tsv(path: Path, rows: list[dict], cols: list[str] | None = None) -> None:
+def render_tsv(rows: list[dict], cols: list[str] | None = None) -> str:
     cols = cols or TSV_COLS
     lines = ["\t".join(cols)]
     for r in rows:
         lines.append("\t".join(str(r[c]).replace("\t", " ") for c in cols))
-    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return "\n".join(lines) + "\n"
 
 
 def main() -> int:
@@ -700,36 +733,39 @@ def main() -> int:
     result = build()
     drills, census, excluded = result["drills"], result["census"], result["excluded"]
 
-    if args.check:
-        tsv = DATA / "emeneo_sandhi_drills.tsv"
-        if not tsv.exists():
-            print("CHECK FAIL: output missing")
-            return 2
-        lines = tsv.read_text(encoding="utf-8").strip().split("\n")
-        if len(lines) - 1 < 50:
-            print(f"CHECK FAIL: only {len(lines)-1} drills (<50)")
-            return 2
-        print(f"CHECK PASS: {len(lines)-1} drills, header ok")
-        return 0
-
-    DATA.mkdir(parents=True, exist_ok=True)
-    write_tsv(DATA / "emeneo_sandhi_drills.tsv", drills)
-    write_tsv(DATA / "emeneo_items_census.tsv",
-              [{"file": c["file"], "paragraphs": c["paragraphs"],
-                "exercise_headings": c["exercise_headings"],
-                "numbered_item_marks": c["numbered_item_marks"],
-                "exercises": ",".join(map(str, c["exercises"]))} for c in census],
-              cols=["file", "paragraphs", "exercise_headings",
-                    "numbered_item_marks", "exercises"])
-    (DATA / "emeneo_build_summary.json").write_text(json.dumps({
+    if len(drills) < 50:
+        print(f"CHECK FAIL: only {len(drills)} drills (<50)")
+        return 2
+    census_rows = [{**c, "exercises": ",".join(map(str, c["exercises"]))} for c in census]
+    summary = {
         "vintage": result["vintage"],
         "drills": len(drills),
-        "by_type": {t: sum(1 for d in drills if d["type"] == t) for t in {d["type"] for d in drills}},
-        "by_category": {c: sum(1 for d in drills if d["category"] == c) for c in {d["category"] for d in drills}},
+        "by_type": {t: sum(d["type"] == t for d in drills) for t in ("join", "identify")},
+        "by_category": {c: sum(d["category"] == c for d in drills)
+                        for c in sorted({d["category"] for d in drills})},
         "parity_examples_passed": len(PARITY),
         "census": census,
         "excluded": excluded,
-    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    }
+    outputs = {
+        "emeneo_sandhi_drills.tsv": render_tsv(drills),
+        "emeneo_items_census.tsv": render_tsv(
+            census_rows, ["file", "paragraphs", "exercise_headings",
+                          "numbered_item_marks", "exercises"]),
+        "emeneo_build_summary.json": json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
+    }
+    if args.check:
+        stale = [name for name, data in outputs.items()
+                 if not (DATA / name).is_file() or (DATA / name).read_text(encoding="utf-8") != data]
+        if stale:
+            print("CHECK FAIL: missing or stale:", ", ".join(stale))
+            return 2
+        print(f"CHECK PASS: {len(drills)} drills, all three outputs match")
+        return 0
+
+    DATA.mkdir(parents=True, exist_ok=True)
+    for name, data in outputs.items():
+        (DATA / name).write_text(data, encoding="utf-8", newline="\n")
 
     print(f"parity: {len(PARITY)}/{len(PARITY)} pamphlet examples reproduced")
     print(f"drills: {len(drills)} "
