@@ -44,4 +44,4 @@ def test_croissant_jsonld_real_sha256_digests() -> None:
         rel = fo["contentUrl"].removeprefix(repo_prefix)
         disk = ROOT / rel
         assert disk.exists(), f"Missing file referenced in Croissant: {rel}"
-        assert fo["sha256"] == hashlib.sha256(disk.read_bytes()).hexdigest()
+        assert fo["sha256"] == hashlib.sha256(disk.read_bytes().replace(b"\r\n", b"\n")).hexdigest()

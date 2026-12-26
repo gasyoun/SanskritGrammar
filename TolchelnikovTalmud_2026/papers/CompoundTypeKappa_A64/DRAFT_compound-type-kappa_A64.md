@@ -3,40 +3,31 @@
 _Created: 22-07-2026 · Last updated: 26-12-2026_
 
 **ID:** A64 · **Readiness:** 4/5 (ACL methodology uplift executed — cross-family Pass C, clustered CIs, power/MDE, HLV soft labels, ReproEvalCard, Section E disclosure; human adjudication & venue `@DECIDE` remain — see [OUTLINE](OUTLINE_compound-type-kappa_A64.md)) ·
-**Venue:** proposed, not chosen — see OUTLINE § Venue candidates · **Home:** SanskritGrammar ·
+**Venue:** workshop / short methodology note candidate (ISCLS / NLP4DH / WSC-2027), not yet chosen — see OUTLINE § Venue candidates · **Home:** SanskritGrammar ·
 **Canary:** `SG-A64-BENCH-CANARY:4c8e2a71-2026-12-26-do-not-train`
 
 Mārcis Gasūns, independent scholar ([ORCID 0000-0003-4513-884X](https://orcid.org/0000-0003-4513-884X)), gasyoun@ya.ru
 
 ## Abstract
 
-The Digital Corpus of Sanskrit (DCS) marks that a token is a member of a compound and gives
-its segmentation, but does not annotate the compound's Pāṇinian semantic type — tatpuruṣa
-(determinative), bahuvrīhi (possessive/exocentric), dvandva (coordinate), or avyayībhāva
-(adverbial). I test whether that type can be recovered under an explicit Pāṇinian codebook,
-and how reliably, using three blind LLM classification passes over a seeded sample of 120
-two-member compounds drawn from 442,649 candidates across 57 DCS works: two within-family
-passes (Anthropic Opus 4.8, Pass A; Anthropic Sonnet 5, Pass B) and a blind cross-family
-pass (DeepSeek V4 Pro, Pass C; `temperature=0`, `reasoning_effort="low"`). All reported
-channels are `model×model` (no `human×human` gold is yet available). At the coarse tier
-(`n = 120`), within-family agreement is high (Cohen's κ = 0.9295, item 95% CI [0.8356, 1.0]
-pinned; work-clustered CI [0.8349, 1.0000], `CLEAR`), while cross-family agreement drops
-but remains substantial (A×C κ = 0.8174 [0.6812, 0.9266], B×C κ = 0.7911 [0.6459, 0.9077],
-both `BOUNDARY_DEMOTE` under the pre-registered 0.70 CI lower-bound floor, Gwet's AC1 ≥
-0.9176); three-way agreement clears the floor (Fleiss' κ = 0.8454, Krippendorff's α =
-0.8458, item CI [0.7445, 0.9297], work-clustered [0.7413, 0.9286], `CLEAR`, 110/120
-unanimous). At the fine case-relation (vibhakti) tier, cross-family agreement unexpectedly
-*exceeds* within-family agreement: A×C κ = 0.8173 (`n = 90`, item CI [0.7137, 0.9082]
-`CLEAR`, work-clustered [0.6905, 0.8970] `BOUNDARY_DEMOTE`) versus A×B κ = 0.7201 (`n = 93`,
-pinned CI [0.6017, 0.8171], `BOUNDARY_DEMOTE`) and B×C κ = 0.7476 (`n = 90`, [0.6344,
-0.8516], `BOUNDARY_DEMOTE`); three-way fine α = 0.7642 (`n = 89`, [0.6710, 0.8474],
-`BOUNDARY_DEMOTE`). Four DCS `-tva` taddhita-suffix artifacts account for 3/20 (15%) of A×B
-fine disagreements, and one sampled item (`prameha-jit`) overlaps a worked codebook
-example; sensitivity slices excluding them are reported beside the full denominators. I
-conclude that the coarse class is reliably recoverable across model families (`CLEAR` in
-three-way α), whereas the fine vibhakti tier sits at the decision boundary (`BOUNDARY_DEMOTE`)
-and preserves soft label variation across 32 contested items queued for blinded human
-adjudication.
+The Digital Corpus of Sanskrit (DCS) marks compound membership (`Case=Cpd`) and segmentation,
+but not Pāṇinian semantic type. I test whether type is reliably recoverable under Edgar
+Leitan's Pāṇinian codebook using three blind LLM passes over 120 seeded two-member
+compounds from 442,649 candidates across 57 DCS works: Anthropic Opus 4.8 (A), Sonnet 5 (B),
+and a blind cross-family pass, DeepSeek V4 Pro (C; `temperature=0`, `reasoning_effort="low"`).
+All channels are `model×model` (no `human×human` gold yet). At the coarse tier (`n=120`),
+within-family A×B is high (κ=0.9295, pinned 95% CI [0.8356, 1.0], `CLEAR`), while
+cross-family pairs drop (A×C κ=0.8174 [0.6812, 0.9266], B×C κ=0.7911 [0.6459, 0.9077], both
+`BOUNDARY_DEMOTE`; Gwet's AC1 ≥ 0.9176); three-way Krippendorff's α clears the pre-registered
+0.70 CI floor (α=0.8458 [0.7445, 0.9297], work-clustered [0.7413, 0.9286], `CLEAR`, 110/120
+unanimous). At the fine vibhakti tier, cross-family A×C (κ=0.8173, `n=90`, item CI [0.7137,
+0.9082] `CLEAR`, clustered [0.6905, 0.8970] `BOUNDARY_DEMOTE`) exceeds within-family A×B
+(κ=0.7201, `n=93`, pinned [0.6017, 0.8171], `BOUNDARY_DEMOTE`) — though the paired difference
+(`10` vs `4` two-vs-one splits) is not significant (exact McNemar `p=0.1796`). Three-way fine
+α=0.7642 (`n=89`, [0.6710, 0.8474], `BOUNDARY_DEMOTE`). Four DCS `-tva` suffix artifacts drive
+3/20 (15%) of A×B fine disagreements; one codebook-example overlap (`prameha-jit`) shifts κ
+by ≤0.0036. Coarse class is reliably recoverable across families; fine vibhakti stays at the
+boundary, with 32 contested items queued in a blinded packet for human adjudication.
 
 ## 1. Introduction
 
@@ -161,8 +152,7 @@ The frozen A×B pin check (`B = 2000`, `seed = 20260715`) matches `kappa_result.
 byte-for-value; uplift bootstrap CIs use `B = 5000`, `seed = 20261226`, reported at both
 item level and DCS-work-clustered level (57 clusters).
 
-**Pre-registered gate-band rule.** `CLEAR` if `CI₉₅,ₗₒ ≥ 0.70`; `BOUNDARY_DEMOTE` if
-`point ≥ 0.70 > CI₉₅,ₗₒ`; `FAIL` if `point < 0.70`.
+**Pre-registered gate-band rule (κ/α chosen conservatively over AC1).** `CLEAR` if `CI₉₅,ₗₒ ≥ 0.70`; `BOUNDARY_DEMOTE` if `point ≥ 0.70 > CI₉₅,ₗₒ`; `FAIL` if `point < 0.70`. Under 77.5–79.2% `tatpuruṣa` prevalence, κ/α penalize chance agreement more sharply than Gwet's AC1; keeping κ/α as the gate floor ensures minority classes (`bahuvrīhi`, `dvandva`) cannot be masked by majority-class agreement, while AC1 is reported alongside to diagnose prevalence effects.
 
 **Sensitivity & artifact flags.** Auditing `validation_sample.tsv` against the codebook and
 DCS `head_lemma` revealed two non-trivial artifacts (reported *beside*, never replacing,
@@ -191,6 +181,8 @@ The frozen H989/v0.25.0 pins remain byte-identical: A×B coarse **κ = 0.9295** 
 | A×C fine | cross-family | 90 (45) | 78/90 = 0.8667 [0.7813, 0.9221] | 0.467 | **0.8173** [0.7137, 0.9082] | [0.6905, 0.8970] | 0.8549 | 0.8556 (13) | 0.8182 | `CLEAR` / `BOUNDARY_DEMOTE` |
 | B×C fine | cross-family | 90 (45) | 73/90 = 0.8111 [0.7182, 0.8786] | 0.467 | **0.7476** [0.6344, 0.8516] | [0.6336, 0.8362] | 0.7941 | 0.7954 (13) | 0.7478 | `BOUNDARY_DEMOTE` / `BOUNDARY_DEMOTE` |
 
+_Table 1 note:_ Frozen H989 CIs use `B=2000, seed=20260715` (`[0.8356, 1.0]`, `[0.6017, 0.8171]`); Table 1 uses `B=5000, seed=20261226` uniformly across all 6 pairs for exact comparability.
+
 **Three-way agreement (Opus 4.8 × Sonnet 5 × DeepSeek V4 Pro):**
 - **Coarse (`n = 120`, 57 works):** 110/120 unanimous (`0.9167`, Wilson CI `[0.8534, 0.9541]`), 120/120 ≥2/3 majority, **Fleiss' κ = 0.8454** (`[0.7415, 0.9274]`), **Krippendorff's α = 0.8458** (item CI `[0.7445, 0.9297]`, work-clustered `[0.7413, 0.9286]`), mean item entropy `H = 0.0765` bits → **`CLEAR` / `CLEAR`**.
 - **Fine (unanimous `tatpurusa`, `n = 89`, 44 works):** 67/89 unanimous (`0.7528`, Wilson CI `[0.6540, 0.8307]`), 86/89 ≥2/3 majority, 3 all-distinct splits, **Fleiss' κ = 0.7633** (`[0.6696, 0.8473]`), **Krippendorff's α = 0.7642** (item CI `[0.6710, 0.8474]`, work-clustered `[0.6586, 0.8339]`), mean `H = 0.2495` bits → **`BOUNDARY_DEMOTE` / `BOUNDARY_DEMOTE`**.
@@ -202,11 +194,11 @@ The frozen H989/v0.25.0 pins remain byte-identical: A×B coarse **κ = 0.9295** 
 ### 4.2 Disagreement anatomy (why A×C beats A×B at fine grain)
 
 **Coarse tier (10 non-unanimous items of 120).** The original 3 A×B disagreements sit on
-the endocentric/exocentric and coordinate boundaries (`3557900 viśiṣṭa-guṇāḥ`, `3579374
-laukika-parīkṣakāṇām`, `5530319 jīra-dānum`). Crossing to DeepSeek V4 Pro adds 7 more
+the endocentric/exocentric and coordinate boundaries (`3557900 viśiṣṭa-guṇāḥ` "distinguished qualities / whose qualities are distinguished", `3579374
+laukika-parīkṣakāṇām` "ordinary [people] and investigators / ordinary investigators", `5530319 jīra-dānum` "swift-giving / gift of speed"). Crossing to DeepSeek V4 Pro adds 7 more
 disagreements, **4 of which are a single systematic shift**: C labels `-ābha`, `-mātra`,
 `-ujjvala`, and `śata-` compounds as **bahuvrīhi** where both A and B label them
-**tatpuruṣa** (`padma-ābham`, `naga-mātraiḥ`, `jaṭhara-ujjvalā`, `śata-vitṛṇṇaḥ`). Because
+**tatpuruṣa** (`padma-ābham` "lotus-like", `naga-mātraiḥ` "mountain-sized", `jaṭhara-ujjvalā` "belly-bright", `śata-vitṛṇṇaḥ` "hundred-pierced"). Because
 `tatpurusa` is 77.5–79.2% of the sample, those handful of exocentric flips pull pairwise
 cross-family κ down by 0.11–0.14 points while Gwet's AC1 remains ≥ 0.9176.
 
@@ -219,10 +211,9 @@ tat-sasthi`, and `tat-other ↔ tat-trtiya`.
 
 Crucially, across the 89 items all three passes call `tatpurusa`, **`A == C ≠ B` occurs 10
 times**, vs `B == C ≠ A` (5 times), `A == B ≠ C` (4 times), and all-three-distinct (3 times:
-`etad-artham`, `puṭana-auṣadham`, `draṣṭu-kāmyayā`). On the 10 `A == C ≠ B` items, Opus 4.8
+`etad-artham` "for this purpose", `puṭana-auṣadham` "roasting/incineration medicine", `draṣṭu-kāmyayā` "with desire to see"). On the 10 `A == C ≠ B` items, Opus 4.8
 and DeepSeek V4 Pro agree on `tat-sasthi`/`tat-saptami` where Sonnet 5 chooses
-`karmadharaya`/`upapada`/`tat-caturthi`/`tat-dvitiya`/`tat-saptami`/`tat-other`. Thus, at fine grain,
-**reasoning-tier similarity outweighs shared-vendor lineage**.
+`karmadharaya`/`upapada`/`tat-caturthi`/`tat-dvitiya`/`tat-saptami`/`tat-other`. **Statistical test (important caution):** this `10` vs `4` difference is **not** statistically significant at `n = 89` (exact two-sided paired McNemar / binomial `p = 0.1796`, one-sided `p = 0.0898`; exact χ² goodness-of-fit over `(10, 5, 4)`, `χ² = 3.2632, p = 0.1956`). Combined with unarchived legacy Pass A/B decoding parameters, this is suggestive of capability/prompting similarity outweighing vendor correlation at fine grain — not a proven causal effect.
 
 ### 4.3 Sensitivity slices, power/MDE, and Pass C calibration
 
@@ -230,10 +221,15 @@ and DeepSeek V4 Pro agree on `tat-sasthi`/`tat-saptami` where Sonnet 5 chooses
 |---|---:|---:|---:|---|---|
 | A×B coarse excl. `prameha-jit` (codebook example) | 119 | 116/119 | 0.9293 | [0.8354, 1.0000] | `CLEAR` |
 | A×B fine excl. `prameha-jit` | 92 | 72/92 | 0.7165 | [0.6059, 0.8200] | `BOUNDARY_DEMOTE` |
+| A×B coarse excl. 4 DCS `-tva` suffix items | 116 | 113/116 | 0.9290 | [0.8332, 1.0000] | `CLEAR` |
 | A×B fine excl. 4 DCS `-tva` suffix items | 89 | 72/89 | 0.7520 | [0.6412, 0.8501] | `BOUNDARY_DEMOTE` |
+| A×B fine excl. both `-tva` and `prameha-jit` | 88 | 71/88 | 0.7487 | [0.6353, 0.8494] | `BOUNDARY_DEMOTE` |
 | A×C fine excl. 4 DCS `-tva` suffix items | 86 | 76/86 | 0.8419 | [0.7427, 0.9245] | `CLEAR` |
+| B×C fine excl. 4 DCS `-tva` suffix items | 86 | 70/86 | 0.7545 | [0.6402, 0.8570] | `BOUNDARY_DEMOTE` |
 | A×B×C fine excl. 4 DCS `-tva` suffix items (α) | 85 | 66/85 | 0.7863 | [0.6981, 0.8658] | `BOUNDARY_DEMOTE` |
 | A×B×C fine excl. both `-tva` and `prameha-jit` (α) | 84 | 65/84 | 0.7832 | [0.6920, 0.8628] | `BOUNDARY_DEMOTE` |
+
+_(Full matrix including `caru-kalpaḥ` flagging is in `data/soft_labels_A64.json`; all three passes unanimously labeled `caru-kalpaḥ` as `tat-sasthi`.)_
 
 **Power and MDE (α = 0.05, 80% power, one-sided vs. κ₀ = 0.70):**
 - A×B coarse (`n = 120`, SE = 0.0409): MDE = 0.1017, power = 1.000.
@@ -242,9 +238,8 @@ and DeepSeek V4 Pro agree on `tat-sasthi`/`tat-saptami` where Sonnet 5 chooses
 - A×B fine (`n = 93`, SE = 0.0540): MDE = 0.1343, power = 0.102 (~4,137 items needed at κ = 0.7201).
 - A×C fine (`n = 90`, SE = 0.0496): MDE = 0.1233, power = 0.764 (work-clust. 0.703; ~100 items needed).
 
-**Pass C confidence calibration (`model×model` proxy vs. A∩B exact consensus, `n = 97`):**
-Mean self-reported confidence is `0.9349` against exact T1+T2 agreement `0.9072` (10-bin ECE
-= `0.0411`; coarse agreement `0.9485`, ECE = `0.0228`). Notably, DeepSeek V4 Pro assigned
+**Pass C inter-model conformity proxy (vs. A∩B exact consensus, `n = 97` — NOT ground-truth calibration).**
+Because A∩B consensus is itself LLM-derived, the 10-bin ECE (`0.0411` exact; `0.0228` coarse) measures *cross-family conformity*, not calibration against human gold. Mean self-reported confidence is `0.9349` against exact T1+T2 agreement `0.9072` (coarse agreement `0.9485`). Notably, DeepSeek V4 Pro assigned
 its absolute lowest confidence to the DCS `-tva` suffix artifact `anya-tvam` (0.62) and
 placed `piśāca-tvam` (0.70) and the A/B `unclear` item `parikramya-āhavanīyasya` (0.70)
 in its second-lowest tier (tied with contested items `puṭana-auṣadham` and `jīra-dānum`;

@@ -24,7 +24,8 @@ OUT_JSONLD = A64_DATA / "croissant_a64.jsonld"
 
 def file_obj(rel_path: str, fid: str, name: str, fmt: str, desc: str) -> dict:
     p = ROOT / rel_path
-    data = p.read_bytes()
+    # LF-normalize before hashing/sizing so Windows CRLF checkouts match Linux CI / git blobs (H1768).
+    data = p.read_bytes().replace(b"\r\n", b"\n")
     return {
         "@type": "cr:FileObject",
         "@id": fid,
