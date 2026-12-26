@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_utc": "2026-12-25T13:34Z",
+  "generated_utc": "2026-12-26T18:40Z",
   "verdict": "tests",
   "tests": {
     "tests/contract/test_pipeline_contracts.py": "unreviewed",
@@ -9,6 +9,8 @@
     "tests/golden/sg_mo_021_future/test_sg_mo_021_golden.py": "unreviewed",
     "tests/integration/test_sg_cli.py": "unreviewed",
     "tests/integration/test_sg_mo_021_future_pipeline.py": "unreviewed",
+    "tests/test_a64_acl_uplift.py": "unreviewed",
+    "tests/test_a64_companions.py": "unreviewed",
     "tests/test_article_validate.py": "unreviewed",
     "tests/test_atlas_build_bundle.py": "unreviewed",
     "tests/test_atlas_build_bundle_e2e.py": "unreviewed",

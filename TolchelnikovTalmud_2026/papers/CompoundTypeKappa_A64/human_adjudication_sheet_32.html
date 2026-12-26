@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A64 Blind Human Adjudication Sheet (32 items)</title>
+<style>
+  :root { --bg:#faf8f4; --card:#fff; --ink:#1e1d1b; --muted:#615d55; --accent:#7c3f1d; --line:#e3ddd2; --ok:#22543d; --warn:#744210; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; z-index:10; background:#fffdf9; border-bottom:1px solid var(--line); padding:12px 20px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  header h1 { margin:0; font-size:17px; color:var(--accent); }
+  .controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .badge { font-size:12px; background:#efe9de; padding:3px 9px; border-radius:99px; color:#3d3830; }
+  button { background:var(--accent); color:#fff; border:none; padding:7px 13px; border-radius:6px; cursor:pointer; font-size:13px; }
+  button.secondary { background:#ede7dc; color:var(--ink); }
+  main { max-width:980px; margin:18px auto; padding:0 16px 60px; }
+  details.rubric { background:#f4efe6; border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin-bottom:16px; }
+  details.rubric summary { cursor:pointer; font-weight:600; color:var(--accent); }
+  .rubric table { width:100%; border-collapse:collapse; margin-top:8px; font-size:13px; }
+  .rubric th, .rubric td { border-bottom:1px solid var(--line); text-align:left; padding:4px 6px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:14px; }
+  .card.done { border-left:4px solid var(--ok); }
+  .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; margin-bottom:6px; }
+  .cpd { font-size:18px; font-weight:700; color:#2b1e14; }
+  .id { font-family:ui-monospace,monospace; font-size:12px; color:var(--muted); }
+  .locus { font-size:13px; color:var(--muted); }
+  .parts { font-size:13px; background:#faf7f1; padding:7px 10px; border-radius:6px; margin:6px 0; }
+  .sent { font-style:italic; font-size:13.5px; color:#38342e; margin:6px 0 10px; overflow-wrap:anywhere; }
+  .form-row { display:grid; grid-template-columns:180px 180px 1fr; gap:8px; margin-top:6px; }
+  @media (max-width:720px) { .form-row { grid-template-columns:1fr; } }
+  label { font-size:12px; color:var(--muted); display:block; }
+  select, input[type=text] { width:100%; padding:6px 8px; border:1px solid #cfc6b8; border-radius:6px; font:inherit; font-size:13px; background:#fff; }
+  .flag { font-size:11px; color:var(--warn); background:#fef6e6; border:1px solid #ebd7aa; padding:2px 6px; border-radius:4px; }
+  footer { text-align:center; color:var(--muted); font-size:12px; margin-top:20px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>A64 Blind Human Adjudication Sheet (32 items)</h1>
+    <div style="font-size:12px;color:var(--muted)">Strictly blinded: zero model labels shown · Source: <code>human_adjudication_queue_32.tsv</code></div>
+  </div>
+  <div class="controls">
+    <span class="badge" id="progress">0 / 32 coded</span>
+    <input type="text" id="annotator" placeholder="Annotator ID / initials" style="width:170px">
+    <button class="secondary" id="exportBtn">Export decisions.json</button>
+    <button class="secondary" id="resetBtn">Reset</button>
+  </div>
+</header>
+<main>
+  <details class="rubric">
+    <summary>Leitan / Pāṇinian Codebook Quick Reference (click to expand)</summary>
+    <table>
+      <tr><th>Coarse label</th><th>Definition / vigraha test</th></tr>
+      <tr><td><code>tatpurusa</code></td><td>uttarapadārthapradhāna — right member dominant (includes <em>karmadhāraya</em> &amp; <em>dvigu</em>)</td></tr>
+      <tr><td><code>bahuvrihi</code></td><td>anyapadārthapradhāna — exocentric / possessive ("one whose…")</td></tr>
+      <tr><td><code>dvandva</code></td><td>ubhayapadārthapradhāna — coordinate ("X and Y")</td></tr>
+      <tr><td><code>avyayibhava</code></td><td>pūrvapadārthapradhāna — left member dominant, indeclinable/adverbial</td></tr>
+      <tr><td><code>kevala-samasa</code></td><td>residual compound outside the four coordinate classes</td></tr>
+      <tr><td><code>unclear</code></td><td>evidence insufficient or DCS artifact (e.g., taddhita suffix <code>-tva</code>)</td></tr>
+    </table>
+    <p style="font-size:12.5px;margin:8px 0 0"><strong>Fine (iff coarse = <code>tatpurusa</code>):</strong> <code>tat-dvitiya</code> (acc) · <code>tat-trtiya</code> (ins) · <code>tat-caturthi</code> (dat) · <code>tat-pancami</code> (abl) · <code>tat-sasthi</code> (gen) · <code>tat-saptami</code> (loc) · <code>karmadharaya</code> (same case) · <code>dvigu</code> (numeral first) · <code>nan</code> (negation) · <code>pradi</code> · <code>gati</code> · <code>upapada</code> (kṛt head) · <code>tat-other</code>. Otherwise set fine to <code>n/a</code>.</p>
+  </details>
+  <div id="list"></div>
+  <footer>Autosaved locally in browser <code>localStorage</code>. Nothing leaves your machine until you click Export.</footer>
+</main>
+<script>
+const ITEMS = [{"cpd_token_id": "1385811", "sent_dcs_id": "77886", "locus": "Haṭhayogapradīpikā HYP, Caturthopadeśaḥ s92", "compound_reconstructed": "nāda-bandhena", "compound_surface": "nādabandhena", "member1_unsandhied": "nāda", "member1_lemma": "nāda", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "bandhena", "head_lemma": "bandha", "head_upos": "NOUN", "head_case": "Ins", "head_gender": "Masc", "head_number": "Sing", "head_dict_grammar": "m", "sentence_text": "baddhaṃ tu nādabandhena manaḥ saṃtyaktacāpalam", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "1542869", "sent_dcs_id": "616916", "locus": "Kathāsaritsāgara KSS, 3, 2 s61", "compound_reconstructed": "etad-artham", "compound_surface": "etadartham", "member1_unsandhied": "etad", "member1_lemma": "etad", "member1_upos": "PRON", "member1_dict_grammar": "pron", "head_unsandhied": "artham", "head_lemma": "artha", "head_upos": "NOUN", "head_case": "Acc", "head_gender": "Masc", "head_number": "Sing", "head_dict_grammar": "mn", "sentence_text": "pracchāditaitadarthaṃ syāddevī jātviti cintayan", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "3557900", "sent_dcs_id": "46344", "locus": "Mṛgendraṭīkā MṛgṬīkā zu MṛgT, Vidyāpāda, 12, 5.2 s1", "compound_reconstructed": "viśiṣṭa-guṇāḥ", "compound_surface": "viśiṣṭaguṇāḥ", "member1_unsandhied": "viśiṣṭa", "member1_lemma": "viśiṣ", "member1_upos": "VERB", "member1_dict_grammar": "7.P.", "head_unsandhied": "guṇāḥ", "head_lemma": "guṇa", "head_upos": "NOUN", "head_case": "Nom", "head_gender": "Masc", "head_number": "Plur", "head_dict_grammar": "mn", "sentence_text": "śabdasparśarūparasagandhā aviśiṣṭaguṇā anabhivyaktaviśeṣatvena tāvanmātrapade bhūtaprakṛtitvarūpe yojitāstanmātrāśabdena jñeyāḥ", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "4494697", "sent_dcs_id": "4072", "locus": "Suśrutasaṃhitā Su, Sū., 46 s195", "compound_reconstructed": "tīkṣṇa-uṣṇam", "compound_surface": "tīkṣṇauṣṇam", "member1_unsandhied": "tīkṣṇa", "member1_lemma": "tīkṣṇa", "member1_upos": "ADJ", "member1_dict_grammar": "adj", "head_unsandhied": "uṣṇam", "head_lemma": "uṣṇa", "head_upos": "ADJ", "head_case": "Nom", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "adj", "sentence_text": "tīkṣṇoṣṇaṃ kaṭukaṃ pīlu sasnehaṃ kaphavātajit", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "1725575", "sent_dcs_id": "449016", "locus": "Kāmasūtra KāSū, 4, 1 s20", "compound_reconstructed": "adhikṣepa-vacanam", "compound_surface": "adhikṣepavacanam", "member1_unsandhied": "adhikṣepa", "member1_lemma": "adhikṣepa", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "vacanam", "head_lemma": "vacana", "head_upos": "NOUN", "head_case": "Acc", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "sādhikṣepavacanaṃ tv enaṃ mitrajanamadhyastham ekākinaṃ vāpyupālabheta", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "1939324", "sent_dcs_id": "387744", "locus": "Laṅkāvatārasūtra LAS, 2 s99", "compound_reconstructed": "ajala-padam", "compound_surface": "ajalapadam", "member1_unsandhied": "ajala", "member1_lemma": "ajala", "member1_upos": "NOUN", "member1_dict_grammar": "n", "head_unsandhied": "padam", "head_lemma": "pada", "head_upos": "NOUN", "head_case": "Nom", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "mn", "sentence_text": "atha khalu mahāmatir bodhisattvo mahāsattvo bhagavantametadavocatkatamadbhagavan aṣṭottarapadaśatam bhagavānāha utpādapadam anutpādapadam nityapadamanityapadam lakṣaṇapadam alakṣaṇapadam sthityanyathātvapadam asthityanyathātvapadaṃ kṣaṇikapadam akṣaṇikapadaṃ svabhāvapadam asvabhāvapadam śūnyatāpadam aśūnyatāpadam ucchedapadam anucchedapadaṃ cittapadam acittapadam madhyamapadam amadhyamapadaṃ śāśvatapadam aśāśvatapadam pratyayapadam apratyayapadam hetupadamahetupadam kleśapadam akleśapadam tṛṣṇāpadam atṛṣṇāpadam upāyapadam anupāyapadam kauśalyapadam akauśalyapadam śuddhipadam aśuddhipadam yuktipadam ayuktipadam dṛṣṭāntapadam adṛṣṭāntapadam śiṣyapadam aśiṣyapadam gurupadam agurupadam gotrapadam agotrapadam yānatrayapadam ayānatrayapadam nirābhāsapadam anirābhāsapadam praṇidhānapadam apraṇidhānapadam trimaṇḍalapadam atrimaṇḍalapadam nimittapadam animittapadam sadasatpakṣapadam asadasatpakṣapadam ubhayapadam anubhayapadam svapratyātmāryajñānapadam asvapratyātmāryajñānapadam dṛṣṭadharmasukhapadam adṛṣṭadharmasukhapadam kṣetrapadam akṣetrapadam aṇupadam anaṇupadam jalapadam ajalapadam dhanvapadam adhanvapadam bhūtapadam abhūtapadam saṃkhyāgaṇitapadam asaṃkhyāgaṇitapadam abhijñāpadam anabhijñāpadam khedapadam akhedapadam ghanapadam aghanapadam śilpakalāvidyāpadam aśilpakalāvidyāpadam vāyupadam avāyupadam bhūmipadam abhūmipadam cintyapadam acintyapadam prajñaptipadam aprajñaptipadam svabhāvapadam asvabhāvapadam skandhapadam askandhapadam sattvapadam asattvapadam buddhipadam abuddhipadam nirvāṇapadam anirvāṇapadam jñeyapadamajñeyapadam tīrthyapadam atīrthyapadam ḍamarapadam aḍamarapadam māyāpadam amāyāpadam svapnapadamasvapnapadam marīcipadam amarīcipadam bimbapadam abimbapadam cakrapadam acakrapadam gandharvapadam agandharvapadam devapadamadevapadam annapānapadamanannapānapadam maithunapadam amaithunapadam dṛṣṭapadam adṛṣṭapadam pāramitāpadam apāramitāpadam śīlapadam aśīlapadam somabhāskaranakṣatrapadam asomabhāskaranakṣatrapadam satyapadamasatyapadam phalapadam aphalapadam nirodhapadam anirodhapadam nirodhavyutthānapadam anirodhavyutthānapadam cikitsāpadam acikitsāpadam lakṣaṇapadam alakṣaṇapadam aṅgapadam anaṅgapadam kalāvidyāpadam akalāvidyāpadam dhyānapadam adhyānapadam bhrāntipadam abhrāntipadam dṛśyapadam adṛśyapadam rakṣyapadam arakṣyapadam vaṃśapadam avaṃśapadam ṛṣipadam anarṣipadam rājyapadam arājyapadam grahaṇapadam agrahaṇapadam ratnapadam aratnapadam vyākaraṇapadam avyākaraṇapadam icchantikapadam anicchantikapadam strīpuṃnapuṃsakapadam astrīpuṃnapuṃsakapadam rasapadam arasapadam kriyāpadam akriyāpadam dehapadam adehapadam tarkapadam atarkapadam calapadam acalapadam indriyapadam anindriyapadam saṃskṛtapadam asaṃskṛtapadam hetuphalapadamahetuphalapadam kaniṣṭhapadamakaniṣṭhapadam ṛtupadam anṛtupadam drumagulmalatāvitānapadam adrumagulmalatāvitānapadam vaicitryapadam avaicitryapadaṃ deśanāvatārapadam adeśanāvatārapadam vinayapadam avinayapadaṃ bhikṣupadam abhikṣupadam adhiṣṭhānapadam anādhadhiṣṭhānapadam akṣarapadam anakṣarapadam", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "4570897", "sent_dcs_id": "11990", "locus": "Suśrutasaṃhitā Su, Utt., 8 s6", "compound_reconstructed": "sirā-jāḥ", "compound_surface": "sirājāḥ", "member1_unsandhied": "sirā", "member1_lemma": "sirā", "member1_upos": "NOUN", "member1_dict_grammar": "f", "head_unsandhied": "jāḥ", "head_lemma": "ja", "head_upos": "ADJ", "head_case": "Nom", "head_gender": "Fem", "head_number": "Plur", "head_dict_grammar": "adj", "sentence_text": "arśo'nvitaṃ bhavati vartma tu yattathārśaḥ śuṣkaṃ tathārbudamatho piḍakāḥ sirājāḥ", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "4629004", "sent_dcs_id": "470807", "locus": "Sāṃkhyakārikābhāṣya SKBh zu SāṃKār, 23.2 s1", "compound_reconstructed": "kāmāvasāyi-tvam", "compound_surface": "kāmāvasāyitvam", "member1_unsandhied": "kāmāvasāyi", "member1_lemma": "kāmāvasāyin", "member1_upos": "ADJ", "member1_dict_grammar": "adj", "head_unsandhied": "tvam", "head_lemma": "tva", "head_upos": "NOUN", "head_case": "Nom", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "yatrakāmāvasāyitvaṃ brahmādistambaparyantaṃ yatra kāmastatraivāsya svecchayā sthānāsanavihārān ācaratīti", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "5253413", "sent_dcs_id": "697013", "locus": "Āśvālāyanaśrautasūtra ĀśvŚS, 7, 3 s24", "compound_reconstructed": "ṣoḍaśi-pātreṇa", "compound_surface": "ṣoḍaśipātreṇa", "member1_unsandhied": "ṣoḍaśi", "member1_lemma": "ṣoḍaśin", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "pātreṇa", "head_lemma": "pātra", "head_upos": "NOUN", "head_case": "Ins", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "ṣoḍaśipātreṇa bhakṣiṇaḥ", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "5573463", "sent_dcs_id": "600680", "locus": "Ṛgveda ṚV, 6, 10 s5", "compound_reconstructed": "puru-vājābhiḥ", "compound_surface": "puruvājābhiḥ", "member1_unsandhied": "puru", "member1_lemma": "puru", "member1_upos": "ADJ", "member1_dict_grammar": "adj", "head_unsandhied": "vājābhiḥ", "head_lemma": "vāja", "head_upos": "NOUN", "head_case": "Ins", "head_gender": "Fem", "head_number": "Plur", "head_dict_grammar": "m", "sentence_text": "nū naś citram puruvājābhir ūtī agne rayim maghavadbhyaś ca dhehi", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "837727", "sent_dcs_id": "58433", "locus": "Carakasaṃhitā Ca, Sū., 5 s47", "compound_reconstructed": "kaṇṭha-sthe", "compound_surface": "kaṇṭhasthe", "member1_unsandhied": "kaṇṭha", "member1_lemma": "kaṇṭha", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "sthe", "head_lemma": "stha", "head_upos": "ADJ", "head_case": "Loc", "head_gender": "Masc", "head_number": "Sing", "head_dict_grammar": "adj", "sentence_text": "ghrāṇenāsyena kaṇṭhasthe mukhena ghrāṇapo vamet", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "4387657", "sent_dcs_id": "413665", "locus": "Skandapurāṇa (Revākhaṇḍa) SkPur (Rkh), Revākhaṇḍa, 90 s27", "compound_reconstructed": "draṣṭu-kāmyayā", "compound_surface": "draṣṭukāmyayā", "member1_unsandhied": "draṣṭu", "member1_lemma": "draṣṭu", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "kāmyayā", "head_lemma": "kāmyā", "head_upos": "NOUN", "head_case": "Ins", "head_gender": "Fem", "head_number": "Sing", "head_dict_grammar": "f", "sentence_text": "tvaritāḥ prasthitā devāḥ keśavaṃ draṣṭukāmyayā", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "620746", "sent_dcs_id": "574348", "locus": "Bhāratamañjarī BhāMañj, 1 s134", "compound_reconstructed": "suta-vātsalyāt", "compound_surface": "sutavātsalyāt", "member1_unsandhied": "suta", "member1_lemma": "suta", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "vātsalyāt", "head_lemma": "vātsalya", "head_upos": "NOUN", "head_case": "Abl", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "prārthitāḥ sutavātsalyātkaśyapena tataḥ svayam", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "3800550", "sent_dcs_id": "53518", "locus": "Rasaratnākara RRĀ, V.kh., 1 s18", "compound_reconstructed": "svāmi-bhaktāḥ", "compound_surface": "svāmibhaktāḥ", "member1_unsandhied": "svāmi", "member1_lemma": "svāmin", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "bhaktāḥ", "head_lemma": "bhakta", "head_upos": "NOUN", "head_case": "Nom", "head_gender": "Masc", "head_number": "Plur", "head_dict_grammar": "m", "sentence_text": "kulīnāḥ svāmibhaktāśca kartavyā rasakarmaṇi", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "3837785", "sent_dcs_id": "439153", "locus": "Rasataraṅgiṇī RTar, 4 s7", "compound_reconstructed": "jaṭhara-ujjvalā", "compound_surface": "jaṭharaujjvalā", "member1_unsandhied": "jaṭhara", "member1_lemma": "jaṭhara", "member1_upos": "NOUN", "member1_dict_grammar": "mn", "head_unsandhied": "ujjvalā", "head_lemma": "ujjvala", "head_upos": "ADJ", "head_case": "Nom", "head_gender": "Fem", "head_number": "Sing", "head_dict_grammar": "adj", "sentence_text": "ūrdhvagā ca jaṭharojjvalā ghaṭī tūrdhvapātanavidhau praśasyate", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "1756061", "sent_dcs_id": "698748", "locus": "Kātyāyanaśrautasūtra KātyŚS, 8, 7 s10", "compound_reconstructed": "parikramya-āhavanīyasya", "compound_surface": "parikramyaāhavanīyasya", "member1_unsandhied": "parikramya", "member1_lemma": "parikram", "member1_upos": "VERB", "member1_dict_grammar": "6.P.,1.P.,1.Ā.", "head_unsandhied": "āhavanīyasya", "head_lemma": "āhavanīya", "head_upos": "NOUN", "head_case": "Gen", "head_gender": "Masc", "head_number": "Sing", "head_dict_grammar": "m", "sentence_text": "uttareṇa parikramyāhavanīyasyottarato nidadhaty anyad ājyasomavarjam", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "2526520", "sent_dcs_id": "223669", "locus": "Mahābhārata MBh, 5, 113 s20", "compound_reconstructed": "kula-vardhinī", "compound_surface": "kulavardhinī", "member1_unsandhied": "kula", "member1_lemma": "kula", "member1_upos": "NOUN", "member1_dict_grammar": "n", "head_unsandhied": "vardhinī", "head_lemma": "vardhin", "head_upos": "ADJ", "head_case": "Nom", "head_gender": "Fem", "head_number": "Sing", "head_dict_grammar": "adj", "sentence_text": "kanyeyaṃ mama rājendra prasavaiḥ kulavardhinī", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "4889759", "sent_dcs_id": "508719", "locus": "Viṣṇupurāṇa ViPur, 1, 17 s8", "compound_reconstructed": "jaya-śabdān", "compound_surface": "jayaśabdān", "member1_unsandhied": "jaya", "member1_lemma": "jaya", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "śabdān", "head_lemma": "śabda", "head_upos": "NOUN", "head_case": "Acc", "head_gender": "Masc", "head_number": "Plur", "head_dict_grammar": "m", "sentence_text": "avādayañ jaguś cānye jayaśabdān athāpare", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "2373894", "sent_dcs_id": "201133", "locus": "Mahābhārata MBh, 3, 168 s1", "compound_reconstructed": "naga-mātraiḥ", "compound_surface": "nagamātraiḥ", "member1_unsandhied": "naga", "member1_lemma": "naga", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "mātraiḥ", "head_lemma": "mātra", "head_upos": "NOUN", "head_case": "Ins", "head_gender": "Masc", "head_number": "Plur", "head_dict_grammar": "n", "sentence_text": "nagamātrair mahāghorais tanmāṃ dṛḍham apīḍayat", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "3529054", "sent_dcs_id": "388752", "locus": "Mūlamadhyamakārikāḥ MMadhKār, 14 s3", "compound_reconstructed": "anya-tvam", "compound_surface": "anyatvam", "member1_unsandhied": "anya", "member1_lemma": "anya", "member1_upos": "PRON", "member1_dict_grammar": "pron", "head_unsandhied": "tvam", "head_lemma": "tva", "head_upos": "NOUN", "head_case": "Nom", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "anyenānyasya saṃsargas tac cānyatvaṃ na vidyate", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "3579374", "sent_dcs_id": "480665", "locus": "Nyāyasūtra NyāSū, 1, 1 s25", "compound_reconstructed": "laukika-parīkṣakāṇām", "compound_surface": "laukikaparīkṣakāṇām", "member1_unsandhied": "laukika", "member1_lemma": "laukika", "member1_upos": "ADJ", "member1_dict_grammar": "adj", "head_unsandhied": "parīkṣakāṇām", "head_lemma": "parīkṣaka", "head_upos": "ADJ", "head_case": "Gen", "head_gender": "Masc", "head_number": "Plur", "head_dict_grammar": "adj", "sentence_text": "laukikaparīkṣakāṇāṃ yasmin arthe buddhisāmyaṃ so dṛṣṭāntaḥ", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "3138448", "sent_dcs_id": "313312", "locus": "Mahābhārata MBh, 13, 107 s126", "compound_reconstructed": "apasmāri-kule", "compound_surface": "apasmārikule", "member1_unsandhied": "apasmāri", "member1_lemma": "apasmārin", "member1_upos": "ADJ", "member1_dict_grammar": "adj", "head_unsandhied": "kule", "head_lemma": "kula", "head_upos": "NOUN", "head_case": "Loc", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "apasmārikule jātāṃ nihīnāṃ caiva varjayet", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "4229735", "sent_dcs_id": "147710", "locus": "Rāmāyaṇa Rām, Utt, 41 s19", "compound_reconstructed": "deva-kāryāṇi", "compound_surface": "devakāryāṇi", "member1_unsandhied": "deva", "member1_lemma": "deva", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "kāryāṇi", "head_lemma": "kārya", "head_upos": "NOUN", "head_case": "Acc", "head_gender": "Neut", "head_number": "Plur", "head_dict_grammar": "n", "sentence_text": "sītā ca devakāryāṇi kṛtvā paurvāhṇikāni tu", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "3033840", "sent_dcs_id": "298350", "locus": "Mahābhārata MBh, 12, 297 s3", "compound_reconstructed": "vaśa-vartinaḥ", "compound_surface": "vaśavartinaḥ", "member1_unsandhied": "vaśa", "member1_lemma": "vaśa", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "vartinaḥ", "head_lemma": "vartin", "head_upos": "ADJ", "head_case": "Gen", "head_gender": "Masc", "head_number": "Sing", "head_dict_grammar": "adj", "sentence_text": "puruṣasyādhruve dehe kāmasya vaśavartinaḥ", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "5060688", "sent_dcs_id": "483166", "locus": "Yājñavalkyasmṛti YāSmṛ, 3 s241", "compound_reconstructed": "hīna-sakhyam", "compound_surface": "hīnasakhyam", "member1_unsandhied": "hīna", "member1_lemma": "hīna", "member1_upos": "ADJ", "member1_dict_grammar": "adj", "head_unsandhied": "sakhyam", "head_lemma": "sakhya", "head_upos": "NOUN", "head_case": "Nom", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "śūdrapreṣyaṃ hīnasakhyaṃ hīnayoniniṣevaṇam", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "3700798", "sent_dcs_id": "361059", "locus": "Rasakāmadhenu RKDh, 1, 2 s33", "compound_reconstructed": "puṭana-auṣadham", "compound_surface": "puṭanaauṣadham", "member1_unsandhied": "puṭana", "member1_lemma": "puṭana", "member1_upos": "NOUN", "member1_dict_grammar": "n", "head_unsandhied": "auṣadham", "head_lemma": "auṣadha", "head_upos": "NOUN", "head_case": "Acc", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "vanopalasahasreṇa pūrite puṭanauṣadham", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "5530319", "sent_dcs_id": "595673", "locus": "Ṛgveda ṚV, 1, 185 s11", "compound_reconstructed": "jīra-dānum", "compound_surface": "jīradānum", "member1_unsandhied": "jīra", "member1_lemma": "jīra", "member1_upos": "ADJ", "member1_dict_grammar": "adj", "head_unsandhied": "dānum", "head_lemma": "dānu", "head_upos": "NOUN", "head_case": "Acc", "head_gender": "Masc", "head_number": "Sing", "head_dict_grammar": "fn", "sentence_text": "bhūtaṃ devānām avame avobhir vidyāmeṣaṃ vṛjanaṃ jīradānum", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "4711292", "sent_dcs_id": "739866", "locus": "Taittirīyāraṇyaka TĀ, 2, 7 s3", "compound_reconstructed": "deva-heḍanam", "compound_surface": "devaheḍanam", "member1_unsandhied": "deva", "member1_lemma": "deva", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "heḍanam", "head_lemma": "heḍana", "head_upos": "NOUN", "head_case": "Nom", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "yad devā devaheḍanaṃ yad adīvyann ṛṇam ahaṃ babhūvāyuṣṭe viśvato dadhad ity etair ājyaṃ juhuta vaiśvānarāya prativedayāma ity upatiṣṭhata yad arvācīnam eno bhrūṇahatyāyās tasmān mokṣyadhva iti", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "418141", "sent_dcs_id": "40351", "locus": "Aṣṭāṅgahṛdayasaṃhitā AHS, Utt., 32 s26", "compound_reconstructed": "padma-ābham", "compound_surface": "padmaābham", "member1_unsandhied": "padma", "member1_lemma": "padma", "member1_upos": "NOUN", "member1_dict_grammar": "mn", "head_unsandhied": "ābham", "head_lemma": "ābha", "head_upos": "ADJ", "head_case": "Acc", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "adj", "sentence_text": "mukhaṃ karoti padmābhaṃ pādau padmadalopamau", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "625895", "sent_dcs_id": "575095", "locus": "Bhāratamañjarī BhāMañj, 1 s504", "compound_reconstructed": "saudha-sthā", "compound_surface": "saudhasthā", "member1_unsandhied": "saudha", "member1_lemma": "saudha", "member1_upos": "NOUN", "member1_dict_grammar": "mn", "head_unsandhied": "sthā", "head_lemma": "stha", "head_upos": "ADJ", "head_case": "Nom", "head_gender": "Fem", "head_number": "Sing", "head_dict_grammar": "adj", "sentence_text": "tataḥ kadācitsaudhasthā navayauvanaśālinī", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "5358591", "sent_dcs_id": "501054", "locus": "Śatapathabrāhmaṇa ŚBM, 5, 5, 4 s27", "compound_reconstructed": "śata-vitṛṇṇaḥ", "compound_surface": "śatavitṛṇṇaḥ", "member1_unsandhied": "śata", "member1_lemma": "śata", "member1_upos": "NUM", "member1_dict_grammar": "mn", "head_unsandhied": "vitṛṇṇaḥ", "head_lemma": "vitṛd", "head_upos": "VERB", "head_case": "Nom", "head_gender": "Masc", "head_number": "Sing", "head_dict_grammar": "7.P.", "sentence_text": "śatavitṛṇṇo vā bhavati navavitṛṇṇo vā sa yadi śatavitṛṇṇaḥ śatāyurvā ayam puruṣaḥ śatatejāḥ śatavīryas tasmācchatavitṛṇṇo yady u navavitṛṇṇo naveme puruṣe prāṇās tasmānnavavitṛṇṇaḥ", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}, {"cpd_token_id": "2030473", "sent_dcs_id": "379948", "locus": "Liṅgapurāṇa LiPur, 1, 92 s51", "compound_reconstructed": "piśāca-tvam", "compound_surface": "piśācatvam", "member1_unsandhied": "piśāca", "member1_lemma": "piśāca", "member1_upos": "NOUN", "member1_dict_grammar": "m", "head_unsandhied": "tvam", "head_lemma": "tva", "head_upos": "NOUN", "head_case": "Acc", "head_gender": "Neut", "head_number": "Sing", "head_dict_grammar": "n", "sentence_text": "kṛtvā pāpasahasrāṇi piśācatvaṃ varaṃ nṛṇām", "human_coarse": "", "human_fine": "", "human_vigraha": "", "human_notes": ""}];
+const COARSE = ["", "tatpurusa", "bahuvrihi", "dvandva", "avyayibhava", "kevala-samasa", "unclear"];
+const FINE = ["", "n/a", "tat-dvitiya", "tat-trtiya", "tat-caturthi", "tat-pancami", "tat-sasthi", "tat-saptami", "karmadharaya", "dvigu", "nan", "pradi", "gati", "upapada", "tat-other"];
+const KEY = 'a64_blind_adj_v1';
+let state = JSON.parse(localStorage.getItem(KEY) || '{"annotator":"","decisions":{}}');
+const annotInput = document.getElementById('annotator');
+annotInput.value = state.annotator || '';
+annotInput.addEventListener('input', () => { state.annotator = annotInput.value.trim(); save(); });
+
+function save() {
+  localStorage.setItem(KEY, JSON.stringify(state));
+  const done = ITEMS.filter(it => {
+    const d = state.decisions[it.cpd_token_id] || {};
+    return d.coarse && (d.coarse === 'tatpurusa' ? (d.fine && d.fine !== 'n/a') : d.fine === 'n/a');
+  }).length;
+  document.getElementById('progress').textContent = `${done} / ${ITEMS.length} coded`;
+}
+
+function esc(s) {
+  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function render() {
+  const root = document.getElementById('list');
+  root.innerHTML = '';
+  ITEMS.forEach((it, idx) => {
+    const id = it.cpd_token_id;
+    const d = state.decisions[id] || { coarse:'', fine:'', vigraha:'', notes:'' };
+    const isDone = d.coarse && (d.coarse === 'tatpurusa' ? (d.fine && d.fine !== 'n/a') : d.fine === 'n/a');
+    const card = document.createElement('section');
+    card.className = 'card' + (isDone ? ' done' : '');
+    const tvaFlag = it.head_lemma === 'tva' ? '<span class="flag">DCS head=-tva suffix</span>' : '';
+    card.innerHTML = `
+      <div class="meta">
+        <span class="id">#${idx+1} · id=${esc(id)}</span>
+        <span class="cpd">${esc(it.compound_reconstructed)}</span>
+        <span class="locus">${esc(it.locus)}</span>
+        ${tvaFlag}
+      </div>
+      <div class="parts">
+        <strong>member1:</strong> ${esc(it.member1_unsandhied)} (lemma <code>${esc(it.member1_lemma)}</code>, ${esc(it.member1_upos)}, ${esc(it.member1_dict_grammar)}) &nbsp;|&nbsp;
+        <strong>head:</strong> ${esc(it.head_unsandhied)} (lemma <code>${esc(it.head_lemma)}</code>, ${esc(it.head_upos)}, ext. case=${esc(it.head_case)} ${esc(it.head_gender)} ${esc(it.head_number)})
+      </div>
+      <div class="sent">${esc(it.sentence_text)}</div>
+      <div class="form-row">
+        <div><label>coarse</label><select data-id="${esc(id)}" data-k="coarse">${COARSE.map(o => `<option value="${o}" ${d.coarse===o?'selected':''}>${o||'— select —'}</option>`).join('')}</select></div>
+        <div><label>fine</label><select data-id="${esc(id)}" data-k="fine">${FINE.map(o => `<option value="${o}" ${d.fine===o?'selected':''}>${o||'— select —'}</option>`).join('')}</select></div>
+        <div><label>vigraha (IAST)</label><input type="text" data-id="${esc(id)}" data-k="vigraha" value="${esc(d.vigraha)}" placeholder="e.g. rājñaḥ sevakaḥ"></div>
+      </div>
+      <div style="margin-top:6px"><label>notes (optional)</label><input type="text" data-id="${esc(id)}" data-k="notes" value="${esc(d.notes)}" placeholder="rationale or ambiguity note"></div>
+    `;
+    root.appendChild(card);
+  });
+  root.querySelectorAll('select, input').forEach(el => {
+    el.addEventListener('change', onEdit);
+    el.addEventListener('input', onEdit);
+  });
+  save();
+}
+
+function onEdit(ev) {
+  const id = ev.target.dataset.id;
+  const k = ev.target.dataset.k;
+  if (!state.decisions[id]) state.decisions[id] = { coarse:'', fine:'', vigraha:'', notes:'' };
+  state.decisions[id][k] = ev.target.value;
+  if (k === 'coarse' && ev.target.value && ev.target.value !== 'tatpurusa') {
+    state.decisions[id].fine = 'n/a';
+    const fs = document.querySelector(`select[data-id="${id}"][data-k="fine"]`);
+    if (fs) fs.value = 'n/a';
+  }
+  const card = ev.target.closest('.card');
+  const d = state.decisions[id];
+  const isDone = d.coarse && (d.coarse === 'tatpurusa' ? (d.fine && d.fine !== 'n/a') : d.fine === 'n/a');
+  card.classList.toggle('done', !!isDone);
+  save();
+}
+
+document.getElementById('exportBtn').addEventListener('click', () => {
+  const out = {
+    sheet: 'a64_blind_human_adjudication',
+    queue_source: "human_adjudication_queue_32.tsv",
+    exported_utc: new Date().toISOString(),
+    annotator: state.annotator || 'UNSPECIFIED',
+    n_items: ITEMS.length,
+    decisions: state.decisions,
+  };
+  const blob = new Blob([JSON.stringify(out, null, 2) + '\n'], { type:'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'a64_human_decisions.json';
+  a.click();
+});
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  if (confirm('Clear all local decisions?')) {
+    state = { annotator: annotInput.value.trim(), decisions: {} };
+    save();
+    render();
+  }
+});
+
+render();
+</script>
+</body>
+</html>
