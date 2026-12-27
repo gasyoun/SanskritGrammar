@@ -1,0 +1,1351 @@
+{
+  "hypothesis": "SG-H5b",
+  "roadmap_item": "S2 / Q3.4",
+  "seed": 20261226,
+  "n_bootstrap": 2000,
+  "n_permutation": 2000,
+  "sgh5_drop_threshold": 0.15,
+  "metric_signature": "NFKC+subdigits->ASCII | alpha=Krippendorff-nominal | kappa=Fleiss-k3 | coders=1975/1978(sub)/2026",
+  "inputs": {
+    "morphoclass_crosswalk": {
+      "path": "TolchelnikovTalmud_2026/data/morphoclass_crosswalk_1975_2014_2026.csv",
+      "sha256_lf": "4478217933384b6c2bb1c8114ce125476f289cc0a685cd505cf05bd4aa12e52c"
+    },
+    "vdcs_crosswalk": {
+      "path": "data/whitney_dcs_vidyut_crosswalk.csv",
+      "sha256_lf": "69333943e777403ea3b4a4cc3c1ba80e308841383463d1368e3e11319601b7be"
+    },
+    "whitneyroots_dcs_freq": {
+      "present": true,
+      "path": "WhitneyRoots/src/dcs_freq.json",
+      "sha256_lf": "14c7f06c67692ddb91122f55f2987756bcb2dc3ee1026db5ea2f6032b269d65d",
+      "metadata": {
+        "source": "dcs_full.sqlite",
+        "dcs_snapshot": "2026 CoNLL-U",
+        "generated": "2026-06-10",
+        "total": 935,
+        "matched": 590,
+        "normalized": 0,
+        "aliased": 2,
+        "homonym_shared": 162,
+        "unmatched": 181
+      }
+    }
+  },
+  "primary_letter": {
+    "meta": {
+      "n_items": 844,
+      "n_missing_any_coder": 1,
+      "n_uncertain_excluded": 31,
+      "n_dedup_dropped": 0,
+      "n_status_dropped": 0,
+      "n_unique_whitney_no": 718
+    },
+    "overall": {
+      "n_items": 844,
+      "n_unique_whitney_no": 718,
+      "n_categories": 7,
+      "fleiss_kappa": 0.8178,
+      "fleiss_kappa_ci95": [
+        0.7928,
+        0.8421
+      ],
+      "krippendorff_alpha": 0.8179,
+      "krippendorff_alpha_ci95": [
+        0.7928,
+        0.8422
+      ],
+      "observed_agreement_p_bar": 0.861
+    },
+    "dcs2021_raw": {
+      "band_field": "dcs2021_band_raw",
+      "bands": [
+        {
+          "band": "unattested",
+          "n": 146,
+          "n_categories": 7,
+          "fleiss_kappa": 0.6679,
+          "fleiss_kappa_ci95": [
+            0.5957,
+            0.7372
+          ],
+          "krippendorff_alpha": 0.6687,
+          "krippendorff_alpha_ci95": [
+            0.5966,
+            0.7378
+          ],
+          "observed_agreement_p_bar": 0.7466,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 5,
+          "z_zero_variant_count": 25,
+          "z_zero_variant_share": 0.1712,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 146,
+              "raw_agreement": 0.8767,
+              "cohen_kappa": 0.8313
+            },
+            "1975_vs_2026": {
+              "n": 146,
+              "raw_agreement": 0.6712,
+              "cohen_kappa": 0.5808
+            },
+            "1978_vs_2026": {
+              "n": 146,
+              "raw_agreement": 0.6918,
+              "cohen_kappa": 0.6138
+            }
+          }
+        },
+        {
+          "band": "1",
+          "n": 28,
+          "n_categories": 5,
+          "fleiss_kappa": 0.7344,
+          "fleiss_kappa_ci95": [
+            0.5691,
+            0.864
+          ],
+          "krippendorff_alpha": 0.7375,
+          "krippendorff_alpha_ci95": [
+            0.5742,
+            0.8656
+          ],
+          "observed_agreement_p_bar": 0.8095,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 0,
+          "z_zero_variant_count": 5,
+          "z_zero_variant_share": 0.1786,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 28,
+              "raw_agreement": 0.8571,
+              "cohen_kappa": 0.7922
+            },
+            "1975_vs_2026": {
+              "n": 28,
+              "raw_agreement": 0.8214,
+              "cohen_kappa": 0.7595
+            },
+            "1978_vs_2026": {
+              "n": 28,
+              "raw_agreement": 0.75,
+              "cohen_kappa": 0.6609
+            }
+          }
+        },
+        {
+          "band": "2",
+          "n": 99,
+          "n_categories": 6,
+          "fleiss_kappa": 0.8323,
+          "fleiss_kappa_ci95": [
+            0.7585,
+            0.8998
+          ],
+          "krippendorff_alpha": 0.8329,
+          "krippendorff_alpha_ci95": [
+            0.7593,
+            0.9001
+          ],
+          "observed_agreement_p_bar": 0.8788,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 0,
+          "z_zero_variant_count": 13,
+          "z_zero_variant_share": 0.1313,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 99,
+              "raw_agreement": 0.899,
+              "cohen_kappa": 0.856
+            },
+            "1975_vs_2026": {
+              "n": 99,
+              "raw_agreement": 0.8485,
+              "cohen_kappa": 0.7922
+            },
+            "1978_vs_2026": {
+              "n": 99,
+              "raw_agreement": 0.8889,
+              "cohen_kappa": 0.8506
+            }
+          }
+        },
+        {
+          "band": "3",
+          "n": 195,
+          "n_categories": 7,
+          "fleiss_kappa": 0.833,
+          "fleiss_kappa_ci95": [
+            0.7817,
+            0.8813
+          ],
+          "krippendorff_alpha": 0.8332,
+          "krippendorff_alpha_ci95": [
+            0.7821,
+            0.8815
+          ],
+          "observed_agreement_p_bar": 0.8752,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 1,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.0923,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 195,
+              "raw_agreement": 0.9077,
+              "cohen_kappa": 0.8735
+            },
+            "1975_vs_2026": {
+              "n": 195,
+              "raw_agreement": 0.8667,
+              "cohen_kappa": 0.8238
+            },
+            "1978_vs_2026": {
+              "n": 195,
+              "raw_agreement": 0.8513,
+              "cohen_kappa": 0.8041
+            }
+          }
+        },
+        {
+          "band": "4",
+          "n": 214,
+          "n_categories": 7,
+          "fleiss_kappa": 0.8536,
+          "fleiss_kappa_ci95": [
+            0.8085,
+            0.8971
+          ],
+          "krippendorff_alpha": 0.8538,
+          "krippendorff_alpha_ci95": [
+            0.8088,
+            0.8972
+          ],
+          "observed_agreement_p_bar": 0.8847,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 4,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.0841,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 214,
+              "raw_agreement": 0.9252,
+              "cohen_kappa": 0.9035
+            },
+            "1975_vs_2026": {
+              "n": 214,
+              "raw_agreement": 0.8458,
+              "cohen_kappa": 0.8056
+            },
+            "1978_vs_2026": {
+              "n": 214,
+              "raw_agreement": 0.8832,
+              "cohen_kappa": 0.8541
+            }
+          }
+        },
+        {
+          "band": "5",
+          "n": 162,
+          "n_categories": 6,
+          "fleiss_kappa": 0.8842,
+          "fleiss_kappa_ci95": [
+            0.8364,
+            0.9286
+          ],
+          "krippendorff_alpha": 0.8844,
+          "krippendorff_alpha_ci95": [
+            0.8367,
+            0.9288
+          ],
+          "observed_agreement_p_bar": 0.9136,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 0,
+          "z_zero_variant_count": 2,
+          "z_zero_variant_share": 0.0123,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 162,
+              "raw_agreement": 0.9753,
+              "cohen_kappa": 0.9661
+            },
+            "1975_vs_2026": {
+              "n": 162,
+              "raw_agreement": 0.8765,
+              "cohen_kappa": 0.8365
+            },
+            "1978_vs_2026": {
+              "n": 162,
+              "raw_agreement": 0.8889,
+              "cohen_kappa": 0.8533
+            }
+          }
+        }
+      ]
+    },
+    "dcs2021_pooled": {
+      "band_field": "dcs2021_band_pooled",
+      "bands": [
+        {
+          "band": "unattested",
+          "n": 146,
+          "n_categories": 7,
+          "fleiss_kappa": 0.6679,
+          "fleiss_kappa_ci95": [
+            0.5928,
+            0.7374
+          ],
+          "krippendorff_alpha": 0.6687,
+          "krippendorff_alpha_ci95": [
+            0.5937,
+            0.738
+          ],
+          "observed_agreement_p_bar": 0.7466,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 5,
+          "z_zero_variant_count": 25,
+          "z_zero_variant_share": 0.1712,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 146,
+              "raw_agreement": 0.8767,
+              "cohen_kappa": 0.8313
+            },
+            "1975_vs_2026": {
+              "n": 146,
+              "raw_agreement": 0.6712,
+              "cohen_kappa": 0.5808
+            },
+            "1978_vs_2026": {
+              "n": 146,
+              "raw_agreement": 0.6918,
+              "cohen_kappa": 0.6138
+            }
+          }
+        },
+        {
+          "band": "1-2_low",
+          "n": 127,
+          "n_categories": 6,
+          "fleiss_kappa": 0.8118,
+          "fleiss_kappa_ci95": [
+            0.743,
+            0.8703
+          ],
+          "krippendorff_alpha": 0.8123,
+          "krippendorff_alpha_ci95": [
+            0.7437,
+            0.8706
+          ],
+          "observed_agreement_p_bar": 0.8635,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 0,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.1417,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 127,
+              "raw_agreement": 0.8898,
+              "cohen_kappa": 0.8429
+            },
+            "1975_vs_2026": {
+              "n": 127,
+              "raw_agreement": 0.8425,
+              "cohen_kappa": 0.7861
+            },
+            "1978_vs_2026": {
+              "n": 127,
+              "raw_agreement": 0.8583,
+              "cohen_kappa": 0.8098
+            }
+          }
+        },
+        {
+          "band": "3_uncommon",
+          "n": 195,
+          "n_categories": 7,
+          "fleiss_kappa": 0.833,
+          "fleiss_kappa_ci95": [
+            0.7821,
+            0.8809
+          ],
+          "krippendorff_alpha": 0.8332,
+          "krippendorff_alpha_ci95": [
+            0.7825,
+            0.8811
+          ],
+          "observed_agreement_p_bar": 0.8752,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 1,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.0923,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 195,
+              "raw_agreement": 0.9077,
+              "cohen_kappa": 0.8735
+            },
+            "1975_vs_2026": {
+              "n": 195,
+              "raw_agreement": 0.8667,
+              "cohen_kappa": 0.8238
+            },
+            "1978_vs_2026": {
+              "n": 195,
+              "raw_agreement": 0.8513,
+              "cohen_kappa": 0.8041
+            }
+          }
+        },
+        {
+          "band": "4_common",
+          "n": 214,
+          "n_categories": 7,
+          "fleiss_kappa": 0.8536,
+          "fleiss_kappa_ci95": [
+            0.8098,
+            0.8988
+          ],
+          "krippendorff_alpha": 0.8538,
+          "krippendorff_alpha_ci95": [
+            0.8101,
+            0.8989
+          ],
+          "observed_agreement_p_bar": 0.8847,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 4,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.0841,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 214,
+              "raw_agreement": 0.9252,
+              "cohen_kappa": 0.9035
+            },
+            "1975_vs_2026": {
+              "n": 214,
+              "raw_agreement": 0.8458,
+              "cohen_kappa": 0.8056
+            },
+            "1978_vs_2026": {
+              "n": 214,
+              "raw_agreement": 0.8832,
+              "cohen_kappa": 0.8541
+            }
+          }
+        },
+        {
+          "band": "5_very_common",
+          "n": 162,
+          "n_categories": 6,
+          "fleiss_kappa": 0.8842,
+          "fleiss_kappa_ci95": [
+            0.8328,
+            0.9288
+          ],
+          "krippendorff_alpha": 0.8844,
+          "krippendorff_alpha_ci95": [
+            0.8332,
+            0.929
+          ],
+          "observed_agreement_p_bar": 0.9136,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 0,
+          "z_zero_variant_count": 2,
+          "z_zero_variant_share": 0.0123,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 162,
+              "raw_agreement": 0.9753,
+              "cohen_kappa": 0.9661
+            },
+            "1975_vs_2026": {
+              "n": 162,
+              "raw_agreement": 0.8765,
+              "cohen_kappa": 0.8365
+            },
+            "1978_vs_2026": {
+              "n": 162,
+              "raw_agreement": 0.8889,
+              "cohen_kappa": 0.8533
+            }
+          }
+        }
+      ]
+    },
+    "contrasts_dcs2021_pooled": [
+      {
+        "low_band": "1-2_low",
+        "high_band": "5_very_common",
+        "n_low": 127,
+        "n_high": 162,
+        "alpha_low": 0.8123,
+        "alpha_high": 0.8844,
+        "delta_alpha_high_minus_low": 0.0721,
+        "delta_ci95": [
+          -0.0072,
+          0.151
+        ],
+        "boot_prob_delta_ge_0_15": 0.0265,
+        "perm_p_one_sided_high_gt_low": 0.0365,
+        "perm_p_two_sided": 0.075,
+        "threshold": 0.15,
+        "verdict": "NOT_CONFIRMED"
+      },
+      {
+        "low_band": "unattested",
+        "high_band": "5_very_common",
+        "n_low": 146,
+        "n_high": 162,
+        "alpha_low": 0.6687,
+        "alpha_high": 0.8844,
+        "delta_alpha_high_minus_low": 0.2157,
+        "delta_ci95": [
+          0.1336,
+          0.3012
+        ],
+        "boot_prob_delta_ge_0_15": 0.937,
+        "perm_p_one_sided_high_gt_low": 0.0005,
+        "perm_p_two_sided": 0.0005,
+        "threshold": 0.15,
+        "verdict": "CONFIRMED"
+      },
+      {
+        "low_band": "3_uncommon",
+        "high_band": "5_very_common",
+        "n_low": 195,
+        "n_high": 162,
+        "alpha_low": 0.8332,
+        "alpha_high": 0.8844,
+        "delta_alpha_high_minus_low": 0.0512,
+        "delta_ci95": [
+          -0.0162,
+          0.1221
+        ],
+        "boot_prob_delta_ge_0_15": 0.003,
+        "perm_p_one_sided_high_gt_low": 0.074,
+        "perm_p_two_sided": 0.1414,
+        "threshold": 0.15,
+        "verdict": "NOT_CONFIRMED"
+      }
+    ]
+  },
+  "primary_full": {
+    "meta": {
+      "n_items": 844,
+      "n_missing_any_coder": 1,
+      "n_uncertain_excluded": 31,
+      "n_dedup_dropped": 0,
+      "n_status_dropped": 0,
+      "n_unique_whitney_no": 718
+    },
+    "overall": {
+      "n_items": 844,
+      "n_unique_whitney_no": 718,
+      "n_categories": 18,
+      "fleiss_kappa": 0.7593,
+      "fleiss_kappa_ci95": [
+        0.7332,
+        0.7868
+      ],
+      "krippendorff_alpha": 0.7594,
+      "krippendorff_alpha_ci95": [
+        0.7333,
+        0.7869
+      ],
+      "observed_agreement_p_bar": 0.7923
+    },
+    "dcs2021_raw": {
+      "band_field": "dcs2021_band_raw",
+      "bands": [
+        {
+          "band": "unattested",
+          "n": 146,
+          "n_categories": 18,
+          "fleiss_kappa": 0.6478,
+          "fleiss_kappa_ci95": [
+            0.5776,
+            0.7157
+          ],
+          "krippendorff_alpha": 0.6486,
+          "krippendorff_alpha_ci95": [
+            0.5786,
+            0.7164
+          ],
+          "observed_agreement_p_bar": 0.6941,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 14,
+          "z_zero_variant_count": 25,
+          "z_zero_variant_share": 0.1712,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 146,
+              "raw_agreement": 0.863,
+              "cohen_kappa": 0.8374
+            },
+            "1975_vs_2026": {
+              "n": 146,
+              "raw_agreement": 0.6096,
+              "cohen_kappa": 0.5585
+            },
+            "1978_vs_2026": {
+              "n": 146,
+              "raw_agreement": 0.6096,
+              "cohen_kappa": 0.5644
+            }
+          }
+        },
+        {
+          "band": "1",
+          "n": 28,
+          "n_categories": 11,
+          "fleiss_kappa": 0.7094,
+          "fleiss_kappa_ci95": [
+            0.519,
+            0.8588
+          ],
+          "krippendorff_alpha": 0.7129,
+          "krippendorff_alpha_ci95": [
+            0.5248,
+            0.8605
+          ],
+          "observed_agreement_p_bar": 0.7619,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 4,
+          "z_zero_variant_count": 5,
+          "z_zero_variant_share": 0.1786,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 28,
+              "raw_agreement": 0.8571,
+              "cohen_kappa": 0.8208
+            },
+            "1975_vs_2026": {
+              "n": 28,
+              "raw_agreement": 0.7143,
+              "cohen_kappa": 0.6591
+            },
+            "1978_vs_2026": {
+              "n": 28,
+              "raw_agreement": 0.7143,
+              "cohen_kappa": 0.6585
+            }
+          }
+        },
+        {
+          "band": "2",
+          "n": 99,
+          "n_categories": 14,
+          "fleiss_kappa": 0.795,
+          "fleiss_kappa_ci95": [
+            0.7153,
+            0.869
+          ],
+          "krippendorff_alpha": 0.7957,
+          "krippendorff_alpha_ci95": [
+            0.7163,
+            0.8695
+          ],
+          "observed_agreement_p_bar": 0.8283,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 9,
+          "z_zero_variant_count": 13,
+          "z_zero_variant_share": 0.1313,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 99,
+              "raw_agreement": 0.8687,
+              "cohen_kappa": 0.8401
+            },
+            "1975_vs_2026": {
+              "n": 99,
+              "raw_agreement": 0.798,
+              "cohen_kappa": 0.7601
+            },
+            "1978_vs_2026": {
+              "n": 99,
+              "raw_agreement": 0.8182,
+              "cohen_kappa": 0.7875
+            }
+          }
+        },
+        {
+          "band": "3",
+          "n": 195,
+          "n_categories": 17,
+          "fleiss_kappa": 0.7651,
+          "fleiss_kappa_ci95": [
+            0.7094,
+            0.8169
+          ],
+          "krippendorff_alpha": 0.7655,
+          "krippendorff_alpha_ci95": [
+            0.7099,
+            0.8172
+          ],
+          "observed_agreement_p_bar": 0.8,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 13,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.0923,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 195,
+              "raw_agreement": 0.8821,
+              "cohen_kappa": 0.8587
+            },
+            "1975_vs_2026": {
+              "n": 195,
+              "raw_agreement": 0.7333,
+              "cohen_kappa": 0.69
+            },
+            "1978_vs_2026": {
+              "n": 195,
+              "raw_agreement": 0.7846,
+              "cohen_kappa": 0.7508
+            }
+          }
+        },
+        {
+          "band": "4",
+          "n": 214,
+          "n_categories": 17,
+          "fleiss_kappa": 0.7609,
+          "fleiss_kappa_ci95": [
+            0.7071,
+            0.8101
+          ],
+          "krippendorff_alpha": 0.7613,
+          "krippendorff_alpha_ci95": [
+            0.7076,
+            0.8104
+          ],
+          "observed_agreement_p_bar": 0.7913,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 14,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.0841,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 214,
+              "raw_agreement": 0.8738,
+              "cohen_kappa": 0.8529
+            },
+            "1975_vs_2026": {
+              "n": 214,
+              "raw_agreement": 0.729,
+              "cohen_kappa": 0.6926
+            },
+            "1978_vs_2026": {
+              "n": 214,
+              "raw_agreement": 0.771,
+              "cohen_kappa": 0.7417
+            }
+          }
+        },
+        {
+          "band": "5",
+          "n": 162,
+          "n_categories": 14,
+          "fleiss_kappa": 0.8301,
+          "fleiss_kappa_ci95": [
+            0.779,
+            0.8776
+          ],
+          "krippendorff_alpha": 0.8305,
+          "krippendorff_alpha_ci95": [
+            0.7795,
+            0.8779
+          ],
+          "observed_agreement_p_bar": 0.856,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 2,
+          "z_zero_variant_count": 2,
+          "z_zero_variant_share": 0.0123,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 162,
+              "raw_agreement": 0.9383,
+              "cohen_kappa": 0.926
+            },
+            "1975_vs_2026": {
+              "n": 162,
+              "raw_agreement": 0.8025,
+              "cohen_kappa": 0.7691
+            },
+            "1978_vs_2026": {
+              "n": 162,
+              "raw_agreement": 0.8272,
+              "cohen_kappa": 0.7986
+            }
+          }
+        }
+      ]
+    },
+    "dcs2021_pooled": {
+      "band_field": "dcs2021_band_pooled",
+      "bands": [
+        {
+          "band": "unattested",
+          "n": 146,
+          "n_categories": 18,
+          "fleiss_kappa": 0.6478,
+          "fleiss_kappa_ci95": [
+            0.577,
+            0.717
+          ],
+          "krippendorff_alpha": 0.6486,
+          "krippendorff_alpha_ci95": [
+            0.578,
+            0.7176
+          ],
+          "observed_agreement_p_bar": 0.6941,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 14,
+          "z_zero_variant_count": 25,
+          "z_zero_variant_share": 0.1712,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 146,
+              "raw_agreement": 0.863,
+              "cohen_kappa": 0.8374
+            },
+            "1975_vs_2026": {
+              "n": 146,
+              "raw_agreement": 0.6096,
+              "cohen_kappa": 0.5585
+            },
+            "1978_vs_2026": {
+              "n": 146,
+              "raw_agreement": 0.6096,
+              "cohen_kappa": 0.5644
+            }
+          }
+        },
+        {
+          "band": "1-2_low",
+          "n": 127,
+          "n_categories": 14,
+          "fleiss_kappa": 0.7775,
+          "fleiss_kappa_ci95": [
+            0.7006,
+            0.8453
+          ],
+          "krippendorff_alpha": 0.7781,
+          "krippendorff_alpha_ci95": [
+            0.7014,
+            0.8457
+          ],
+          "observed_agreement_p_bar": 0.8136,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 13,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.1417,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 127,
+              "raw_agreement": 0.8661,
+              "cohen_kappa": 0.8366
+            },
+            "1975_vs_2026": {
+              "n": 127,
+              "raw_agreement": 0.7795,
+              "cohen_kappa": 0.7392
+            },
+            "1978_vs_2026": {
+              "n": 127,
+              "raw_agreement": 0.7953,
+              "cohen_kappa": 0.7605
+            }
+          }
+        },
+        {
+          "band": "3_uncommon",
+          "n": 195,
+          "n_categories": 17,
+          "fleiss_kappa": 0.7651,
+          "fleiss_kappa_ci95": [
+            0.7105,
+            0.818
+          ],
+          "krippendorff_alpha": 0.7655,
+          "krippendorff_alpha_ci95": [
+            0.7109,
+            0.8184
+          ],
+          "observed_agreement_p_bar": 0.8,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 13,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.0923,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 195,
+              "raw_agreement": 0.8821,
+              "cohen_kappa": 0.8587
+            },
+            "1975_vs_2026": {
+              "n": 195,
+              "raw_agreement": 0.7333,
+              "cohen_kappa": 0.69
+            },
+            "1978_vs_2026": {
+              "n": 195,
+              "raw_agreement": 0.7846,
+              "cohen_kappa": 0.7508
+            }
+          }
+        },
+        {
+          "band": "4_common",
+          "n": 214,
+          "n_categories": 17,
+          "fleiss_kappa": 0.7609,
+          "fleiss_kappa_ci95": [
+            0.7094,
+            0.8102
+          ],
+          "krippendorff_alpha": 0.7613,
+          "krippendorff_alpha_ci95": [
+            0.7098,
+            0.8105
+          ],
+          "observed_agreement_p_bar": 0.7913,
+          "landis_koch": "substantial",
+          "n_all_three_disagree": 14,
+          "z_zero_variant_count": 18,
+          "z_zero_variant_share": 0.0841,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 214,
+              "raw_agreement": 0.8738,
+              "cohen_kappa": 0.8529
+            },
+            "1975_vs_2026": {
+              "n": 214,
+              "raw_agreement": 0.729,
+              "cohen_kappa": 0.6926
+            },
+            "1978_vs_2026": {
+              "n": 214,
+              "raw_agreement": 0.771,
+              "cohen_kappa": 0.7417
+            }
+          }
+        },
+        {
+          "band": "5_very_common",
+          "n": 162,
+          "n_categories": 14,
+          "fleiss_kappa": 0.8301,
+          "fleiss_kappa_ci95": [
+            0.7744,
+            0.8766
+          ],
+          "krippendorff_alpha": 0.8305,
+          "krippendorff_alpha_ci95": [
+            0.7748,
+            0.8769
+          ],
+          "observed_agreement_p_bar": 0.856,
+          "landis_koch": "almost perfect",
+          "n_all_three_disagree": 2,
+          "z_zero_variant_count": 2,
+          "z_zero_variant_share": 0.0123,
+          "pairwise": {
+            "1975_vs_1978": {
+              "n": 162,
+              "raw_agreement": 0.9383,
+              "cohen_kappa": 0.926
+            },
+            "1975_vs_2026": {
+              "n": 162,
+              "raw_agreement": 0.8025,
+              "cohen_kappa": 0.7691
+            },
+            "1978_vs_2026": {
+              "n": 162,
+              "raw_agreement": 0.8272,
+              "cohen_kappa": 0.7986
+            }
+          }
+        }
+      ]
+    },
+    "contrasts_dcs2021_pooled": [
+      {
+        "low_band": "1-2_low",
+        "high_band": "5_very_common",
+        "n_low": 127,
+        "n_high": 162,
+        "alpha_low": 0.7781,
+        "alpha_high": 0.8305,
+        "delta_alpha_high_minus_low": 0.0524,
+        "delta_ci95": [
+          -0.0369,
+          0.1388
+        ],
+        "boot_prob_delta_ge_0_15": 0.013,
+        "perm_p_one_sided_high_gt_low": 0.1169,
+        "perm_p_two_sided": 0.2364,
+        "threshold": 0.15,
+        "verdict": "NOT_CONFIRMED"
+      },
+      {
+        "low_band": "unattested",
+        "high_band": "5_very_common",
+        "n_low": 146,
+        "n_high": 162,
+        "alpha_low": 0.6486,
+        "alpha_high": 0.8305,
+        "delta_alpha_high_minus_low": 0.1818,
+        "delta_ci95": [
+          0.1011,
+          0.2689
+        ],
+        "boot_prob_delta_ge_0_15": 0.78,
+        "perm_p_one_sided_high_gt_low": 0.0005,
+        "perm_p_two_sided": 0.0005,
+        "threshold": 0.15,
+        "verdict": "CONFIRMED"
+      },
+      {
+        "low_band": "3_uncommon",
+        "high_band": "5_very_common",
+        "n_low": 195,
+        "n_high": 162,
+        "alpha_low": 0.7655,
+        "alpha_high": 0.8305,
+        "delta_alpha_high_minus_low": 0.065,
+        "delta_ci95": [
+          -0.0046,
+          0.1446
+        ],
+        "boot_prob_delta_ge_0_15": 0.0185,
+        "perm_p_one_sided_high_gt_low": 0.051,
+        "perm_p_two_sided": 0.1,
+        "threshold": 0.15,
+        "verdict": "NOT_CONFIRMED"
+      }
+    ]
+  },
+  "sensitivities_letter": [
+    {
+      "name": "dedup_whitney_no",
+      "meta": {
+        "n_items": 717,
+        "n_missing_any_coder": 1,
+        "n_uncertain_excluded": 31,
+        "n_dedup_dropped": 127,
+        "n_status_dropped": 0,
+        "n_unique_whitney_no": 717
+      },
+      "overall": {
+        "n_items": 717,
+        "n_unique_whitney_no": 717,
+        "n_categories": 7,
+        "fleiss_kappa": 0.8364,
+        "fleiss_kappa_ci95": [
+          0.8099,
+          0.8612
+        ],
+        "krippendorff_alpha": 0.8365,
+        "krippendorff_alpha_ci95": [
+          0.8099,
+          0.8613
+        ],
+        "observed_agreement_p_bar": 0.8768
+      },
+      "contrast_high_minus_low": {
+        "low_band": "1-2_low",
+        "high_band": "5_very_common",
+        "n_low": 117,
+        "n_high": 128,
+        "alpha_low": 0.8171,
+        "alpha_high": 0.9502,
+        "delta_alpha_high_minus_low": 0.1331,
+        "delta_ci95": [
+          0.0616,
+          0.2118
+        ],
+        "boot_prob_delta_ge_0_15": 0.327,
+        "perm_p_one_sided_high_gt_low": 0.0005,
+        "perm_p_two_sided": 0.0005,
+        "threshold": 0.15,
+        "verdict": "PARTIAL_BELOW_0.15_THRESHOLD"
+      }
+    },
+    {
+      "name": "dedup_and_dcs_status_matched",
+      "meta": {
+        "n_items": 519,
+        "n_missing_any_coder": 0,
+        "n_uncertain_excluded": 21,
+        "n_dedup_dropped": 127,
+        "n_status_dropped": 209,
+        "n_unique_whitney_no": 519
+      },
+      "overall": {
+        "n_items": 519,
+        "n_unique_whitney_no": 519,
+        "n_categories": 7,
+        "fleiss_kappa": 0.8315,
+        "fleiss_kappa_ci95": [
+          0.8004,
+          0.862
+        ],
+        "krippendorff_alpha": 0.8317,
+        "krippendorff_alpha_ci95": [
+          0.8005,
+          0.8621
+        ],
+        "observed_agreement_p_bar": 0.8728
+      },
+      "contrast_high_minus_low": {
+        "low_band": "1-2_low",
+        "high_band": "5_very_common",
+        "n_low": 106,
+        "n_high": 69,
+        "alpha_low": 0.8178,
+        "alpha_high": 0.9226,
+        "delta_alpha_high_minus_low": 0.1048,
+        "delta_ci95": [
+          0.015,
+          0.1942
+        ],
+        "boot_prob_delta_ge_0_15": 0.162,
+        "perm_p_one_sided_high_gt_low": 0.0165,
+        "perm_p_two_sided": 0.0335,
+        "threshold": 0.15,
+        "verdict": "PARTIAL_BELOW_0.15_THRESHOLD"
+      }
+    }
+  ],
+  "dcs2026_quartiles_letter": {
+    "band_field": "dcs2026_quartile",
+    "bands": [
+      {
+        "band": "unattested",
+        "n": 139,
+        "n_categories": 7,
+        "fleiss_kappa": 0.6697,
+        "fleiss_kappa_ci95": [
+          0.5955,
+          0.7381
+        ],
+        "krippendorff_alpha": 0.6705,
+        "krippendorff_alpha_ci95": [
+          0.5965,
+          0.7387
+        ],
+        "observed_agreement_p_bar": 0.7482,
+        "landis_koch": "substantial",
+        "n_all_three_disagree": 5,
+        "z_zero_variant_count": 22,
+        "z_zero_variant_share": 0.1583,
+        "pairwise": {
+          "1975_vs_1978": {
+            "n": 139,
+            "raw_agreement": 0.8705,
+            "cohen_kappa": 0.8215
+          },
+          "1975_vs_2026": {
+            "n": 139,
+            "raw_agreement": 0.6835,
+            "cohen_kappa": 0.5968
+          },
+          "1978_vs_2026": {
+            "n": 139,
+            "raw_agreement": 0.6906,
+            "cohen_kappa": 0.6133
+          }
+        }
+      },
+      {
+        "band": "Q1_lowest",
+        "n": 178,
+        "n_categories": 6,
+        "fleiss_kappa": 0.8299,
+        "fleiss_kappa_ci95": [
+          0.7761,
+          0.8765
+        ],
+        "krippendorff_alpha": 0.8302,
+        "krippendorff_alpha_ci95": [
+          0.7765,
+          0.8768
+        ],
+        "observed_agreement_p_bar": 0.8764,
+        "landis_koch": "almost perfect",
+        "n_all_three_disagree": 0,
+        "z_zero_variant_count": 23,
+        "z_zero_variant_share": 0.1292,
+        "pairwise": {
+          "1975_vs_1978": {
+            "n": 178,
+            "raw_agreement": 0.9101,
+            "cohen_kappa": 0.8727
+          },
+          "1975_vs_2026": {
+            "n": 178,
+            "raw_agreement": 0.8539,
+            "cohen_kappa": 0.8014
+          },
+          "1978_vs_2026": {
+            "n": 178,
+            "raw_agreement": 0.8652,
+            "cohen_kappa": 0.8187
+          }
+        }
+      },
+      {
+        "band": "Q2_low_mid",
+        "n": 175,
+        "n_categories": 7,
+        "fleiss_kappa": 0.8094,
+        "fleiss_kappa_ci95": [
+          0.7529,
+          0.8613
+        ],
+        "krippendorff_alpha": 0.8098,
+        "krippendorff_alpha_ci95": [
+          0.7534,
+          0.8616
+        ],
+        "observed_agreement_p_bar": 0.8552,
+        "landis_koch": "almost perfect",
+        "n_all_three_disagree": 2,
+        "z_zero_variant_count": 19,
+        "z_zero_variant_share": 0.1086,
+        "pairwise": {
+          "1975_vs_1978": {
+            "n": 175,
+            "raw_agreement": 0.8914,
+            "cohen_kappa": 0.8537
+          },
+          "1975_vs_2026": {
+            "n": 175,
+            "raw_agreement": 0.8343,
+            "cohen_kappa": 0.7839
+          },
+          "1978_vs_2026": {
+            "n": 175,
+            "raw_agreement": 0.84,
+            "cohen_kappa": 0.7937
+          }
+        }
+      },
+      {
+        "band": "Q3_high_mid",
+        "n": 176,
+        "n_categories": 6,
+        "fleiss_kappa": 0.8579,
+        "fleiss_kappa_ci95": [
+          0.8054,
+          0.9043
+        ],
+        "krippendorff_alpha": 0.8582,
+        "krippendorff_alpha_ci95": [
+          0.8058,
+          0.9045
+        ],
+        "observed_agreement_p_bar": 0.8883,
+        "landis_koch": "almost perfect",
+        "n_all_three_disagree": 3,
+        "z_zero_variant_count": 14,
+        "z_zero_variant_share": 0.0795,
+        "pairwise": {
+          "1975_vs_1978": {
+            "n": 176,
+            "raw_agreement": 0.9261,
+            "cohen_kappa": 0.9044
+          },
+          "1975_vs_2026": {
+            "n": 176,
+            "raw_agreement": 0.8523,
+            "cohen_kappa": 0.8137
+          },
+          "1978_vs_2026": {
+            "n": 176,
+            "raw_agreement": 0.8864,
+            "cohen_kappa": 0.8578
+          }
+        }
+      },
+      {
+        "band": "Q4_highest",
+        "n": 176,
+        "n_categories": 6,
+        "fleiss_kappa": 0.8837,
+        "fleiss_kappa_ci95": [
+          0.8351,
+          0.9239
+        ],
+        "krippendorff_alpha": 0.8839,
+        "krippendorff_alpha_ci95": [
+          0.8354,
+          0.924
+        ],
+        "observed_agreement_p_bar": 0.9129,
+        "landis_koch": "almost perfect",
+        "n_all_three_disagree": 0,
+        "z_zero_variant_count": 3,
+        "z_zero_variant_share": 0.017,
+        "pairwise": {
+          "1975_vs_1978": {
+            "n": 176,
+            "raw_agreement": 0.9773,
+            "cohen_kappa": 0.9689
+          },
+          "1975_vs_2026": {
+            "n": 176,
+            "raw_agreement": 0.875,
+            "cohen_kappa": 0.8352
+          },
+          "1978_vs_2026": {
+            "n": 176,
+            "raw_agreement": 0.8864,
+            "cohen_kappa": 0.8507
+          }
+        }
+      }
+    ]
+  },
+  "contrast_dcs2026_q4_minus_q1_letter": {
+    "low_band": "Q1_lowest",
+    "high_band": "Q4_highest",
+    "n_low": 178,
+    "n_high": 176,
+    "alpha_low": 0.8302,
+    "alpha_high": 0.8839,
+    "delta_alpha_high_minus_low": 0.0537,
+    "delta_ci95": [
+      -0.0134,
+      0.1223
+    ],
+    "boot_prob_delta_ge_0_15": 0.002,
+    "perm_p_one_sided_high_gt_low": 0.054,
+    "perm_p_two_sided": 0.1104,
+    "threshold": 0.15,
+    "verdict": "NOT_CONFIRMED"
+  },
+  "contrast_dcs2026_q4_minus_unattested_letter": {
+    "low_band": "unattested",
+    "high_band": "Q4_highest",
+    "n_low": 139,
+    "n_high": 176,
+    "alpha_low": 0.6705,
+    "alpha_high": 0.8839,
+    "delta_alpha_high_minus_low": 0.2134,
+    "delta_ci95": [
+      0.1285,
+      0.3002
+    ],
+    "boot_prob_delta_ge_0_15": 0.931,
+    "perm_p_one_sided_high_gt_low": 0.0005,
+    "perm_p_two_sided": 0.0005,
+    "threshold": 0.15,
+    "verdict": "CONFIRMED"
+  }
+}
