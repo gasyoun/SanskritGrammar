@@ -172,9 +172,9 @@ def test_crosswalk_covers_each_drill_once():
             assert m and m.groups() == (row["exercise"], "1" if label == "?" else label), did
             seen.append(did)
             basis[row["basis"]] += 1
-    assert len(seen) == len(set(seen)) == len(drills) == 94
+    assert len(seen) == len(set(seen)) == len(drills) == 97
     assert set(seen) == set(drills)
-    assert basis == {"same": 49, "renumbered": 44, "stems": 1}
+    assert basis == {"same": 52, "renumbered": 44, "stems": 1}
 
 
 def test_readings_are_scoped_to_source_and_group():
@@ -209,3 +209,60 @@ def test_editorial_regressions():
         row = drills[f"ESD-{number:04d}"]
         assert (row["rule"], row["answer"]) == (rule, answer), row
     assert "editorial group 241" in drills["ESD-0089"]["context"]
+
+
+def test_curated_distractors_replace_reversals_and_bind_locus():
+    records = _read_table(EDITORIAL / "distractors.tsv")
+    drills = {r["id"]: r for r in _rows()}
+    links = {did: row["group_id"] for row in _read_table(EDITORIAL / "crosswalk.tsv")
+             for did in row["drill_ids"].split(",") if did}
+    assert len(records) == len({r["drill_id"] for r in records}) == 18
+    assert Counter(drills[r["drill_id"]]["type"] for r in records) == {"identify": 17, "join": 1}
+    for row in records:
+        d = drills[row["drill_id"]]
+        assert (d["answer"], d["rule"], links[d["id"]]) == (
+            row["answer"], row["rule"], row["group_id"]), row
+        assert d["choices"].split(" | ")[1] == row["distractor"], row
+        assert all(row[k] for k in ("error_code", "contrast_source", "whitney_sections", "reason_ru")), row
+    for d in drills.values():
+        assert d["answer"][::-1] not in d["choices"].split(" | ")[1:], d["id"]
+    assert drills["ESD-0078"]["answer"] == "itas tatas"
+    assert drills["ESD-0078"]["choices"].split(" | ")[1] == "itaḥ tatas"
+    assert drills["ESD-0067"]["answer"] == "iti. sas"
+    assert "ESD-0067" not in {r["drill_id"] for r in records}
+
+
+def test_curated_distractors_fail_closed_for_unknown_or_stale_loci():
+    import importlib.util
+    import pytest
+
+    spec = importlib.util.spec_from_file_location("build_emeneo", BUILDER)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    records = mod.editorial_distractors()
+    row = records["ESD-0005"]
+    answer = row["answer"]
+    with pytest.raises(ValueError, match="Missing or stale"):
+        mod._distractors(answer, answer, "ESD-NEW", row["rule"], records)
+    with pytest.raises(ValueError, match="Missing or stale"):
+        mod._distractors(answer, answer, "ESD-0005", "E44", records)
+    with pytest.raises(ValueError, match="no longer describes"):
+        mod._distractors(answer, "other surface", "ESD-0005", row["rule"], records)
+    bad = {**records, "ESD-0005": {**row, "distractor": answer[::-1]}}
+    with pytest.raises(ValueError, match="Invalid curated"):
+        mod._distractors(answer, answer, "ESD-0005", row["rule"], bad)
+
+
+def test_restored_compound_loci_use_append_only_ids():
+    drills = {r["id"]: r for r in _rows()}
+    links = {row["group_id"]: row for row in _read_table(EDITORIAL / "crosswalk.tsv")}
+    for did, group, rule, answer in [
+        ("ESD-0096", "208", "E43", "jñāneśa"),
+        ("ESD-0097", "243", "E67+E71", "taḍḍiṇḍima"),
+        ("ESD-0098", "244", "E68", "vidyullekhā"),
+    ]:
+        assert (drills[did]["rule"], drills[did]["answer"]) == (rule, answer)
+        assert links[group]["drill_ids"] == did
+        assert "editorial group " + group in drills[did]["context"]
+    assert all(not links[group]["drill_ids"] for group in ("214", "215", "246"))
+    assert drills["ESD-0095"]["answer"] == "vāgīśa"

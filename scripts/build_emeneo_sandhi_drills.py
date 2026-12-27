@@ -360,6 +360,8 @@ COMPOUND_EXPECT = {
     ("vāk", "īśa"): "vāgīśa",
     ("tat", "chāyā"): "tacchāyā",
     ("tat", "jñāna"): "tajjñāna",
+    ("tat", "ḍiṇḍima"): "taḍḍiṇḍima",
+    ("vidyut", "lekhā"): "vidyullekhā",
     ("tat", "śabda"): "tacchabda",
     ("tat", "gṛha"): "tadgṛha",
     ("vāk", "madhura"): "vāṅmadhura",
@@ -376,8 +378,18 @@ COMPOUND_ATTESTED_OVERRIDES = {
 
 # Junctions EXCLUDED (ambiguous/optional/morphologically underdetermined) —
 # documented in EMENEO_FORMAT_MAPPING.md, never guessed.
-EXCLUDE_COMPOUNDS = {("tat", "ḍiṇḍima"), ("bhātṛ", "ṛṣi"), ("vidyut", "lekhā"),
-                     ("vidyut", "mālā"), ("go", "aśva")}
+EXCLUDE_COMPOUNDS = {("bhātṛ", "ṛṣi"), ("vidyut", "mālā"), ("go", "aśva")}
+
+# New source-confirmed groups are appended at their own stable IDs. Never shift
+# existing ESD IDs merely because a source item is recovered earlier in order.
+ADDITIONAL_COMPOUNDS = {
+    (11, "13"): ("ESD-0096", ("jñāna", "īśa"), "E43", "208",
+                 ["jñāna īśa", "jñānīśa", "jñānaiśa"]),
+    (14, "3"): ("ESD-0097", ("tat", "ḍiṇḍima"), "E67+E71", "243",
+                ["tat ḍiṇḍima", "tadḍiṇḍima", "taṭḍiṇḍima"]),
+    (14, "4"): ("ESD-0098", ("vidyut", "lekhā"), "E68", "244",
+                ["vidyut lekhā", "vidyudlekhā", "vidyulekhā"]),
+}
 EXCLUDE_JUNCTIONS = {("vāk", "hasta")}  # part of 3-member vāk+hasta+vant (kept as compound? no: 70 chain verified separately)
 
 
@@ -505,6 +517,11 @@ def parse_compounds_2019(path: Path) -> list[dict]:
         for line in block.split("\n"):
             if "+" not in line or "Meaning" not in line:
                 continue
+            raw_line = line
+            if ex_no == 11 and line.strip() == "13. jñāna- ('knowledge') + īśa- 'lord.' Meaning: 'lord of knowledge.'":
+                # Scoped normalization of the second, bare gloss in group 208.
+                # Preserve the original source line and do not strip Sanskrit stems.
+                line = "13. jñāna- ('knowledge') + īśa-. Meaning: 'lord of knowledge.'"
             mm = re.match(r"\s*\.?\s*(\d+)?\.?\s*(.+?)\.\s*Meaning:\s*'([^']*)'", line)
             if not mm:
                 continue
@@ -513,7 +530,7 @@ def parse_compounds_2019(path: Path) -> list[dict]:
             stems = [x.rstrip("-. ").strip() for x in stems]
             meaning = mm.group(3)
             out.append({"exercise": ex_no, "num": num, "stems": stems,
-                        "meaning": meaning, "raw": line.strip()[:160]})
+                        "meaning": meaning, "raw": raw_line.strip()[:160]})
     return out
 
 
@@ -538,9 +555,32 @@ CATEGORY = {
 VOWEL_CYCLE = str.maketrans({"ā": "a", "ī": "i", "ū": "u", "e": "o", "o": "e", "ṛ": "ri"})
 
 
-def _distractors(answer: str, plain: str) -> list[str]:
-    """Deterministic plausible-but-wrong variants (documented: auto-generated)."""
-    d1 = plain if plain != answer else answer[::-1]
+def editorial_distractors() -> dict[str, dict[str, str]]:
+    """Curated single-error variants for unchanged-surface junctions only."""
+    result = {}
+    with (DATA / "editorial" / "distractors.tsv").open(encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f, delimiter="\t"):
+            key = row["drill_id"]
+            if key in result or any(not v for v in row.values()):
+                raise ValueError(f"Duplicate or incomplete distractor record {key}")
+            result[key] = row
+    return result
+
+
+def _distractors(answer: str, plain: str, did: str, rule: str,
+                 overrides: dict[str, dict[str, str]]) -> list[str]:
+    """Preserve ordinary distractors; replace reversed strings with explicit rule errors."""
+    row = overrides.get(did)
+    if plain == answer:
+        if not row or (row["answer"], row["rule"]) != (answer, rule):
+            raise ValueError(f"Missing or stale curated unchanged-surface distractor: {did} {rule} {answer!r}")
+        d1 = row["distractor"]
+        if d1 in (answer, answer[::-1]):
+            raise ValueError(f"Invalid curated distractor: {did}")
+    else:
+        if row:
+            raise ValueError(f"Curated distractor no longer describes an unchanged surface: {did}")
+        d1 = plain
     d2 = answer.translate(VOWEL_CYCLE)
     if d2 == answer:
         d2 = answer[:-1] + "a" if answer[-1] != "a" else answer[:-1] + "ā"
@@ -584,6 +624,7 @@ def build(vintage: str = "2019") -> dict:
     sid = 0
 
     pending = editorial_readings() if vintage == "2019" else {}
+    overrides = editorial_distractors()
 
     # sentence items → per-junction drills
     for blk in extract_sentences_2019(src):
@@ -632,7 +673,7 @@ def build(vintage: str = "2019") -> dict:
                     "id": did, "type": typ, "rule": rule, "category": CATEGORY[rule],
                     "lesson": LESSON_OF_EX[ex_no], "difficulty": "easy" if not changed else "medium",
                     "question": question, "answer": answer,
-                    "choices": " | ".join([answer] + _distractors(answer, plain)),
+                    "choices": " | ".join([answer] + _distractors(answer, plain, did, rule, overrides)),
                     "context": ctx,
                 })
 
@@ -663,19 +704,32 @@ def build(vintage: str = "2019") -> dict:
             continue
         if fused != expected and COMPOUND_ATTESTED_OVERRIDES.get(tuple(stems)) == expected:
             expected = COMPOUND_ATTESTED_OVERRIDES[tuple(stems)]
-        sid += 1
-        did = f"ESD-{sid:04d}"
+        extra = ADDITIONAL_COMPOUNDS.get((comp["exercise"], comp["num"]))
+        if extra:
+            did, required_stems, required_rule, group_id, wrong = extra
+            if key != required_stems:
+                raise ValueError(f"Additional compound {did}: source stems changed")
+        else:
+            sid += 1
+            did = f"ESD-{sid:04d}"
         ctx = (f"Emeneau&vanNooten 2nd ed. Ex.{comp['exercise']} item {comp['num'] or '?'} "
                f"(compound '{comp['meaning']}'); {LESSON_HINT[comp['exercise']]}")
         if comp["exercise"] == 14 and not comp["num"] and key == ("tat", "chāyā"):
             ctx = ctx.replace("Ex.14 item ?", "Ex.14 item 1") + "; number from editorial group 241"
         first_rule = junction(stems[0], stems[1])[1] if len(stems) > 1 else "E-none"
+        if extra:
+            if first_rule != required_rule or expected in wrong or len(set(wrong)) != 3:
+                raise ValueError(f"Additional compound {did}: rule or options changed")
+            ctx += f"; editorial group {group_id}; scoped restored compound"
+            choices = [expected] + wrong
+        else:
+            choices = [expected] + _distractors(expected, " ".join(stems), did, first_rule, overrides)
         drills.append({
             "id": did, "type": "join", "rule": first_rule, "category": CATEGORY.get(first_rule, "vowel coalescence"),
             "lesson": LESSON_OF_EX[comp["exercise"]], "difficulty": "medium",
             "question": f"Form the compound: {' + '.join(stems)} — meaning: '{comp['meaning']}'",
             "answer": expected,
-            "choices": " | ".join([expected] + _distractors(expected, " ".join(stems))),
+            "choices": " | ".join(choices),
             "context": ctx,
         })
 
@@ -692,7 +746,13 @@ def build(vintage: str = "2019") -> dict:
             continue
         seen_qa.add(key)
         deduped.append(d)
-    drills = deduped
+    drills = sorted(deduped, key=lambda d: d["id"])
+    expected_additional = {item[0] for item in ADDITIONAL_COMPOUNDS.values()}
+    if not expected_additional <= {d["id"] for d in drills}:
+        raise ValueError("Missing restored compound IDs; check the pinned source")
+    unused_overrides = set(overrides) - {d["id"] for d in drills}
+    if unused_overrides:
+        raise ValueError(f"Unused curated distractors: {sorted(unused_overrides)}")
 
     return {"census": census, "drills": drills, "excluded": excluded, "vintage": vintage}
 

@@ -35,17 +35,15 @@ reading variants and mapping of exercises 11–14 to individual drill IDs.
 ## Drill harvest (from the 2019 vintage)
 
 - External-sandhi exercises 11, 12, 13, 14 → 37 sentence items → split into
-  80 junction drills + **15 verified compound drills** (Ex 11b + 14a) →
-  95 drills raw → **94 drills** after exact-duplicate dedupe (Ex.11 items 6,7
+  80 junction drills + **18 verified compound drills** (Ex 11b + 14a) →
+  98 drills raw → **97 drills** after exact-duplicate dedupe (Ex.11 items 6,7
   and 8 are the same junction asti + araṇye in the pamphlet; first occurrence
-  kept, the dropped twin logged in `excluded`). Final split: 76 join + 18
-  identify (see summary JSON); categories sum to 94.
+  kept, the dropped twin logged in `excluded`). Final split: 79 join + 18
+  identify (see summary JSON); categories sum to 97. Existing 94 IDs remain unchanged.
 - Format: kosha `sandhi-drills` gold columns (see EMENEO_FORMAT_MAPPING.md).
 - The engine passes 37 selected examples. The editorial regression tests
   also cover §§47, 52, 55–56 and the scoped teaching readings.
   ESD-0067 is a punctuation control. ESD-0093 retains the compound override.
-- The build summary records five excluded compounds and one dropped
-  duplicate. The unparsed Ex. 11 item 13 is tracked separately in the
-  [crosswalk](editorial/crosswalk.tsv) as group 208.
+- The build summary records three excluded compounds and one dropped duplicate. The formerly unparsed Ex. 11 item 13 now maps to ESD-0096, group 208.
 
 _Dr. Mārcis Gasūns_

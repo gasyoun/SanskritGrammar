@@ -23,7 +23,7 @@ The [editorial crosswalk](editorial/README.md) links these IDs to Russian and En
 | `lesson` | «После X занятия» anchor | first MG-course lesson number of the exercise: Ex11→7, Ex12→6, Ex13→7, Ex14→5 (full hint preserved in `context`) |
 | `difficulty` | junction type | `identify`=easy, sentence `join`=medium, compound=medium |
 | `question`/`answer` | derived | junction engine applied after [scoped readings](editorial/readings.tsv), with the exceptions below |
-| `choices` | — | answer + 3 deterministic auto-generated distractors (unchanged surface, vowel-cycle mutation, hyphenated/misending variant) — documented as mechanical, not philological |
+| `choices` | — | answer + 3 distractors; unchanged-surface cases use one [curated rule-error variant](editorial/distractors.tsv) rather than a reversed string. Other mechanical variants are unchanged. These are pedagogical hypotheses, not observed error-frequency data. |
 | `context` | provenance | `Emeneau&vanNooten 2nd ed. Ex.N item L; rule EXX (Whitney ch.III); После … занятия` |
 
 ## Interpretation decisions (rule-faithful, documented)
@@ -43,11 +43,14 @@ The [editorial crosswalk](editorial/README.md) links these IDs to Russian and En
    (`tat+hiranyam → tad dhiranyam`, parity-verified); compounds simplify to a
    single aspirate — `vāk+hasta+vant → vāghastavant` (attested,
    `COMPOUND_ATTESTED_OVERRIDES`).
-6. **Documented exclusions** (never guessed): `bhātṛ+ṛṣi` (ṛ+ṛ junction underdetermined
-   by rules 41–71), `go+aśva` (dvandva morphology-dependent), `tat+ḍiṇḍima`
-   (t+ḍ cluster not covered by the pamphlet's examples), `vidyut+lekhā`,
-   `vidyut+mālā` (W162 t+l is optional), `vāk+hasta` as a bare junction
-   (covered by the compound-level override instead).
+6. **Recovered source-confirmed compounds** (original 94 IDs unchanged):
+   ESD-0096 group 208 `jñāna + īśa → jñāneśa` (E43, source-specific gloss normalization);
+   ESD-0097 group 243 `tat + ḍiṇḍima → taḍḍiṇḍima` (E67+E71);
+   ESD-0098 group 244 `vidyut + lekhā → vidyullekhā` (E68; Whitney §162).
+   Remaining exclusions: `bhātṛ+ṛṣi` (source reading conflict and theoretical ṛ+ṛ),
+   `go+aśva` (dvandva morphology-dependent), `vidyut+mālā` (alternative
+   external nasalization, Whitney §161). See [teacher cards](editorial/remaining-compounds.md).
+   `vāk+hasta` as a bare junction is covered by the existing compound-level override.
 7. **kosha lesson column**: kosha uses integer lessons 1–N; the MG-course
    anchor is carried in `context` verbatim so nothing is lost in the mapping.
 
@@ -55,7 +58,7 @@ The [editorial crosswalk](editorial/README.md) links these IDs to Russian and En
 
 - The junction/rule layer DUPLICATES kosha corpus-sandhi coverage (the same
   Whitney rules induce kosha's 13k-rule table).
-- The ITEM layer ENRICHES: 94 derived practice items keyed to MG's
+- The ITEM layer ENRICHES: 97 derived practice items keyed to MG's
   own course lessons (Kochergina/Zaliznyak/Elizarenkova anchors), a corpus the
   kosha drills (auto-induced from DCS) do not contain. Verdict: **gold
   enrichment**.

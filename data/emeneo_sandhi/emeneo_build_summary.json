@@ -1,16 +1,16 @@
 {
   "vintage": "2019",
-  "drills": 94,
+  "drills": 97,
   "by_type": {
-    "join": 76,
+    "join": 79,
     "identify": 18
   },
   "by_category": {
     "anusvāra / nasal": 13,
-    "consonant": 13,
+    "consonant": 15,
     "unchanged junction": 17,
     "visarga": 29,
-    "vowel coalescence": 22
+    "vowel coalescence": 23
   },
   "parity_examples_passed": 37,
   "census": [
@@ -120,8 +120,6 @@
   "excluded": [
     "Ex11 compound bhātṛ+ṛṣi (documented exclusion)",
     "Ex11 compound go+aśva (documented exclusion)",
-    "Ex14 compound tat+ḍiṇḍima (documented exclusion)",
-    "Ex14 compound vidyut+lekhā (documented exclusion)",
     "Ex14 compound vidyut+mālā (documented exclusion)",
     "ESD-0011 duplicate of an earlier drill ('Join (external sandhi): asti + araṇye') — dropped"
   ]

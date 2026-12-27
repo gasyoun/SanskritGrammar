@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Эмено · реестр и тренажёр сандхи</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="header">
+ <a href="../" class="back">← SanskritGrammar</a>
+ <p class="eyebrow">Эмено и ван Нотен</p>
+ <h1>Сандхи: реестр и тренажёр</h1>
+ <p>Ищите форму, правило или упражнение. Сравнивайте редакционные чтения и разбирайте стык по шагам.</p>
+ <div id="summary" class="summary" aria-live="polite">Загрузка материала…</div>
+</header>
+<main>
+ <nav id="tabs" class="tabs" aria-label="Разделы">
+  <button type="button" data-view="groups" aria-current="page">Упражнения</button>
+  <button type="button" data-view="rules">Правила</button>
+  <button type="button" data-view="findings">Замечания</button>
+  <button type="button" data-view="cards">Карточки</button>
+  <button type="button" data-view="practice">Тренажёр</button>
+ </nav>
+ <section class="filter" aria-label="Поиск и фильтры">
+  <label>Форма или текст<input id="query" type="search" placeholder="jñāneśa, vidyut…" autocomplete="off"></label>
+  <label>Упражнение<select id="exercise"><option value="">Все</option></select></label>
+  <label>Правило<select id="rule"><option value="">Все</option></select></label>
+  <button type="button" id="clear">Сбросить</button>
+ </section>
+ <p id="coverage" class="notice"></p>
+ <section id="quiz" hidden aria-label="Тренажёр"></section>
+ <div class="resultHeader">
+  <h2 id="resultsTitle">Упражнения</h2>
+  <p id="count" role="status" aria-live="polite"></p>
+ </div>
+ <div id="results" class="results"></div>
+ <nav class="paging" aria-label="Страницы результатов">
+  <button id="prev" type="button">← Назад</button>
+  <span id="page"></span>
+  <button id="nextPage" type="button">Далее →</button>
+ </nav>
+ <p class="footnote">Учебная практика, не защищённый экзамен. Редакционные предложения и сравнительные ссылки не равны независимой филологической приёмке.</p>
+</main>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
