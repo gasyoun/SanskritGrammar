@@ -1,0 +1,1 @@
+- **Critical npm alerts closed (27-12-2026, Opus 5.6 `claude-opus-5-6`).** `cross-spawn`, `shell-quote` and `proxy-addr` are raised in the lock file; `overrides` raise `tinypool` to ^2.1.2 under Docusaurus and `websocket-driver` to ^0.8.0 under sockjs.
