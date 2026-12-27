@@ -338,6 +338,11 @@ def overall_summary(items: list[dict], seed: int) -> dict:
 from q34_sgh5b_report import render_sgh5b_report as render_report  # noqa: E402
 
 def main() -> None:
+    if not WR_DCS_FREQ.exists():
+        print(f"ERROR: sibling dataset missing: {WR_DCS_FREQ}", file=sys.stderr)
+        print("Refusing to overwrite the committed JSON without its DCS-2026 sections.", file=sys.stderr)
+        sys.exit(2)
+
     cw_rows = q34.load_rows()
     vd_rows = load_vdcs_rows()
     wr_entries, wr_meta = load_wr_entries()
