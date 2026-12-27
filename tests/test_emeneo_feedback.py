@@ -15,7 +15,7 @@ def _items():
 
 def test_feedback_is_current():
     out = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_emeneo_sandhi_feedback.py"), "--check"],
-                         capture_output=True, text=True)
+                         capture_output=True, text=True, timeout=60)
     assert out.returncode == 0, out.stdout + out.stderr
 
 

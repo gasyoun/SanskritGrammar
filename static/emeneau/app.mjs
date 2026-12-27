@@ -158,10 +158,14 @@ export async function boot(){
       const ol=el("ol","");item.steps.forEach(s=>ol.append(el("li","",s)));fb.append(ol,p(item.context,"meta"),references(item,data.rules));box.append(fb);
     }
     const actions=el("div","actions");
+    const pool=filterItems();
+    const idx=pool.findIndex(x=>x.id===item.id);
+    const nextItem=pool.length ? pool[(idx+1)%pool.length] : null;
+    const canAdvance=Boolean(nextItem && nextItem.id!==item.id);
     const next=btn("Следующее задание →",()=>{
-      let pool=filterItems();if(!pool.length)pool=data.practice;
-      const idx=pool.findIndex(x=>x.id===item.id);start(pool[(idx+1)%pool.length]);renderQuiz();
-    },"primary");next.disabled=!checked;
+      if(!canAdvance)return;
+      start(nextItem);renderQuiz();
+    },"primary");next.disabled=!checked||!canAdvance;
     append(actions,next,btn("Повторить с перемешиванием",()=>{start(item);renderQuiz();}),btn("Обнулить счёт",()=>{state.score={right:0,checked:0,ungraded:0};start(item);renderQuiz();}));
     box.append(actions);
   }

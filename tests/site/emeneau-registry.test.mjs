@@ -1,7 +1,7 @@
 import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {prepareAttempt, assess, matches, normalize} from '../../static/emeneau/app.mjs';
+import {prepareAttempt, assess, matches, normalize, boot} from '../../static/emeneau/app.mjs';
 
 const data=JSON.parse(readFileSync(new URL('../../static/emeneau/registry.json',import.meta.url),'utf8'));
 const practice=id=>data.practice.find(x=>x.id===id);
@@ -57,4 +57,130 @@ test('diagnostic first difference and grading exclusions',()=>{
   assert.equal(choose('ESD-0093',practice('ESD-0093').answer).kind,'review');
   assert.throws(()=>prepareAttempt({answer:'a',choices:['a','b','b','d']}));
   assert.throws(()=>prepareAttempt(practice('ESD-0096'),()=>1));
+});
+
+/* Exercise the actual boot/renderQuiz listeners without adding a browser dependency.
+ * This is a DOM contract double, not CSS, browser navigation or focus acceptance. */
+class ElementDouble {
+  constructor(tag='div'){
+    this.tagName=tag;this.children=[];this.dataset={};this.attributes=new Map();
+    this.listeners=new Map();this.disabled=false;this.hidden=false;
+    this.className='';this.textContent='';this.value='';
+  }
+  get firstChild(){return this.children[0];}
+  append(...nodes){this.children.push(...nodes);}
+  replaceChildren(...nodes){this.children=[...nodes];this.textContent='';}
+  setAttribute(name,value){this.attributes.set(name,value);}
+  removeAttribute(name){this.attributes.delete(name);}
+  addEventListener(name,listener){this.listeners.set(name,listener);}
+  dispatch(name,target=this){this.listeners.get(name)?.({target});}
+  click(){if(!this.disabled)this.dispatch('click');}
+  focus(){}
+  scrollIntoView(){}
+  closest(selector){
+    return selector==='button[data-view]'&&this.tagName==='button'&&this.dataset.view?this:null;
+  }
+  descendants(){return this.children.flatMap(c=>[c,...c.descendants()]);}
+  querySelectorAll(selector){
+    return this.descendants().filter(e=>selector==='button'
+      ?e.tagName==='button':selector.startsWith('.')&&e.className.split(' ').includes(selector.slice(1)));
+  }
+  querySelector(selector){return this.querySelectorAll(selector)[0]||null;}
+}
+
+async function withPractice(run){
+  const ids=['exercise','rule','summary','tabs','query','clear','quiz','coverage',
+    'resultsTitle','count','results','prev','nextPage','page'];
+  const elements=new Map(ids.map(id=>[id,new ElementDouble()]));
+  for(const view of ['groups','rules','findings','cards','practice']){
+    const button=new ElementDouble('button');
+    button.dataset.view=view;elements.get('tabs').append(button);
+  }
+  const saved={document:globalThis.document,Option:globalThis.Option,
+    fetch:globalThis.fetch,location:globalThis.location};
+  const present=Object.keys(saved).filter(key=>Object.hasOwn(globalThis,key));
+  const $$=id=>elements.get(id);
+  const button=(box,label)=>{
+    const hits=$$(box).querySelectorAll('button').filter(b=>b.textContent===label);
+    assert.equal(hits.length,1,`expected one ${label}`);return hits[0];
+  };
+  const query=value=>{$$('query').value=value;$$('query').dispatch('input');};
+  const next=()=>button('quiz','Следующее задание →');
+  const heading=()=>$$('quiz').children.find(c=>c.tagName==='h2')?.textContent;
+  const score=()=>$$('quiz').children.find(c=>c.className==='meta')?.textContent;
+  const answer=id=>button('quiz',practice(id).answer).click();
+  try{
+    globalThis.document={getElementById:$$,createElement:tag=>new ElementDouble(tag)};
+    globalThis.Option=class extends ElementDouble {
+      constructor(label,value){super('option');this.textContent=label;this.value=value;}
+    };
+    globalThis.fetch=async url=>{
+      assert.equal(url,'./registry.json');
+      return {ok:true,json:async()=>data};
+    };
+    globalThis.location={href:'https://example.invalid/SanskritGrammar/emeneau/index.html',
+      origin:'https://example.invalid'};
+    await boot();
+    query('jnanesa');
+    assert.equal($$('count').textContent,'1 результатов');
+    button('results','Тренажёр ESD-0096').click();
+    assert.equal(heading(),'Разберите стык · ESD-0096');
+    assert.equal(next().disabled,true,'cannot advance an unanswered item');
+    answer('ESD-0096');
+    assert.equal(score(),'Баллы сандхи: 1/1; без балла: 0');
+    await run({$$,button,query,next,heading,score,answer});
+  }finally{
+    for(const key of Object.keys(saved)){
+      if(present.includes(key))globalThis[key]=saved[key];else delete globalThis[key];
+    }
+  }
+}
+
+test('Next cannot escape an empty filter; repeat stays explicit',async()=>{
+  await withPractice(({ $$,button,query,next,heading,score })=>{
+    query('zz-no-matches-999');
+    assert.equal($$('count').textContent,'0 результатов');
+    assert.equal(next().disabled,true,'empty filter must disable Next');
+    next().click();
+    assert.equal(heading(),'Разберите стык · ESD-0096');
+    assert.equal(score(),'Баллы сандхи: 1/1; без балла: 0');
+    button('quiz','Повторить с перемешиванием').click();
+    assert.equal(heading(),'Разберите стык · ESD-0096');
+    assert.equal(score(),'Баллы сандхи: 1/1; без балла: 0');
+  });
+});
+
+test('Next cannot silently replay the only matching current item',async()=>{
+  await withPractice(({ $$,query,next,heading,score })=>{
+    query('ESD-0096');
+    assert.equal($$('count').textContent,'1 результатов');
+    assert.equal(next().disabled,true,'the only current match is not a next item');
+    next().click();
+    assert.equal(heading(),'Разберите стык · ESD-0096');
+    assert.equal(score(),'Баллы сандхи: 1/1; без балла: 0');
+  });
+});
+
+test('Next advances within multiple results and to a different sole match',async()=>{
+  await withPractice(({ $$,query,next,heading,score,answer })=>{
+    query('ESD-009');
+    const pool=data.practice.filter(item=>matches(item,'practice',{query:'ESD-009'}));
+    assert.ok(pool.length>1);
+    assert.equal($$('count').textContent,`${pool.length} результатов`);
+    assert.equal(next().disabled,false);
+    next().click();
+    assert.equal(heading(),'Разберите стык · ESD-0097');
+    assert.equal($$('query').value,'ESD-009','preserve filter');
+    assert.equal(score(),'Баллы сандхи: 1/1; без балла: 0');
+    assert.equal(next().disabled,true);
+    answer('ESD-0097');
+    query('ESD-0098');
+    assert.equal($$('count').textContent,'1 результатов');
+    assert.equal(next().disabled,false,'different sole result may be advanced to');
+    next().click();
+    assert.equal(heading(),'Разберите стык · ESD-0098');
+    assert.equal($$('query').value,'ESD-0098');
+    assert.equal(score(),'Баллы сандхи: 2/2; без балла: 0');
+    assert.equal(next().disabled,true);
+  });
 });
