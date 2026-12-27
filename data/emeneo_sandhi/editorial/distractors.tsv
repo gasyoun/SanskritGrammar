@@ -1,0 +1,19 @@
+drill_id	group_id	rule	answer	distractor	error_code	contrast_source	whitney_sections	reason_ru
+ESD-0005	200	E-none	ādiparvaiva paṭhati	ādiparvaivā paṭhati	excess-vowel-coalescence	E44; ESD-0001	125–126	Неправомерно удлинить конечное a: после него p, нет второй гласной a.
+ESD-0007	201	E-none	eva nalopākhyānam	evā nalopākhyānam	excess-vowel-coalescence	E44; ESD-0001	125–126	Перенести слияние a+a на стык a+n; согласная не образует пару гласных.
+ESD-0008	201	E-none	nalopākhyānam asti	nalopākhyānaṃ asti	anusvara-before-vowel	E60; ESD-0035	213a	Механически заменить m на ṃ перед гласной a; правило §60 относится к следующей согласной.
+ESD-0014	205	E41	kanye āgacchataḥ	kanya āgacchataḥ	ignore-pragrhya	E41 versus E47; ESD-0012	133,138a	Запустить обычную замену e→a, не распознав неизменяемое e двойственного числа.
+ESD-0019	218	E-none	tatra punar	tatrā punar	excess-vowel-coalescence	E44; ESD-0001	125–126	Удлинить a по аналогии с a+a, хотя справа начальное p.
+ESD-0020	218	E-none	punar bhavati	punaḥ bhavati	incomplete-visarga-chain	E57→E58; group 218	178b	Остановиться на промежуточном ḥ и не восстановить r перед звонким bh.
+ESD-0022	219	E-none	ca khanati	ca kkhanati	overgeneralize-ch-duplication	E49 (example tava + chāyā)	227	Распространить удвоение начального ch после гласной на придыхательное kh, к которому правило не относится.
+ESD-0036	231	E-none	trīn kumārān	trīṃ kumārān	confuse-n-with-m	E60 versus E62; group 231; ESD-0035	208,213	Распознать n как m и применить к нему замену на ṃ перед k; n в данном стыке не меняется.
+ESD-0037	231	E-none	kumārān paśyāmi	kumārāṃ paśyāmi	confuse-n-with-m	E60 versus E62; group 231; ESD-0035	208,213	Перенести m→ṃ на конечное n перед p, вне условий правила для n.
+ESD-0041	233	E-none	tatra tiṣṭhatu	tatrā tiṣṭhatu	excess-vowel-coalescence	E44; ESD-0043	125–126	Произвести удлинение a перед t, при отсутствии соседней гласной.
+ESD-0053	238	E-none	cintayet prājñas	cintayed prājñas	voice-before-voiceless	E71; ESD-0039	157c,159	Озвончить t, как перед звонким v, но p глухой.
+ESD-0060	239	E-none	ca bhos	cā bhos	excess-vowel-coalescence	E44; ESD-0001	125–126	Ошибочно удлинить a перед bh; конечное s второго слова здесь не оценивается.
+ESD-0062	239	E-none	kim idam	kiṃ idam	anusvara-before-vowel	E60; ESD-0035	213a	Применить m→ṃ перед начальным i вместо сохранения m перед гласной.
+ESD-0064	240	E-none	sābravīt katham	sābravīd katham	voice-before-voiceless	E71; ESD-0066	157c,159	Озвончить t перед глухим k; озвончение ожидается перед звонким или гласной.
+ESD-0065	240	E-none	katham etat	kathaṃ etat	anusvara-before-vowel	E60; ESD-0072	213a	Механически заменить m на ṃ перед e, хотя следующая фонема гласная.
+ESD-0075	253	E-none	kadā cit	kadā ccit	overgeneralize-ch-duplication	E49 (example tava + chāyā)	227	Перенести удвоение ch на начальное простое c. Чтение kadā из редакционной группы 253 сохраняется.
+ESD-0078	253	E57+E59	itas tatas	itaḥ tatas	incomplete-dental-sibilant	E57→E59; ESD-0079; group 253	170b	Остановиться на ḥ: перед dental t результат s, хотя он совпадает с исходным s. Это join, не обычный E-none.
+ESD-0080	253	E-none	ca krīḍan	ca kkrīḍan	overgeneralize-ch-duplication	E49 (example tava + chāyā)	227	Распространить специальное удвоение ch на начальное k.

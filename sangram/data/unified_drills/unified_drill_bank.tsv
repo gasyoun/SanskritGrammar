@@ -50497,7 +50497,7 @@ SND-ESD-0007	sandhi	Apply external sandhi at the junction: eva + nalopākhyānam
 SND-ESD-0008	sandhi	Apply external sandhi at the junction: nalopākhyānam + asti — does anything change?	nalopākhyānam asti	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0008
 SND-ESD-0009	sandhi	Join (external sandhi): asti + araṇye	asty araṇye	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0009
 SND-ESD-0010	sandhi	Join (external sandhi): araṇye + aśvaḥ	araṇye 'śvaḥ	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0010
-SND-ESD-0012	sandhi	Join (external sandhi): araṇye + ṛṣiḥ	araṇyarṣiḥ	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0012
+SND-ESD-0012	sandhi	Join (external sandhi): araṇye + ṛṣiḥ	araṇya ṛṣiḥ	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0012
 SND-ESD-0013	sandhi	Join (external sandhi): asāu + āha	asāv āha	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0013
 SND-ESD-0014	sandhi	Apply external sandhi at the junction: kanye + āgacchataḥ — does anything change?	kanye āgacchataḥ	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0014
 SND-ESD-0015	sandhi	Join (external sandhi): havis + prāpsyati	haviḥ prāpsyati	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0015
@@ -50506,7 +50506,7 @@ SND-ESD-0017	sandhi	Join (external sandhi): kukkuras + punar	kukkuraḥ punar	tr
 SND-ESD-0018	sandhi	Join (external sandhi): punar + khanati	punaḥ khanati	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0018
 SND-ESD-0019	sandhi	Apply external sandhi at the junction: tatra + punar — does anything change?	tatra punar	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0019
 SND-ESD-0020	sandhi	Apply external sandhi at the junction: punar + bhavati — does anything change?	punar bhavati	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0020
-SND-ESD-0021	sandhi	Join (external sandhi): purusas + ca	purusaś ca	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0021
+SND-ESD-0021	sandhi	Join (external sandhi): puruṣas + ca	puruṣaś ca	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0021
 SND-ESD-0022	sandhi	Apply external sandhi at the junction: ca + khanati — does anything change?	ca khanati	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0022
 SND-ESD-0023	sandhi	Join (external sandhi): nalas + abravīt	nalo 'bravīt	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0023
 SND-ESD-0024	sandhi	Join (external sandhi): nalas + eti	nala eti	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0024
@@ -50519,7 +50519,7 @@ SND-ESD-0030	sandhi	Join (external sandhi): śiśus + jalpati	śiśur jalpati	tr
 SND-ESD-0031	sandhi	Join (external sandhi): paraśubhis + akṛntan	paraśubhir akṛntan	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0031
 SND-ESD-0032	sandhi	Join (external sandhi): sas + puruṣas	sa puruṣas	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0032
 SND-ESD-0033	sandhi	Join (external sandhi): muhur + cakṣus	muhuś cakṣus	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0033
-SND-ESD-0034	sandhi	Join (external sandhi): cakṣus + nyamisat	cakṣur nyamisat	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0034
+SND-ESD-0034	sandhi	Join (external sandhi): cakṣus + nyamiṣat	cakṣur nyamiṣat	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0034
 SND-ESD-0035	sandhi	Join (external sandhi): aham + trīn	ahaṃ trīn	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0035
 SND-ESD-0036	sandhi	Apply external sandhi at the junction: trīn + kumārān — does anything change?	trīn kumārān	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0036
 SND-ESD-0037	sandhi	Apply external sandhi at the junction: kumārān + paśyāmi — does anything change?	kumārān paśyāmi	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0037
@@ -50527,7 +50527,7 @@ SND-ESD-0038	sandhi	Join (external sandhi): kasmin + cit	kasmiṃś cit	true	mcq
 SND-ESD-0039	sandhi	Join (external sandhi): cit + vane	cid vane	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0039
 SND-ESD-0040	sandhi	Join (external sandhi): bhavān + tatra	bhavāṃs tatra	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0040
 SND-ESD-0041	sandhi	Apply external sandhi at the junction: tatra + tiṣṭhatu — does anything change?	tatra tiṣṭhatu	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0041
-SND-ESD-0042	sandhi	Join (external sandhi): sas + rājā	sā rājā	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0042
+SND-ESD-0042	sandhi	Join (external sandhi): sas + rājā	sa rājā	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0042
 SND-ESD-0043	sandhi	Join (external sandhi): rājā + asmān	rājāsmān	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0043
 SND-ESD-0044	sandhi	Join (external sandhi): rājāsmān + jeṣyati	rājāsmāñ jeṣyati	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0044
 SND-ESD-0045	sandhi	Join (external sandhi): tasmin + śayane	tasmiñ chayane	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0045
@@ -50536,8 +50536,8 @@ SND-ESD-0047	sandhi	Join (external sandhi): lokān + jayati	lokāñ jayati	true	
 SND-ESD-0048	sandhi	Join (external sandhi): tasmin + araṇye	tasminn araṇye	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0048
 SND-ESD-0049	sandhi	Join (external sandhi): atas + aham	ato 'ham	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0049
 SND-ESD-0050	sandhi	Join (external sandhi): 'ham + bravīmi	'haṃ bravīmi	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0050
-SND-ESD-0051	sandhi	Join (external sandhi): bravīmi + upayam	bravīmy upayam	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0051
-SND-ESD-0052	sandhi	Join (external sandhi): upayam + cintayet	upayaṃ cintayet	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0052
+SND-ESD-0051	sandhi	Join (external sandhi): bravīmi + upāyam	bravīmy upāyam	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0051
+SND-ESD-0052	sandhi	Join (external sandhi): upāyam + cintayet	upāyaṃ cintayet	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0052
 SND-ESD-0053	sandhi	Apply external sandhi at the junction: cintayet + prājñas — does anything change?	cintayet prājñas	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0053
 SND-ESD-0054	sandhi	Join (external sandhi): prājñas + iti	prājña iti	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0054
 SND-ESD-0055	sandhi	Join (external sandhi): tatas + savismayam	tataḥ savismayam	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0055
@@ -50552,15 +50552,15 @@ SND-ESD-0063	sandhi	Join (external sandhi): sā + abravīt	sābravīt	true	mcq-a
 SND-ESD-0064	sandhi	Apply external sandhi at the junction: sābravīt + katham — does anything change?	sābravīt katham	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0064
 SND-ESD-0065	sandhi	Apply external sandhi at the junction: katham + etat — does anything change?	katham etat	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0065
 SND-ESD-0066	sandhi	Join (external sandhi): etat + iti	etad iti	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0066
-SND-ESD-0067	sandhi	Apply external sandhi at the junction: iti + sas — does anything change?	iti sas	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0067
+SND-ESD-0067	sandhi	Retain the sentence boundary between iti and sas. Choose the punctuated reading.	iti. sas	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0067
 SND-ESD-0068	sandhi	Join (external sandhi): sas + abravīt	so 'bravīt	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0068
 SND-ESD-0069	sandhi	Join (external sandhi): kīlakas + sthānāt	kīlakaḥ sthānāt	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0069
-SND-ESD-0070	sandhi	Join (external sandhi): sthānāt + calisyati	sthānāc calisyati	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0070
+SND-ESD-0070	sandhi	Join (external sandhi): sthānāt + caliṣyati	sthānāc caliṣyati	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0070
 SND-ESD-0071	sandhi	Join (external sandhi): yat + vṛttam	yad vṛttam	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0071
 SND-ESD-0072	sandhi	Join (external sandhi): vṛttam + tat	vṛttaṃ tat	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0072
 SND-ESD-0073	sandhi	Join (external sandhi): tat + bhavatā	tad bhavatā	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0073
 SND-ESD-0074	sandhi	Join (external sandhi): bhavatā + iṣṭam	bhavateṣṭam	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0074
-SND-ESD-0075	sandhi	Apply external sandhi at the junction: kādā + cit — does anything change?	kādā cit	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0075
+SND-ESD-0075	sandhi	Apply external sandhi at the junction: kadā + cit — does anything change?	kadā cit	true	mcq-answer-unique-first	easy	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0075
 SND-ESD-0076	sandhi	Join (external sandhi): cit + vānarayūthas	cid vānarayūthas	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0076
 SND-ESD-0077	sandhi	Join (external sandhi): vānarayūthas + itas	vānarayūtha itas	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0077
 SND-ESD-0078	sandhi	Join (external sandhi): itas + tatas	itas tatas	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0078
@@ -50581,3 +50581,6 @@ SND-ESD-0092	sandhi	Form the compound: vāk + madhura — meaning: 'sweet of spe
 SND-ESD-0093	sandhi	Form the compound: vāk + hasta + vant — meaning: 'possessing speech and hands.'	vāghastavant	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0093
 SND-ESD-0094	sandhi	Form the compound: tat + gṛha — meaning: 'his house.'	tadgṛha	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0094
 SND-ESD-0095	sandhi	Form the compound: vāk + īśa — meaning: 'author.'	vāgīśa	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0095
+SND-ESD-0096	sandhi	Form the compound: jñāna + īśa — meaning: 'lord of knowledge.'	jñāneśa	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0096
+SND-ESD-0097	sandhi	Form the compound: tat + ḍiṇḍima — meaning: 'his drum.'	taḍḍiṇḍima	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0097
+SND-ESD-0098	sandhi	Form the compound: vidyut + lekhā — meaning: 'a streak of lightning.'	vidyullekhā	true	mcq-answer-unique-first	medium	data/emeneo_sandhi/emeneo_sandhi_drills.tsv	ESD-0098

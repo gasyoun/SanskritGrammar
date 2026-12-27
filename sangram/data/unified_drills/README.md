@@ -46,7 +46,7 @@ reason in `verification_method`, not silently dropped.
 
 ## RQ2 falsifiable claim
 
-**91.7% (46,400 / 50,582) of drill items across all three engines carry a
+**91.7% (46,403 / 50,585) of drill items across all three engines carry a
 verified answer key.** Refuted if this share drops on a re-run over
 unchanged source data — that would mean a verification check regressed, not
 that the underlying drills changed (they didn't; `--check` compares against

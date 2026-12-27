@@ -89,3 +89,13 @@ def test_all_three_engines_fully_represented():
     assert counts["declension"] > 40000
     assert counts["samasa"] > 5000
     assert counts["sandhi"] >= 90
+
+
+def test_sandhi_projection_matches_current_source_keys():
+    source = ROOT / "data" / "emeneo_sandhi" / "emeneo_sandhi_drills.tsv"
+    with source.open(encoding="utf-8") as fh:
+        expected = {r["id"]: (r["question"], r["answer"], r["difficulty"])
+                    for r in csv.DictReader(fh, delimiter="\t")}
+    actual = {r["source_row_id"]: (r["prompt"], r["answer_key"], r["difficulty_band"])
+              for r in _rows() if r["drill_type"] == "sandhi"}
+    assert actual == expected

@@ -203,6 +203,16 @@ def main() -> int:
             print(f"  committed: {prior}", file=sys.stderr)
             print(f"  recomputed: {summary}", file=sys.stderr)
             return 1
+        # Summary equality does not detect changed question/answer keys.
+        # Keep the existing bank as the single projection and reconcile its sandhi rows.
+        expected_sandhi = [{**r, "verified": "true" if r["verified"] else "false"}
+                           for r in rows if r["drill_type"] == "sandhi"]
+        with OUT_TSV.open(encoding="utf-8") as fh:
+            actual_sandhi = [r for r in csv.DictReader(fh, delimiter="\t")
+                             if r["drill_type"] == "sandhi"]
+        if actual_sandhi != expected_sandhi:
+            print("CHECK FAIL: sandhi rows drifted from current source keys", file=sys.stderr)
+            return 1
         print(f"OK: {summary['verified']}/{summary['total']} verified, matches committed artifact")
         return 0
 

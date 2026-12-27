@@ -10,7 +10,7 @@ group_id	exercise	ru_items	items_1968	label_2019	line_2019	basis	group_rules	dri
 205	11	10	10	10	269	same	41 (сохранение)	ESD-0014	
 206	11	11	11	11	272	same	43	ESD-0082	
 207	11	12	12	12	273	same	44	ESD-0083	
-208	11	13	13	13	274	same	43		Unparsed second gloss in the extraction. No drill assigned.
+208	11	13	13	13	274	same	43	ESD-0096	Recovered exact bare second gloss, key and E43 agree.
 209	11	14	14	14	275	same	43	ESD-0084	
 210	11	15	15	15	276	same	43	ESD-0085	
 211	11	16	16	16	277	same	45	ESD-0086	
@@ -45,8 +45,8 @@ group_id	exercise	ru_items	items_1968	label_2019	line_2019	basis	group_rules	dri
 240	13	23–25	22–25	22-25	314	renumbered	44, 71, 50	ESD-0063,ESD-0064,ESD-0065,ESD-0066,ESD-0067,ESD-0068	ESD-0067 crosses a sentence boundary. Exclude from grading.
 241	14	1	1	?	319	stems	67	ESD-0089	Unnumbered tat + chāyā precedes item 2. The register supplies item 1.
 242	14	2	2	2	320	same	67→71	ESD-0090	
-243	14	3	3	3	321	same	67→71		Excluded by the builder.
-244	14	4	4	4	322	same	68		Excluded by the builder. The editorial key records one reading.
+243	14	3	3	3	321	same	67→71	ESD-0097	Recovered t+ḍ at this source locus (Whitney §199a).
+244	14	4	4	4	322	same	68	ESD-0098	Recovered t+l (Whitney §162).
 245	14	5	5	5	323	same	66→67	ESD-0091	
 246	14	6	6	6	324	same	69		Excluded by the builder. The editorial key records one reading.
 247	14	7	7	7	325	same	69	ESD-0092	Retain both nasal transcription conventions.
