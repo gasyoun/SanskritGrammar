@@ -1,6 +1,6 @@
 # SanskritGrammar research agenda — hypotheses, visualisations, and the ACL crosswalk
 
-_Created: 10-07-2026 · Last updated: 12-07-2026_
+_Created: 10-07-2026 · Last updated: 27-12-2026_
 
 **Provenance:** authored by Fable 5 (`claude-fable-5`) executing
 [H450](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H450-Fable_SanskritGrammar_dh_memo_research_agenda_10.07.26.md)
@@ -167,6 +167,8 @@ argues the lineage and lists per-root divergences qualitatively; the delta is ch
 agreement + the frequency-conditioning claim, neither of which the memo computes.
 **Readiness.** ◐ Whole-set α runs today; the frequency bands wait on the Q4.4 join (VisualDCS boundary).
 
+**Result (27-12-2026, [PR #1328](https://github.com/gasyoun/SanskritGrammar/pull/1328)).** Zaliznyak 1978 stands in for Gasūns 2014, which reuses 1975. Highest vs lowest *attested* band (letter): Δα = +0.072, 95% CI [-0.007, 0.151], two-sided p = 0.075 — **not confirmed**. Highest vs *unattested*: Δα = +0.216, CI [0.134, 0.301] — confirmed for that contrast only. [Report](../S2_MORPHOCLASS_SGH5B_FREQ_BANDS_RESULT.md).
+
 ### SG-H6 — The corpus prefers a scheme, and it is measurable
 
 **Claim.** On the disagreement subset from SG-H5, mutual information between scheme label and
@@ -195,6 +197,8 @@ and the failure mode (CIs overlap ⇒ negative result).
 **Readiness.** ⚠ Gated on the Q4.4 crosswalk (net-new derived asset; register in
 [`PROJECT_INTERLINKS.md`](https://github.com/gasyoun/Uprava/blob/main/PROJECT_INTERLINKS.md) + the
 [kosha manifest](https://github.com/gasyoun/kosha/blob/main/data/manifest/datasets.json) when built).
+
+**Result (27-12-2026, PR #1328).** **Not confirmed:** no scheme passes the ≥80% bootstrap-stability gate (winner share 41.9–69.7% in the subsets of the primary target, and the leading scheme changes by subset). [Report](../S2_Q44_SGH6_MI_ENTROPY_RESULT.md).
 
 ### SG-H7 — Sandhi aligns to Pāṇini more readily than the aorist ⚠ pilot-gated
 
@@ -238,6 +242,8 @@ S4 gets **no paper**, at most a viz (SG-V6).
 **Nearest existing + delta.** V = 0.037 is already in Табл. 5 of the monograph revision (H246);
 the delta is only the robustness check + surfacing. Deliberately starved, per the handoff.
 **Readiness.** ✅ Data committed; check is trivial.
+
+**Result (27-12-2026, PR #1328).** **Partial:** 29 of 30 re-binnings give V < 0.10; the exception is Vedic vs Medieval, V = 0.1022. Do not write «under any re-binning». [Report](../GasunsDhatu_2014/revision-2026/S4_SGH8_VARGA_REBIN_RESULT.md).
 
 ### SG-H9 — The textbooks disagree on how fast to get harder
 
