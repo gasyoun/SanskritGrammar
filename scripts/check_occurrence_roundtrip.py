@@ -139,6 +139,8 @@ def check_data(entries: list[dict[str, str]], occurrences: list[dict[str, str]])
 
     k = {o["occurrence_id"]: o for o in occurrences}
     karaya = k["karaya-xviii"]
+    if karaya["mw_L"] != "54148":
+        raise AssertionError("karaya must select MW L 54148, not a same-headword homonym")
     assert karaya["source_kind"] == "corpus", "karaya must be corpus-selected"
     assert karaya["source_id"].startswith("Hitop"), "karaya source must be Hitopadeśa"
     assert karaya["corpus_occurrence_locus"].strip(), "karaya must carry a corpus locus"
