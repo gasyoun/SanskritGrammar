@@ -38,3 +38,13 @@ def test_native_mw_identity_when_sibling_present():
         pytest.skip("csl-orig sibling repo not present")
     entries, _occurrences, _page = chk.load()
     chk.check_native(entries, native)
+
+
+def test_taptum_wrong_homonym_is_rejected():
+    entries, occurrences, _page = chk.load()
+    selected = next(entry for entry in entries if entry["mw_L"] == "82608")
+    wrong = next(entry for entry in entries if entry["mw_L"] == "82606")
+    selected["role"], wrong["role"] = wrong["role"], selected["role"]
+    next(occ for occ in occurrences if occ["occurrence_id"] == "taptum-c0045")["mw_L"] = "82606"
+    with pytest.raises(AssertionError, match="taptum must select MW L 82608"):
+        chk.check_data(entries, occurrences)
