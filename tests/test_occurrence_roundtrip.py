@@ -48,3 +48,13 @@ def test_taptum_wrong_homonym_is_rejected():
     next(occ for occ in occurrences if occ["occurrence_id"] == "taptum-c0045")["mw_L"] = "82606"
     with pytest.raises(AssertionError, match="taptum must select MW L 82608"):
         chk.check_data(entries, occurrences)
+
+
+def test_karaya_wrong_homonym_is_rejected():
+    entries, occurrences, _page = chk.load()
+    selected = next(entry for entry in entries if entry["mw_L"] == "54148")
+    wrong = next(entry for entry in entries if entry["mw_L"] == "54683")
+    selected["role"], wrong["role"] = wrong["role"], selected["role"]
+    next(occ for occ in occurrences if occ["occurrence_id"] == "karaya-xviii")["mw_L"] = "54683"
+    with pytest.raises(AssertionError, match="karaya must select MW L 54148"):
+        chk.check_data(entries, occurrences)
