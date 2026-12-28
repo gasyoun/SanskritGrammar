@@ -147,6 +147,8 @@ def check_data(entries: list[dict[str, str]], occurrences: list[dict[str, str]])
     assert karaya["sense_status"] == "open", "karaya lexeme-level sense must stay open"
 
     taptum = k["taptum-c0045"]
+    if taptum["mw_L"] != "82608":
+        raise AssertionError("taptum must select MW L 82608, not a same-headword homonym")
     assert taptum["source_kind"] == "textbook", "taptum must be textbook-selected"
     assert taptum["source_id"] == "buhler-1923.XXX.6e7cdf33", "taptum source id drift"
     assert not taptum["corpus_occurrence_locus"].strip(), (
