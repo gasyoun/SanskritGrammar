@@ -16,6 +16,11 @@
 *.sh    text eol=lf
 .gitattributes text eol=lf
 .githooks/*    text eol=lf
+# fri.txt is sha256-pinned (scripts/build_frish_seeds.py FRI_SHA256, H9061/H9069)
+# and the builder hashes the raw worktree bytes: without this attribute a
+# core.autocrlf=true checkout materialised CRLF and `--check` reported false
+# drift (4cc9a88a… vs 0a0d5204…) on Windows while the blob was correct.
+BibliothecaSanscritica/FriVocabulary_1956/fri.txt text eol=lf
 static/bibtex/*.bib  text eol=lf
 static/id/*.html     text eol=lf
 static/people/*.html text eol=lf
