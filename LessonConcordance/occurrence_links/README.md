@@ -19,6 +19,7 @@ _Created: 31-12-2026 · Updated: 31-12-2026 · исполнитель: DeepSeek 
 | [`coverage.tsv`](coverage.tsv) | 48 строк — по одной на урок Бюлера |
 | [`summary.json`](summary.json) | сводка четырёх цветов чисел: кандидаты / уникальные токены / подтверждённые связи / полные маршруты |
 | [`inputs.json`](inputs.json) | SHA-256 и размеры всех входов + срез слоя XVIII/XXX |
+| [`sampling/`](sampling/) | PR 2: `PREREGISTRATION.md`, `sample_ids.tsv` (24 отобранных), `exclusions.tsv` (56 строк), `sampling_summary.json` |
 | [`scripts/audit_occurrence_links.py`](../../scripts/audit_occurrence_links.py) | генератор и аудит; `--check` ничего не пишет |
 
 Сгенерированные таблицы **не редактировать руками**: правьте вход и перезапускайте
@@ -48,11 +49,12 @@ _Created: 31-12-2026 · Updated: 31-12-2026 · исполнитель: DeepSeek 
 
 ## Что измерено на 31-12-2026
 
-Входной срез (проверено на 493a683c):
+Срез слоя до PR 2 (493a683c) был: XVIII 5/40/5, XXX 0/0/0. После PR 2 (добавлены 5
+лемм XXX: dā, gam, dṛś, bhū, grah — с обоснованием HB в `sampling/PREREGISTRATION.md`):
 
 ```
-lemmas_selected   XVIII 5   XXX 0
-example_candidates XVIII 40  XXX 0
+lemmas_selected   XVIII 5   XXX 5
+example_candidates XVIII 40  XXX 40
 corpus_layer      XVIII 5   XXX 0
 ```
 
@@ -60,10 +62,10 @@ corpus_layer      XVIII 5   XXX 0
 
 | Число | Значение |
 |---|---:|
-| кандидаты — строки `candidates.tsv` | 224 |
-| уникальные токены (все кандидаты) | 147 |
-| пригодны после исключений (`open`) | 220 |
-| уникальные токены пригодных | 143 |
+| кандидаты — строки `candidates.tsv` | 264 |
+| уникальные токены (все кандидаты) | 156 |
+| пригодны после исключений (`open`) | 260 |
+| уникальные токены пригодных | 152 |
 | подтверждённые связи (pilot) | 0 |
 | полные маршруты | 0 |
 | H8814 control-ссылки (отдельно, не считаются) | 2 |
@@ -74,9 +76,9 @@ corpus_layer      XVIII 5   XXX 0
 отрицательный филологический вердикт. 40 строк с не-урочной меткой «управление»
 в `example_candidates.tsv` в 48-урочную таблицу не входят (выброшены генератором).
 
-Суммы `coverage.tsv`: темы 233 · утверждения 406 · примеры 1412 · кандидаты DCS 224 ·
-пригодные 220 · control-ссылки 2 · confirmed · exact_articles · verified_senses · rules · full_routes = 0 ·
-missing_links 220.
+Суммы `coverage.tsv`: темы 233 · утверждения 406 · примеры 1412 · кандидаты DCS 264 ·
+пригодные 260 · control-ссылки 2 · confirmed · exact_articles · verified_senses · rules · full_routes = 0 ·
+missing_links 260.
 
 `missing_links` — рабочий остаток (пригодный кандидат без подтверждённой связи), а не
 утверждение, что статьи в словаре нет. Полный маршрут в этой ревизии — 0: пока нет ни
@@ -87,7 +89,8 @@ missing_links 220.
 ```sh
 python3 scripts/audit_occurrence_links.py
 python3 scripts/audit_occurrence_links.py --check
-python3 -m pytest -q tests/test_occurrence_links.py tests/test_occurrence_roundtrip.py tests/test_concordance_export.py
+python3 scripts/select_occurrence_sample.py --check
+python3 -m pytest -q tests/test_occurrence_links.py tests/test_occurrence_sample.py tests/test_occurrence_roundtrip.py tests/test_concordance_export.py
 git diff --check
 ```
 
@@ -98,7 +101,4 @@ git diff --check
 
 ## Следующий шаг
 
-PR 2 — пре-регистрация выборки: XVIII — 12 из 38 пригодных (по одному вхождению на
-лемму за проход, внутри: произведение → локус → позиция), XXX — набор лемм из
-инфинитивной части урока XXX и только затем `lemmas_selected.tsv`. Оба контроля
-вне 24. Журнал исключений фиксируется до просмотра результатов сравнения.
+PR 2 ограничился выборкой: 24 замороженных вхождения (по 12 на XVIII и XXX) и журнал исключений — см. [`sampling/PREREGISTRATION.md`](sampling/PREREGISTRATION.md); оба контроля вне 24. Дальше PR 3 — связи и слепая разметка (два разметчика → арбитраж), затем протокол acl-uplift «заголовок vs контекст».

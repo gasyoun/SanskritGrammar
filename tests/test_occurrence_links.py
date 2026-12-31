@@ -39,10 +39,10 @@ def test_coverage_is_one_row_per_lesson_in_roman_order(state):
 
 def test_summary_separates_candidates_unique_tokens_links_and_routes(state):
     summary = state["summary"]
-    assert summary["candidates"] == len(state["candidates"]) == 224
-    assert summary["unique_tokens"] == 147
-    assert summary["eligible_candidates"] == 220
-    assert summary["eligible_unique_tokens"] == 143
+    assert summary["candidates"] == len(state["candidates"]) == 264
+    assert summary["unique_tokens"] == 156
+    assert summary["eligible_candidates"] == 260
+    assert summary["eligible_unique_tokens"] == 152
     assert summary["confirmed_links"] == 0
     assert summary["full_routes"] == 0
     assert summary["control_links"] == 2
@@ -113,18 +113,21 @@ def test_exclusions_are_measured_and_visible(state):
     candidates = state["candidates"]
     assert sum(c["selection_state"] == "control_repeat" for c in candidates) == 1
     assert sum(c["selection_state"] == "invalid_locus" for c in candidates) == 3
-    assert sum(c["selection_state"] == "open" for c in candidates) == 220
+    assert sum(c["selection_state"] == "open" for c in candidates) == 260
     coverage = {row["lesson"]: row for row in state["coverage"]}
     assert coverage["XVIII"]["dcs_candidates"] == 40
     assert coverage["XVIII"]["eligible_candidates"] == 38
     assert coverage["XVIII"]["control_links"] == 1
-    assert coverage["XXX"]["dcs_candidates"] == 0
+    assert coverage["XXX"]["dcs_candidates"] == 40
+    assert coverage["XXX"]["eligible_candidates"] == 40
+    assert coverage["XXX"]["unique_tokens"] == 9
     assert coverage["XXX"]["control_links"] == 1
     assert coverage["XXXI"]["dcs_candidates"] == 44
     assert coverage["XXXIV"]["dcs_candidates"] == 32
 
 
-def test_layer_slice_counts_match_the_issue_snapshot():
+def test_layer_slice_counts_after_pr2_xxx_lemma_addition():
+    # pre-PR2 snapshot was XXX 0/0/0; PR2 adds 5 lemmas and 40 candidate rows only.
     counts = aol.slice_counts()
     assert counts["XVIII"] == {"lemmas_selected": 5, "example_candidates": 40, "corpus_layer": 5}
-    assert counts["XXX"] == {"lemmas_selected": 0, "example_candidates": 0, "corpus_layer": 0}
+    assert counts["XXX"] == {"lemmas_selected": 5, "example_candidates": 40, "corpus_layer": 0}
