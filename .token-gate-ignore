@@ -27,3 +27,7 @@ TolchelnikovTalmud_2026/papers/CompoundTypeKappa_A64/human_adjudication_sheet_32
 # scripts/q44_sgh6_mi_entropy.py) — читаются целиком тестами и отчётами.
 TolchelnikovTalmud_2026/data/q34_sgh5b_freq_bands.json
 TolchelnikovTalmud_2026/data/q44_sgh6_mi_entropy.json
+
+# Occurrence-links generated table (#1342 PR1; scripts/audit_occurrence_links.py):
+# candidates.tsv is a generated 224-row data table read whole by the audit/tests.
+LessonConcordance/occurrence_links/candidates.tsv

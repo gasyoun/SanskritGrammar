@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "programme": "SanskritGrammar#1342 — Корпус ↔ словари ↔ грамматики",
+  "generated_by": "scripts/audit_occurrence_links.py",
+  "file_format": "UTF-8, tab-separated, LF, header row first, deterministic row order",
+  "notes": [
+    "UNKNOWN = not measured / not established. 0 = a measured zero count.",
+    "A candidate is a lead from the committed corpus layer, not a philological claim.",
+    "A link is recorded in links.tsv only when both endpoints have stable IDs; the two H8814 control links are scope=control and are excluded from pilot counts.",
+    "No line number is ever an identifier: candidate_id and link_id are hashes of content, and both endpoints + locus are stored explicitly."
+  ],
+  "tables": {
+    "candidates.tsv": {
+      "purpose": "Occurrence-candidate leads from BuhlerLeitfaden_1923/corpus_layer/example_candidates.tsv (all 48 lessons).",
+      "primary_key": "candidate_id",
+      "columns": [
+        "candidate_id",
+        "lesson",
+        "lemma_iast",
+        "lemma_slp1",
+        "token_iast",
+        "token_position",
+        "char_start",
+        "locus",
+        "work",
+        "sentence_iast",
+        "lemma_rank",
+        "band",
+        "selection_state",
+        "source_sha256"
+      ],
+      "descriptions": {
+        "candidate_id": "occ-<12 hex> = sha256(lesson | lemma_slp1 | token_iast | locus)[:12]; content-derived and independent of row/line numbers",
+        "lesson": "Bühler lesson numeral (I–XLVIII), exact match only (XXXI and XXXIV never satisfy XXX)",
+        "lemma_iast": "lemma_iast from the corpus layer",
+        "lemma_slp1": "lemma_slp1 from the corpus layer",
+        "token_iast": "form from the corpus layer (normalised dictionary form, not necessarily a surface token)",
+        "token_position": "0-based whitespace-token index when the form matches exactly one whitespace token; else UNKNOWN (sandhi surface)",
+        "char_start": "0-based character offset when the form occurs exactly once in the sentence; else UNKNOWN",
+        "locus": "DCS locus from dcs_sent; may be UNKNOWN-quality if it contains None (selection_state invalid_locus)",
+        "work": "dcs_text (work title)",
+        "sentence_iast": "example_iast, the DCS sentence text as stored by the layer",
+        "lemma_rank": "rank_all from the corpus layer (a selection aid, never evidence for a link)",
+        "band": "band from the corpus layer (frequency band; a selection aid, never evidence for a link)",
+        "selection_state": "open | control_repeat | invalid_locus",
+        "source_sha256": "sha256 of the source file example_candidates.tsv used for this candidate"
+      }
+    },
+    "links.tsv": {
+      "purpose": "The explicit link registry. PR1 holds only the two H8814 controls; pilot rows are added only after verification.",
+      "primary_key": "link_id",
+      "columns": [
+        "link_id",
+        "scope",
+        "link_type",
+        "from_id",
+        "to_id",
+        "lesson",
+        "locus",
+        "basis",
+        "status",
+        "verifier",
+        "source_input",
+        "source_sha256",
+        "note"
+      ],
+      "descriptions": {
+        "link_id": "lk-<12 hex> = sha256(scope | link_type | from_id | to_id)[:12]",
+        "scope": "control (H8814, excluded from pilot counts) | pilot (#1342 24-occurrence sample)",
+        "link_type": "occurrence_to_mw_entry | occurrence_to_mw_sense | occurrence_to_grammar_rule | occurrence_to_parse",
+        "from_id": "occ:<occurrence id> — candidate_id or H8814 control occurrence_id",
+        "to_id": "mw:<native MW L> for occurrence_to_mw_entry; namespaced target for other types",
+        "lesson": "Bühler lesson numeral",
+        "locus": "exact place in the source (never empty; a line number alone is not an ID)",
+        "basis": "semicolon-separated evidence codes; topic or frequency alone is rejected",
+        "status": "candidate | confirmed | disputed | rejected | unknown",
+        "verifier": "who checked this link; UNKNOWN until a named verifier exists",
+        "source_input": "repo-relative input file the link evidence comes from",
+        "source_sha256": "sha256 of source_input recorded in inputs.json",
+        "note": "short human note"
+      }
+    },
+    "coverage.tsv": {
+      "purpose": "Per-lesson coverage over all 48 lessons; every number is derived, never hand-edited.",
+      "primary_key": "lesson",
+      "columns": [
+        "lesson",
+        "topics",
+        "claims",
+        "textbook_examples",
+        "dcs_candidates",
+        "eligible_candidates",
+        "unique_tokens",
+        "control_links",
+        "exact_articles",
+        "verified_senses",
+        "rules",
+        "confirmed_links",
+        "full_routes",
+        "missing_links",
+        "disputed_links"
+      ],
+      "descriptions": {
+        "lesson": "Bühler lesson numeral in pedagogical order",
+        "topics": "number of topics in LessonConcordance/topics.yml for the lesson",
+        "claims": "number of distinct HB claims in BuhlerLeitfaden_1923/claims.yml whose loc names the lesson",
+        "textbook_examples": "number of Bühler sentence records in scripts/data/sentences.json for the lesson",
+        "dcs_candidates": "candidate rows in candidates.tsv for the lesson (all selection states)",
+        "eligible_candidates": "candidate rows with selection_state=open (control_repeat and invalid_locus excluded)",
+        "unique_tokens": "distinct token_iast among eligible candidates of the lesson",
+        "control_links": "scope=control links for the lesson (H8814; counted for visibility, excluded from all pilot measures)",
+        "exact_articles": "distinct occurrences with a confirmed occurrence_to_mw_entry link (scope=pilot)",
+        "verified_senses": "distinct occurrences with a confirmed occurrence_to_mw_sense link (scope=pilot)",
+        "rules": "distinct occurrences with a confirmed occurrence_to_grammar_rule link (scope=pilot)",
+        "confirmed_links": "confirmed link rows (scope=pilot, all types)",
+        "full_routes": "distinct occurrences with confirmed article + sense + rule links (scope=pilot); 0 until all three exist",
+        "missing_links": "eligible candidates without any confirmed link (scope=pilot)",
+        "disputed_links": "link rows with status=disputed (scope=pilot)"
+      }
+    }
+  },
+  "enums": {
+    "selection_state": ["open", "control_repeat", "invalid_locus"],
+    "scope": ["control", "pilot"],
+    "status": ["candidate", "confirmed", "disputed", "rejected", "unknown"],
+    "link_type": ["occurrence_to_mw_entry", "occurrence_to_mw_sense", "occurrence_to_grammar_rule", "occurrence_to_parse"],
+    "basis_code": ["form", "stem", "lemma", "derivation", "homonym", "locus", "quote", "sense", "rule", "parse", "H8814-control", "topic", "frequency"]
+  },
+  "link_basis_contract": {
+    "form_evidence": ["form", "stem", "lemma", "derivation"],
+    "anchor_evidence": ["locus", "quote"],
+    "rule": "A confirmed link needs at least one form_evidence code AND at least one anchor_evidence code. topic and frequency alone never confirm a link.",
+    "homonym": "A confirmed occurrence_to_mw_entry link also needs the homonym code: the exact native MW L homonym, not a same-headword neighbour.",
+    "source": "source_input must be one of the recorded inputs and source_sha256 must equal its current sha256 (a changed source invalidates the link)."
+  },
+  "id_contract": {
+    "candidate_id": "^occ-[0-9a-f]{12}$",
+    "link_id": "^lk-[0-9a-f]{12}$",
+    "control_occurrence_id": "bare H8814 occurrence_id (e.g. karaya-xviii, taptum-c0045), always referenced as occ:<id>",
+    "mw_entry_id": "^mw:[0-9]+$"
+  },
+  "control_contract": {
+    "source": "LessonConcordance/occurrence_roundtrip/occurrences.tsv",
+    "entries": "LessonConcordance/occurrence_roundtrip/mw_entries.tsv",
+    "counts": "the H8814 validator still requires exactly 2 selected MW entries and exactly 2 occurrences; this table adds references only and never duplicates or relaxes that check.",
+    "expected": {
+      "karaya-xviii": "54148",
+      "taptum-c0045": "82608"
+    }
+  }
+}

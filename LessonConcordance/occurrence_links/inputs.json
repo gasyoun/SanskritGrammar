@@ -1,0 +1,59 @@
+{
+  "generated_by": "scripts/audit_occurrence_links.py",
+  "inputs": [
+    {
+      "bytes": 916255,
+      "path": "LessonConcordance/topics.yml",
+      "sha256": "84fe0fd675b563aaf77caafd984c5298d616fa55366a1bffd25654129b4c9d6c"
+    },
+    {
+      "bytes": 441670,
+      "path": "BuhlerLeitfaden_1923/claims.yml",
+      "sha256": "cbd2d9d749138dd391478b72c15f0436396b693412db3116e02a0c0e47fcb7c2"
+    },
+    {
+      "bytes": 1930017,
+      "path": "scripts/data/sentences.json",
+      "sha256": "2ba2ffcc9ff2ab61d5cc028cf231ee674cc70a3ed31a36bf4b0e7028e3323cc1"
+    },
+    {
+      "bytes": 52095,
+      "path": "BuhlerLeitfaden_1923/corpus_layer/example_candidates.tsv",
+      "sha256": "4e17ddc56a045d4bf422c826a7db97580b3cdd892c132863f98a8c677f9e17c4"
+    },
+    {
+      "bytes": 2701,
+      "path": "BuhlerLeitfaden_1923/corpus_layer/lemmas_selected.tsv",
+      "sha256": "61f568a582c8c2feb81a2e9e3bcc161c898baeb0f742f7261cde6b8addbfb8e4"
+    },
+    {
+      "bytes": 11913,
+      "path": "BuhlerLeitfaden_1923/corpus_layer/corpus_layer.tsv",
+      "sha256": "b8d72761845de6d66b6b6dc88741dc520121c49046039c07146c3327ae27350b"
+    },
+    {
+      "bytes": 1918,
+      "path": "LessonConcordance/occurrence_roundtrip/occurrences.tsv",
+      "sha256": "14741d6adae8c5c1d075b78facc1ce9c2db81b5e401514c89099f904018f9366"
+    },
+    {
+      "bytes": 1501,
+      "path": "LessonConcordance/occurrence_roundtrip/mw_entries.tsv",
+      "sha256": "fd845817a7c81af149aa0cb1840adaa0ce1bd761c8c03c4deaf1a1459bb15e8e"
+    }
+  ],
+  "note": "sha256 is over the exact input bytes; a changed hash invalidates link source_sha256",
+  "schema_version": 1,
+  "slice_counts": {
+    "XVIII": {
+      "corpus_layer": 5,
+      "example_candidates": 40,
+      "lemmas_selected": 5
+    },
+    "XXX": {
+      "corpus_layer": 0,
+      "example_candidates": 0,
+      "lemmas_selected": 0
+    }
+  }
+}
