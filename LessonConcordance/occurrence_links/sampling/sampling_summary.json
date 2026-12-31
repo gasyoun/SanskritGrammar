@@ -1,0 +1,31 @@
+{
+  "candidate_pool_sha256": "3ae965d5f25942c9eec10d0d35571fe8aa592a6bc74ca6eb3f494ce998f5dceb",
+  "controls_excluded_ids": [
+    "karaya-xviii",
+    "taptum-c0045"
+  ],
+  "exclusions_by_class": {
+    "control_repeat": 1,
+    "invalid_locus": 1,
+    "not_selected_quota": 54
+  },
+  "generated_by": "scripts/select_occurrence_sample.py",
+  "lessons": {
+    "XVIII": {
+      "eligible": 38,
+      "excluded": 28,
+      "pool": 40,
+      "selected": 12
+    },
+    "XXX": {
+      "eligible": 40,
+      "excluded": 28,
+      "pool": 40,
+      "selected": 12
+    }
+  },
+  "quota_per_lesson": 12,
+  "schema_version": 1,
+  "selection_rule": "lemma order = lemmas_selected.tsv row order; within lemma sort by (work, natural locus, position, candidate_id); round-robin one per lemma per pass until quota 12 per lesson; exclusions are not replaced",
+  "total_selected": 24
+}

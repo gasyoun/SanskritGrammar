@@ -17,14 +17,14 @@
       "sha256": "2ba2ffcc9ff2ab61d5cc028cf231ee674cc70a3ed31a36bf4b0e7028e3323cc1"
     },
     {
-      "bytes": 52095,
+      "bytes": 59141,
       "path": "BuhlerLeitfaden_1923/corpus_layer/example_candidates.tsv",
-      "sha256": "4e17ddc56a045d4bf422c826a7db97580b3cdd892c132863f98a8c677f9e17c4"
+      "sha256": "fe8f684f1a20957910acba6f6450c2a1a862ebc4ecc620f7205bd74cd808149e"
     },
     {
-      "bytes": 2701,
+      "bytes": 3145,
       "path": "BuhlerLeitfaden_1923/corpus_layer/lemmas_selected.tsv",
-      "sha256": "61f568a582c8c2feb81a2e9e3bcc161c898baeb0f742f7261cde6b8addbfb8e4"
+      "sha256": "2a1502dfce5a23e36114dc0c00edfe9d887ec6ae245e7db896a1f181798b13f3"
     },
     {
       "bytes": 11913,
@@ -52,8 +52,8 @@
     },
     "XXX": {
       "corpus_layer": 0,
-      "example_candidates": 0,
-      "lemmas_selected": 0
+      "example_candidates": 40,
+      "lemmas_selected": 5
     }
   }
 }
