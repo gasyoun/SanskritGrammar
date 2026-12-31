@@ -1,0 +1,22 @@
+{
+  "by_lesson": {
+    "XVIII": 12,
+    "XXX": 12
+  },
+  "by_relation_kind": {
+    "exception": 2,
+    "formation": 22
+  },
+  "by_target_kind": {
+    "causative": 12,
+    "root": 12
+  },
+  "confirmed": 0,
+  "distinct_mw_L": 9,
+  "generated_by": "scripts/build_occurrence_link_proposals.py",
+  "proposals": 24,
+  "sample_sha256": "f4d9f5de28e18ca1262f7fd6a8de24439b6ee13da4927ba06d4ee1ac98f3bccc",
+  "schema_version": 1,
+  "status": "candidate",
+  "targets_sha256": "dd62540fca960418ee1f8ad2aa91ab20e06751890c95103618af26f8e7dac1d1"
+}

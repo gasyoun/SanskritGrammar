@@ -21,6 +21,7 @@ _Created: 31-12-2026 · Updated: 31-12-2026 · исполнитель: DeepSeek 
 | [`inputs.json`](inputs.json) | SHA-256 и размеры всех входов + срез слоя XVIII/XXX |
 | [`sampling/`](sampling/) | PR 2: `PREREGISTRATION.md`, `sample_ids.tsv` (24 отобранных), `exclusions.tsv` (56 строк), `sampling_summary.json` |
 | [`ACL_UPLIFT_PROTOCOL_2026-12-31.md`](ACL_UPLIFT_PROTOCOL_2026-12-31.md) | acl-uplift, протокол 1: поиск по заголовку vs выбор статьи по разбору/контексту (design only, NOT_RUN) |
+| [`proposals/`](proposals/) | PR 4: 24 candidate-ссылки occurrence→MW L (10 target-строк, native-проверка по клону); `status=candidate`, confirmed=0 — не приёмка |
 | [`scripts/audit_occurrence_links.py`](../../scripts/audit_occurrence_links.py) | генератор и аудит; `--check` ничего не пишет |
 
 Сгенерированные таблицы **не редактировать руками**: правьте вход и перезапускайте
