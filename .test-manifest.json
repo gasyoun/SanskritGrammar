@@ -53,6 +53,7 @@
     "tests/test_m03_freeze_harness.py": "unreviewed",
     "tests/test_mdx_postprocess.py": "unreviewed",
     "tests/test_mw_gov_window.py": "unreviewed",
+    "tests/test_occurrence_compare_protocol.py": "unreviewed",
     "tests/test_occurrence_links.py": "unreviewed",
     "tests/test_occurrence_roundtrip.py": "unreviewed",
     "tests/test_occurrence_sample.py": "unreviewed",

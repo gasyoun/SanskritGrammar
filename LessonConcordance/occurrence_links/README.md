@@ -20,6 +20,7 @@ _Created: 31-12-2026 · Updated: 31-12-2026 · исполнитель: DeepSeek 
 | [`summary.json`](summary.json) | сводка четырёх цветов чисел: кандидаты / уникальные токены / подтверждённые связи / полные маршруты |
 | [`inputs.json`](inputs.json) | SHA-256 и размеры всех входов + срез слоя XVIII/XXX |
 | [`sampling/`](sampling/) | PR 2: `PREREGISTRATION.md`, `sample_ids.tsv` (24 отобранных), `exclusions.tsv` (56 строк), `sampling_summary.json` |
+| [`ACL_UPLIFT_PROTOCOL_2026-12-31.md`](ACL_UPLIFT_PROTOCOL_2026-12-31.md) | acl-uplift, протокол 1: поиск по заголовку vs выбор статьи по разбору/контексту (design only, NOT_RUN) |
 | [`scripts/audit_occurrence_links.py`](../../scripts/audit_occurrence_links.py) | генератор и аудит; `--check` ничего не пишет |
 
 Сгенерированные таблицы **не редактировать руками**: правьте вход и перезапускайте
@@ -101,4 +102,4 @@ git diff --check
 
 ## Следующий шаг
 
-PR 2 ограничился выборкой: 24 замороженных вхождения (по 12 на XVIII и XXX) и журнал исключений — см. [`sampling/PREREGISTRATION.md`](sampling/PREREGISTRATION.md); оба контроля вне 24. Дальше PR 3 — связи и слепая разметка (два разметчика → арбитраж), затем протокол acl-uplift «заголовок vs контекст».
+PR 2 ограничился выборкой: 24 замороженных вхождения (по 12 на XVIII и XXX) и журнал исключений — см. [`sampling/PREREGISTRATION.md`](sampling/PREREGISTRATION.md); оба контроля вне 24. PR 3 — пре-регистрированный acl-uplift протокол сравнения «заголовок vs контекст»: [`ACL_UPLIFT_PROTOCOL_2026-12-31.md`](ACL_UPLIFT_PROTOCOL_2026-12-31.md) (design only, NOT_RUN; пилот и контроли исключены из итоговой оценки). Дальше — связи, слепая разметка двух разметчиков → арбитраж, затем отложенная выборка по протоколу.
