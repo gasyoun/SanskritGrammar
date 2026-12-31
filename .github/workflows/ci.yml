@@ -63,6 +63,8 @@ jobs:
         run: uv run python scripts/audit_occurrence_links.py --check
       - name: Occurrence-links frozen sample (#1342)
         run: uv run python scripts/select_occurrence_sample.py --check
+      - name: Occurrence-link proposals (#1342, candidate only)
+        run: uv run python scripts/build_occurrence_link_proposals.py --check
       - name: Frontend and plugin tests
         run: npm run test:site
       - name: TypeScript seam
